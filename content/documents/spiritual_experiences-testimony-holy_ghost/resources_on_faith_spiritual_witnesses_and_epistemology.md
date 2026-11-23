@@ -1,7 +1,7 @@
 +++
 title = "Resources on faith, spiritual witnesses, and epistemology"
 path = "/resources-on-faith-spiritual-witnesses-and-epistemology/"
-updated = "2024-12-15"
+updated = "2026-11-23"
 [taxonomies]
 categories = [
     "doctrine-teachings",
@@ -83,6 +83,8 @@ Standards of Truth: Finding Reliable Epistemic Standards to Identify True Prophe
     * [Missionaries part 1](https://www.youtube.com/watch?v=zv0l2LVww2I)
     * [Missionaries part 2](https://www.youtube.com/watch?v=Alm4bD5xnCg)
     * [Missionaries part 3](https://www.youtube.com/watch?v=uHAjeaxwBUk)
+1. Abstract Activist
+    * [LDS Missionaries \| Being Reasonable & Cordial Curiosity](https://www.youtube.com/watch?v=n5Sux1EuB5E)
 
 ## Apologetic
 
