@@ -1,7 +1,7 @@
 +++
 title = "Jane Manning James Patriarchal Blessing indicates she has 'a mark' and 'lineage of Cainaan the Son of Ham"
 path = "/jane-manning-james-patriarchal-blessing-indicates-a-mark/"
-updated = "2022-09-22"
+updated = "2026-11-29"
 [taxonomies]
 categories = [
     "other",
@@ -23,7 +23,9 @@ importance = 5
 
 ## Hyrum Smith 1844 Blessing
 
-My transcript from [this image](https://i.redd.it/hqpgnlp1jgo91.jpg), which is a photo of Quincy D. Newell's book ["Your Sister in the Gospel: the Life of Jane Manning James, a Nineteenth-Century Black Mormon"](https://www.worldcat.org/title/your-sister-in-the-gospel-the-life-of-jane-manning-james-a-nineteenth-century-black-mormon/oclc/949911883) page 140.
+My transcript from [this image](/documents/blacks_and_priesthood-temple_ban/images/jane-manning-james-first-blessing-1844.jpg), which is a photo of Quincy D. Newell's book ["Your Sister in the Gospel: the Life of Jane Manning James, a Nineteenth-Century Black Mormon"](https://www.worldcat.org/title/your-sister-in-the-gospel-the-life-of-jane-manning-james-a-nineteenth-century-black-mormon/oclc/949911883) page 140.
+
+[![Photo of page 140 of Newell's book, showing the 1844 patriarchal blessing](/documents/blacks_and_priesthood-temple_ban/images/jane-manning-james-first-blessing-1844.jpg)](/documents/blacks_and_priesthood-temple_ban/images/jane-manning-james-first-blessing-1844.jpg)
 
 > May 11th 1818.
 
@@ -65,4 +67,4 @@ For reference, Moses 5:22--23:
 
 ## See also
 
-[James's second patriarchal blessing](https://www.reddit.com/user/bwv549/comments/xgthhn/jane_manning_james_second_patriarchal_blessing/iotptf7/), from Patriarch John Smith in 1889
+[James's second patriarchal blessing](/jane-manning-james-second-patriarchal-blessing/), from Patriarch John Smith in 1889
