@@ -65,6 +65,10 @@ For reference, Moses 5:22--23:
 
 > 23 **If thou doest well, thou shalt be accepted. And if thou doest not well, sin lieth at the door**, and Satan desireth to have thee; and except thou shalt hearken unto my commandments, I will deliver thee up, and it shall be unto thee according to his desire. And thou shalt rule over him;
 
+## Birthdate
+
+The two blessings give different birth years for Jane Manning James. The 1844 blessing gives May 11th 1818, and the 1889 blessing gives May 11th 1821. The Century of Black Mormons [biography](https://exhibits.lib.utah.edu/s/century-of-black-Mormons/page/james-jane-elizabeth-manning) notes that sources disagree about her birth year. It cites both blessings and Linda King Newell's notes, which give May 11, 1822, based on Salt Lake 8th Ward records, and it says she was born "probably in the early 1820s." The Church History Topics [essay](https://churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=eng) says circa 1822. The Church History [Biographical Database](https://history.churchofjesuschrist.org/chd/individual/jane-elizabeth-manning-1819?lang=eng) says circa 1819. A note in the [BYU Studies edition](https://byustudies.byu.edu/article/autobiography-of-jane-elizabeth-manning-james) of her autobiography says her brother Isaac gave 1813. The day, May 11, is the same in all three records that give a day.
+
 ## See also
 
 [James's second patriarchal blessing](/jane-manning-james-second-patriarchal-blessing/), from Patriarch John Smith in 1889
