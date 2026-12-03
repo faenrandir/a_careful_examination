@@ -1,7 +1,7 @@
 +++
 title = "Are Mormons Christian? A Survey of How Scholarship Classifies Mormonism"
 path = "/are-mormons-christian-academic-survey/"
-updated = "2026-12-02"
+updated = "2026-12-03"
 description = "A documented survey of 34 sources that classify Mormonism relative to Christianity, each quoted verbatim and rated for academic standing and objectivity, with the answer reported for each combination of ratings."
 [taxonomies]
 categories = [
@@ -21,6 +21,8 @@ featured = false
 importance = 5
 
 +++
+
+*Attribution: bwv549 conceived this study and set out its essential design: the question, a table of verbatim classifications from academic sources, ratings of each source's academic standing and objectivity, and an answer reported for each combination of ratings. Claude (Opus 5.5), an AI model made by Anthropic, refined that design, carried out the literature search, verified and coded the quotations, scored the sources, wrote the analysis code and figures, and drafted this report, working under bwv549's direction. The data and code are published with this page (Section 6) so that every quotation, code, and score can be checked.*
 
 **Summary.** The question "Are Mormons Christian?" is often answered with a phrase such as "a non-trinitarian branch of restorationist Christianity." This survey tests that impression against 34 published sources that classify Mormonism, or the Church of Jesus Christ of Latter-day Saints (LDS Church), relative to Christianity. Each classification is quoted verbatim from a copy of the source retrieved for this survey, and each source is scored for academic standing and for objectivity by a published rubric applied to facts about the author and venue. Of the 32 sources in the primary analysis, 17 (53%; 95% interval 36–69%) place Mormonism inside Christianity, 13 place it outside, and 2 state that the answer depends on the definition. The share inside rises to 73% (11 of 15) among sources rated high on both scales and falls to 14% (1 of 7) among sources rated low on both. The definition in use separates the verdicts more sharply than either rating: 82% of sources that classify descriptively (by history, self-identification, or social classification) place Mormonism inside Christianity, against 25% of sources that classify theologically (by the historic creeds). The exact phrase "non-trinitarian restorationist" does not occur in any surveyed quotation; "restorationist" occurs in five, all of which place Mormonism inside Christianity. The data, scripts, and figures are published with this page so that every number can be checked and the survey extended.
 
