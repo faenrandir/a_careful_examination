@@ -2,7 +2,7 @@
 title = "Hermetically Sealed Systems in LDS Thought"
 path = "/hermetically-sealed-systems-in-lds-thought/"
 toc = "true"
-updated = "2025-09-24"
+updated = "2026-12-02"
 [taxonomies]
 categories = [
     "other",
@@ -63,7 +63,7 @@ Assumption derived from Foundations of the Restoration Teacher Manual (Religion 
 
 **Figure 2: Revelations contradicting the Brethren are not from God.**
 
-Assumption derived from a 1913 First Presidency Statement about erroneous doctrine (as found in the D&C Student Manual for Religion 324 and 325, [Enrichment J-7](https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual/enrichment-j-keys-for-avoiding-deception?lang=eng)):
+Assumption derived from a [1913 First Presidency Statement](/1913-first-presidency-statement-a-warning-voice/) about erroneous doctrine (as found in the D&C Student Manual for Religion 324 and 325, [Enrichment J-7](https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual/enrichment-j-keys-for-avoiding-deception?lang=eng)):
 
 > When ... inspiration conveys something out of harmony with the accepted revelations of the Church or contrary to the decisions of its constituted authorities, Latter-day Saints may know that it is not of God, no matter how plausible it may appear.
 

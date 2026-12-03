@@ -1,7 +1,7 @@
 +++
 title = "The parts of an LDS spiritual experience"
 path = "/parts-of-an-lds-spiritual-experience/"
-updated = "2022-07-12"
+updated = "2026-12-02"
 [taxonomies]
 categories = [
     "other",
@@ -131,7 +131,7 @@ and hence spiritual, mental, and physical processes.
 
     > When we know spiritual truths by spiritual means, we can be just as sure of that knowledge as scholars and scientists are of the different kinds of knowledge they have acquired by different methods. ([Oaks, April 2008 Conference](https://www.churchofjesuschrist.org/general-conference/2008/04/testimony?lang=eng#watch=video))
 
-[^1913_first_presidency_statement]: According to the official 1913 First Presidency Statement:
+[^1913_first_presidency_statement]: According to the official [1913 First Presidency Statement](/1913-first-presidency-statement-a-warning-voice/):
 
     > When … inspiration conveys something out of harmony with the accepted revelations of the Church or contrary to the decisions of its constituted authorities, Latter-day Saints may know that it is not of God, no matter how plausible it may appear. (Gospel Doc­trine Teacher’s Man­u­al [Les­son 6: “I Will Tell You in Your Mind and in Your Heart, by the Holy Ghost”](https://www.churchofjesuschrist.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine-teachers-manual/lesson-6-i-will-tell-you-in-your-mind-and-in-your-heart-by-the-holy-ghost?lang=eng))
 
