@@ -78,3 +78,14 @@ display names for the main categories. See the commit citing §T.1.
 Fixed the 5 links in §B.7: two paths corrected, two malformed Markdown links, and one relative
 image path. The renamed Word of Wisdom page keeps its old URL as an alias (§C.2).
 `KNOWN_BROKEN` is empty. See the commit citing §T.2.
+
+### T10 — Survey how scholarship classifies Mormonism relative to Christianity
+
+**Status:** done
+**Refs:** V13,V14,V15,D6,I7,C6
+
+34 works included from 97 candidates and 36 logged queries; every quotation verified against a
+retrieved copy. 53% (17 of 32 primary rows) place Mormonism inside Christianity, 73% of sources
+rated high on both scales, 82% of descriptive and 25% of theological classifications. Data and
+figures in `static/documents/mormonism_classification/`; article at
+`/are-mormons-christian-academic-survey/`. See the commit citing §T.10.

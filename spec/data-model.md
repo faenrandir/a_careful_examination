@@ -43,3 +43,14 @@ site, so they are always current.
 `static/data/categories.json` and `static/data/tags.json`, maintained by hand, each a list of
 `{"name", "count", "slug"}`. The Browse page reads them. They are stale: in November 2026 they
 listed 49 tags against 53 tag pages, and 110 Book of Mormon pages against 108 (§O.1).
+
+### D.6 — Survey of classifications of Mormonism
+
+`static/documents/mormonism_classification/` holds the survey's data, published with the site.
+Inputs, curated by hand: `sources.csv` (one row per work: bibliographic fields, `stratum`, and
+the facts the rubric scores: `credential`, `venue`, `stake`, `stake_level`, `aim`, optional
+overrides with a reason); `classifications.csv` (one row per work and group: `verdict`, `frame`,
+`basis`, verbatim `quote`, `locator`, `quote_url`, `verification`); `candidates.csv` (every work
+considered, with `found_via`, `decision`, and `reason`); `search_log.csv` (every query run).
+Outputs, written by `analysis/mormonism_classification/`: `results.csv`, `table.csv`, and
+`fig*.svg`. The allowed values of each coded column are the constants in `survey.py`.

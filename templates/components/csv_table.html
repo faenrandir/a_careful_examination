@@ -1,0 +1,24 @@
+{#- Render a CSV file as an HTML table at build time, so the table reads without JavaScript (§C.4)
+    and always matches the published data (§V.14). Zola 0.23 content invokes it as
+    {{ <csv_table path="static/…/table.csv" columns="a,b" /> }}.
+    path:      CSV path from the project root
+    columns:   comma-separated header names to show, in order
+    labels:    optional comma-separated column titles (defaults to the header names)
+    where_col, where_val: optional filter; keep rows whose where_col is one of the
+               comma-separated values in where_val
+    link_cols: optional comma-separated header names whose cells are URLs, rendered as "link" -#}
+{% component csv_table(path, columns, labels="", where_col="", where_val="", link_cols="") %}
+{%- set data = load_data(path=path, format="csv") -%}
+{%- set hs = data.headers -%}
+{%- set cols = columns | split(pat=",") -%}
+{%- set heads = labels | split(pat=",") if labels else cols -%}
+{%- set links = link_cols | split(pat=",") if link_cols else [] -%}
+{%- set idx = [[i for i in range(end=hs | length) if hs[i] == c][0] for c in cols] -%}
+{%- set w = [i for i in range(end=hs | length) if hs[i] == where_col] -%}
+{%- set vals = where_val | split(pat=",") -%}
+<table class="csv-table"><thead><tr>{%- for h in heads -%}<th>{{ h }}</th>{%- endfor -%}</tr></thead><tbody>
+{%- for rec in data.records -%}
+{%- if not w or rec[w[0]] in vals -%}<tr>{%- for k in range(end=cols | length) -%}<td>{%- if cols[k] in links -%}<a href="{{ rec[idx[k]] }}">link</a>{%- else -%}{{ rec[idx[k]] }}{%- endif -%}</td>{%- endfor -%}</tr>{%- endif -%}
+{%- endfor -%}
+</tbody></table>
+{% endcomponent csv_table %}

@@ -17,7 +17,8 @@ claims of The Church of Jesus Christ of Latter-day Saints, published as a static
 - C4: Reading works without JavaScript. Scripts only add search, sorting, and lists.
 - C5: Every color and size comes from `sass/_tokens.scss`. The site has a light theme only.
 - C6: Scripts target Python 3.12 and the standard library. `scripts/serve.py` may also use
-  `livereload`, and the tests use `pytest`.
+  `livereload`, and the tests use `pytest`. Figure scripts under `analysis/` may also use the
+  packages pinned in their PEP 723 header and run with `uv run`; the tests never import them.
 - C7: Code is under the MIT license. Content written by faenrandir is CC0. Copies of others'
   content remain theirs.
 
@@ -37,6 +38,7 @@ Read what the task touches:
 | `scripts/` | `spec/invariants/build.md`, `spec/interfaces.md` |
 | `content/` front matter, URLs, `templates/browse.html`, `templates/categories/` | `spec/invariants/urls.md`, `spec/data-model.md` |
 | `sass/`, other `templates/` | `spec/invariants/presentation.md` |
+| `analysis/`, `static/documents/mormonism_classification/` | `spec/invariants/survey.md`, `spec/data-model.md` |
 | choosing what to work on | `spec/tasks.md` (open first), `spec/open-questions.md` |
 
 Rules:

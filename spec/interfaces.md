@@ -38,3 +38,10 @@ fixed pages: `/`, `/about/`, `/recommended/`, `/browse/`, and `/search/` (which 
 
 A category page accepts `?sort=featured` (default), `?sort=recent`, or `?sort=az`. The page script
 reads it on load and rewrites it when a Sort link is clicked, so a sorted view can be shared (§V.7).
+
+### I.7 — Survey analysis commands
+
+`python3 analysis/mormonism_classification/survey.py` validates the survey inputs (§D.6), derives
+the academic and objectivity scores, and writes `results.csv` and `table.csv`; it exits 1 and
+names each bad row if validation fails. `uv run analysis/mormonism_classification/figures.py`
+then draws the figures from the same computation.
