@@ -1,0 +1,37 @@
+query_id,date,database,query,screened,note
+Q01,2026-12-02,OpenAlex works API (title and abstract search),"""Mormonism"" AND (Christian OR Christianity) AND (classify OR classification OR ""is Mormonism Christian"" OR ""are Mormons Christian"")",12,
+Q02,2026-12-02,OpenAlex works API (title and abstract search),"(""Latter-day Saints"" OR Mormon) AND (""new religious tradition"" OR ""new world religion"" OR ""new religion"")",50,first 50 of 118 screened by title
+Q03,2026-12-02,OpenAlex works API (title and abstract search),"(Mormon OR ""Latter-day Saint"") AND (restorationist OR nontrinitarian OR ""non-trinitarian"" OR heterodox)",50,first 50 of 60 screened by title
+Q04,2026-12-02,WebSearch,"Stark 1984 ""The Rise of a New World Faith"" Review of Religious Research pdf",10,located the BYU Religious Studies Center reprint
+Q05,2026-12-02,WebSearch,"Steensland 2000 ""Measure of American Religion"" RELTRAD Mormon ""other faith"" pdf",10,
+Q06,2026-12-02,WebSearch,"World Christian Encyclopedia ""marginal Christians"" definition Latter-day Saints Jehovah's Witnesses",10,
+Q07,2026-12-02,WebSearch,"Pew Research Religious Landscape Study Mormon classified ""Christian"" methodology ""Other Christian"" Jehovah's Witness",10,
+Q08,2026-12-02,WebSearch,"Steensland et al. 2000 Measure of American Religion ""Other"" ""Mormon"" ""Jehovah's Witness"" ""Christian Scientist"" ""Unitarian"" coding scheme other faith",9,"extended search; original article not reachable, secondary description found"
+Q09,2026-12-02,WebSearch (site:encyclopedia.com),"encyclopedia.com Mormonism ""Encyclopedia of Religion"" Latter-day Saints Christian",9,encyclopedia.com aggregates entries from several Gale and Macmillan reference works
+Q10,2026-12-02,WebSearch,"""Are Mormons Christian"" professor of religion essay theconversation.com OR cnn belief blog ""My Take""",18,
+Q11,2026-12-02,WebSearch,"Prothero ""Mormons"" Christian ""American Jesus"" OR ""CNN"" ""My Take"" Mormons are Christians",19,
+Q12,2026-12-02,WebSearch,"Mohler ""Mormonism is not Christianity"" OR ""is not Christian"" essay 2011 Romney",19,
+Q13,2026-12-02,WebSearch,"Mouw Mormonism ""Christian"" ""cult"" CNN my take OR First Things ""Talking with Mormons""",17,
+Q14,2026-12-02,Wikipedia API (lead sections),The Church of Jesus Christ of Latter-day Saints | Mormonism | Restorationism | Nontrinitarianism,4,used only to trace the 'restorationist and nontrinitarian' wording and to find sources; Wikipedia is not itself a source
+Q15,2026-12-02,WebSearch,"Stephen H. Webb ""Mormonism Obsessed with Christ"" First Things 2012",18,
+Q16,2026-12-02,WebSearch,"First Things ""Is Mormonism Christian?"" Bruce Porter Gerald McDermott October 2008",18,
+Q17,2026-12-02,WebSearch,"Owen Mosser 1998 ""Mormon Scholarship, Apologetics, and Evangelical Neglect"" Trinity Journal pdf",10,
+Q18,2026-12-02,WebSearch,"Stephen T. Davis ""Are Mormons Christians?"" ""Theological Impressions after a Visit to Zion"" 2003",10,
+Q19,2026-12-02,Encyclopaedia Britannica via Wayback Machine snapshots (direct access refused),"britannica.com/topic/Church-of-Jesus-Christ-of-Latter-day-Saints, Jehovahs-Witnesses, Christian-Science, Unitarianism",4,
+Q20,2026-12-02,World Christian Database glossary (Brill),glossary pages 1-9,9,
+Q21,2026-12-02,WebSearch,"Australian Standard Classification of Religious Groups ASCRG ""Latter-day Saints"" Christianity narrow group",17,
+Q22,2026-12-02,WebSearch,"Statistics Canada religion classification ""Latter Day Saints"" Christian ""Jehovah's Witnesses"" variant of classification",19,
+Q23,2026-12-02,WebSearch,"ARDA thearda.com Church of Jesus Christ of Latter-day Saints religious family tradition classification ""Latter-day Saint"" family",18,
+Q24,2026-12-02,WebSearch,"Hartford Institute ""Encyclopedia of Religion and Society"" Mormonism entry Swatos",10,
+Q25,2026-12-02,WebSearch,"ONS census 2021 religion classification detailed ""Church of Jesus Christ of Latter-day Saints"" Christian ""Jehovah's Witness"" output classification",14,
+Q26,2026-12-02,WebSearch,"Stats NZ religious affiliation classification ""Latter-day Saints"" Christian level 2",19,
+Q27,2026-12-02,WebSearch,"US Religion Census 2020 ASARB religious family ""Latter-day Saint"" classification ""Other"" grouping methodology",16,
+Q28,2026-12-02,WebSearch,"Oxford Research Encyclopedia of Religion Mormonism abstract ""Latter-day Saint"" Christian tradition",10,
+Q29,2026-12-02,WebSearch,"""Oxford Dictionary of the Christian Church"" Mormons entry ""Church of Jesus Christ of Latter-day Saints"" text",17,
+Q30,2026-12-02,WebSearch,"open textbook world religions Mormonism ""Latter-day Saints"" Christianity chapter libretexts OR pressbooks",17,
+Q31,2026-12-02,WebSearch,"site:dialoguejournal.com ""Mormonism"" ""Christian"" ""new religious tradition"" OR ""fourth Abrahamic"" OR ""is Mormonism Christian""",10,
+Q32,2026-12-02,WebSearch,"theconversation.com Latter-day Saints Christian scholar ""Mormons"" Christianity question article",17,
+Q33,2026-12-02,WebSearch,"Introvigne Mormonism ""new religious movement"" OR ""fourth great Abrahamic"" Christian classification article",17,
+Q34,2026-12-02,WebSearch,are Mormons Christian,20,popular-stratum rule: the first 20 results in the order returned were screened
+Q35,2026-12-02,OpenAlex works API (title and abstract search) (type: book or chapter),"title contains ""Mormonism""",40,books and chapters; most publisher pages refused automated access
+Q36,2026-12-02,Internet Archive (public-domain full text),"Baird, Religion in America (1844); Schaff, America (1855)",2,snowball from shipps-1993 note 1 (Baird) and a seed (Schaff)

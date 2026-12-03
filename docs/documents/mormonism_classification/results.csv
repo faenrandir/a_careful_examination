@@ -1,0 +1,76 @@
+analysis,subset,n,christian,christian_qualified,distinct_tradition,not_christian,depends,inside,outside,share_inside,ci_low,ci_high,flag
+all,all,32,13,4,7,6,2,17,13,0.531,0.364,0.691,
+quadrant,HH,15,8,3,3,0,1,11,3,0.733,0.480,0.891,
+quadrant,HL,8,3,1,2,2,0,4,4,0.500,0.215,0.785,
+quadrant,LH,2,1,0,0,0,1,1,0,0.500,0.095,0.905,small-n
+quadrant,LL,7,1,0,2,4,0,1,6,0.143,0.026,0.513,
+threshold,A>=1 O>=1,32,13,4,7,6,2,17,13,0.531,0.364,0.691,
+threshold,A>=1 O>=2,30,13,4,7,4,2,17,11,0.567,0.392,0.726,
+threshold,A>=1 O>=3,20,11,3,4,0,2,14,4,0.700,0.481,0.855,
+threshold,A>=1 O>=4,17,9,3,3,0,2,12,3,0.706,0.469,0.867,
+threshold,A>=1 O>=5,7,5,0,2,0,0,5,2,0.714,0.359,0.918,
+threshold,A>=2 O>=1,27,12,4,7,3,1,16,10,0.593,0.407,0.755,
+threshold,A>=2 O>=2,27,12,4,7,3,1,16,10,0.593,0.407,0.755,
+threshold,A>=2 O>=3,18,10,3,4,0,1,13,4,0.722,0.491,0.875,
+threshold,A>=2 O>=4,15,8,3,3,0,1,11,3,0.733,0.480,0.891,
+threshold,A>=2 O>=5,6,4,0,2,0,0,4,2,0.667,0.300,0.903,
+threshold,A>=3 O>=1,26,12,4,6,3,1,16,9,0.615,0.425,0.776,
+threshold,A>=3 O>=2,26,12,4,6,3,1,16,9,0.615,0.425,0.776,
+threshold,A>=3 O>=3,18,10,3,4,0,1,13,4,0.722,0.491,0.875,
+threshold,A>=3 O>=4,15,8,3,3,0,1,11,3,0.733,0.480,0.891,
+threshold,A>=3 O>=5,6,4,0,2,0,0,4,2,0.667,0.300,0.903,
+threshold,A>=4 O>=1,23,11,4,5,2,1,15,7,0.652,0.449,0.812,
+threshold,A>=4 O>=2,23,11,4,5,2,1,15,7,0.652,0.449,0.812,
+threshold,A>=4 O>=3,18,10,3,4,0,1,13,4,0.722,0.491,0.875,
+threshold,A>=4 O>=4,15,8,3,3,0,1,11,3,0.733,0.480,0.891,
+threshold,A>=4 O>=5,6,4,0,2,0,0,4,2,0.667,0.300,0.903,
+threshold,A>=5 O>=1,11,5,3,3,0,0,8,3,0.727,0.434,0.903,
+threshold,A>=5 O>=2,11,5,3,3,0,0,8,3,0.727,0.434,0.903,
+threshold,A>=5 O>=3,11,5,3,3,0,0,8,3,0.727,0.434,0.903,
+threshold,A>=5 O>=4,9,3,3,3,0,0,6,3,0.667,0.354,0.879,
+threshold,A>=5 O>=5,2,0,0,2,0,0,0,2,0.000,0.000,0.658,small-n
+weighted,academic*objectivity/25,32,8.20,2.72,4.00,1.04,0.80,10.92,5.04,0.652,,,
+frame,descriptive,17,11,3,3,0,0,14,3,0.824,0.590,0.938,
+frame,theological,12,2,1,3,6,0,3,9,0.250,0.089,0.532,
+frame,both,3,0,0,1,0,2,0,1,0.000,0.000,0.561,small-n
+stratum,reference-work,8,6,1,1,0,0,7,1,0.875,0.529,0.978,
+stratum,survey-text,1,0,0,1,0,0,0,1,0.000,0.000,0.793,small-n
+stratum,scholarly-study,7,2,2,2,1,0,4,3,0.571,0.250,0.842,
+stratum,classification-scheme,4,4,0,0,0,0,4,0,1.000,0.510,1.000,small-n
+stratum,popular,12,1,1,3,5,2,2,8,0.167,0.047,0.448,
+stake,none,7,5,0,2,0,0,5,2,0.714,0.359,0.918,
+stake,lds,9,6,2,0,0,1,8,0,0.889,0.565,0.980,
+stake,traditional-christian,16,2,2,5,6,1,4,11,0.250,0.102,0.495,
+basis,explicit,28,9,4,7,6,2,13,13,0.464,0.295,0.642,
+basis,placement,4,4,0,0,0,0,4,0,1.000,0.510,1.000,small-n
+decade,1850s,1,0,0,1,0,0,0,1,0.000,0.000,0.793,small-n
+decade,1980s,1,0,0,1,0,0,0,1,0.000,0.000,0.793,small-n
+decade,1990s,2,0,2,0,0,0,2,0,1.000,0.342,1.000,small-n
+decade,2000s,13,6,0,3,4,0,6,7,0.462,0.232,0.709,
+decade,2010s,8,3,1,2,0,2,4,2,0.500,0.215,0.785,
+decade,2020s,7,4,1,0,2,0,5,2,0.714,0.359,0.918,
+one-per-author,latest work,30,12,4,6,6,2,16,12,0.533,0.361,0.698,
+exclude-stake,lds,23,7,2,7,6,1,9,13,0.391,0.222,0.592,
+exclude-stake,traditional-christian,16,11,2,2,0,1,13,2,0.812,0.570,0.934,
+exclude-stake,any,7,5,0,2,0,0,5,2,0.714,0.359,0.918,
+with-secondary,all,34,13,4,9,6,2,17,15,0.500,0.341,0.659,
+group,lds,32,13,4,7,6,2,17,13,0.531,0.364,0.691,
+group,jehovahs-witnesses,4,3,0,1,0,0,3,1,0.750,0.301,0.954,small-n
+group,christian-science,2,1,1,0,0,0,2,0,1.000,0.342,1.000,small-n
+group,oneness-pentecostal,2,2,0,0,0,0,2,0,1.000,0.342,1.000,small-n
+group,unitarian,3,1,1,0,1,0,2,1,0.667,0.208,0.939,small-n
+consistency-jehovahs-witnesses,lds inside,3,3,0,0,0,0,3,0,1.000,0.439,1.000,small-n
+consistency-jehovahs-witnesses,lds outside,1,0,0,1,0,0,0,1,0.000,0.000,0.793,small-n
+consistency-jehovahs-witnesses,lds undecided,0,0,0,0,0,0,0,0,,,,small-n
+consistency-christian-science,lds inside,2,1,1,0,0,0,2,0,1.000,0.342,1.000,small-n
+consistency-christian-science,lds outside,0,0,0,0,0,0,0,0,,,,small-n
+consistency-christian-science,lds undecided,0,0,0,0,0,0,0,0,,,,small-n
+consistency-oneness-pentecostal,lds inside,2,2,0,0,0,0,2,0,1.000,0.342,1.000,small-n
+consistency-oneness-pentecostal,lds outside,0,0,0,0,0,0,0,0,,,,small-n
+consistency-oneness-pentecostal,lds undecided,0,0,0,0,0,0,0,0,,,,small-n
+consistency-unitarian,lds inside,3,1,1,0,1,0,2,1,0.667,0.208,0.939,small-n
+consistency-unitarian,lds outside,0,0,0,0,0,0,0,0,,,,small-n
+consistency-unitarian,lds undecided,0,0,0,0,0,0,0,0,,,,small-n
+phrase,restorationist,5,3,2,0,0,0,5,0,1.000,0.566,1.000,
+phrase,non-trinitarian,1,1,0,0,0,0,1,0,1.000,0.207,1.000,small-n
+phrase,both,0,0,0,0,0,0,0,0,,,,small-n
