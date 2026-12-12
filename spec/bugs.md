@@ -67,3 +67,12 @@ on the built HTML, not only on Markdown.
 rebuild's removal of `docs/` deleted, so CSS and pages returned 404 after the first edit. It also
 had its own copy of the build steps. Rule: the preview builds through `build.py` and maps the base
 URL onto `docs/` without writing into it.
+
+### B9 — The build failed on any machine but the original one
+
+**Date:** 2026-12-11 · **Status:** fixed · **Caught by:** V1, V19
+
+`generate_search_index.py`, `generate_taxonomy_index.py`, and `migrate_taxonomies.py` named
+`/home/jtprince/projects/a_careful_examination/` as the repository, so on a checkout elsewhere the
+search index step could not write `docs/search_index.json` and the build stopped. Rule: scripts
+locate the repository from `Path(__file__)`.

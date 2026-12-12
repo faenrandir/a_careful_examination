@@ -71,3 +71,15 @@ def test_update_front_matter_changes_only_the_updated_line(tmp_path):
     assert page.read_text() == original.replace("2020-01-01", "2024-05-06")
     assert not update_dates.update_front_matter(str(page), "2024-05-06")
     assert page.read_text() == original.replace("2020-01-01", "2024-05-06")
+
+
+def test_scripts_name_no_absolute_paths():
+    """§V.19: no script hard-codes a home-directory path (§B.9)."""
+    pattern = re.compile(r"""["'](/home/|/Users/)""")
+    offenders = [
+        f"{path.name}:{number}"
+        for path in sorted(SCRIPTS.glob("*.py"))
+        for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1)
+        if pattern.search(line)
+    ]
+    assert not offenders, f"absolute paths in scripts/: {offenders}"

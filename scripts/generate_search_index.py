@@ -10,8 +10,9 @@ import re
 from pathlib import Path
 from bs4 import BeautifulSoup
 
-CONTENT_DIR = Path("/home/jtprince/projects/a_careful_examination/content")
-OUTPUT_DIR = Path("/home/jtprince/projects/a_careful_examination/docs")
+REPO_ROOT = Path(__file__).resolve().parent.parent  # §V.19
+CONTENT_DIR = REPO_ROOT / "content"
+OUTPUT_DIR = REPO_ROOT / "docs"
 INDEX_FILE = OUTPUT_DIR / "search_index.json"
 
 def extract_text_from_html(html_path):

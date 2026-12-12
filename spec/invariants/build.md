@@ -34,3 +34,10 @@ When `update_dates.py` rewrites a page's date, the only bytes that change are th
 top-level `updated = "YYYY-MM-DD"` line, and writing the same date again changes nothing.
 
 Test: tests/test_build.py::test_update_front_matter_changes_only_the_updated_line
+
+### V19 — Scripts find the repository from their own location
+
+No script under `scripts/` names an absolute filesystem path. Each derives the repository root from
+`Path(__file__)`, so the build runs from any checkout on any machine.
+
+Test: tests/test_build.py::test_scripts_name_no_absolute_paths

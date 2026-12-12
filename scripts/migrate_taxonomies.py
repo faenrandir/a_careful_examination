@@ -14,7 +14,8 @@ import tomli_w
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple, Any
 
-CONTENT_DIR = Path("/home/jtprince/projects/a_careful_examination/content")
+REPO_ROOT = Path(__file__).resolve().parent.parent  # §V.19
+CONTENT_DIR = REPO_ROOT / "content"
 
 def parse_frontmatter(content: str) -> Tuple[Dict, str]:
     """Parse TOML frontmatter from markdown content"""
