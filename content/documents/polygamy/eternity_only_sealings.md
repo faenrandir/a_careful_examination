@@ -1,7 +1,7 @@
 +++
 title = "Sealing for eternity only"
 path = "/sealing-for-eternity-only/"
-updated = "2021-07-18"
+updated = "2026-12-12"
 [taxonomies]
 categories = [
     "doctrine-teachings",
@@ -143,6 +143,9 @@ In footnote #6 of Brian Hales's [Ruth Vose page](https://web.archive.org/web/202
 note: I have not been able to find the testimony that Hales references, but it should be accessible in the transcripts on [archive.org](https://archive.org/details/TempleLotCaseTranscript) or [online at the Church History Library](https://catalog.churchofjesuschrist.org/record/d41946ae-97f6-42c7-b8ca-747ee67d8dee/0?view=browse).
 
 ## Helen Mar Kimball 1881 account
+
+A phrase-by-phrase weighting of this account and of the other evidence on Helen's sealing is in
+[Was Helen Mar Kimball's sealing "for eternity alone"?](/a_careful_examination/helen-mar-kimball-eternity-alone/).
 
 ### The account
 

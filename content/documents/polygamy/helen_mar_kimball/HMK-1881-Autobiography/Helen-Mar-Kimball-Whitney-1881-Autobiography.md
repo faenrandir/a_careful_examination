@@ -1,7 +1,7 @@
 +++
 title = "Helen Mar Kimball Whitney 1881 Autobiography"
 path = "/helen-mar-kimball-whitney-1881-autobiography/"
-updated = "2026-04-27"
+updated = "2026-12-12"
 [taxonomies]
 categories = [
     "doctrine-teachings",
@@ -25,6 +25,9 @@ importance = 5
 +++
 
 ## Background
+
+For an analysis of what this letter says about whether the sealing was "for eternity alone," see
+[Was Helen Mar Kimball's sealing "for eternity alone"?](/a_careful_examination/helen-mar-kimball-eternity-alone/).
 
 From [Jeni Broberg Holzapfel and Richard Neitzel Holzapfel, eds., A Woman’s View: Helen Mar Whitney’s Reminiscences of Early Church History (Provo, UT: Religious Studies Center, Brigham Young University, 1997), 481–487](http://web.archive.org/web/20181004234644/https://rsc.byu.edu/archived/womans-view-helen-mar-whitneys-reminiscences-early-church-history/11-appendix-one):
 

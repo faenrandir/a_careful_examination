@@ -1,0 +1,15 @@
+key,value,meaning
+prior,0.100,"Starting probability of eternity-only, from the reference class"
+prior_low,0.050,Low end of the prior's range
+prior_high,0.200,High end of the prior's range
+letter_lr,0.816,Combined weight of the 1881 letter (EO over not-EO; below 1 favors not-EO)
+other_lr,0.494,Combined weight of the other evidence
+total_lr,0.403,Combined weight of all evidence
+posterior,0.043,"Posterior probability of eternity-only, central weights"
+posterior_prior_low,0.021,Posterior with the low prior
+posterior_prior_high,0.092,Posterior with the high prior
+posterior_eo_end,0.551,Posterior with the prior and every cluster at the end of its range that favors EO
+posterior_te_end,0.002,Posterior with the prior and every cluster at the end of its range that favors not-EO
+letter_only_posterior,0.083,Posterior from the prior and the 1881 letter alone
+breakeven_belief_weight,44.613,Weight the 'eternity alone' belief cluster would need for a 50% posterior
+breakeven_prior,0.713,Prior that would give a 50% posterior with the central weights

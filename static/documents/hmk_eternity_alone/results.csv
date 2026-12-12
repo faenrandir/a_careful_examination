@@ -1,0 +1,15 @@
+step,kind,cluster,section,label,favors,weight,log2_step,log2_odds,probability
+0,prior,prior,other,Starting estimate (reference class),,0.10,,-3.170,0.100
+1,cluster,belief,letter,"Her belief at 14: eternity alone, free in this life",eo,2.0,1.000,-2.170,0.182
+2,cluster,motive,letter,Eternal and dynastic motive,eo,1.2,0.263,-1.907,0.211
+3,cluster,restriction,letter,Life in time was not her own,te,1.5,-0.585,-2.492,0.151
+4,cluster,naive,letter,The belief framed as naive,te,1.4,-0.485,-2.977,0.113
+5,cluster,same-path,letter,The same step and path as other plural wives,te,1.4,-0.485,-3.463,0.083
+6,cluster,age-dynastic,other,"Age 14, living at home, dynastic link",eo,1.2,0.263,-3.200,0.098
+7,cluster,lewis,other,Catherine Lewis (1848),te,1.4,-0.485,-3.685,0.072
+8,cluster,practice,other,Joseph's practice with other sealings,te,1.3,-0.379,-4.064,0.056
+9,cluster,exponent-1882,other,Kept from the dances (1882),te,1.1,-0.138,-4.201,0.052
+10,cluster,public-silence,other,Never called her own sealing eternity-only in print,te,1.1,-0.138,-4.339,0.047
+11,cluster,family-1888,other,Family biography calls it celestial marriage,te,1.05,-0.070,-4.409,0.045
+12,cluster,pamphlet-1882,other,Too young to comprehend (1882),te,1.05,-0.070,-4.479,0.043
+13,posterior,,,Posterior,,,,-4.479,0.043

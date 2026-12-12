@@ -89,3 +89,14 @@ retrieved copy. 53% (17 of 32 primary rows) place Mormonism inside Christianity,
 rated high on both scales, 82% of descriptive and 25% of theological classifications. Data and
 figures in `static/documents/mormonism_classification/`; article at
 `/are-mormons-christian-academic-survey/`. See the commit citing §T.10.
+
+### T11 — Weigh the evidence on whether Helen Mar Kimball's sealing was for eternity alone
+
+**Status:** done
+**Refs:** V16,V17,V18,D7,I8,C6
+
+30 phrases of the 1881 letter and 19 other data points weighted as likelihood ratios in 13
+clusters. The letter alone nets 1.23× against eternity-only; with a 10% reference-class prior the
+posterior is 4.3% (2–9% over the prior's range). Data and figures in
+`static/documents/hmk_eternity_alone/`; article at `/helen-mar-kimball-eternity-alone/`. See the
+commit citing §T.11.

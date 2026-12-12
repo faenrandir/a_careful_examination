@@ -54,3 +54,14 @@ overrides with a reason); `classifications.csv` (one row per work and group: `ve
 considered, with `found_via`, `decision`, and `reason`); `search_log.csv` (every query run).
 Outputs, written by `analysis/mormonism_classification/`: `results.csv`, `table.csv`, and
 `fig*.svg`. The allowed values of each coded column are the constants in `survey.py`.
+
+### D.7 — Weighted evidence on Helen Mar Kimball's sealing
+
+`static/documents/hmk_eternity_alone/` holds the analysis data, published with the site. Inputs,
+curated by hand: `letter_1881.txt` (the 1881 transcript); `evidence.csv` (one row per phrase or
+datum: `favors` eo, te or neither, `weight` ≥ 1 as a likelihood ratio, `cluster`, verbatim `quote`,
+source, `verification`); `clusters.csv` (one combined weight and range per group of correlated
+rows, plus the prior); `reliance.csv` (who cites the letter, and how); `links.csv` (phrases that
+frame, echo, or retract one another). Rows never multiply; only cluster weights combine with the
+prior. Outputs, written by `analysis/hmk_eternity_alone/`: `results.csv`, `summary.csv`,
+`table.csv`, and `fig*.svg`.

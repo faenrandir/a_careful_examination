@@ -45,3 +45,10 @@ reads it on load and rewrites it when a Sort link is clicked, so a sorted view c
 the academic and objectivity scores, and writes `results.csv` and `table.csv`; it exits 1 and
 names each bad row if validation fails. `uv run analysis/mormonism_classification/figures.py`
 then draws the figures from the same computation.
+
+### I.8 — Eternity-alone analysis commands
+
+`python3 analysis/hmk_eternity_alone/weights.py` validates the inputs (§D.7), combines the cluster
+weights with the prior, and writes `results.csv`, `summary.csv`, and `table.csv`; it exits 1 and
+names each bad row if validation fails. `uv run analysis/hmk_eternity_alone/figures.py` then draws
+the figures.
