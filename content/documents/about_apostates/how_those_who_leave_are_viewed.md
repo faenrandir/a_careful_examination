@@ -1,7 +1,7 @@
 +++
 title = "How those who leave the LDS Church are viewed"
 path = "/how-those-who-leave-are-viewed/"
-updated = "2025-05-15"
+updated = "2026-12-14"
 [extra]
 featuredimage = "/media/degas-BelleliFamily1862.jpg"
 type = "resource"
@@ -29,10 +29,13 @@ tags = [
 * [Statements which imply a negative](#statements-which-imply-a-negative)
 * [Liahona Articles](#liahona-articles)
 * [Examples of how people are treated who leave the Church](#examples-of-how-people-are-treated-who-leave-the-church)
+* [Appendix: Recent and current material](#appendix-recent-and-current-material)
 
 ## Introduction
 
 LDS scripture, leaders, lesson manuals, and other material published by the Church speak fairly extensively about those who leave the Church and apostasize (leaving the Church seems generally synonymous with apostasy).  Some of this communication is direct, while other communication is more indirect (i.e., requires some modest inference to apply to former members).
+
+Church manuals, magazine articles, and other Church publications carry a status label: *Current*, *Still published*, or *Removed*.[^status]  Statements published since 2000 are summarized in an [appendix](#appendix-recent-and-current-material).
 
 ## The Scriptural Precedent
 
@@ -49,6 +52,12 @@ As suggested by the LDS scriptural canon, *Individuals who leave the LDS Church.
 > 23 And now behold I say unto you, that if this people, who have received so many blessings from the hand of the Lord, should transgress contrary to the light and knowledge which they do have, I say unto you that if this be the case, that if they should fall into transgression, it would be far more tolerable for the Lamanites than for them.
 
 [Alma 9:23](https://www.churchofjesuschrist.org/scriptures/bofm/alma/9.23)
+
+### have fallen into sin and transgression and become more hardened
+
+> 30 And thus we can plainly discern, that after a people have been once enlightened by the Spirit of God, and have had great knowledge of things pertaining to righteousness, and then have fallen away into sin and transgression, they become more hardened, and thus their state becomes worse than though they had never known these things.
+
+[Alma 24:30](https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/24?lang=eng&id=30#p30)
 
 ### lost light and truth through disobedience
 
@@ -79,6 +88,8 @@ Most of those who leave the LDS Church over truth-claim issues are at least impl
 > 16 Cursed are all those that shall lift up the heel against mine anointed, saith the Lord, and cry they have sinned when they have not sinned before me, saith the Lord, but have done that which was meet in mine eyes, and which I commanded them.
 
 > 17 But **those who cry transgression do it because they are the servants of sin, and are the children of disobedience themselves**. (emphasis added)
+
+[Doctrine and Covenants 121:11--17](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/121?lang=eng&id=11-17#p11).  The current institute manual applies these verses to modern critics of Church leaders (see [below](#oppose-leaders-because-they-are-servants-of-sin)).
 
 ### may not have forgiveness of sins here or in the world to come
 
@@ -122,9 +133,98 @@ Dieter Uchtdorf. General Conference, Oct, 2013. [Come, Join with Us](https://www
 
 Ulisses Soares. General Conference, Apr, 2019. [How Can I Understand](https://www.churchofjesuschrist.org/study/general-conference/2019/04/11soares?lang=eng)
 
+### Lecturing them widens the rift; love them without sanctioning their decisions
+
+> In our grief, we continuously ponder the whys, hows, and what ifs. We feel we have failed. We spend sleepless nights going over how we tried to draw our loved ones close to Jesus Christ and the Spirit. We preach, cajole, argue, demand, lecture, ignore, sit them down to watch general conference, and even send them links to the talks, like this one, but to no avail. If anything, these efforts can cause a greater rift.
+
+> By divine design, brothers and sisters, everyone must choose for themselves to follow Jesus Christ.
+
+> Love is not stepping back or sanctioning others’ decisions and actions. Love is being interested in their lives, their successes, and their challenges. Love is being there with arms outstretched and a cheerful countenance.
+
+Ronald A. Rasband. General Conference, Oct, 2026. [Love Like Jesus](https://www.churchofjesuschrist.org/study/general-conference/2026/10/210rasband?lang=eng).  The same talk describes those who leave in negative terms (see [below](#wandered-off-into-great-and-spacious-buildings-through-the-adversary-s-deceit)).
+
+### An invitation, not a condemnation
+
+> This message is not a challenge, and it is not a condemnation. It is an invitation, extended with love and a sincere desire to welcome you back to your spiritual home.
+
+S. Mark Palmer. General Conference, Apr, 2025. [Return unto Me … That I May Heal You](https://www.churchofjesuschrist.org/study/general-conference/2025/04/23palmer?lang=eng).  See also [a response to this talk](/response-to-mark-palmer-april-2025-willow-talk/).
+
+### Inactivity, or attending another church, is not by itself apostasy
+
+The General Handbook defines apostasy for Church discipline narrowly, as public opposition or deliberate efforts to weaken others' faith:
+
+> As used here, apostasy refers to a member engaging in any of the following:
+> * Repeatedly acting in clear and deliberate public opposition to the Church, its doctrine, its policies, or its leaders
+> * Persisting in teaching as Church doctrine what is not Church doctrine after being corrected by the bishop or stake president
+> * Showing a pattern of intentionally working to weaken the faith and activity of Church members
+> * Continuing to follow the teachings of apostate sects after being corrected by the bishop or stake president
+> * Formally joining another church and promoting its teachings (Total inactivity in the Church or attending another church does not by itself constitute apostasy. However, if a member formally joins another church and advocates its teachings, withdrawing his or her membership may be necessary.)
+
+General Handbook, [32.6.3.2, Apostasy](https://www.churchofjesuschrist.org/study/manual/general-handbook/32-repentance-and-membership-councils?lang=eng#title38) --- *Current*.  The same handbook lists apostasy alongside predatory behavior and abuse as a threat to others (see [below](#are-listed-with-predators-and-abusers-as-a-threat-to-others-if-they-publicly-oppose-the-church)).
+
 ## Negative statements about those who leave
 
 *Individuals who leave the LDS Church...*
+
+### leave because they feel membership requires too much
+
+> Dear brothers and sisters, I grieve for those who leave the Church because they feel membership requires too much of them. They have not yet discovered that making and keeping covenants actually makes life easier!
+
+Russell M. Nelson. General Conference, Oct, 2022. [Overcome the World and Find Rest](https://www.churchofjesuschrist.org/study/general-conference/2022/10/47nelson?lang=eng)
+
+### wandered off into great and spacious buildings through the adversary's deceit
+
+> My dear brothers and sisters, my message is for everyone whose heart aches for loved ones who have turned away from the Lord, stepped away from obedience to God’s laws, breached their covenants, and left behind a string of broken hearts, becoming, as the Bible says, “tossed to and fro.”
+
+> The Book of Mormon prophet Lehi viewed in a dream “numberless concourses of people … pressing forward” to the tree of life, which is the love of Jesus Christ. But “there arose a mist of darkness,” and some “wandered off,” setting up residence in the growing skyline of great and spacious buildings. The adversary’s deceit leads to confusion and misery. He can promise no life eternal, no life with God the Father, and no peace. Not now. Not ever!
+
+Ronald A. Rasband. General Conference, Oct, 2026. [Love Like Jesus](https://www.churchofjesuschrist.org/study/general-conference/2026/10/210rasband?lang=eng).  The same talk asks members not to lecture those who leave (see [above](#lecturing-them-widens-the-rift-love-them-without-sanctioning-their-decisions)).
+
+### oppose leaders because they are "servants of sin"
+
+The institute manual for the Doctrine and Covenants applies D&C 121 to modern critics through a 1996 conference talk by Boyd K. Packer:
+
+> President Boyd K. Packer (1924–2015) of the Quorum of the Twelve Apostles cautioned Church members about individuals today who, like the apostates in Ohio and Missouri, fight against God’s kingdom:
+
+> “Some few within the Church openly or perhaps far worse, in the darkness of anonymity, reproach their leaders in the wards and stakes and in the Church, seeking to make them ‘an offender for a word’ [Isaiah 29:21], as Isaiah said. To them the Lord said: ...
+
+> “‘But those who cry transgression do it because they are the servants of sin, and are the children of disobedience themselves. … because they have offended my little ones they shall be severed from the ordinances of mine house. ...
+
+> “That terrible penalty will not apply to those who try as best they can to live the gospel and sustain their leaders. Nor need it apply to those who in the past have been guilty of indifference or even opposition, if they will repent, confess their transgressions, and forsake them [see D&C 58:43]” (“The Twelve Apostles,” Ensign, Nov. 1996, 7).
+
+The same chapter reprints Joseph Smith's statement that "the apostate is left naked and destitute of the Spirit of God, and he is, in truth, nigh unto cursing, and his end is to be burned" (see [below](#become-darkened-and-will-be-burned)).
+
+Doctrine and Covenants Student Manual (2017), [Chapter 47: Doctrine and Covenants 121:11--46](https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual-2017/chapter-47-doctrine-and-covenants-121-11-46?lang=eng) --- *Current* (institute student manual)
+
+### have the spirit of apostasy, "almost always the harvest of the seeds of criticism"
+
+> “Among Church members rebellion frequently takes the form of criticism of authorities and leaders. ... They complain of the programs, belittle the constituted authorities, and generally set themselves up as judges. After a while they absent themselves from Church meetings for imagined offenses, and fail to pay their tithes and meet their other Church obligations. In a word, they have the spirit of apostasy, which is almost always the harvest of the seeds of criticism. …
+
+> “Such people fail to bear testimony to their descendants, destroy faith within their own homes, and actually deny the ‘right to the priesthood’ [D&C 121:21] to succeeding generations who might otherwise have been faithful in all things” (The Miracle of Forgiveness [1969], 42–43).
+
+Spencer W. Kimball, quoted in Doctrine and Covenants Student Manual (2017), [Chapter 47: Doctrine and Covenants 121:11--46](https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual-2017/chapter-47-doctrine-and-covenants-121-11-46?lang=eng) --- *Current* (institute student manual)
+
+### fell into apostasy through fault-finding and pride
+
+The current seminary, *Come, Follow Me*, and institute lessons on Doctrine and Covenants 111--114 explain the Kirtland apostasy of 1837--1838 mainly in terms of the dissenters' own faults:
+
+> In 1837, Thomas B. Marsh was serving as President of the Quorum of the Twelve Apostles. A spirit of apostasy and fault-finding had developed among some of the Kirtland Saints, including some members of the Quorum of the Twelve Apostles. ...
+
+> ... students could read Doctrine and Covenants 112:2–3, 10, 12–15, 20–22, 28, 33–34, looking for teachings that could have helped the Saints avoid pride and receive direction from the Lord.
+
+Doctrine and Covenants Seminary Teacher Manual (2025), [Lesson 126---Doctrine and Covenants 112](https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-seminary-teacher-manual-2025/402-doctrine-and-covenants-112?lang=eng) --- *Current*
+
+> The fact that some Apostles in 1837 turned against the Prophet is a good reminder that regardless of our Church calling or how much we know about the gospel, we must individually make sure we nourish our conversion to Jesus Christ.
+
+*Come, Follow Me---For Home and Church: Doctrine and Covenants 2025*, [October 6--12: Doctrine and Covenants 111--114](https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/41-doctrine-and-covenants-111-114?lang=eng) --- *Current*
+
+> Eliza R. Snow ... noted that many Church members in Kirtland became prideful and lost the Spirit of the Lord.
+
+> President Marsh’s future opportunities, just like the opportunities the Lord has planned for any of His children, were based upon his faithfulness. He did not remain faithful and, therefore, did not qualify to receive these promised opportunities.
+
+Doctrine and Covenants Student Manual (2017), [Chapter 44: Doctrine and Covenants 111--114](https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual-2017/chapter-44-doctrine-and-covenants-111-114?lang=eng) --- *Current* (institute student manual)
+
+The same lessons acknowledge other causes.  The seminary lesson and the institute manual both mention the failure of the Kirtland Safety Society during a nationwide financial crisis, and the institute manual elsewhere notes "poor financial decisions made by Joseph Smith and other Church leaders."
 
 ### have been listening to the promptings of Satan
 
@@ -140,49 +240,49 @@ Glenn L. Pace, [April General Conference 1989](https://www.churchofjesuschrist.o
 
 > "The great Seer immediately replied: 'Brother Behunin, you don’t know what you would do. No doubt these men once thought as you do. Before you joined this Church you stood on neutral ground. When the gospel was preached, good and evil were set before you. You could choose either or neither. There were two opposite masters inviting you to serve them. When you joined this Church you enlisted to serve God. When you did that you left the neutral ground, and you never can get back on to it. Should you forsake the Master you enlisted to serve, it will be by the instigation of the evil one, and you will follow his dictation and be his servant.'"
 
-Teachings of Presidents of the Church: Joseph Smith, [Chapter 27: Beware the Bitter Fruits of Apostasy](https://www.churchofjesuschrist.org/manual/teachings-joseph-smith/chapter-27?lang=eng)
+Teachings of Presidents of the Church: Joseph Smith, [Chapter 27: Beware the Bitter Fruits of Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-joseph-smith/chapter-27?lang=eng) --- *Still published* (Melchizedek Priesthood and Relief Society manual for 2008--2009)
 
 ### become darkened and will be burned
 
 > There is a superior intelligence bestowed upon such as obey the Gospel with full purpose of heart, which, if sinned against, the apostate is left naked and destitute of the Spirit of God, and he is, in truth, nigh unto cursing, and his end is to be burned. When once that light which was in them is taken from them they become as much darkened as they were previously enlightened, and then, no marvel, if all their power should be enlisted against the truth, and they, Judas-like, seek the destruction of those who were their greatest benefactors.
 
-Teachings of Presidents of the Church: Joseph Smith, [Chapter 27: Beware the Bitter Fruits of Apostasy](https://www.churchofjesuschrist.org/manual/teachings-joseph-smith/chapter-27?lang=eng)
+Teachings of Presidents of the Church: Joseph Smith, [Chapter 27: Beware the Bitter Fruits of Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-joseph-smith/chapter-27?lang=eng) --- *Still published* (Melchizedek Priesthood and Relief Society manual for 2008--2009).  The current institute Doctrine and Covenants Student Manual (2017) reprints this passage in [chapter 47](https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual-2017/chapter-47-doctrine-and-covenants-121-11-46?lang=eng).
 
 ### did not know the truth or live in tune with the Spirit
 
 > Above all, the Church affirms that its members should seek personal revelation to know the truth and live in tune with the spirit of God. Those who have not done this may drop by the wayside when their faith is challenged or when difficulties arise.
 
-Encyclopedia of Mormonism - [Apostate](http://eom.byu.edu/index.php/Apostate)
+Encyclopedia of Mormonism - [Apostate](https://eom.byu.edu/index.php/Apostate) --- published by Macmillan (1992), not by the Church; hosted by BYU
 
 ### will feel guilt and bitterness
 
 > Apostates sometimes become enemies of the Church. Leaving the Church, which claims to be God's official church, containing the fulness of the gospel, often results in feelings of guilt. While many return, others develop a need to defend their actions, "disprove" the Church, or become hostile enemies. The fruits of apostasy are generally bitter.
 
-Encyclopedia of Mormonism - [Apostate](http://eom.byu.edu/index.php/Apostate)
+Encyclopedia of Mormonism - [Apostate](https://eom.byu.edu/index.php/Apostate) --- published by Macmillan (1992), not by the Church; hosted by BYU
 
 ### left because they transgressed
 
 > It was said here this morning that no person ever apostatized, without actual transgression. Omission of duty leads to commission.
 
-Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/manual/teachings-brigham-young/chapter-12?lang=eng)
+Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-brigham-young/chapter-12?lang=eng) --- *Still published* (1997 manual)
 
 ### left because they get into darkness
 
 > People do, however, leave this Church, but they leave it because they get into darkness...
 
-Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/manual/teachings-brigham-young/chapter-12?lang=eng)
+Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-brigham-young/chapter-12?lang=eng) --- *Still published* (1997 manual)
 
 ### left because they listen to the enemy, listen to wisdom of man, and become confused
 
 > Men begin to apostatize by taking to themselves strength, by hearkening to the whisperings of the enemy who leads them astray little by little, until they gather to themselves that which they call the wisdom of man; then they begin to depart from God, and their minds become confused.
 
-Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/manual/teachings-brigham-young/chapter-12?lang=eng)
+Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-brigham-young/chapter-12?lang=eng) --- *Still published* (1997 manual)
 
 ### will experience darkness and unhappiness
 
 > They experience darkness, ignorance, doubt, pain, sorrow, grief, mourning, unhappiness; no person to condole [lament] within the hour of trouble, no arm to lean upon in the day of calamity, no eye to pity when they are forlorn and cast down; and I comprehend it by saying death, hell and the grave. This is what they will get in exchange for their apostasy..."
 
-Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/manual/teachings-brigham-young/chapter-12?lang=eng)
+Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-brigham-young/chapter-12?lang=eng) --- *Still published* (1997 manual)
 
 ###  will become grayhaired, wrinkled, and black, just like the Devil
 
@@ -194,19 +294,19 @@ Brigham Young, [JOD, vol 5](http://jod.mrm.org/5/327), pg 332
 
 > You have known men who, while in the Church, were active, quick and full of intelligence; but after they have left the Church, they have become contracted in their understandings, they have become darkened in their minds and everything has become a mystery to them, and in regard to the things of God... This is precisely the position of those who leave this Church; they go into the dark, they are not able to judge, conceive or comprehend things as they are. They are like the drunken man...
 
-Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/manual/teachings-brigham-young/chapter-12?lang=eng)
+Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-brigham-young/chapter-12?lang=eng) --- *Still published* (1997 manual)
 
 ### go into darkness like a blind person
 
 > Let a man or woman who has received much of the power of God, visions and revelations, turn away from the holy commandments of the Lord, and it seems that their senses are taken from them, their understanding and judgment in righteousness are taken away, they go into darkness, and become like a blind person who gropes by the wall.
 
-Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/manual/teachings-brigham-young/chapter-12?lang=eng)
+Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-brigham-young/chapter-12?lang=eng) --- *Still published* (1997 manual)
 
 ### will go to final destruction
 
 > Whenever there is a disposition manifested in any of the members of this Church to question the right of the President of the whole Church to direct in all things, you see manifested evidences of apostasy—of a spirit which, if encouraged, will lead to a separation from the Church and to final destruction...
 
-Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/manual/teachings-brigham-young/chapter-12?lang=eng)
+Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-brigham-young/chapter-12?lang=eng) --- *Still published* (1997 manual)
 
 ### make friends with the wicked and are Anti-Christ
 
@@ -218,7 +318,7 @@ Brigham Young, [JOD vol 10](http://jod.mrm.org/10/289), pg 297
 
 > Some members are deceived by false prophets. [tells account of Hiram Page]
 
-Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://www.churchofjesuschrist.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng)
+Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://web.archive.org/web/20190305102738/https://www.lds.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng) --- *Removed* (1999 manual; archived copy)
 
 ### will have no forgivenss and seek or consent to shed innocent blood
 
@@ -232,49 +332,49 @@ Parley P. Pratt, [Journal of Discourses, vol 1, pg. 11](http://jod.mrm.org/1/6)
 
 > What is that which turns people away from this Church? Very trifling affairs are generally the commencement of their divergence from the right path. If we follow a compass, the needle of which does not point correctly, a very slight deviation in the beginning will lead us, when we have traveled some distance, far to one side of the true point for which we are aiming.  
 
-Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/manual/teachings-brigham-young/chapter-12?lang=eng)
+Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-brigham-young/chapter-12?lang=eng) --- *Still published* (1997 manual)
 
 ### may have questioned whether the Lord really dictated it
 
 > When a man begins to find fault, inquiring in regard to this, that, and the other, saying, "Does this or that look as though the Lord dictated it?” you may know that that person has more or less of the spirit of apostasy.
 
-Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/manual/teachings-brigham-young/chapter-12?lang=eng)
+Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-brigham-young/chapter-12?lang=eng) --- *Still published* (1997 manual)
 
 ### are deceived because of their pride
 
 > Some members are deceived because of their pride. The following story illustrates how pride led Thomas B. Marsh, who was President of the Quorum of the Twelve, and his wife, Elizabeth, into apostasy. ...What can we learn from this story? How have you seen pride lead people into deception and apostasy?
 
-Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://www.churchofjesuschrist.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng)
+Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://web.archive.org/web/20190305102738/https://www.lds.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng) --- *Removed* (1999 manual; archived copy)
 
-Thomas B. Marsh did not actually leave for such trivial reasons (see [here](http://bycommonconsent.com/2013/06/29/gospel-doctrine-lesson-24-be-not-deceived-but-continue-in-steadfastness-guest-fmhlisa/) and [here](https://history.churchofjesuschrist.org/article/revelations-in-context-doctrine-and-covenants-thomas-marsh?lang=eng))
+Thomas B. Marsh did not actually leave for such trivial reasons (see [here](http://bycommonconsent.com/2013/06/29/gospel-doctrine-lesson-24-be-not-deceived-but-continue-in-steadfastness-guest-fmhlisa/) and [here](https://www.churchofjesuschrist.org/study/manual/revelations-in-context/the-faith-and-fall-of-thomas-marsh?lang=eng))
 
 ### are deceived because they are critical of leaders' imperfections
 
 > Some members are deceived because they become critical of Church leaders’ imperfections. The following story illustrates how Simonds Ryder was deceived in this way. ...What can we learn from this story? How does being critical of our Church leaders make us more susceptible to deception?"
 
-Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://www.churchofjesuschrist.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng)
+Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://web.archive.org/web/20190305102738/https://www.lds.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng) --- *Removed* (1999 manual; archived copy)
 
 > One of the first steps to apostasy is to find fault with your Bishop; and when that is done, unless repented of a second step is soon taken, and by and by the person is cut off from the Church, and that is the end of it. Will you allow yourselves to find fault with your Bishop?
 
-Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/manual/teachings-brigham-young/chapter-12?lang=eng)
+Teachings of Presidents of the Church, Brigham Young Chapter 12: [Preventing Personal Apostasy](https://www.churchofjesuschrist.org/study/manual/teachings-brigham-young/chapter-12?lang=eng) --- *Still published* (1997 manual)
 
 ### were offended
 
 > Being offended Some Church members become offended by the actions of other members and allow an offense to fester until they are led into apostasy. ...How do we today allow ourselves to be offended by others? How can being offended lead to apostasy? How can we overcome feelings of being offended?
 
-Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://www.churchofjesuschrist.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng)
+Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://web.archive.org/web/20190305102738/https://www.lds.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng) --- *Removed* (1999 manual; archived copy)
 
 ### rationalize disobedience
 
 > Rationalizing is excusing or defending unacceptable behavior. It is looking for a way to ease our consciences for doing something we know is wrong. How is rationalization a form of deception? How do we sometimes try to rationalize our behavior? Why is this dangerous?
 
-Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://www.churchofjesuschrist.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng)
+Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://web.archive.org/web/20190305102738/https://www.lds.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng) --- *Removed* (1999 manual; archived copy)
 
 ### are deceived by the false teachings of the world
 
 > What are some of the false teachings of the world that can deceive members and lead them into apostasy? (Examples could include the false ideas that the commandments of God are too restrictive, that immorality is acceptable, and that material possessions are more important than spiritual things.)
 
-Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://www.churchofjesuschrist.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng)
+Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [Lesson 24: “Be Not Deceived, but Continue in Steadfastness”](https://web.archive.org/web/20190305102738/https://www.lds.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine/lesson-24?lang=eng) --- *Removed* (1999 manual; archived copy)
 
 ### warning to all members: darkness, pain, sorrow, misery in the extreme; never a "happy moment"
 
@@ -282,37 +382,37 @@ Doctrine and Covenants and Church History: Gospel Doctrine Teacher’s Manual, [
 
 > Think about those words. They stand as a warning to all Church members.
 
-[The War Goes On](https://www.churchofjesuschrist.org/study/ensign/2017/04/the-war-goes-on?lang=eng) Ensign April 2017, By Elder Larry R. Lawrence
+[The War Goes On](https://www.churchofjesuschrist.org/study/ensign/2017/04/the-war-goes-on?lang=eng) Ensign April 2017, By Elder Larry R. Lawrence --- *Still published*
 
 ### may have left because they had unrepented sin
 
 > Apostasy frequently results when a person commits serious sin but does not repent. To silence his conscience or justify his sinful actions, the individual moves away from the truth, looking for imperfections in others or questioning Church doctrine with which he no longer agrees.
 
-[Avoiding Personal Apostasy](https://www.churchofjesuschrist.org/ensign/2009/06/avoiding-personal-apostasy?lang=eng) Ensign, June 2009, By Elder Claudio D. Zivic
+[Avoiding Personal Apostasy](https://www.churchofjesuschrist.org/ensign/2009/06/avoiding-personal-apostasy?lang=eng) Ensign, June 2009, By Elder Claudio D. Zivic --- *Still published*
 
 ### may have left because a leader did not treat them well and they become offended
 
 > Some individuals begin to think the Church is not true when they feel that a leader did not treat them well. They become offended and, without considering what they are losing, they stray from the Church.
 
-[Avoiding Personal Apostasy](https://www.churchofjesuschrist.org/ensign/2009/06/avoiding-personal-apostasy?lang=eng) Ensign, June 2009, By Elder Claudio D. Zivic
+[Avoiding Personal Apostasy](https://www.churchofjesuschrist.org/ensign/2009/06/avoiding-personal-apostasy?lang=eng) Ensign, June 2009, By Elder Claudio D. Zivic --- *Still published*
 
 ### may have left because of faultfinding
 
 > Conflicts between Church members can also lead to apostasy.  Faultfinding can be another source of personal apostasy. When we look for faults in others or begin to think we could make better decisions than our leaders, we should remember the experience of Oliver Cowdery, the second elder of the Church...
 
-[Avoiding Personal Apostasy](https://www.churchofjesuschrist.org/ensign/2009/06/avoiding-personal-apostasy?lang=eng) Ensign, June 2009, By Elder Claudio D. Zivic
+[Avoiding Personal Apostasy](https://www.churchofjesuschrist.org/ensign/2009/06/avoiding-personal-apostasy?lang=eng) Ensign, June 2009, By Elder Claudio D. Zivic --- *Still published*
 
 ### have become entangled in the mists of darkness
 
 > I testify that we can avoid the mists of darkness that lead to personal apostasy by repenting of our sins, overcoming offense, eliminating faultfinding, and following our Church leaders."
 
-[Avoiding Personal Apostasy](https://www.churchofjesuschrist.org/ensign/2009/06/avoiding-personal-apostasy?lang=eng) Ensign, June 2009, By Elder Claudio D. Zivic
+[Avoiding Personal Apostasy](https://www.churchofjesuschrist.org/ensign/2009/06/avoiding-personal-apostasy?lang=eng) Ensign, June 2009, By Elder Claudio D. Zivic --- *Still published*
 
 ### if bitter, have a presence of darkness
 
 > Remember: when you see the bitter apostate, you do not see only an absence of light, you see also the presence of darkness. Do not spread disease germs.
 
-Boyd Packer "The Mantle is Far, Far Greater Than the Intellect" [Teaching Seminary: Preservice Readings](https://www.churchofjesuschrist.org/manual/teaching-seminary-preservice-readings-religion-370-471-and-475/the-mantle-is-far-far-greater-than-the-intellect?lang=eng)
+Boyd Packer "The Mantle is Far, Far Greater Than the Intellect" [Teaching Seminary: Preservice Readings](https://www.churchofjesuschrist.org/study/manual/teaching-seminary-preservice-readings-religion-370-471-and-475/the-mantle-is-far-far-greater-than-the-intellect?lang=eng) --- *Still published* (seminary teacher-training reading)
 
 ### fall out because they were not in far enough
 
@@ -348,19 +448,19 @@ Boyd Packer "The Mantle is Far, Far Greater Than the Intellect" [Teaching Semina
 
 > Soon after the Church was organized, some of the members began to apostatize, or leave the Church. They quit attending Church meetings, opposed the Prophet, and persecuted the Saints. People apostatized for various reasons. For example, one man left the Church because his horse died while he was traveling to join the Saints in Missouri. Another man apostatized after he saw Joseph Smith playing with children. He thought a prophet should be too serious to play with children. One man saw that his name was misspelled on a Church document and thought that meant Joseph Smith was not inspired by God. Other people left the Church because they did not receive the help they expected with their financial problems. Some members left the Church because they could not forgive other members for actions that had offended them. After leaving the Church, these offended people often became the Church’s worst enemies.
 
-Primary 5: Doctrine and Covenants and Church History, [Lesson 21](https://www.churchofjesuschrist.org/manual/primary-5-doctrine-and-covenants-and-church-history/lesson-21-joseph-smith-is-tarred-and-feathered?lang=eng)
+Primary 5: Doctrine and Covenants and Church History, [Lesson 21](https://web.archive.org/web/20130608222327/http://www.lds.org:80/manual/primary-5-doctrine-and-covenants-and-church-history/lesson-21-joseph-smith-is-tarred-and-feathered?) --- *Removed* (1997 manual; archived copy)
 
 ### should not be listened to if they attempt to proselytize
 
 > A few of you may have run into some who have ceased to hold fast to the iron rod, wandered off the straight and narrow path, and have become lost. They started sometimes with online tours of the territory of the faithless. This indiscretion is often accompanied by failing to earnestly study the Book of Mormon every day and by the companion problem of gradually becoming lax in keeping other commandments. This sometimes leads to listening to and then hearkening to those who mock the church, its leaders or its history. The faithless often promote themselves as the wise who can rescue the rest of us from our naiveté. One does not need to listen to assertive apostates for long to see the parallels between them and the ‘Korihors’ ‘Nehors’ and ‘Sherems’ of the book of Mormon. We should disconnect immediately and completely from listening to the proselytizing efforts of those who have lost their faith and instead reconnect promptly with the holy spirit. The adversary sees spiritual apathy and halfhearted obedience as opportunities to encircle us with his chains and bind us—and he hopes to destroy us. We escape his chains as we voluntarily choose to bind ourselves instead to God...
 
-From [L. Whitney Clayton's commencement speech at BYU](http://www.sltrib.com/news/3805769-155/byu-grads-encouraged-to-keep-an?fullpage=1), [quote from here](https://www.reddit.com/r/exmormon/comments/4g085q/the_money_quote_from_claytons_commencement_speech/)
+From [L. Whitney Clayton's commencement speech at BYU](https://web.archive.org/web/20170801152608/http://www.sltrib.com:80/news/3805769-155/byu-grads-encouraged-to-keep-an), [quote from here](https://www.reddit.com/r/exmormon/comments/4g085q/the_money_quote_from_claytons_commencement_speech/)
 
 ### may cause members to need to cease relationship, support, and tolerance
 
 > The challenge we may confront is remaining loyal to the Savior and His Church in the face of parents, in-laws, brothers or sisters, or even our children whose conduct, beliefs, or choices make it impossible to support both Him and them. …the Lord reminds us, “He that loveth father or mother more than me is not worthy of me: and he that loveth son or daughter more than me is not worthy of me.”So although familial love continues, relationships may be interrupted and, according to the circumstances, even support or tolerance at times suspended for the sake of our higher love.
 
-D. Todd Christofferson, [Finding Your Life](https://www.churchofjesuschrist.org/ensign/2016/03/finding-your-life?lang=eng&_r=1), Ensign March, 2016.
+D. Todd Christofferson, [Finding Your Life](https://www.churchofjesuschrist.org/ensign/2016/03/finding-your-life?lang=eng&_r=1), Ensign March, 2016. --- *Still published*
 
 ### may require adjustments to avoid endorsing behavior
 
@@ -368,19 +468,19 @@ D. Todd Christofferson, [Finding Your Life](https://www.churchofjesuschrist.org/
 
 > ANSWER - ELDER OAKS:…I can imagine that in most circumstances the parents would say, "Please don't do that. Don’t put us into that position." Surely if there are children in the home who would be influenced by this example, the answer would likely be that. …"Yes, come, but don’t expect to stay overnight. Don’t expect to be a lengthy house guest. Don’t expect us to take you out and introduce you to our friends, or to deal with you in a public situation that would imply our approval of your "partnership."
 
-["Interview With Elder Dallin H. Oaks and Elder Lance B. Wickman: 'Same-Gender Attraction,'" Newsroom, 2 September 2006](http://www.mormonnewsroom.org/article/interview-oaks-wickman-same-gender-attraction)
+["Interview With Elder Dallin H. Oaks and Elder Lance B. Wickman: 'Same-Gender Attraction,'" Newsroom, 2 September 2006](https://newsroom.churchofjesuschrist.org/article/interview-oaks-wickman-same-gender-attraction) --- *Still published*
 
 ### generally left for one of five reasons
 
 > The most frequent causes of apostasy are failure to maintain strict standards of morality, taking personal offense (real or perceived), marrying someone who is of another faith or who is irreligious, neglecting to pray and maintain spirituality, or misunderstanding of the teachings of the Church.
 
-Encyclopedia of Mormonism - [Apostate](http://eom.byu.edu/index.php/Apostate)
+Encyclopedia of Mormonism - [Apostate](https://eom.byu.edu/index.php/Apostate) --- published by Macmillan (1992), not by the Church; hosted by BYU
 
 ### are not loved by the Lord, Angels, or Saints and are despised by Satan
 
 > I heard of one man who came here twenty years ago, who stayed a few years and got more property than he ever had before, then sold it, and went to California, feeling and believing that he had worked long enough for the Lord, and that henceforth he would work for himself. The last I heard of him he was in poverty, distress, and disgrace. Loved of the Lord? No; if the Lord did not hate him, he did not love him. Angels did not love him, Saints did not love him, and the devil despised him, as he does all apostates.
 
-Brigham Young, Remarks delivered in the Bowery, [JOD vol 12](http://scriptures.byu.edu/jod/jodhtml.php?vol=12&disc=20)
+Brigham Young, Remarks delivered in the Bowery, [JOD vol 12](https://jod.mrm.org/12/93)
 
 ### should clear out or risk being knifed
 
@@ -394,7 +494,7 @@ Brigham Young, [JOD vol 1](http://jod.mrm.org/1/81), pg 83
 
 > If there is a despicable character on the face of the earth, it is an apostate from this Church. He is a traitor who has deceived his best friends, betrayed his trust, and forfeited every principle of honor that God placed within him. They may think they are respected, but they are not. They are disgraced in their own eyes. There is not much honesty within them; they have forfeited their heaven, sold their birthright, and betrayed their friends.
 
-Brigham Young, Remarks delivered in the Bowery, [JOD vol 12](http://scriptures.byu.edu/jod/jodhtml.php?vol=12&disc=20)
+Brigham Young, Remarks delivered in the Bowery, [JOD vol 12](https://jod.mrm.org/12/93)
 
 ### may not have learned to listen to the Holy Ghost
 
@@ -402,15 +502,51 @@ Brigham Young, Remarks delivered in the Bowery, [JOD vol 12](http://scriptures.b
 
 > They all bowed their heads while Liv said the prayer. She prayed that Erik would learn to listen to the Holy Ghost. While Liv was praying, Kari felt peaceful and warm. She knew that Heavenly Father was hearing their prayers.
 
-[Don't Forget to Pray for Erik](https://www.churchofjesuschrist.org/friend/2017/01/dont-forget-to-pray-for-erik?lang=eng). Jan 2017 Friend.
+[Don't Forget to Pray for Erik](https://www.churchofjesuschrist.org/study/friend/2017/01/dont-forget-to-pray-for-erik?lang=eng). Jan 2017 Friend. --- *Still published*
 
 ## Statements which imply a negative
+
+### lost faith by immersing themselves in doubt, or by neglecting prayer, obedience, honesty, and purity
+
+> How we live our lives increases or diminishes our faith. Prayer, obedience, honesty, purity of thought and deed, and unselfishness increase faith. Without these, faith diminishes.
+
+> Immersing oneself in persistent doubt, fueled by answers from the faithless and the unfaithful, weakens one’s faith in Jesus Christ and the Restoration.
+
+> ... we have been given something more: the priesthood of God, the power of God restored to earth by holy angels. This makes you different. You no longer stand on neutral ground. Your faith will grow not by chance, but by choice.
+
+Neil L. Andersen. General Conference, Oct, 2015. [Faith Is Not by Chance, but by Choice](https://www.churchofjesuschrist.org/study/general-conference/2015/10/faith-is-not-by-chance-but-by-choice?lang=eng)
+
+### discarded their faith "like worthless firewood" and must be "stripped of pride" to return
+
+> Some once had testimonies of the gospel that were strong and vibrant like the willow. Then, for uniquely personal reasons, those testimonies became weakened, leading to a loss of faith.
+
+> Yet again and again, I am inspired by the stories of so many who have chosen to renew their discipleship and come back to their Church home. Rather than discarding their faith and belief like worthless firewood, instead they have responded to spiritual promptings and loving invitations to return.
+
+> The journey back is often not easy or comfortable, but it is worth it. When our willow was stood back up, all its branches were cut away. It was not pretty. We too may feel vulnerable as we discard old ways and are stripped of pride.
+
+S. Mark Palmer. General Conference, Apr, 2025. [Return unto Me … That I May Heal You](https://www.churchofjesuschrist.org/study/general-conference/2025/04/23palmer?lang=eng)
+
+### fall away because they were not converted and did not lay down "weapons of rebellion"
+
+> What are some reasons people fall away from Jesus Christ and His Church?
+
+> If you were to continue living the way you are now, do you feel you would grow closer to the Lord and His Church or begin to fall away? Why?
+
+> One truth we can learn from these verses is that as we are converted unto the Lord and lay down our weapons of rebellion, we can always stand faithful to Him.
+
+Book of Mormon Seminary Teacher Manual (2024), [Alma 23: They “Never Did Fall Away”](https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-teacher-manual-2024/28-alma-23-29/281-teacher?lang=eng) --- *Current*
+
+### are listed with predators and abusers as a threat to others, if they publicly oppose the Church
+
+> The first purpose is to help protect others. Sometimes a person poses a physical or spiritual threat. Predatory behaviors, physical harm, sexual abuse, substance abuse, fraud, and apostasy are some of the ways this can occur.
+
+General Handbook, [32.2.1, Help Protect Others](https://www.churchofjesuschrist.org/study/manual/general-handbook/32-repentance-and-membership-councils?lang=eng) --- *Current*.  The handbook's definition of apostasy covers public opposition, not quiet departure (see [above](#inactivity-or-attending-another-church-is-not-by-itself-apostasy)).
 
 ### should not be supported, affiliated with, or agreed with
 
 > Do you support, affiliate with, or agree with any group or individual whose teachings or practices are contrary to or oppose those accepted by the Church of Jesus Christ of Latter-day Saints?
 
-Seventh [temple recommend question](http://lds4u.com/lesson5/templequestions.htm)
+Seventh [temple recommend question](http://lds4u.com/lesson5/templequestions.htm).  The October 2019 revision of the [temple recommend questions](https://newsroom.churchofjesuschrist.org/article/october-2019-general-conference-temple-recommend) changed question 7 to "Do you support or promote any teachings, practices, or doctrine contrary to those of The Church of Jesus Christ of Latter-day Saints?"
 
 ### have no place to go and will incur an unforseen impact
 
@@ -440,13 +576,13 @@ Boyd K. Packer, [October General Conference 1990](https://www.churchofjesuschris
 
 > Like the dead sequoia, these Church members once received their spiritual nourishment from the well of living water offered by Jesus Christ, but having been disconnected for one reason or another from that source, their spirit was dulled, and they eventually died spiritually.
 
-[M. Russell Ballard](https://www.churchofjesuschrist.org/prophets-and-apostles/unto-all-the-world/to-the-saints-in-the-utah-south-area?lang=eng)
+[M. Russell Ballard](https://www.churchofjesuschrist.org/prophets-and-apostles/unto-all-the-world/to-the-saints-in-the-utah-south-area?lang=eng) (dead link; no archived copy found on 2026-12-14)
 
 ### had a patty-cake, taffy-pull conviction
 
 > I am so furious with people who leave this church. I don’t know whether furious is a good apostolic word or not.  But I am. What on earth kind of conviction is that?  What kind of patty-cake, taffy-pulled experience is that?  As if, as if none of this ever mattered; as if nothing in our contemporary life mattered; as if this is all just supposed to be [near yelling] just exactly the way I want it? And answered every one of my questions – and pursue this and occupy that – and defy this -- and then maybe I’ll be a Latter-day Saint. Well, there’s too much Irish in me for that.
 
-Jeffrey R. Holland. Fireside at Tempe Arizona Stake Center, 2707 South College Avenue, April 26, 2016. ([audio](https://soundcloud.com/s) [31:37])
+Jeffrey R. Holland. Fireside at Tempe Arizona Stake Center, 2707 South College Avenue, April 26, 2016. (audio at 31:37; the original SoundCloud link no longer works)
 
 ### may not have eternal objectives and hence shouldn't be associations
 
@@ -458,11 +594,11 @@ Jeffrey R. Holland. Fireside at Tempe Arizona Stake Center, 2707 South College A
 
 > For those who are honest and sincere in their search, it is not difficult to find out whether there has been a universal apostasy, and if so, where the truth is today.
 
-[Mormon Doctrine](https://ia800303.us.archive.org/23/items/MormonDoctrine/mormon_doctrine.pdf) (Apostasy)
+Bruce R. McConkie, [Mormon Doctrine](https://archive.org/details/MormonDoctrine1966) (2nd ed., 1966), "Apostasy"
 
 > As a prophet reveals the truth it divides the people. The honest in heart heed his words but the unrighteous either ignore the prophet or fight him.
 
-Teachings of Presidents of the Church, Ezra T. Benson, [ch. 11](https://www.churchofjesuschrist.org/manual/teachings-of-presidents-of-the-church-ezra-taft-benson/chapter-11-follow-the-living-prophet?lang=eng)
+Teachings of Presidents of the Church, Ezra T. Benson, [ch. 11](https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-ezra-taft-benson/chapter-11-follow-the-living-prophet?lang=eng) --- *Still published* (2014 manual)
 
 
 ### will never reach the promised land
@@ -481,7 +617,7 @@ Bruce R. McConkie, [quoted by many others and in many Church manuals](https://ww
 
 > More than at any time in our history, your students also need to be blessed by learning doctrinal or historical context and context by study and faith accompanied by pure testimony so they can experience a mature and lasting conversion to the gospel and a lifelong commitment to Jesus Christ.  Mature and lasting conversion means they will 'stay in the boat and hold on' throughout their entire lives.
 
-M. Russell Ballard. [The Opportunities and Responsibilities of CES Teachers in the 21st Century](https://www.churchofjesuschrist.org/broadcasts/article/evening-with-a-general-authority/2016/02/the-opportunities-and-responsibilities-of-ces-teachers-in-the-21st-century?lang=eng)
+M. Russell Ballard. [The Opportunities and Responsibilities of CES Teachers in the 21st Century](https://www.churchofjesuschrist.org/study/broadcasts/article/evening-with-a-general-authority/2016/02/the-opportunities-and-responsibilities-of-ces-teachers-in-the-21st-century?lang=eng) --- *Still published*
 
 ### should be shunned if they associate with subcultures
 
@@ -501,7 +637,7 @@ President Russell M. Nelson, [The Love and Laws of God, September 17, 2019](http
 ## Misc
 
 * April 1982 Conference talk by Neal A. Maxwell, [A Brother Offended](https://www.churchofjesuschrist.org/study/general-conference/1982/04/a-brother-offended?lang=eng)
-* Address to CES Religious Educators by Jeffrey R. Holland, [Be Not Afraid, Only Believe](https://www.churchofjesuschrist.org/broadcasts/article/evening-with-a-general-authority/2015/02/helping-with-the-real-issues?lang=eng) ([LDS Living summary](https://www.ldsliving.com/elder-holland-gives-cant-miss-address-on-questions-doubt-and-faith/s/78123))
+* Address to CES Religious Educators by Jeffrey R. Holland, [Be Not Afraid, Only Believe](https://www.churchofjesuschrist.org/study/broadcasts/article/evening-with-a-general-authority/2015/02/helping-with-the-real-issues?lang=eng) ([LDS Living summary](https://www.ldsliving.com/elder-holland-gives-cant-miss-address-on-questions-doubt-and-faith/s/78123))
 
 ## Liahona Articles
 
@@ -608,7 +744,7 @@ A video created by LDS Philanthropies in 2013 ([Journey to Become: One Family's 
 
 > For them to inherit my estate they will have to become what I’m trying to become... If they exercise their agency contrary to my beliefs then the option is that entire inheritance can go to the church.
 
-Also discussed [here](http://zelphontheshelf.com/lds-philanthropies-if-your-kids-arent-mormon-give-your-money-to-the-church-when-you-die/).
+Also discussed [here](https://web.archive.org/web/20260317060354/https://zelphontheshelf.com/lds-philanthropies-if-your-kids-arent-mormon-give-your-money-to-the-church-when-you-die/).
 
 ### may be disowned
 
@@ -716,9 +852,28 @@ From [here](https://www.reddit.com/r/exmormon/comments/97vswk/i_was_taught_that_
 
 > I expected to be shot.  I asked the Lord, in silent prayer to let my only child go with me if I should be killed, as my husband had entirely lost his faith in the Gospel.
 
-Presendia Lathrop Huntington Buell Smith Kimball as quoted in [Four Zinas: A Story of Mothers and Daughters on the Mormon Frontier](https://archive.org/details/FourZinas/page/n119)
+Presendia Lathrop Huntington Buell Smith Kimball as quoted in [Four Zinas: A Story of Mothers and Daughters on the Mormon Frontier](https://archive.org/details/FourZinas/page/n119) (the archive.org copy is no longer available)
 
 ### Other resources
 
 * [25 Things NOT to Say to a Loved One Leaving the Church (& what to say instead)](https://bycommonconsent.com/2017/01/15/25-things-not-to-say-to-a-loved-one-leaving-the-church-what-to-say-instead/)
 * [How those who stay are viewed](/how-those-who-stay-are-viewed/)
+
+## Appendix: Recent and current material
+
+Many of the harshest statements on this page are from the nineteenth century.  The same themes---leaving as a result of sin, pride, offense, fault-finding, deception, or the adversary's influence---also appear in material the Church published or assigned since 2000, including:
+
+* the institute [Doctrine and Covenants Student Manual](#oppose-leaders-because-they-are-servants-of-sin) (2017), which applies "servants of sin" and "children of disobedience" (D&C 121) to modern critics and reprints Joseph Smith's teaching that "the apostate is left naked and destitute of the Spirit of God";
+* the [2025 seminary and *Come, Follow Me* lessons](#fell-into-apostasy-through-fault-finding-and-pride) on the Kirtland apostasy;
+* *Teachings of Presidents of the Church: Joseph Smith* (2007), [Chapter 27: Beware the Bitter Fruits of Apostasy](#become-servants-of-satan);
+* general conference talks by [Russell M. Nelson](#leave-because-they-feel-membership-requires-too-much) (2022) and [Ronald A. Rasband](#wandered-off-into-great-and-spacious-buildings-through-the-adversary-s-deceit) (2026).
+
+The same recent material also asks members to love, include, and not lecture those who leave (see [Positive or neutral statements](#positive-or-neutral-statements-about-those-who-leave)).  Both messages are often in the same talk or lesson.
+
+[^status]: On 2026-12-14, every link on this page was checked, and each quotation from a Church source was compared with the text then on churchofjesuschrist.org (or with an archived copy where the Church no longer publishes the text).  The labels mean:
+
+    * **Current**: the most recent edition the Church publishes for that course or purpose.  *Come, Follow Me* and the seminary curriculum cycle through the scriptures every four years, so the 2025 Doctrine and Covenants editions remain the current editions for that book even in years when another book is studied.
+    * **Still published**: no longer assigned as curriculum, but still in the Gospel Library on churchofjesuschrist.org.
+    * **Removed**: no longer on churchofjesuschrist.org; the link goes to an archived copy.
+
+    General conference talks cited here are all still published on churchofjesuschrist.org, so they carry no label.
