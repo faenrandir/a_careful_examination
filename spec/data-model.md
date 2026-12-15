@@ -65,3 +65,16 @@ rows, plus the prior); `reliance.csv` (who cites the letter, and how); `links.cs
 frame, echo, or retract one another). Rows never multiply; only cluster weights combine with the
 prior. Outputs, written by `analysis/hmk_eternity_alone/`: `results.csv`, `summary.csv`,
 `table.csv`, and `fig*.svg`.
+
+### D.8 — Statements about those who leave
+
+`static/documents/about_apostates/leaving_statements/statements.toml`, edited by hand, is the
+source of the four statement sections of /how-those-who-leave-are-viewed/. `[[group]]`: the four
+sections in page order (`id`, `anchor`, `title`, `intro`). `[[source]]`: one publication (`title`,
+`container`, `author`, `source_type`, `audience`, `published`, `url`, `archive_url`, `status`,
+`status_note`, `link_note`). `[[claim]]`: one heading (`id` = its anchor, `group`, `summary`,
+`intro`, `note`). `[[statement]]`: one quotation (`id` sNNN, `claim`, `source`, `speaker`,
+`said` = date first said or written, `said_note`, `locator`, `url`, `quote`, `note`), coded by
+`directness` and the lists `cause`, `portrayal`, `fate`, and `treatment`. The codes record what
+a quotation says, not a rating. Vocabularies are the constants in `scripts/export_statements.py`.
+Exports, generated (§I.9): `statements.csv` (one row per statement) and `statements.json`.

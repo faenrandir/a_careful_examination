@@ -39,6 +39,7 @@ Read what the task touches:
 | `content/` front matter, URLs, `templates/browse.html`, `templates/categories/` | `spec/invariants/urls.md`, `spec/data-model.md` |
 | `sass/`, other `templates/` | `spec/invariants/presentation.md` |
 | `analysis/`, `static/documents/mormonism_classification/`, `static/documents/hmk_eternity_alone/` | `spec/invariants/survey.md`, `spec/invariants/hmk.md`, `spec/data-model.md` |
+| `static/documents/about_apostates/leaving_statements/`, `templates/components/statement*.html` | `spec/invariants/statements.md`, `spec/data-model.md` |
 | choosing what to work on | `spec/tasks.md` (open first), `spec/open-questions.md` |
 
 Rules:

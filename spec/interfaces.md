@@ -52,3 +52,16 @@ then draws the figures from the same computation.
 weights with the prior, and writes `results.csv`, `summary.csv`, and `table.csv`; it exits 1 and
 names each bad row if validation fails. `uv run analysis/hmk_eternity_alone/figures.py` then draws
 the figures.
+
+### I.9 — Statement export command
+
+`python3 scripts/export_statements.py` validates `statements.toml` (§D.8, §V.20) and writes
+`statements.csv` and `statements.json` beside it; it exits 1 and names each problem if validation
+fails. Run it after every registry edit; the build does not run it (§V.21).
+
+### I.10 — Statement page parameters
+
+/how-those-who-leave-are-viewed/ accepts `?sort=theme` (default), `published-desc`,
+`published-asc`, `said-desc`, or `said-asc`, plus `?type=<source_type>` and `?status=<status>`.
+The page script reads them on load and rewrites them as the reader changes the view, so a view can
+be shared (§V.23). Date orders list statements without their group headings; undated ones go last.

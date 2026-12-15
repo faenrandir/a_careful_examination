@@ -1,0 +1,48 @@
+{#- Render one group of the statement registry (§D.8) at build time, so the page reads without
+    JavaScript (§C.4). Each claim keeps its published heading id (§V.22). Content invokes it as
+    {{ <statements group="negative" /> }}; `statement_controls` adds the sort and filter controls.
+    group: one of the registry's group ids (scripture, positive, negative, implied) -#}
+{% component statements(group, path="static/documents/about_apostates/leaving_statements/statements.toml") %}
+{%- set d = load_data(path=path, format="toml") -%}
+{%- set labels = {"current": "Current", "still-published": "Still published", "removed": "Removed", "unpublished": "Never published"} -%}
+{%- for g in d.group %}{% if g.id == group %}{% set_global grp = g %}{% endif %}{% endfor -%}
+<div class="statement-group" data-group="{{ group }}" data-anchor="{{ grp.anchor }}">
+{%- if grp.intro %}{{ grp.intro | markdown | safe }}{% endif -%}
+{%- for c in d.claim %}{% if c.group == group %}
+<section class="claim" data-claim="{{ c.id }}">
+<h3 id="{{ c.id }}">{{ c.summary }}</h3>
+{%- if c.intro %}{{ c.intro | markdown | safe }}{% endif -%}
+{%- for s in d.statement %}{% if s.claim == c.id %}
+{%- for x in d.source %}{% if x.id == s.source %}{% set_global src = x %}{% endif %}{% endfor -%}
+{%- set href = s.url | default(value="") -%}
+{%- if not href %}{% if src.status == "removed" and src.archive_url | default(value="") %}{% set href = src.archive_url %}{% else %}{% set href = src.url | default(value="") %}{% endif %}{% endif -%}
+{%- set said = s.said | default(value="") -%}
+{%- set published = src.published | default(value="") -%}
+<div class="statement" id="{{ s.id }}" data-group="{{ group }}" data-said="{{ said | split(pat='/') | first }}" data-published="{{ published }}" data-type="{{ src.source_type }}" data-status="{{ src.status }}">
+<p class="statement-claim" hidden><a href="#{{ c.id }}">{{ c.summary }}</a></p>
+<blockquote>{{ s.quote | markdown | safe }}</blockquote>
+<p class="statement-cite">
+{%- set author = src.author | default(value="") -%}
+{%- if s.speaker | default(value="") and s.speaker != author %}{{ s.speaker }}, quoted in {% if author %}{{ author }}, {% endif %}{% elif author %}{{ author }}. {% endif -%}
+{%- if src.source_type == "scripture" %}{% if href %}<a href="{{ href }}">{{ src.title }}</a>{% else %}{{ src.title }}{% endif %}{% else %}“{% if href %}<a href="{{ href }}">{{ src.title }}</a>{% else %}{{ src.title }}{% endif %}”{% endif -%}
+{%- if src.container | default(value="") %}, <i>{{ src.container }}</i>{% endif -%}
+{%- if published %}, {{ published }}{% endif -%}
+{%- if s.locator | default(value="") %}, {{ s.locator }}{% endif %}.
+{%- if src.status == "removed" and src.archive_url | default(value="") and not s.url | default(value="") %} Archived copy.{% endif -%}
+{%- if src.link_note | default(value="") %} ({{ src.link_note }}){% endif -%}
+{%- if src.status in labels %} — <em>{{ labels[src.status] }}</em>{% if src.status_note | default(value="") %} ({{ src.status_note }}){% endif %}.{% elif src.status_note | default(value="") %} — {{ src.status_note }}.{% endif -%}
+{%- if said and said | truncate(length=4, end="") != published | truncate(length=4, end="") %} First said or written {{ said | replace(from="/", to="–") }}{% if s.said_note | default(value="") %}; {{ s.said_note | markdown(inline=true) | safe }}{% endif %}.{% elif s.said_note | default(value="") %} Date said: {{ s.said_note | markdown(inline=true) | safe }}.{% endif -%}
+</p>
+{%- if s.note | default(value="") %}{{ s.note | markdown | safe }}{% endif %}
+<p class="statement-codes">{{ s.directness | capitalize }}
+{%- if s.cause | default(value=[]) %} · Cause: {{ s.cause | join(sep=", ") | replace(from="-", to=" ") }}{% endif -%}
+{%- if s.portrayal | default(value=[]) %} · Portrayed as: {{ s.portrayal | join(sep=", ") | replace(from="-", to=" ") }}{% endif -%}
+{%- if s.fate | default(value=[]) %} · Fate: {{ s.fate | join(sep=", ") | replace(from="-", to=" ") }}{% endif -%}
+{%- if s.treatment | default(value=[]) %} · Treatment: {{ s.treatment | join(sep=", ") | replace(from="-", to=" ") }}{% endif %}</p>
+</div>
+{%- endif %}{% endfor %}
+{%- if c.note | default(value="") %}{{ c.note | markdown | safe }}{% endif %}
+</section>
+{%- endif %}{% endfor %}
+</div>
+{% endcomponent statements %}

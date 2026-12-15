@@ -1,0 +1,133 @@
+{#- Download links for the statement registry (§D.8), plus sort and filter controls that the script
+    below reveals, so readers without JavaScript see only the grouped list (§C.4). The page accepts
+    ?sort=theme|said-desc|said-asc|published-desc|published-asc, ?type=, and ?status= (§I.10).
+    Content invokes it once, before the first {{ <statements /> }} group. -#}
+{% component statement_controls(path="static/documents/about_apostates/leaving_statements/statements.toml") %}
+{%- set d = load_data(path=path, format="toml") -%}
+{%- set base = "/documents/about_apostates/leaving_statements/" -%}
+{%- set types = [x.source_type for x in d.source] | unique | sort -%}
+<p class="statement-downloads">The {{ d.statement | length }} quoted statements below are also available as data:
+<a href="{{ get_url(path=base ~ 'statements.toml') }}">TOML</a> (the source the page is built from),
+<a href="{{ get_url(path=base ~ 'statements.csv') }}">CSV</a>, and
+<a href="{{ get_url(path=base ~ 'statements.json') }}">JSON</a>.</p>
+<div id="statement-controls" class="statement-controls" hidden>
+<nav class="sort-options" aria-label="Order of statements">
+<span>Order:</span>
+<a href="?sort=theme" data-sort="theme" class="active" aria-current="true">By theme</a>
+<a href="?sort=published-desc" data-sort="published-desc">Newest published</a>
+<a href="?sort=published-asc" data-sort="published-asc">Oldest published</a>
+<a href="?sort=said-desc" data-sort="said-desc">Newest said</a>
+<a href="?sort=said-asc" data-sort="said-asc">Oldest said</a>
+</nav>
+<div class="statement-filters">
+<label>Source type <select id="statement-type"><option value="">All</option>
+{%- for t in types %}<option value="{{ t }}">{{ t | replace(from="-", to=" ") }}</option>{% endfor -%}
+</select></label>
+<label>Status <select id="statement-status"><option value="">All</option>
+<option value="current">Current</option><option value="still-published">Still published</option>
+<option value="removed">Removed</option><option value="unpublished">Never published</option>
+<option value="n/a">Not applicable</option></select></label>
+<span class="statement-count" aria-live="polite"></span>
+</div>
+</div>
+<div id="statements-by-date" class="statements-by-date" hidden></div>
+<script>
+// No blank lines in this script: Markdown would split it into paragraphs.
+(function () {
+  'use strict';
+  var controls = document.getElementById('statement-controls');
+  var flat = document.getElementById('statements-by-date');
+  var links = controls.querySelectorAll('a[data-sort]');
+  var typeSel = document.getElementById('statement-type');
+  var statusSel = document.getElementById('statement-status');
+  var count = controls.querySelector('.statement-count');
+  var sorts = ['theme', 'published-desc', 'published-asc', 'said-desc', 'said-asc'];
+  var all, groups;
+  function init() {
+    all = Array.prototype.slice.call(document.querySelectorAll('.statement'));
+    groups = Array.prototype.slice.call(document.querySelectorAll('.statement-group'));
+    all.forEach(function (s, i) {
+      s.dataset.index = i;
+      s.marker = document.createComment(s.id);
+      s.parentNode.insertBefore(s.marker, s.nextSibling);
+    });
+    controls.hidden = false;
+  }
+  function matches(s) {
+    return (!typeSel.value || s.dataset.type === typeSel.value) &&
+           (!statusSel.value || s.dataset.status === statusSel.value);
+  }
+  function comparator(mode) {
+    var key = mode.split('-')[0], dir = mode.split('-')[1] === 'desc' ? -1 : 1;
+    return function (a, b) {
+      var x = a.dataset[key], y = b.dataset[key];
+      if (x !== y) {
+        if (!x) return 1;
+        if (!y) return -1;
+        return x < y ? -dir : dir;
+      }
+      return a.dataset.index - b.dataset.index;
+    };
+  }
+  function apply(mode) {
+    if (sorts.indexOf(mode) < 0) mode = 'theme';
+    var shown = all.filter(matches);
+    all.forEach(function (s) {
+      s.hidden = !matches(s);
+      s.marker.parentNode.insertBefore(s, s.marker);
+      s.querySelector('.statement-claim').hidden = mode === 'theme';
+    });
+    var byDate = mode !== 'theme';
+    if (byDate) shown.slice().sort(comparator(mode)).forEach(function (s) { flat.appendChild(s); });
+    flat.hidden = !byDate;
+    groups.forEach(function (g) {
+      var anyClaim = false;
+      g.querySelectorAll('.claim').forEach(function (c) {
+        var any = c.querySelector('.statement:not([hidden])') !== null;
+        c.hidden = !any;
+        anyClaim = anyClaim || any;
+      });
+      var off = byDate || !anyClaim;
+      g.hidden = off;
+      var heading = document.getElementById(g.dataset.anchor);
+      if (heading) heading.hidden = off;
+    });
+    count.textContent = 'Showing ' + shown.length + ' of ' + all.length + ' statements';
+    links.forEach(function (a) {
+      var on = a.dataset.sort === mode;
+      a.classList.toggle('active', on);
+      if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+    var url = new URL(window.location.href);
+    url.searchParams.set('sort', mode);
+    ['type', 'status'].forEach(function (k, i) {
+      var v = [typeSel, statusSel][i].value;
+      if (v) url.searchParams.set(k, v); else url.searchParams.delete(k);
+    });
+    if (mode === 'theme' && !typeSel.value && !statusSel.value) url.searchParams.delete('sort');
+    history.replaceState(null, '', url);
+    current = mode;
+  }
+  var current = 'theme';
+  links.forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); apply(a.dataset.sort); });
+  });
+  [typeSel, statusSel].forEach(function (sel) {
+    sel.addEventListener('change', function () { apply(current); });
+  });
+  document.addEventListener('DOMContentLoaded', function () {
+    init();
+    var params = new URLSearchParams(window.location.search);
+    typeSel.value = params.get('type') || '';
+    statusSel.value = params.get('status') || '';
+    if (typeSel.selectedIndex < 0) typeSel.value = '';
+    if (statusSel.selectedIndex < 0) statusSel.value = '';
+    apply(params.get('sort') || 'theme');
+    if (window.location.hash) {
+      var target = document.getElementById(window.location.hash.slice(1));
+      if (target) target.scrollIntoView();
+    }
+  });
+})();
+</script>
+{% endcomponent statement_controls %}

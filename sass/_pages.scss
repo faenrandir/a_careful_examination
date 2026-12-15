@@ -333,3 +333,59 @@
     grid-template-columns: 1fr;
   }
 }
+
+// Statement registry on /how-those-who-leave-are-viewed/ (§D.8)
+
+.statement-downloads {
+  font-size: $text-sm;
+  color: $ink-muted;
+}
+
+.statement-controls {
+  margin: $space-4 0 $space-5;
+  padding: $space-3 $space-4;
+  background: $surface;
+  border: 1px solid $rule;
+  border-radius: $radius;
+}
+
+.statement-controls .sort-options {
+  flex-wrap: wrap;
+  margin-bottom: $space-3;
+}
+
+.statement-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $space-3 $space-5;
+  font-size: $text-sm;
+  color: $ink-muted;
+}
+
+.statement-filters select {
+  margin-left: $space-2;
+  font-size: $text-sm;
+}
+
+.statement {
+  margin-bottom: $space-5;
+}
+
+.statements-by-date .statement {
+  padding-top: $space-4;
+  border-top: 1px solid $rule;
+}
+
+.statement-claim {
+  font-weight: $weight-bold;
+}
+
+.statement-cite {
+  font-size: $text-sm;
+}
+
+.statement-codes {
+  font-size: $text-xs;
+  color: $ink-muted;
+}

@@ -100,3 +100,14 @@ clusters. The letter alone nets 1.23× against eternity-only; with a 10% referen
 posterior is 4.3% (2–9% over the prior's range). Data and figures in
 `static/documents/hmk_eternity_alone/`; article at `/helen-mar-kimball-eternity-alone/`. See the
 commit citing §T.11.
+
+### T12 — Build the leaving-statements page from a registry
+
+**Status:** done
+**Refs:** V20,V21,V22,V23,D8,I9,I10,C4
+
+The four statement sections of /how-those-who-leave-are-viewed/ now render from
+`statements.toml`: 55 sources, 79 claims, 83 quotations, each with publication and first-said
+dates, a status, and codes. All 114 published anchors and every earlier quotation survive. The
+page adds date orders and source-type and status filters, and links CSV and JSON exports. See the
+commit citing §T.12.
