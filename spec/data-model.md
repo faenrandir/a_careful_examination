@@ -64,8 +64,8 @@ source, `verification`); `clusters.csv` (one combined weight and range per group
 rows, plus the prior); `reliance.csv` (who cites the letter, and how); `links.csv` (phrases that
 frame, echo, or retract one another). Rows never multiply; only cluster weights combine with the
 prior. Outputs, written by `analysis/hmk_eternity_alone/`: `results.csv`, `summary.csv`,
-`table.csv`, and `fig*.svg`. The blinded review is in `review/`: `items.csv` (neutral facts and
-source context), the generated `prompt_*.md`, `protocol.md`, the pasted replies
+`table.csv`, and `fig*.svg`. The blinded review is in `review/`: `rows.csv` (each item a reviewer
+sees, and its cluster), `items.csv` (neutral facts, source context, cluster descriptions), the generated `prompt_*.md`, `protocol.md`, the pasted replies
 `responses/<model>_<stance>_r<n>.md`, and `run_log.csv`.
 
 ### D.8 — Statements about those who leave

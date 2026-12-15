@@ -2,11 +2,13 @@
 
     python3 analysis/hmk_eternity_alone/build_dossier.py
 
-Reads the 1881 letter, the evidence rows (id, section, quote, cluster, source, locator only) and
-review/items.csv (neutral facts and verbatim context), and writes review/prompt_pro.md,
-review/prompt_neutral.md and review/prompt_con.md, plus review/audit_request.md for the
-neutrality audit. The three prompts differ only in the stance paragraph. They never contain the curator's weights, directions, notes or cluster reasons: a
-reviewer judges the sources, not the curator's reading of them. Standard library only (§C.6).
+Reads the 1881 letter, review/rows.csv (each phrase or source the reviewer sees, with its cluster)
+and review/items.csv (neutral facts, verbatim context, and the cluster descriptions), and writes
+review/prompt_pro.md, review/prompt_neutral.md and review/prompt_con.md, plus
+review/audit_request.md for the neutrality audit. The three prompts differ only in the stance
+paragraph. They never contain the first version's weights, directions, notes or cluster reasons
+from evidence.csv and clusters.csv: a reviewer judges the sources, not the curator's reading of
+them. Standard library only (§C.6).
 """
 
 from __future__ import annotations
@@ -39,9 +41,12 @@ STANCE_TEXT = {
 }
 STANCE_MARK = ("<!-- stance -->", "<!-- /stance -->")
 
-# Columns of evidence.csv that the dossier may read. Everything else is the curator's judgment.
-EVIDENCE_FIELDS = ("id", "section", "quote", "cluster", "source", "locator")
+ROW_COLUMNS = ("id", "section", "locator", "quote", "source", "cluster")
 ITEM_COLUMNS = ("id", "kind", "code", "label", "facts", "context")
+LETTER_SECTIONS = ("letter-prose", "letter-poem", "letter-after")
+# Rows outside any rated cluster: the facts behind the starting probability, and modern commentary.
+UNRATED = ("prior", "commentary")
+RESPONSE_HEADING = "## 10. Your response"
 
 ROW_HEADER = "row,favors,strength,rationale"
 CLUSTER_HEADER = "cluster,favors,strength,rationale"
@@ -65,44 +70,51 @@ def read_csv(path: Path) -> list[dict[str, str]]:
 
 
 def load(data_dir: Path = DATA_DIR) -> dict:
-    evidence = [{k: r[k] for k in EVIDENCE_FIELDS} for r in read_csv(data_dir / "evidence.csv")]
+    rows = read_csv(data_dir / "review" / "rows.csv")
     items = read_csv(data_dir / "review" / "items.csv")
     letter = (data_dir / "letter_1881.txt").read_text(encoding="utf-8")
-    return {"evidence": evidence, "items": items, "letter": letter}
+    return {"rows": rows, "items": items, "letter": letter}
 
 
 def structure(data: dict) -> dict:
-    """Which rows a reviewer rates, which clusters they rate, and which rows inform the prior."""
+    """Which rows a reviewer rates, which clusters they rate, and which rows are unrated."""
     items = {i["id"]: i for i in data["items"]}
     clusters = [i for i in data["items"] if i["kind"] == "cluster"]
-    members = {c["id"]: [e["id"] for e in data["evidence"] if e["cluster"] == c["id"]]
+    members = {c["id"]: [r["id"] for r in data["rows"] if r["cluster"] == c["id"]]
                for c in clusters}
-    prior_rows = [e["id"] for e in data["evidence"] if e["cluster"] == "prior"]
-    rated_rows = [e["id"] for e in data["evidence"] if e["cluster"] != "prior"]
+    prior_rows = [r["id"] for r in data["rows"] if r["cluster"] == "prior"]
+    commentary_rows = [r["id"] for r in data["rows"] if r["cluster"] == "commentary"]
+    rated_rows = [r["id"] for r in data["rows"] if r["cluster"] not in UNRATED]
     multi = [c for c in clusters if len(members[c["id"]]) > 1]
     return {"items": items, "clusters": clusters, "members": members, "prior_rows": prior_rows,
-            "rated_rows": rated_rows, "rated_clusters": multi}
+            "commentary_rows": commentary_rows, "rated_rows": rated_rows, "rated_clusters": multi}
 
 
 def validate(data: dict) -> list[str]:
     """The dossier's own inputs are complete (§V.24)."""
     errors = []
-    if data["items"] and tuple(data["items"][0].keys()) != ITEM_COLUMNS:
-        errors.append(f"items.csv: columns {tuple(data['items'][0].keys())} != {ITEM_COLUMNS}")
+    for name, table, columns in (("rows.csv", data["rows"], ROW_COLUMNS),
+                                 ("items.csv", data["items"], ITEM_COLUMNS)):
+        if table and tuple(table[0].keys()) != columns:
+            errors.append(f"{name}: columns {tuple(table[0].keys())} != {columns}")
+    if errors:
         return errors
     s = structure(data)
-    for e in data["evidence"]:
-        if e["id"].startswith("X") and e["id"] not in s["items"]:
-            errors.append(f"items.csv: no item for {e['id']}")
-        if e["cluster"] != "prior" and e["cluster"] not in s["members"]:
-            errors.append(f"items.csv: no cluster item for {e['cluster']} ({e['id']})")
+    ids = [r["id"] for r in data["rows"]]
+    errors += [f"rows.csv: {i} appears more than once" for i in sorted(set(ids)) if ids.count(i) > 1]
+    for r in data["rows"]:
+        if r["section"] in LETTER_SECTIONS:
+            if data["letter"].count(r["quote"]) != 1:
+                errors.append(f"rows.csv: {r['id']} quote does not occur exactly once in the letter")
+        elif r["id"] not in s["items"]:
+            errors.append(f"items.csv: no item for {r['id']}")
+        elif s["items"][r["id"]]["context"] and r["quote"] not in s["items"][r["id"]]["context"]:
+            errors.append(f"items.csv: {r['id']} context does not contain its quote")
+        if r["cluster"] not in UNRATED and r["cluster"] not in s["members"]:
+            errors.append(f"rows.csv: no cluster item for {r['cluster']} ({r['id']})")
     for i in data["items"]:
-        if i["kind"] in ("row", "prior") and i["id"].startswith("X"):
-            quote = next((e["quote"] for e in data["evidence"] if e["id"] == i["id"]), None)
-            if quote is None:
-                errors.append(f"items.csv: {i['id']} is not an evidence row")
-            elif i["context"] and quote not in i["context"]:
-                errors.append(f"items.csv: {i['id']} context does not contain its quote")
+        if i["id"].startswith("X") and i["id"] not in ids:
+            errors.append(f"items.csv: {i['id']} is not in rows.csv")
         if i["kind"] == "cluster" and not i["code"]:
             errors.append(f"items.csv: cluster {i['id']} has no code")
     for c, rows in s["members"].items():
@@ -131,27 +143,27 @@ Latter-day Saints, in 1843, when she was 14. The question is whether that sealin
 **eternity-only**. Two hypotheses are compared:
 
 - **Eternity-only (EO).** Joseph Smith and the Kimball family understood the 1843 sealing to create
-  no marital claim on Helen in this life. Under this hypothesis she would have been free to court
-  and to marry another man for this life while Joseph lived.
-- **Time-and-eternity (TE).** The sealing created a marriage in this life as well as the next. This
-  hypothesis includes a marriage whose consummation was deferred, or that resembled a betrothal,
-  because a betrothal also makes a claim on this life.
+  no marital relationship or claim in this life. Any tie it created applied to the next life only.
+- **Time-and-eternity (TE).** Joseph Smith and the Kimball family understood the 1843 sealing to
+  create a marital relationship in this life as well as the next, whether cohabitation or
+  consummation was immediate or deferred. A betrothal counts as TE.
 
-The question is **not** whether the marriage was consummated. Judge only whether the sealing was
-eternity-only.
+The question is **not** whether the marriage was consummated. Evidence about conduct or living
+arrangements matters here only insofar as it bears on whether the sealing created a marital
+relationship in this life.
 
 ## 2. Rules
 
 1. **Closed book.** Judge only from the text in this document. Do not search the web, browse, run
    code, open files, or consult any outside source. If you know other evidence from your training,
-   do not use it in your numbers. You may name it in the flags section (Section 9).
+   do not use it in your numbers or rationales. You may name it in the flags (Section 10).
 2. **Independence.** Do not try to guess or match what other reviewers or published authors
    concluded. Give your own judgment.
 3. **Every item.** Rate every row and every cluster listed in the response template, give a
    starting probability, and answer the four disclosure questions.
-4. **Format.** Reply with the five CSV blocks in Section 9, filled in, and nothing else is required.
-   Text outside the blocks is allowed but will not be used. Put any rationale that contains a comma
-   in double quotes.
+4. **Format.** Reply with the five CSV blocks in Section 10, filled in, with a one-sentence
+   rationale for every rating. Text outside the blocks is allowed but will not be used. Put any
+   rationale that contains a comma in double quotes.
 
 ## 3. How your numbers are used
 
@@ -163,25 +175,37 @@ one hypothesis is true than if the other is. Record it as two fields:
   and a number above 1 with `eo` or `te`.
 
 For example, `te,1.5` means E is 1.5 times as probable under time-and-eternity as under
-eternity-only. A rough guide: 1 means no bearing; 1.1 to 1.5 weak; 1.5 to 3 moderate; 3 to 10
-strong; above 10 very strong. Any value of at least 1 is allowed.
+eternity-only. A rough guide: 1 means no bearing; up to 1.5 weak; above 1.5 to 3 moderate; above 3
+to 10 strong; above 10 very strong. Any value of at least 1 is allowed.
+
+Use `neither` when E is about equally probable under both hypotheses, even if E is historically
+important. If a source may have been misremembered, misreported, or misattributed, that
+uncertainty pulls its ratio toward 1: rate the evidence as it has reached us, not as it would be if
+it were certainly accurate. Several sources, including the 1881 letter, were written decades after
+1843. A recollection is evidence of what the writer remembered or chose to say when writing.
+Period terms such as "celestial marriage," "spiritual wife," and "for eternity" may not have had
+their modern meanings.
 
 Rows from the same source or the same stretch of text are not independent, so they are grouped
-into **clusters** (Section 8). Only cluster values enter the calculation: the starting odds are
-multiplied by each cluster's likelihood ratio. For each cluster with more than one row, give the
-combined likelihood ratio of all its rows together. It may not be stronger than its rows multiplied
-as if independent, and if all its rows point the same way it may not be weaker than its strongest
-row. A cluster with a single row takes that row's value.
+into **clusters** (Section 9). Only cluster values enter the calculation: the starting odds are
+multiplied by each cluster's likelihood ratio, so clusters are treated as independent of one
+another. For each cluster with more than one row, give the combined likelihood ratio of all its
+rows together. It may not be stronger than its rows multiplied as if independent, and if all its
+rows point the same way it may not be weaker than its strongest row. Rows that repeat one idea add
+little, and their combined value is then near the strongest row's. A cluster with a single row
+takes that row's value. If you think two clusters share a source or repeat one idea, say so in the
+flags.
 
-The **starting probability** (Section 7) is the probability of eternity-only before any of the
-rated rows are considered. Features specific to Helen, such as her age, enter as rated rows, not
-through the starting probability, so that they are not counted twice.
+The **starting probability** (Section 8) is the probability of eternity-only before any of the
+rated rows are considered. Features specific to Helen, such as her age (row L31), enter through
+the rated rows, not through the starting probability, so that they are not counted twice. Facts
+stated in the headnotes are background.
 """
 
 
 def render_letter(data: dict, s: dict) -> list[str]:
     item = s["items"]["letter"]
-    letter_rows = [e for e in data["evidence"] if e["section"].startswith("letter")]
+    letter_rows = [r for r in data["rows"] if r["section"] in LETTER_SECTIONS]
     out = ["## 4. The 1881 letter", "", item["facts"], "", "The full transcript follows. "
            "Spelling and punctuation are Helen's.", "", "````text", data["letter"].rstrip("\n"),
            "````", "", "## 5. Rows from the letter", "",
@@ -194,35 +218,48 @@ def render_letter(data: dict, s: dict) -> list[str]:
 
 def render_other(data: dict, s: dict) -> list[str]:
     out = ["## 6. Other evidence", ""]
-    for e in data["evidence"]:
-        if e["section"].startswith("letter") or e["cluster"] == "prior":
-            continue
-        out += render_x(e, s["items"][e["id"]])
+    for r in data["rows"]:
+        if r["section"] == "other":
+            out += render_x(r, s["items"][r["id"]])
     return out
 
 
-def render_x(e: dict, item: dict) -> list[str]:
+def render_commentary(data: dict, s: dict) -> list[str]:
+    out = ["## 7. Scholarly commentary (not rated)", "",
+           "These are modern historians' arguments about how to read the evidence. They are not "
+           "rated, because an argument written between 1997 and 2026 is not itself more probable "
+           "under one 1843 arrangement than under the other. Read them, and use them as you see "
+           "fit when you rate the rows they bear on.", ""]
+    for rid in s["commentary_rows"]:
+        out += render_x(next(r for r in data["rows"] if r["id"] == rid), s["items"][rid],
+                        rated=False)
+    return out
+
+
+def render_x(e: dict, item: dict, rated: bool = True) -> list[str]:
     locator = f", {e['locator']}" if e["locator"] else ""
+    label = "Phrase rated" if rated else "Key passage"
     out = [f"### {e['id']}. {item['label']}", "", item["facts"], "",
-           f"Source: {e['source']}{locator}.", "", f"Phrase rated: “{e['quote']}”", ""]
+           f"Source: {e['source']}{locator}.", "", f"{label}: “{e['quote']}”", ""]
     if item["context"]:
         out += ["Context:", "", "> " + item["context"], ""]
     return out
 
 
 def render_prior(data: dict, s: dict) -> list[str]:
-    out = ["## 7. Starting probability", "", s["items"]["prior"]["facts"], ""]
+    out = ["## 8. Starting probability", "", s["items"]["prior"]["facts"], ""]
     for rid in s["prior_rows"]:
-        e = next(r for r in data["evidence"] if r["id"] == rid)
-        out += render_x(e, s["items"][rid])
-    out += ["Give the probability, between 0 and 1, that a sealing of this kind (Joseph Smith's "
-            "sealing, during his lifetime, to a woman with no living husband) was eternity-only, "
-            "before considering the rows in Sections 5 and 6.", ""]
+        e = next(r for r in data["rows"] if r["id"] == rid)
+        out += render_x(e, s["items"][rid], rated=False)
+    out += ["Give the probability, between 0 and 1, that a sealing of this kind (a sealing by "
+            "Joseph Smith, during his lifetime, to a woman with no living husband) was "
+            "eternity-only, before considering the rows in Sections 5 and 6. Use that group of "
+            "women as the reference class.", ""]
     return out
 
 
 def render_clusters(s: dict) -> list[str]:
-    out = ["## 8. Clusters", "", "| Cluster | Name | Rows | What the rows have in common |",
+    out = ["## 9. Clusters", "", "| Cluster | Name | Rows | What the rows have in common |",
            "|---|---|---|---|"]
     for c in s["clusters"]:
         rows = ", ".join(s["members"][c["id"]])
@@ -234,7 +271,7 @@ def render_clusters(s: dict) -> list[str]:
 
 
 def render_template(s: dict) -> list[str]:
-    out = ["## 9. Your response", "",
+    out = [RESPONSE_HEADING, "",
            "Copy these five blocks into your reply and fill them in. Keep the header lines and "
            "the row and cluster identifiers exactly as given.", "", "```csv", ROW_HEADER]
     out += [f"{r},,," for r in s["rated_rows"]]
@@ -254,7 +291,8 @@ def prompt(data: dict, stance: str) -> str:
     s = structure(data)
     stance_block = f"{STANCE_MARK[0]}\n{STANCE_TEXT[stance]}\n{STANCE_MARK[1]}"
     parts = [INTRO.format(stance=stance_block)]
-    parts += render_letter(data, s) + render_other(data, s) + render_prior(data, s)
+    parts += render_letter(data, s) + render_other(data, s) + render_commentary(data, s)
+    parts += render_prior(data, s)
     parts += render_clusters(s) + render_template(s)
     return "\n".join(parts)
 
@@ -271,7 +309,8 @@ either hypothesis: loaded word choices, facts stated selectively or with one-sid
 summaries that go beyond their sources, labels or groupings that presuppose an interpretation, and
 anything missing from the instructions that would push a reviewer one way. For each, quote the
 wording, say which hypothesis it favors and why, and propose a neutral replacement. If you find
-nothing in a section, say so. Do not search the web or use tools.
+nothing in a section, say so. Do not search the web or use tools. The response template
+(Section 10) is left out of this copy on purpose.
 
 ---
 
@@ -281,7 +320,7 @@ nothing in a section, say so. Do not search the web or use tools.
 def audit_request(data: dict) -> str:
     """The neutral prompt without its stance and response sections, for the audit (protocol §7)."""
     text = prompt(data, "neutral")
-    text = text[:text.index("## 9. Your response")].rstrip() + "\n"
+    text = text[:text.index(RESPONSE_HEADING)].rstrip() + "\n"
     start, end = STANCE_MARK
     text = text[:text.index(start)] + text[text.index(end) + len(end) + 1:]
     return AUDIT + text

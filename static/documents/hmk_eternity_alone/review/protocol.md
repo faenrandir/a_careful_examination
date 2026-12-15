@@ -4,7 +4,7 @@ This protocol was frozen before any reviewer run. Changes made after that point 
 "Deviations" with their dates. The analysis it governs is "Was Helen Mar Kimball's Sealing to
 Joseph Smith 'for Eternity Alone'?" on *A Careful Examination*.
 
-prompts-sha256: 1f5bf9f94b88e08efa74911c44129d6f5a03d8f1525a54d9349d16dc00309714
+prompts-sha256: 3ea2b5499d621be175e9369614dbfbdba3ae3403a76d8645bf7c9f7be35fdbc3
 
 ## 1. Purpose
 
@@ -31,9 +31,14 @@ A reviewer sees exactly one of the three prompt files and nothing else. Each pro
 - the rated phrases;
 - verbatim context for the other evidence, from the public-domain sources, with short quotations
   from modern ones;
+- modern historians' arguments, shown for reading but not rated;
+- the sources on how common eternity-only sealings were, for the starting probability;
 - neutral facts about each source;
 - the cluster groupings;
 - a response template.
+
+The rows and their clusters are in `rows.csv`; the facts, context, and cluster descriptions are in
+`items.csv`. Both are inputs to `build_dossier.py`.
 
 The curator wrote the facts and the cluster descriptions. A reviewer never sees:
 
@@ -114,12 +119,66 @@ Flags do not change the calculation.
 
 ## 7. Neutrality audit
 
-Before the first run, `prompt_neutral.md` (without Section 9) is given to a new chat of a model
-other than Claude, with the request to identify wording that favors either hypothesis. The audit's
-findings and the changes made in response are recorded here, and the hash above is updated before
-the first run.
+Before the first run, `prompt_neutral.md`, without its stance paragraph and response template, is
+given to a new chat of a model other than Claude, with the request to identify wording that favors
+either hypothesis. The audit's findings and the changes made in response are recorded here, and the
+hash above is updated before the first run.
 
-Audit: not yet done.
+**Audit, 15 December 2026.** The audited text is `audits/audit_request_v1.md`. It was given to
+ChatGPT and to Gemini (web app), and their full replies are `audits/audit_chatgpt.md` and
+`audits/audit_gemini.md`. Both judged the draft to lean modestly toward time-and-eternity in its
+framing. The site's maintainer decided the structural changes; the curator (Claude) made the
+wording changes. Changes made:
+
+1. **Hypotheses.** EO and TE are defined in parallel terms. The draft's EO definition included a
+   behavioural test ("free to court and to marry another man"), which pre-judged evidence about
+   restrictions on Helen's social life. A betrothal remains under TE.
+2. **Clusters.** X06 and X07, two phrases of one sentence, now share a cluster; the draft counted
+   them separately. C01 now holds all of the poem's lines 1–4, including "I thought" (formerly in
+   the cluster about what she foresaw) and "No one need be the wiser." The draft's catch-all
+   cluster of fifteen rows is split by source and topic, and the two 1842 events are separated.
+   There are now 18 clusters.
+3. **Modern commentary.** Compton, Vogel, Stone, and Green (X15, X16, X18, X19) are shown in a
+   section that is read but not rated, because a modern argument is not itself more probable under
+   one 1843 arrangement than the other.
+4. **Added rows.** L31 rates Helen's age ("scarcely seen her fifteenth summer"), which the
+   instructions referred to but no row rated. X20 rates "a spiritual order and not a temporal one"
+   from the 1882 pamphlet. L29 now runs through "I would not have the chain broken."
+5. **Rated phrases.** X02 includes the question it answers. X03 includes "I can not say whether
+   there are or not." X04 includes "and also throughout eternity."
+6. **Headnotes.** Lewis's statement is labelled as attributed to an unnamed daughter of Kimball.
+   The 1882 winter is placed after the *traditional* date of the sealing. The X12 label no longer
+   drops "or too 'foolish'." X13 no longer notes that Helen's published writings never call the
+   sealing eternity-only. X17 no longer reports Vogel's view that Emma Smith's statement was false.
+   Hales and Vogel are described in parallel terms. The letter's headnote notes that the sealing
+   date has been questioned and that the letter was written 38 years later.
+7. **Starting probability.** The section says "no surviving source found for this review," notes
+   that many of the women left no account of their sealing's terms, defines the reference class,
+   and asks the reviewer to consider comparability and the completeness of the record.
+8. **Instructions.** A rationale is required for every rating. Doubtful transmission pulls a ratio
+   toward 1. `neither` means about equally probable under both. The strength bands no longer
+   overlap. Clusters are stated to be treated as independent, with dependence between clusters to
+   be flagged. Repeated statements of one idea combine to about the strongest row's value.
+   Recollections and period terminology are flagged. Evidence about conduct counts only as it
+   bears on a claim in this life.
+
+Not changed, with reasons:
+
+- The missing Section 9 (ChatGPT). The audit copy left the template out on purpose; the audit
+  request now says so.
+- Asking for P(EO) and P(TE) separately (Gemini). The two are equivalent, and the anchoring concern
+  is addressed in the section's content (change 7).
+- Keeping outside evidence out of the flags (ChatGPT). Flags are how missing evidence is found,
+  and they do not enter the calculation.
+- Lowering the floor on a cluster's value (ChatGPT). Rows that repeat one idea combine to about the
+  strongest row, not less; the instruction now says so (change 8).
+- Adding Hales or Bushman as voices for eternity-only (Gemini). Hales argues against an
+  eternity-only sealing for Helen (X01), and no source for Bushman's view is in the dossier.
+- Adding claims that some of Joseph Smith's sealings were dynastic and non-conjugal to the
+  starting-probability section (Gemini). No source in the dossier supports them.
+- The descriptions of Lewis as "a convert who left the church," of Stone's "challenges" (her own
+  wording), of Green's argument (already attributed), and of Lightner's living husband. Each is a
+  sourced fact or an attributed quotation.
 
 ## 8. Deviations
 

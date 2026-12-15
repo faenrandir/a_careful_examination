@@ -83,7 +83,7 @@ def test_prompts_regenerate_and_carry_no_judgment():
     bodies = {re.sub(f"{start}.*?{end}", "", text, flags=re.S) for text in stances}
     assert len(bodies) == 1, "the prompts differ outside the stance paragraph"
 
-    sources = data["letter"] + " ".join(e["quote"] for e in data["evidence"])
+    sources = data["letter"] + " ".join(r["quote"] for r in data["rows"])
     sources += " ".join(i["context"] for i in data["items"])
     allowed = _shingles(sources)
     judged = [r.get("note", "") for r in weights.read_csv("evidence.csv")]
@@ -124,7 +124,7 @@ def test_reply_validation():
     def check(text):
         return review.validate(review.parse(text))
 
-    # C01 holds L13, L14, L16, L17. Rows eo 1.2, eo 1.8, eo 1.2 allow a cluster from 1.8 to 2.592.
+    # C01 holds L12 to L17. Rows eo 1.2, eo 1.8, eo 1.2 (the rest neither) allow 1.8 to 2.592.
     rows = {"L13": "eo,1.2", "L14": "eo,1.8", "L16": "eo,1.2"}
     assert check(_reply(rows, {"C01": "eo,2.2"})) == ([], [])
     errors, _ = check(_reply(rows, {"C01": "eo,3"}))

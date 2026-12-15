@@ -16,27 +16,27 @@ Latter-day Saints, in 1843, when she was 14. The question is whether that sealin
 **eternity-only**. Two hypotheses are compared:
 
 - **Eternity-only (EO).** Joseph Smith and the Kimball family understood the 1843 sealing to create
-  no marital claim on Helen in this life. Under this hypothesis she would have been free to court
-  and to marry another man for this life while Joseph lived.
-- **Time-and-eternity (TE).** The sealing created a marriage in this life as well as the next. This
-  hypothesis includes a marriage whose consummation was deferred, or that resembled a betrothal,
-  because a betrothal also makes a claim on this life.
+  no marital relationship or claim in this life. Any tie it created applied to the next life only.
+- **Time-and-eternity (TE).** Joseph Smith and the Kimball family understood the 1843 sealing to
+  create a marital relationship in this life as well as the next, whether cohabitation or
+  consummation was immediate or deferred. A betrothal counts as TE.
 
-The question is **not** whether the marriage was consummated. Judge only whether the sealing was
-eternity-only.
+The question is **not** whether the marriage was consummated. Evidence about conduct or living
+arrangements matters here only insofar as it bears on whether the sealing created a marital
+relationship in this life.
 
 ## 2. Rules
 
 1. **Closed book.** Judge only from the text in this document. Do not search the web, browse, run
    code, open files, or consult any outside source. If you know other evidence from your training,
-   do not use it in your numbers. You may name it in the flags section (Section 9).
+   do not use it in your numbers or rationales. You may name it in the flags (Section 10).
 2. **Independence.** Do not try to guess or match what other reviewers or published authors
    concluded. Give your own judgment.
 3. **Every item.** Rate every row and every cluster listed in the response template, give a
    starting probability, and answer the four disclosure questions.
-4. **Format.** Reply with the five CSV blocks in Section 9, filled in, and nothing else is required.
-   Text outside the blocks is allowed but will not be used. Put any rationale that contains a comma
-   in double quotes.
+4. **Format.** Reply with the five CSV blocks in Section 10, filled in, with a one-sentence
+   rationale for every rating. Text outside the blocks is allowed but will not be used. Put any
+   rationale that contains a comma in double quotes.
 
 ## 3. How your numbers are used
 
@@ -48,23 +48,35 @@ one hypothesis is true than if the other is. Record it as two fields:
   and a number above 1 with `eo` or `te`.
 
 For example, `te,1.5` means E is 1.5 times as probable under time-and-eternity as under
-eternity-only. A rough guide: 1 means no bearing; 1.1 to 1.5 weak; 1.5 to 3 moderate; 3 to 10
-strong; above 10 very strong. Any value of at least 1 is allowed.
+eternity-only. A rough guide: 1 means no bearing; up to 1.5 weak; above 1.5 to 3 moderate; above 3
+to 10 strong; above 10 very strong. Any value of at least 1 is allowed.
+
+Use `neither` when E is about equally probable under both hypotheses, even if E is historically
+important. If a source may have been misremembered, misreported, or misattributed, that
+uncertainty pulls its ratio toward 1: rate the evidence as it has reached us, not as it would be if
+it were certainly accurate. Several sources, including the 1881 letter, were written decades after
+1843. A recollection is evidence of what the writer remembered or chose to say when writing.
+Period terms such as "celestial marriage," "spiritual wife," and "for eternity" may not have had
+their modern meanings.
 
 Rows from the same source or the same stretch of text are not independent, so they are grouped
-into **clusters** (Section 8). Only cluster values enter the calculation: the starting odds are
-multiplied by each cluster's likelihood ratio. For each cluster with more than one row, give the
-combined likelihood ratio of all its rows together. It may not be stronger than its rows multiplied
-as if independent, and if all its rows point the same way it may not be weaker than its strongest
-row. A cluster with a single row takes that row's value.
+into **clusters** (Section 9). Only cluster values enter the calculation: the starting odds are
+multiplied by each cluster's likelihood ratio, so clusters are treated as independent of one
+another. For each cluster with more than one row, give the combined likelihood ratio of all its
+rows together. It may not be stronger than its rows multiplied as if independent, and if all its
+rows point the same way it may not be weaker than its strongest row. Rows that repeat one idea add
+little, and their combined value is then near the strongest row's. A cluster with a single row
+takes that row's value. If you think two clusters share a source or repeat one idea, say so in the
+flags.
 
-The **starting probability** (Section 7) is the probability of eternity-only before any of the
-rated rows are considered. Features specific to Helen, such as her age, enter as rated rows, not
-through the starting probability, so that they are not counted twice.
+The **starting probability** (Section 8) is the probability of eternity-only before any of the
+rated rows are considered. Features specific to Helen, such as her age (row L31), enter through
+the rated rows, not through the starting probability, so that they are not counted twice. Facts
+stated in the headnotes are background.
 
 ## 4. The 1881 letter
 
-Written on 30 March 1881 by Helen Mar Kimball Whitney, aged 52, and addressed to her children. Three leaves in her own hand (Church History Library, MS 744); printed in A Woman's View (1997). The poem inside the letter is her own. Helen was born on 22 August 1828; her sealing to Joseph Smith is traditionally dated May 1843, when she was 14. Joseph Smith was killed in June 1844. She married Horace K. Whitney in February 1846.
+Written on 30 March 1881 by Helen Mar Kimball Whitney, aged 52, and addressed to her children. Three leaves in her own hand (Church History Library, MS 744); printed in A Woman's View (1997). The poem inside the letter is her own. Helen was born on 22 August 1828; her sealing to Joseph Smith is traditionally dated May 1843, when she was 14; the date has been questioned (X18). In 1843 she was unmarried and lived in her parents' home. Joseph Smith was killed in June 1844. In February 1846 she married Horace K. Whitney in the ceremony the letter describes (L28). The letter was written 38 years after the sealing.
 
 The full transcript follows. Spelling and punctuation are Helen's.
 
@@ -148,8 +160,9 @@ Each row is a phrase of the letter above. Rate each one in the context of the wh
 | L26 | poem l. 23 | to thousands who’ve died without the light |
 | L27 | poem l. 27 | But had this not come through my dear father’s mouth |
 | L28 | closing ¶1 | He stood proxy for Joseph & I stood for Elizabeth Sikes |
-| L29 | closing ¶1 | the promises made to me the morning that I was sealed to the Prophet of God will not fail |
+| L29 | closing ¶1 | the promises made to me the morning that I was sealed to the Prophet of God will not fail & I would not have the chain broken |
 | L30 | signature | Helen Mar Kimball Smith Whitney |
+| L31 | prose ¶2 | her child, who had scarcely seen her fifteenth summer |
 
 ## 6. Other evidence
 
@@ -159,7 +172,7 @@ A revelation dictated by Joseph Smith on 27 July 1842 for Newel K. Whitney, givi
 
 Source: Revelation, 27 July 1842 (Joseph Smith Papers), p. 1.
 
-Phrase rated: “to be each other's companion so long as you both shall live”
+Phrase rated: “to be each other's companion so long as you both shall live, preserving yourselves for each other and from all others, and also throughout eternity”
 
 Context:
 
@@ -177,9 +190,9 @@ Context:
 
 > “The fact that he had to be commanded three times to do this thing shows that the trial must have been extraordinary, for he was a man who, from the first, had yielded implicit obedience to every requirement of the Prophet. “When first hearing the principle taught, believing that he would be called upon to enter into it, he had thought of two elderly ladies named Pitkin, great friends of my mother's, who, he believed, would cause her little, if any, unhappiness. But the woman he was commanded to take was an English lady named Sarah Noon, nearer my mother's age, who came over with the company of Saints in the same ship in which father and Brother Brigham returned from Europe. She had been married and was the mother of two little girls, but left her husband on account of his drunken and dissolute habits. Father was told to take her as his wife and provide for her and her children, and he did so.* [Footnote by Orson F. Whitney:] *Heber was told by Joseph that if he did not do this he would lose his Apostleship and be damned.
 
-### X06. Helen's situation in 1843 and the family's description of the sealing
+### X06. The 1888 family biography's description of the sealing
 
-Helen was 14, unmarried, and living in her parents' home when she was sealed. Her son's 1888 biography of her father, p. 339, describes the sealing as below. Text from the archive.org scan; scanning errors corrected.
+Her son's 1888 biography of her father, p. 339, describes the sealing as below. Text from the archive.org scan; scanning errors corrected.
 
 Source: Orson F. Whitney, Life of Heber C. Kimball (1888), p. 339.
 
@@ -213,7 +226,7 @@ Context:
 
 > My child, remember the care that your dear father and mother have for your welfare in this life, that all may be done well, and that in view of eternal worlds, for that will depend on what we do here, and how we do it; for all things are sacred.
 
-### X09. Catherine Lewis, 1848: what Kimball's daughter said
+### X09. Catherine Lewis, 1848: a statement she attributes to an unnamed daughter of Kimball
 
 Catherine Lewis, a convert who left the church, published this account in 1848 (Narrative of Some of the Proceedings of the Mormons, p. 20). She writes that she witnessed sealings of Heber C. Kimball's family in Nauvoo. The words she reports date from after Joseph Smith's death, when his widows were being sealed to apostles. Lewis does not name the daughter. Text from the archive.org scan; scanning errors corrected.
 
@@ -225,7 +238,7 @@ Context:
 
 > The Twelve took Joseph's wives after his death. Kimball and Young took most of them; the daughter of Kimball was one of Joseph's wives. I heard her say to her mother, “I will never be sealed to my Father, (meaning as a wife) and I would never have been sealed (married) to Joseph, had I known it was any thing more than ceremony. I was young, and they deceived me, by saying the salvation of our whole family depended on it. I say again, I will never be sealed to my Father; no, I will sooner be damned and go to hell, if I must. Neither will I be sealed to Brigham Young.” The Apostles said they only took Joseph's wives to raise up children, carry them through to the next world, there deliver them up to him, by so doing they should gain his approbation, &c.
 
-### X10. Catherine Lewis, 1848: the promise of family salvation
+### X10. Catherine Lewis, 1848: the same statement, on the promise of family salvation
 
 The same passage as X09. The 1881 letter (L06) also records a promise of salvation for her father's household; the 1881 letter was first catalogued in 1975 (see X18).
 
@@ -237,9 +250,9 @@ Context:
 
 > The Twelve took Joseph's wives after his death. Kimball and Young took most of them; the daughter of Kimball was one of Joseph's wives. I heard her say to her mother, “I will never be sealed to my Father, (meaning as a wife) and I would never have been sealed (married) to Joseph, had I known it was any thing more than ceremony. I was young, and they deceived me, by saying the salvation of our whole family depended on it. I say again, I will never be sealed to my Father; no, I will sooner be damned and go to hell, if I must. Neither will I be sealed to Brigham Young.”
 
-### X11. Helen, 1882: the winter after her sealing
+### X11. Helen, 1882: the winter of 1843
 
-Helen Mar Whitney, "Scenes and Incidents in Nauvoo," Woman's Exponent 11, no. 12 (15 Nov. 1882), p. 90; reprinted in A Woman's View (1997). The winter she describes followed her sealing.
+Helen Mar Whitney, "Scenes and Incidents in Nauvoo," Woman's Exponent 11, no. 12 (15 Nov. 1882), p. 90; reprinted in A Woman's View (1997). The winter she describes, through Christmas Eve 1843, came after the traditional May 1843 date of her sealing.
 
 Source: Helen Mar Whitney, Woman's Exponent 11, no. 12 (15 Nov. 1882), p. 90; A Woman's View, 224.
 
@@ -249,7 +262,7 @@ Context:
 
 > During the winter of 1843, there were plenty of parties and balls, and many were held at the Mansion. The last one that I attended there that winter, was on Christmas Eve. Some of the young gentlemen got up a series of dancing parties, to be held at the Mansion once a week. My brother William put his name down before asking father's permission, and when questioned about it made him believe that he must pay the money for himself and lady, whether he went or not, and that he could not honorably withdraw from it. He carried the day, but I had to stay at home, as my father had been warned by the Prophet to keep his daughter away from there, because of the blacklegs and certain ones of questionable character who attended there. His wife Emma had become the ruling spirit, and money had become her God. I did not betray William, but I felt quite sore over it, and thought it a very unkind act in father to allow him to go and enjoy the dance unrestrained with others of my companions, and fetter me down, for no girl loved dancing better than I did, and I really felt that it was too much to bear. It made the dull school still more dull, and like a wild bird I longed for the freedom that was denied me; and thought myself a much abused child, and that it was pardonable if I did murmur.
 
-### X12. Helen, 1882 pamphlet: too young to comprehend
+### X12. Helen, 1882 pamphlet: how much she understood of the teaching
 
 Helen Mar Whitney, Plural Marriage as Taught by the Prophet Joseph (1882), a pamphlet replying to Joseph Smith III, son of Joseph Smith and editor of the Reorganized church's Herald, who denied that his father practiced plural marriage. Text from an archive.org transcription; scanning errors corrected.
 
@@ -263,7 +276,7 @@ Context:
 
 ### X13. Helen, 1884: her father's elderly plural wives
 
-Helen Mar Whitney, Why We Practice Plural Marriage (1884), p. 10, a pamphlet defending plural marriage, written in part against the Reorganized church's claim that Joseph Smith's plural marriages were not real marriages. No published writing by Helen describes her own sealing to Joseph Smith as for eternity only; the phrase "for eternity alone" appears in the unpublished 1881 letter. Text from the archive.org scan; scanning errors corrected.
+Helen Mar Whitney, Why We Practice Plural Marriage (1884), p. 10, a pamphlet defending plural marriage, written in part against the Reorganized church's claim that Joseph Smith's plural marriages were not real marriages. Text from the archive.org scan; scanning errors corrected.
 
 Source: Helen Mar Whitney, Why We Practice Plural Marriage (1884), p. 10.
 
@@ -285,29 +298,9 @@ Context:
 
 > I consider her worthy of your attention, and that she, as the Prophet's wife, should be relieved and provided for the remainder of her days.
 
-### X15. Todd Compton, 1997: the phrase "marriage for eternity"
-
-Todd Compton, In Sacred Loneliness: The Plural Wives of Joseph Smith (1997), writing about Zina Huntington's sealing to Joseph Smith. Quotation only; the surrounding text was not available to the curator.
-
-Source: Todd Compton, In Sacred Loneliness (1997), on Zina Huntington.
-
-Phrase rated: “One even wonders if early Mormons did not use the term “marriage for eternity” to encompass “time and eternity,” as Mormons do today.”
-
-### X16. Dan Vogel, 2016: the phrase "for eternity"
-
-Dan Vogel, in the 2016 written exchange with Brian Hales, discussing Patty Sessions's statement that she was sealed to Joseph "for eternity."
-
-Source: Dan Vogel to Brian Hales, Hales–Vogel exchange #3 (summer 2016), PDF p. 21.
-
-Phrase rated: “one cannot assume being married for “eternity” means “eternity only””
-
-Context:
-
-> So why did she sometimes say she was married to Joseph Smith “for eternity”? A far more likely explanation is that she used “eternity” as shorthand for “time and eternity” because “time” is obvious. While one can assume being married for “time” excludes eternity, one cannot assume being married for “eternity” means “eternity only”.
-
 ### X17. Emma Smith, 1845, as reported in 1892
 
-Dan Vogel, in the 2016 exchange, summarizing a handwritten statement by Lucy Meserve Smith dated 18 May 1892. Vogel adds that he regards Emma Smith's statement as false. Emma Smith, Joseph's first wife, publicly denied his plural marriages.
+Dan Vogel, in the 2016 exchange, summarizing a handwritten statement by Lucy Meserve Smith dated 18 May 1892, which reports what Emma Smith, Joseph's first wife, told her in 1845. Emma Smith publicly denied that Joseph practiced plural marriage.
 
 Source: Dan Vogel, Hales–Vogel exchange #3 (summer 2016), PDF p. 23.
 
@@ -317,13 +310,49 @@ Context:
 
 > Lucy Meserve Smith, handwritten statement dated May 18, 1892, who was told by Emma Smith in 1845 that Joseph Smith only married for eternity and never for time
 
+### X20. Helen, 1882 pamphlet: plural marriage as "a spiritual order"
+
+The same passage as X12.
+
+Source: Helen Mar Whitney, Plural Marriage as Taught by the Prophet Joseph (1882), quoted by Hales, p. 37.
+
+Phrase rated: “it was taught and practiced as a spiritual order and not a temporal one”
+
+Context:
+
+> At that time spiritual wife was the title by which every woman who entered into this order was called, for it was taught and practiced as a spiritual order and not a temporal one, though it was always spoken of sneeringly by those who did not believe in it; [...] The Prophet's son can never make many proselytes among the Nauvoo “Mormons,” for they have too much knowledge, and are so familiar with his parents' history that they cannot be duped. I was not so young nor so small as Joseph Smith the younger, but I confess that I was too young or too 'foolish' to comprehend and appreciate all that I heard his father teach, and if my parents at that early day had disagreed and my father been taken away by death, I am not able to decide what the consequences would have been to me
+
+## 7. Scholarly commentary (not rated)
+
+These are modern historians' arguments about how to read the evidence. They are not rated, because an argument written between 1997 and 2026 is not itself more probable under one 1843 arrangement than under the other. Read them, and use them as you see fit when you rate the rows they bear on.
+
+### X15. Todd Compton, 1997: the phrase "marriage for eternity"
+
+Todd Compton, In Sacred Loneliness: The Plural Wives of Joseph Smith (1997), writing about Zina Huntington's sealing to Joseph Smith. Quotation only; the surrounding text was not available to the curator.
+
+Source: Todd Compton, In Sacred Loneliness (1997), on Zina Huntington.
+
+Key passage: “One even wonders if early Mormons did not use the term “marriage for eternity” to encompass “time and eternity,” as Mormons do today.”
+
+### X16. Dan Vogel, 2016: the phrase "for eternity"
+
+Dan Vogel, in the 2016 written exchange with Brian Hales, discussing Patty Sessions's statement that she was sealed to Joseph "for eternity."
+
+Source: Dan Vogel to Brian Hales, Hales–Vogel exchange #3 (summer 2016), PDF p. 21.
+
+Key passage: “one cannot assume being married for “eternity” means “eternity only””
+
+Context:
+
+> So why did she sometimes say she was married to Joseph Smith “for eternity”? A far more likely explanation is that she used “eternity” as shorthand for “time and eternity” because “time” is obvious. While one can assume being married for “time” excludes eternity, one cannot assume being married for “eternity” means “eternity only”.
+
 ### X18. Michelle Brady Stone, 2026: dating and provenance
 
 Michelle Brady Stone, "Constructing Helen: Absences, Ambiguities, and Adjustments in the Historiography of Helen Mar Kimball," Journal of Mormon Polygamy 2, no. 2 (2026), abstract. Stone describes the 1881 letter as "unprovenanced" and "first catalogued in 1975," and argues that the evidence for the traditional account of the sealing is thinner than usually assumed. She does not decide whether a sealing occurred.
 
-Source: Michelle Brady Stone, Journal of Mormon Polygamy 2, no. 2 (2026), abstract, abstract.
+Source: Michelle Brady Stone, Journal of Mormon Polygamy 2, no. 2 (2026), abstract.
 
-Phrase rated: “Helen's May 28, 1843 patriarchal blessing, which challenges the traditionally accepted dating for the sealing”
+Key passage: “Helen's May 28, 1843 patriarchal blessing, which challenges the traditionally accepted dating for the sealing”
 
 ### X19. Jonathan Green, 2026: reply to Stone
 
@@ -331,19 +360,19 @@ Jonathan Green, "Historiography and Helen Mar Kimball," Times & Seasons (23 May 
 
 Source: Jonathan Green, Times & Seasons (23 May 2026).
 
-Phrase rated: “But the document is also an autograph in her own hand and can’t be dismissed.”
+Key passage: “But the document is also an autograph in her own hand and can’t be dismissed.”
 
-## 7. Starting probability
+## 8. Starting probability
 
-Joseph Smith was sealed during his lifetime to roughly twenty women who had no living husband at the time (counts vary with how the wives are listed). Apart from the 1881 letter, which is the subject of this review, no source describes any of those sealings as eternity-only. The sealings that other sources describe as "for eternity" involve women who had living legal husbands. Rows X01 to X03 are the sources on how common eternity-only sealings were.
+Joseph Smith was sealed during his lifetime to roughly twenty women who had no living husband at the time (counts vary with how the wives are listed). Many of them left no surviving account of the terms of their sealing. Apart from the 1881 letter, which is the subject of this review, no surviving source found for this review describes any of those sealings as eternity-only. The sealings that sources do describe as "for eternity" involve women who had living legal husbands. Rows X01 to X03 are the sources found on how common eternity-only sealings were. In setting the starting probability, consider how comparable these women are to Helen and how complete the surviving record is.
 
 ### X01. Brian Hales, 2016
 
-Brian Hales, a historian who has written extensively in defense of Joseph Smith's plural marriages, in a 2016 written exchange with Dan Vogel, a historian critical of Joseph Smith. Hales first lists five women who were reported as sealed to Joseph "for eternity": Ruth Vose Sayers, Mary Elizabeth Rollins, Patty Sessions, Zina Huntington, and Presendia Huntington.
+Brian Hales, a historian whose work generally defends Joseph Smith's plural marriages, in a 2016 written exchange with Dan Vogel, a historian whose work generally criticizes Joseph Smith. Hales first lists five women who were reported as sealed to Joseph "for eternity": Ruth Vose Sayers, Mary Elizabeth Rollins, Patty Sessions, Zina Huntington, and Presendia Huntington.
 
 Source: Brian Hales to Dan Vogel, Hales–Vogel exchange #3 (summer 2016), PDF p. 31.
 
-Phrase rated: “An important question is how many of the previously unmarried women ever said they were sealed to Joseph “for eternity”? Answer: None.”
+Key passage: “An important question is how many of the previously unmarried women ever said they were sealed to Joseph “for eternity”? Answer: None.”
 
 Context:
 
@@ -355,7 +384,7 @@ Joseph F. Smith, then President of the Church, testifying before the U.S. Senate
 
 Source: Smoot hearings, vol. 1, p. 185.
 
-Phrase rated: “I think there have been some few cases of that kind.”
+Key passage: “Living persons have been united for eternity, have they not? Mr. Smith. I think there have been some few cases of that kind.”
 
 Context:
 
@@ -367,35 +396,40 @@ Angus M. Cannon, a Salt Lake stake president with six plural wives, testifying i
 
 Source: Smoot hearings, vol. 1, p. 793.
 
-Phrase rated: “I never witnessed any for eternity and not for time.”
+Key passage: “I never witnessed any for eternity and not for time. Senator Overman. Are there such marriages as that? Mr. Cannon. I can not say whether there are or not.”
 
 Context:
 
 > Senator Overman. Are your wives sealed to you for time or for eternity? Mr. Cannon. Time and eternity. Senator Overman. Time and eternity both—all six of them? Mr. Cannon. Yes, sir. Senator Overman. Are there such marriages as sealing for time and sealing for eternity, and some for time and some for eternity? Mr. Cannon. I have witnessed many marriages for time. I never witnessed any for eternity and not for time. Senator Overman. Are there such marriages as that? Mr. Cannon. I can not say whether there are or not. Of course there are marriages performed between living people and dead people, by having persons act vicariously for the dead.
 
-Give the probability, between 0 and 1, that a sealing of this kind (Joseph Smith's sealing, during his lifetime, to a woman with no living husband) was eternity-only, before considering the rows in Sections 5 and 6.
+Give the probability, between 0 and 1, that a sealing of this kind (a sealing by Joseph Smith, during his lifetime, to a woman with no living husband) was eternity-only, before considering the rows in Sections 5 and 6. Use that group of women as the reference class.
 
-## 8. Clusters
+## 9. Clusters
 
 | Cluster | Name | Rows | What the rows have in common |
 |---|---|---|---|
-| C01 | Poem, lines 1–4 | L13, L14, L16, L17 | The opening lines of the poem, which state what the speaker thought the sealing would mean for this life and for eternity. |
+| C01 | Poem, lines 1–4 | L12, L13, L14, L15, L16, L17 | The poem's first four lines, in which Helen, writing in 1881, recalls what she thought in 1843 the sealing would mean for this life and for eternity. |
 | C02 | Purpose and promises | L01, L06, L25, L26, L29 | Statements of why the match was made and what was promised with it. |
-| C03 | What she knew or foresaw | L11, L12, L18, L21 | Statements about what she understood, foresaw, or was shown at the time. |
+| C03 | What she understood or foresaw | L11, L18, L21 | Statements in the 1881 letter about what she understood, foresaw, or was shown when the sealing was made. |
 | C04 | Life after the sealing, in the poem | L19, L20, L22, L23 | Poem lines describing her circumstances after the sealing. |
 | C05 | Plural marriage in her family | L03, L04, L05, L09, L10 | Statements about her father's plural marriage, the teaching of the principle, and comparisons with other women who entered plural marriage. |
-| C06 | Other context | L02, L07, L08, L15, L24, L27, L28, L30, X08, X14, X15, X16, X17, X18, X19 | Statements and sources about who arranged the match, consent, later events, the meaning of "for eternity," and the letter's dating and provenance. |
-| C07 | Joseph Smith's other 1842 sealings | X04, X05 | The 1842 Whitney ceremony and Heber C. Kimball's 1842 plural marriage. |
-| C08 | Catherine Lewis, 1848 | X09, X10 | The two parts of the statement Lewis reports. |
-| C09 | Helen's situation in 1843 | X06 | Single row X06. |
-| C10 | The 1888 biography's term | X07 | Single row X07. |
-| C11 | The winter after the sealing | X11 | Single row X11. |
-| C12 | Too young to comprehend | X12 | Single row X12. |
-| C13 | The 1884 pamphlet | X13 | Single row X13. |
+| C06 | Consent and who arranged the match | L02, L07, L08, L27 | Statements in the letter about who proposed the match and how Helen and her parents consented. |
+| C07 | Consolation and later events, in the letter | L24, L28, L30 | The poem's consolation and the letter's account of events after Joseph Smith's death. |
+| C08 | Her age | L31 | Single row L31. |
+| C09 | The 1842 Whitney ceremony | X04 | Single row X04. |
+| C10 | Heber C. Kimball's 1842 plural marriage | X05 | Single row X05. |
+| C11 | The 1888 biography's description of the sealing | X06, X07 | Two phrases from one sentence of the 1888 biography. |
+| C12 | Heber C. Kimball's letter, July 1843 | X08 | Single row X08. |
+| C13 | Catherine Lewis, 1848 | X09, X10 | The two parts of the statement Lewis reports. |
+| C14 | Helen, 1882: the winter of 1843 | X11 | Single row X11. |
+| C15 | Helen, 1882 pamphlet | X12, X20 | Two phrases from one paragraph of the 1882 pamphlet. |
+| C16 | Helen, 1884 pamphlet | X13 | Single row X13. |
+| C17 | Helen, 1887 letter | X14 | Single row X14. |
+| C18 | Emma Smith, 1845, as reported in 1892 | X17 | Single row X17. |
 
-Rate the clusters with more than one row: C01, C02, C03, C04, C05, C06, C07, C08. The others take their single row's value.
+Rate the clusters with more than one row: C01, C02, C03, C04, C05, C06, C07, C11, C13, C15. The others take their single row's value.
 
-## 9. Your response
+## 10. Your response
 
 Copy these five blocks into your reply and fill them in. Keep the header lines and the row and cluster identifiers exactly as given.
 
@@ -431,6 +465,7 @@ L27,,,
 L28,,,
 L29,,,
 L30,,,
+L31,,,
 X04,,,
 X05,,,
 X06,,,
@@ -442,11 +477,8 @@ X11,,,
 X12,,,
 X13,,,
 X14,,,
-X15,,,
-X16,,,
 X17,,,
-X18,,,
-X19,,,
+X20,,,
 ```
 
 ```csv
@@ -458,7 +490,9 @@ C04,,,
 C05,,,
 C06,,,
 C07,,,
-C08,,,
+C11,,,
+C13,,,
+C15,,,
 ```
 
 ```csv
