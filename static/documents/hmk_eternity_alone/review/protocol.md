@@ -15,8 +15,10 @@ much the conclusion depends on who does the judging.
 ## 2. Design
 
 - **Models:** Claude (Anthropic), ChatGPT (OpenAI), and Gemini (Google). Each runs in its
-  vendor's own chat app, using the strongest model available to the person running it. The model
-  name shown in the app is recorded for every run.
+  vendor's own chat app. Before the first run, the person running the reviews chooses one named
+  model per vendor, the strongest they can use for all nine of that vendor's runs, and turns off
+  any automatic model picker. All nine runs use that model, and the model name shown in the app is
+  recorded for every run.
 - **Stances:** pro (moderately inclined toward eternity-only), neutral, and con (moderately
   inclined toward time-and-eternity). The stance paragraphs are the only difference between
   `prompt_pro.md`, `prompt_neutral.md`, and `prompt_con.md`.
@@ -58,7 +60,8 @@ The curator wrote the facts and the cluster descriptions. A reviewer never sees:
      tool turned off. Use AI Studio, not the Gemini app, because the app may search on its own.
 2. Never run a review inside the site's repository or in a coding agent that can read it. Project
    instruction files, memory, and the published first version would leak into the review.
-3. Paste the whole prompt file for the run's stance as the first message, with nothing added.
+3. Attach the prompt file for the run's stance to the first message, whose only text is "Follow
+   the instructions in the attached file." Every run is delivered this way.
 4. Copy the whole reply and save it as `responses/<model>_<stance>_r<n>.md`. Use `claude`,
    `chatgpt`, or `gemini` for the model, `pro`, `neutral`, or `con` for the stance, and 1, 2, or 3
    for the repeat.
@@ -225,6 +228,13 @@ Not changed, with reasons:
   and `neither` cover the cases raised.
 - Giving every commentary item the same structure. The excerpts are limited to what the curator
   could read (X15 is a quotation only; X18 is an abstract).
+
+**Amendment before any run, 15 December 2026.** After the freeze commit and before any run, two
+steps were changed. A free ChatGPT chat refused the audit text when it was pasted, so every prompt
+is now attached to a fixed one-line message, for all three models alike, instead of pasted (§4,
+step 3). Each vendor's runs now use one named model chosen in advance, with automatic model
+pickers off, so that the repeat term measures sampling alone (§2). The prompt files and their hash
+are unchanged.
 
 ## 8. Deviations
 
