@@ -142,11 +142,15 @@ Helen Mar Kimball (born 1828) was sealed to Joseph Smith, founder of the Church 
 Latter-day Saints, in 1843, when she was 14. The question is whether that sealing was
 **eternity-only**. Two hypotheses are compared:
 
-- **Eternity-only (EO).** Joseph Smith and the Kimball family understood the 1843 sealing to create
-  no marital relationship or claim in this life. Any tie it created applied to the next life only.
-- **Time-and-eternity (TE).** Joseph Smith and the Kimball family understood the 1843 sealing to
-  create a marital relationship in this life as well as the next, whether cohabitation or
+- **Eternity-only (EO).** When the sealing was made, none of Joseph Smith, Helen, and her parents
+  understood it to create a marital relationship or claim in this life. Any tie it created applied
+  to the next life only.
+- **Time-and-eternity (TE).** When the sealing was made, at least one of them understood it to
+  create a marital relationship or claim in this life as well as the next, whether cohabitation or
   consummation was immediate or deferred. A betrothal counts as TE.
+
+If they understood the sealing differently, that counts as TE. Evidence about one person's
+understanding bears on another's only as far as the source supports it.
 
 The question is **not** whether the marriage was consummated. Evidence about conduct or living
 arrangements matters here only insofar as it bears on whether the sealing created a marital
@@ -210,7 +214,9 @@ def render_letter(data: dict, s: dict) -> list[str]:
            "Spelling and punctuation are Helen's.", "", "````text", data["letter"].rstrip("\n"),
            "````", "", "## 5. Rows from the letter", "",
            "Each row is a phrase of the letter above. Rate each one in the context of the whole "
-           "letter.", "", "| Row | Where | Phrase |", "|---|---|---|"]
+           "letter. The curator chose these phrases as the ones that may bear on the question. A "
+           "passage without a row is not thereby irrelevant, and you may name one in the flags.",
+           "", "| Row | Where | Phrase |", "|---|---|---|"]
     for e in letter_rows:
         out.append(f"| {e['id']} | {e['locator']} | {e['quote']} |")
     return out + [""]
@@ -228,8 +234,9 @@ def render_commentary(data: dict, s: dict) -> list[str]:
     out = ["## 7. Scholarly commentary (not rated)", "",
            "These are modern historians' arguments about how to read the evidence. They are not "
            "rated, because an argument written between 1997 and 2026 is not itself more probable "
-           "under one 1843 arrangement than under the other. Read them, and use them as you see "
-           "fit when you rate the rows they bear on.", ""]
+           "under one 1843 arrangement than under the other. Read them, and weigh their arguments on "
+           "their merits when you rate the rows they bear on. A historian's conclusion is not "
+           "itself evidence.", ""]
     for rid in s["commentary_rows"]:
         out += render_x(next(r for r in data["rows"] if r["id"] == rid), s["items"][rid],
                         rated=False)

@@ -4,7 +4,7 @@ This protocol was frozen before any reviewer run. Changes made after that point 
 "Deviations" with their dates. The analysis it governs is "Was Helen Mar Kimball's Sealing to
 Joseph Smith 'for Eternity Alone'?" on *A Careful Examination*.
 
-prompts-sha256: 3ea2b5499d621be175e9369614dbfbdba3ae3403a76d8645bf7c9f7be35fdbc3
+prompts-sha256: 0135f733c92b3bde9fde9485d7d0808ea2d01a1739f89c0964071963e3fd9501
 
 ## 1. Purpose
 
@@ -179,6 +179,52 @@ Not changed, with reasons:
 - The descriptions of Lewis as "a convert who left the church," of Stone's "challenges" (her own
   wording), of Green's argument (already attributed), and of Lightner's living husband. Each is a
   sourced fact or an attributed quotation.
+
+**Re-audit, 15 December 2026.** The revised text, `audits/audit_request_v2.md`, was given to a new
+ChatGPT chat with the file attached; its reply is `audits/audit_chatgpt_r2.md`. It found a mild
+lean in both directions: toward TE in the starting-probability section and several cluster labels,
+and toward EO in C01, C03, and the letter's headnote. The maintainer decided changes 9 and 10; the
+curator made the rest. Changes made:
+
+9. **Divergent understandings.** The hypotheses are now defined over Joseph Smith, Helen, and her
+   parents at the time of the sealing: EO requires that none of them understood a claim in this
+   life, and a sealing they understood differently counts as TE, as in the published analysis
+   (§T.11). Evidence about one person's understanding bears on another's only as the source
+   supports it.
+10. **Commentary.** X21 adds Hales's argument that Lightner's "for eternity" described her first
+   sealing, which Vogel's X16 answers, so that both readings of the term are shown. X16's
+   headnote wrongly said it concerned Patty Sessions; it concerns Lightner. Reviewers are told to
+   weigh the arguments on their merits and that a historian's conclusion is not evidence.
+11. **Starting probability.** The section says the sources gathered are not an exhaustive search,
+   that the group includes widows as well as women never married, and that X01 concerns only the
+   latter. It attributes the "for eternity" observation to Hales, says why the 1881 letter is left
+   out, and asks how likely an eternity-only sealing would have been to leave a surviving record.
+12. **Cluster labels.** C02 and C06 say "sealing" instead of "match"; C06 says the family
+   "responded" instead of "consented"; C01 and C03 say what Helen *says* she thought or
+   understood; C05 is renamed from "Plural marriage in her family"; C09, C13, C17, and C18 name
+   Sarah Ann Whitney, the unnamed daughter, Lightner, and Lucy Meserve Smith.
+13. **Headnotes.** The letter's headnote says the poem is in her voice rather than her own, and that
+   the letter's provenance before 1975 has been questioned. X07 drops its gloss of "celestial
+   marriage." X10 drops its link to L06 and the letter's cataloguing. X11 conditions its timing on
+   the traditional date. X12's label and X13's description of the Reorganized church's position
+   are reworded. Section 5 says the curator chose the rows and that unlisted passages may be
+   flagged.
+
+Not changed, with reasons:
+
+- Making betrothal TE only if it created a present-life commitment, and the floor on a cluster's
+  value. Both were decided in the first round (changes 1 and 8).
+- Lewis's affiliation, Emma Smith's public denial, Hales's and Vogel's descriptions, Lightner's
+  living husband, and the "only surviving ceremony text" of X04. Each is a sourced fact, and the
+  first round kept them for the reasons given above.
+- Splitting or removing short rows such as L12 ("I thought") and L18. Rows are rated in the
+  context of the whole letter, and only cluster values enter the calculation.
+- A source-quality checklist, a stated inferential bridge in each rationale, a range for the
+  starting probability, and a separate "uncertain" rating. These lengthen the instructions or
+  change the preregistered response format, and the existing rules on recollection, transmission,
+  and `neither` cover the cases raised.
+- Giving every commentary item the same structure. The excerpts are limited to what the curator
+  could read (X15 is a quotation only; X18 is an abstract).
 
 ## 8. Deviations
 
