@@ -25,3 +25,21 @@ Each `fig*.svg` in the analysis folder carries the SHA-256 of the inputs it was 
 hash equals the hash of the checked-in inputs.
 
 Test: tests/test_hmk_eternity_alone.py::test_figures_carry_current_input_hash
+
+### V24 — The reviewer prompts carry the sources and no curator judgment
+
+`build_dossier.py` regenerates the three `review/prompt_*.md` files byte for byte; they differ
+only inside the stance markers; no eight-word run from a `note` or `reason` appears in them unless
+a source text has it; and `review/protocol.md` records their SHA-256.
+
+Test: tests/test_hmk_eternity_alone.py::test_prompts_regenerate_and_carry_no_judgment
+
+### V25 — A reviewer reply counts only if it rates everything validly
+
+`review.py` accepts a reply only if it rates every rated row and multi-row cluster once (`favors`
+eo/te/neither, `strength` ≥ 1, exactly 1 for neither), gives a prior in (0, 1), and answers the
+disclosure questions. A cluster's signed log lies between the sums of its rows' negative and
+positive logs, and is no weaker than its strongest row when all point one way. Replies that
+report search or tools are discarded.
+
+Test: tests/test_hmk_eternity_alone.py::test_reply_validation

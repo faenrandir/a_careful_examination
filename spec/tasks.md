@@ -60,6 +60,15 @@ counts and work without JavaScript (§C.4). Blocked by §O.1.
 Remove the top-level `categories`, `[extra] doctype`, and `[extra] maintopic` fields listed in
 §D.1 after checking that no template reads them.
 
+### T13 — Replace the author's weights with blinded AI reviewers
+
+**Status:** in progress
+**Refs:** T11,V24,V25,D7
+
+Replace the author's weights with 27 blinded reviews (3 models × 3 stances × 3 repeats) from
+one dossier free of curator judgment, frozen before any run; pool as mean log posterior odds and
+rewrite the results. Procedure: `review/protocol.md` (§D.7).
+
 ## Done
 
 ### T1 — Fix the taxonomy index pages

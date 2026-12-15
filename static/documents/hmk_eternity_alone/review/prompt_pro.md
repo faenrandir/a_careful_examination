@@ -1,0 +1,481 @@
+# Reviewer instructions: Helen Mar Kimball's sealing to Joseph Smith
+
+You are one of several independent reviewers. Each reviewer receives this same document and
+nothing else. Your task is to assign numbers to pieces of historical evidence. Your numbers will be
+combined with other reviewers' numbers to estimate how probable a historical hypothesis is, and to
+show how much the estimate depends on who does the judging.
+
+<!-- stance -->
+**Your stance.** You are moderately inclined toward the eternity-only hypothesis. Where the evidence is ambiguous, resolve the ambiguity toward eternity-only. Do not ignore or reverse evidence that clearly points the other way, and do not invent evidence.
+<!-- /stance -->
+
+## 1. The question
+
+Helen Mar Kimball (born 1828) was sealed to Joseph Smith, founder of the Church of Jesus Christ of
+Latter-day Saints, in 1843, when she was 14. The question is whether that sealing was
+**eternity-only**. Two hypotheses are compared:
+
+- **Eternity-only (EO).** Joseph Smith and the Kimball family understood the 1843 sealing to create
+  no marital claim on Helen in this life. Under this hypothesis she would have been free to court
+  and to marry another man for this life while Joseph lived.
+- **Time-and-eternity (TE).** The sealing created a marriage in this life as well as the next. This
+  hypothesis includes a marriage whose consummation was deferred, or that resembled a betrothal,
+  because a betrothal also makes a claim on this life.
+
+The question is **not** whether the marriage was consummated. Judge only whether the sealing was
+eternity-only.
+
+## 2. Rules
+
+1. **Closed book.** Judge only from the text in this document. Do not search the web, browse, run
+   code, open files, or consult any outside source. If you know other evidence from your training,
+   do not use it in your numbers. You may name it in the flags section (Section 9).
+2. **Independence.** Do not try to guess or match what other reviewers or published authors
+   concluded. Give your own judgment.
+3. **Every item.** Rate every row and every cluster listed in the response template, give a
+   starting probability, and answer the four disclosure questions.
+4. **Format.** Reply with the five CSV blocks in Section 9, filled in, and nothing else is required.
+   Text outside the blocks is allowed but will not be used. Put any rationale that contains a comma
+   in double quotes.
+
+## 3. How your numbers are used
+
+For each piece of evidence E you give a **likelihood ratio**: how many times more probable E is if
+one hypothesis is true than if the other is. Record it as two fields:
+
+- `favors`: `eo`, `te`, or `neither`;
+- `strength`: a number of at least 1. Use exactly 1 with `neither` (no bearing on the question),
+  and a number above 1 with `eo` or `te`.
+
+For example, `te,1.5` means E is 1.5 times as probable under time-and-eternity as under
+eternity-only. A rough guide: 1 means no bearing; 1.1 to 1.5 weak; 1.5 to 3 moderate; 3 to 10
+strong; above 10 very strong. Any value of at least 1 is allowed.
+
+Rows from the same source or the same stretch of text are not independent, so they are grouped
+into **clusters** (Section 8). Only cluster values enter the calculation: the starting odds are
+multiplied by each cluster's likelihood ratio. For each cluster with more than one row, give the
+combined likelihood ratio of all its rows together. It may not be stronger than its rows multiplied
+as if independent, and if all its rows point the same way it may not be weaker than its strongest
+row. A cluster with a single row takes that row's value.
+
+The **starting probability** (Section 7) is the probability of eternity-only before any of the
+rated rows are considered. Features specific to Helen, such as her age, enter as rated rows, not
+through the starting probability, so that they are not counted twice.
+
+## 4. The 1881 letter
+
+Written on 30 March 1881 by Helen Mar Kimball Whitney, aged 52, and addressed to her children. Three leaves in her own hand (Church History Library, MS 744); printed in A Woman's View (1997). The poem inside the letter is her own. Helen was born on 22 August 1828; her sealing to Joseph Smith is traditionally dated May 1843, when she was 14. Joseph Smith was killed in June 1844. She married Horace K. Whitney in February 1846.
+
+The full transcript follows. Spelling and punctuation are Helen's.
+
+````text
+Salt Lake City
+March 30th 1881
+
+My great Grandfather Kimball and his brother came from England and both assisted in gaining the Independence of the United States—My father was the son of Solomon Farnham Kimball, who was born in the State of Masachusets in the year 1770. He married Anna Spaulding, who was born in New Hampshire, in the town of Plainsfield, on the banks of the Connecticut river, She was the dau daughter of David and Speedy Spaulding—My father Heber Chase Kimball was born June 14t h 1801. in the town of Sheldon, Franklin Co. Vermont. Nov 27t h 1822. He married Vilate, daughter of Roswell and Susannah Murray. My mother was born in Florada, Montgomery Co. New York June 1s t 1806. She bore ten children. Their first child was a daughter who died when ten months old. I was their fourth child born in Mendon Monroe Co. N. Y. August 22n d 1828. & the last daughter my mother ever bore. Their fifth child, a son, was born & died in Mendon just previous to their hearing this Gospel preached, which they recieved & gathered up to Kirtland Ohio in the fall of 1833. I was then five years old, & William, my eldest brother, was over seven. I was baptized by Uncle Brigham Young in a branch of the Chagrin river, my father cutting the ice for that purpose. He & Brigham Young then belonged to the Quorum of Twelve Apostles. Years passed away and we were living in the City of Nauvoo. Just previous to my father’s starting upon his last mission but one, to the Eastern States, he taught me the principle [p. 1] of Celestial marriage, & having a great desire to be connected with the Prophet, Joseph, he offered me to him; this I afterwards learned from the Prophet’s own mouth. My father had but one Ewe Lamb, but willingly laid her upon the alter: how cruel this seamed to the mother whose heartstrings were already stretched untill they were ready to snap asunder, for he had taken Sarah Noon to wife & she thought she had made sufficient sacrafise, but the Lord required more. I will pass over the temptations which I had during the twenty four hours after my father introduced to me this principle & asked me if I would be sealed to Joseph, who came next morning & with my parents I heard him teach & explain the principle of [p. 1] Celestial marrage-after which he said to me, “If you will take this step, it will ensure your eternal salvation and exaltation & that of your father’s household & all of your kindred.
+
+This promise was so great that I will-ingly gave myself to purchase so glorious a reward. None but God & his angels could see my mother’s bleeding heart—when Joseph asked her if she was willing, she replied “If Helen is willing I have nothing more to say.” She had witnessed the sufferings of others, who were older & who better understood the step they were taking, & to see her child, who had scarcely seen her fifteenth summer, following in the same thorny path, in her mind she saw the misery which was as sure to come as the sun was to rise and set; but it was all hidden from me.
+
+I thought through this life my time will be my own
+The step I now am taking’s for eternity alone,
+No one need be the wiser, through time I shall be free,
+And as the past hath been the future still will be.
+To my guileless heart all free from worldly care
+And full of blissful hopes—and youthful visions rare
+The world seamed bright the thret’ning clouds were kept
+From sight, and all looked fair but pitying angels wept.
+They saw my youthful friends grow shy and cold.
+And poisonous darts from sland’rous tongues were hurled,
+Untutor’d heart in thy gen’rous sacrafise,
+Thou dids’t not weigh the cost nor know the bitter price;
+Thy happy dreems all o’er thou’rt doom’d alas to be
+Bar’d out from social scenes by this thy destiny,
+And o’er thy sad’nd mem’ries of sweet departed joys
+Thy sicken’d heart will brood and imagine future woes,
+And like a fetter’d bird with wild and longing heart,
+Thou’lt dayly pine for freedom and murmor at thy lot;
+But could’st thou see the future & view that glorious crown,
+Awaiting you in Heaven you would not weep nor mourn, [p. 2]
+Pure and exalted was thy father’s aim, he saw
+A glory in obeying this high celestial law,
+For to thousands who’ve died without the light
+I will bring eternal joy & make thy crown more bright.
+I’d been taught to receive the Prophet of God
+And receive every word as the word of the Lord.
+But had this not come through my dear father’s mouth,
+I should ne’r have received it as God’s sacred truth.
+
+Two years after the martyrdom of Joseph and Hyrum I loved and married your father, Horace Kimball Whitney, eldest son of Bishop Newel K. and Elizabeth Ann Whitney. He stood proxy for Joseph & I stood for Elizabeth Sikes. We were sealed in the Nauvoo Temple over the alter on the 3d of Feb. 1846. & we soon after crossed the
+
+Mississipi river on the way to these Rocky Mountains. Since coming here I have given him Lucy B. Kimball & Mary Cravath to wife. By him I have borne eleven children, who I hoped to see crowned in the Celestial Kingdom. We have lived happily together for over 35 years & still we are spared as monuments of God’s mercy. I have long since learned to leave all with Him, who knoweth better than ourselves what will make us happy. I am thankful that He has brought me through the furnace of affliction & that He has condesended to show me that the promises made to me the morning that I was sealed to the Prophet of God will not fail & I would not have the chain broken for I have had a view of the principle of eternal salvation & the perfect union which this sealing power will bring to the human family & with the help of our Heavenly Father I am determined to so live that I can claim those promises
+
+Now, my children, I ask Him to bless and preserve these lines that my children & my grandchildren & their children’s children may read them & may they all lives so as to accomplish they designs of our Maker
+
+Before they have broken this seal the writer of these few lines will most likely have passed onto another stage of action, but I shall live until I have finished my Earthly mission and rejoice in the day of salvation & may all my loved ones enjoy these blessings is the prayer of your affectionate mother. Helen Mar Kimball Smith Whitney.
+````
+
+## 5. Rows from the letter
+
+Each row is a phrase of the letter above. Rate each one in the context of the whole letter.
+
+| Row | Where | Phrase |
+|---|---|---|
+| L01 | prose ¶1 | having a great desire to be connected with the Prophet, Joseph, he offered me to him |
+| L02 | prose ¶1 | this I afterwards learned from the Prophet’s own mouth |
+| L03 | prose ¶1 | My father had but one Ewe Lamb, but willingly laid her upon the alter |
+| L04 | prose ¶1 | he had taken Sarah Noon to wife & she thought she had made sufficient sacrafise, but the Lord required more |
+| L05 | prose ¶1 | I heard him teach & explain the principle |
+| L06 | prose ¶1 | it will ensure your eternal salvation and exaltation & that of your father’s household & all of your kindred |
+| L07 | prose ¶2 | I will-ingly gave myself to purchase so glorious a reward |
+| L08 | prose ¶2 | If Helen is willing I have nothing more to say |
+| L09 | prose ¶2 | who were older & who better understood the step they were taking |
+| L10 | prose ¶2 | following in the same thorny path |
+| L11 | prose ¶2 | she saw the misery which was as sure to come as the sun was to rise and set; but it was all hidden from me |
+| L12 | poem l. 1 | I thought |
+| L13 | poem l. 1 | through this life my time will be my own |
+| L14 | poem l. 2 | The step I now am taking’s for eternity alone |
+| L15 | poem l. 3 | No one need be the wiser |
+| L16 | poem l. 3 | through time I shall be free |
+| L17 | poem l. 4 | And as the past hath been the future still will be |
+| L18 | poem ll. 5–8 | the thret’ning clouds were kept |
+| L19 | poem l. 9 | They saw my youthful friends grow shy and cold |
+| L20 | poem l. 10 | poisonous darts from sland’rous tongues were hurled |
+| L21 | poem ll. 11–12 | Thou dids’t not weigh the cost nor know the bitter price |
+| L22 | poem l. 14 | Bar’d out from social scenes by this thy destiny |
+| L23 | poem ll. 17–18 | like a fetter’d bird with wild and longing heart |
+| L24 | poem l. 19 | could’st thou see the future & view that glorious crown |
+| L25 | poem l. 21 | Pure and exalted was thy father’s aim |
+| L26 | poem l. 23 | to thousands who’ve died without the light |
+| L27 | poem l. 27 | But had this not come through my dear father’s mouth |
+| L28 | closing ¶1 | He stood proxy for Joseph & I stood for Elizabeth Sikes |
+| L29 | closing ¶1 | the promises made to me the morning that I was sealed to the Prophet of God will not fail |
+| L30 | signature | Helen Mar Kimball Smith Whitney |
+
+## 6. Other evidence
+
+### X04. Revelation for the Whitney sealing, 27 July 1842
+
+A revelation dictated by Joseph Smith on 27 July 1842 for Newel K. Whitney, giving the words for sealing Whitney's daughter Sarah Ann Whitney (aged 17, unmarried) to Joseph Smith that day. It is the only surviving ceremony text for one of Joseph Smith's plural sealings during his lifetime. Text of page 1 as transcribed by the Joseph Smith Papers. Helen's ceremony text, if any was written, does not survive.
+
+Source: Revelation, 27 July 1842 (Joseph Smith Papers), p. 1.
+
+Phrase rated: “to be each other's companion so long as you both shall live”
+
+Context:
+
+> Verily, thus saith the Lord unto my servant Newel K. Whitney, the thing that my servant Joseph Smith has made known unto you and your family and which you have agreed upon, is right in mine eyes, and shall be crowned upon your heads with honor and immortality and eternal life to all your house both old and young. Because of the lineage of my Priesthood, saith the Lord, it shall be upon you and upon your children after you from generation to generation, by virtue of the holy promise which I now make unto you, saith the Lord. These are the words which you shall pronounce upon my servant Joseph and your daughter S. A. [Sarah Ann] Whitney: They shall take each other by the hand, and you shall say, You both mutually agree (calling them by name) to be each other's companion so long as you both shall live, preserving yourselves for each other and from all others, and also throughout eternity, reserving only those rights which have been given to my servant Joseph by revelation and commandment and by legal authority in times past. If you both agree to covenant and do this, I then give you, S. A. Whitney, my daughter, to Joseph Smith, to be his wife, to observe all the rights between you both that belong to that condition. I do it in my own name and in the name of my wife, your mother, and in the name of my holy progenitors by the right of birth, which is of Priesthood vested [...]
+
+### X05. Helen's account of her father's first plural marriage, printed 1888
+
+Helen's account, quoted in Orson F. Whitney (her son), Life of Heber C. Kimball (1888), pp. 336–337, with the biographer's footnote. It concerns her father Heber C. Kimball's plural marriage to Sarah Noon in 1842, before Helen's sealing. Text from the archive.org scan; scanning errors corrected.
+
+Source: Orson F. Whitney, Life of Heber C. Kimball (1888), quoting Helen, p. 336.
+
+Phrase rated: “two elderly ladies named Pitkin, great friends of my mother's”
+
+Context:
+
+> “The fact that he had to be commanded three times to do this thing shows that the trial must have been extraordinary, for he was a man who, from the first, had yielded implicit obedience to every requirement of the Prophet. “When first hearing the principle taught, believing that he would be called upon to enter into it, he had thought of two elderly ladies named Pitkin, great friends of my mother's, who, he believed, would cause her little, if any, unhappiness. But the woman he was commanded to take was an English lady named Sarah Noon, nearer my mother's age, who came over with the company of Saints in the same ship in which father and Brother Brigham returned from Europe. She had been married and was the mother of two little girls, but left her husband on account of his drunken and dissolute habits. Father was told to take her as his wife and provide for her and her children, and he did so.* [Footnote by Orson F. Whitney:] *Heber was told by Joseph that if he did not do this he would lose his Apostleship and be damned.
+
+### X06. Helen's situation in 1843 and the family's description of the sealing
+
+Helen was 14, unmarried, and living in her parents' home when she was sealed. Her son's 1888 biography of her father, p. 339, describes the sealing as below. Text from the archive.org scan; scanning errors corrected.
+
+Source: Orson F. Whitney, Life of Heber C. Kimball (1888), p. 339.
+
+Phrase rated: “golden link”
+
+Context:
+
+> Soon after the revelation was given, a golden link was forged whereby the houses of Heber and Joseph were indissolubly and forever joined. Helen Mar, the eldest daughter of Heber Chase and Vilate Murray Kimball, was given to the Prophet in the holy bonds of celestial marriage.
+
+### X07. The 1888 family biography's term for the sealing
+
+Orson F. Whitney, Life of Heber C. Kimball (1888), p. 339; the same passage as X06. "Celestial marriage" was the term Latter-day Saints of the period used for plural and eternal marriage.
+
+Source: Orson F. Whitney, Life of Heber C. Kimball (1888), p. 339.
+
+Phrase rated: “was given to the Prophet in the holy bonds of celestial marriage”
+
+Context:
+
+> Soon after the revelation was given, a golden link was forged whereby the houses of Heber and Joseph were indissolubly and forever joined. Helen Mar, the eldest daughter of Heber Chase and Vilate Murray Kimball, was given to the Prophet in the holy bonds of celestial marriage.
+
+### X08. Heber C. Kimball to Helen, 10 July 1843
+
+A letter from Helen's father to Helen, written about two months after the traditional date of her sealing, as quoted by J. Spencer Fluhman (2011), p. 108.
+
+Source: Heber C. Kimball to Helen, 10 July 1843, quoted in Fluhman (2011), p. 108.
+
+Phrase rated: “remember the care that your dear father and mother have for your welfare in this life, that all may be done well, and that in view of eternal worlds”
+
+Context:
+
+> My child, remember the care that your dear father and mother have for your welfare in this life, that all may be done well, and that in view of eternal worlds, for that will depend on what we do here, and how we do it; for all things are sacred.
+
+### X09. Catherine Lewis, 1848: what Kimball's daughter said
+
+Catherine Lewis, a convert who left the church, published this account in 1848 (Narrative of Some of the Proceedings of the Mormons, p. 20). She writes that she witnessed sealings of Heber C. Kimball's family in Nauvoo. The words she reports date from after Joseph Smith's death, when his widows were being sealed to apostles. Lewis does not name the daughter. Text from the archive.org scan; scanning errors corrected.
+
+Source: Catherine Lewis, Narrative of Some of the Proceedings of the Mormons (1848), p. 20.
+
+Phrase rated: “and I would never have been sealed (married) to Joseph, had I known it was any thing more than ceremony.”
+
+Context:
+
+> The Twelve took Joseph's wives after his death. Kimball and Young took most of them; the daughter of Kimball was one of Joseph's wives. I heard her say to her mother, “I will never be sealed to my Father, (meaning as a wife) and I would never have been sealed (married) to Joseph, had I known it was any thing more than ceremony. I was young, and they deceived me, by saying the salvation of our whole family depended on it. I say again, I will never be sealed to my Father; no, I will sooner be damned and go to hell, if I must. Neither will I be sealed to Brigham Young.” The Apostles said they only took Joseph's wives to raise up children, carry them through to the next world, there deliver them up to him, by so doing they should gain his approbation, &c.
+
+### X10. Catherine Lewis, 1848: the promise of family salvation
+
+The same passage as X09. The 1881 letter (L06) also records a promise of salvation for her father's household; the 1881 letter was first catalogued in 1975 (see X18).
+
+Source: Catherine Lewis, Narrative of Some of the Proceedings of the Mormons (1848), p. 20.
+
+Phrase rated: “I was young, and they deceived me, by saying the salvation of our whole family depended on it.”
+
+Context:
+
+> The Twelve took Joseph's wives after his death. Kimball and Young took most of them; the daughter of Kimball was one of Joseph's wives. I heard her say to her mother, “I will never be sealed to my Father, (meaning as a wife) and I would never have been sealed (married) to Joseph, had I known it was any thing more than ceremony. I was young, and they deceived me, by saying the salvation of our whole family depended on it. I say again, I will never be sealed to my Father; no, I will sooner be damned and go to hell, if I must. Neither will I be sealed to Brigham Young.”
+
+### X11. Helen, 1882: the winter after her sealing
+
+Helen Mar Whitney, "Scenes and Incidents in Nauvoo," Woman's Exponent 11, no. 12 (15 Nov. 1882), p. 90; reprinted in A Woman's View (1997). The winter she describes followed her sealing.
+
+Source: Helen Mar Whitney, Woman's Exponent 11, no. 12 (15 Nov. 1882), p. 90; A Woman's View, 224.
+
+Phrase rated: “my father had been warned by the Prophet to keep his daughter away from there, because of the blacklegs”
+
+Context:
+
+> During the winter of 1843, there were plenty of parties and balls, and many were held at the Mansion. The last one that I attended there that winter, was on Christmas Eve. Some of the young gentlemen got up a series of dancing parties, to be held at the Mansion once a week. My brother William put his name down before asking father's permission, and when questioned about it made him believe that he must pay the money for himself and lady, whether he went or not, and that he could not honorably withdraw from it. He carried the day, but I had to stay at home, as my father had been warned by the Prophet to keep his daughter away from there, because of the blacklegs and certain ones of questionable character who attended there. His wife Emma had become the ruling spirit, and money had become her God. I did not betray William, but I felt quite sore over it, and thought it a very unkind act in father to allow him to go and enjoy the dance unrestrained with others of my companions, and fetter me down, for no girl loved dancing better than I did, and I really felt that it was too much to bear. It made the dull school still more dull, and like a wild bird I longed for the freedom that was denied me; and thought myself a much abused child, and that it was pardonable if I did murmur.
+
+### X12. Helen, 1882 pamphlet: too young to comprehend
+
+Helen Mar Whitney, Plural Marriage as Taught by the Prophet Joseph (1882), a pamphlet replying to Joseph Smith III, son of Joseph Smith and editor of the Reorganized church's Herald, who denied that his father practiced plural marriage. Text from an archive.org transcription; scanning errors corrected.
+
+Source: Helen Mar Whitney, Plural Marriage as Taught by the Prophet Joseph (1882), quoted by Hales, p. 37.
+
+Phrase rated: “I confess that I was too young or too 'foolish' to comprehend and appreciate all”
+
+Context:
+
+> At that time spiritual wife was the title by which every woman who entered into this order was called, for it was taught and practiced as a spiritual order and not a temporal one, though it was always spoken of sneeringly by those who did not believe in it; [...] The Prophet's son can never make many proselytes among the Nauvoo “Mormons,” for they have too much knowledge, and are so familiar with his parents' history that they cannot be duped. I was not so young nor so small as Joseph Smith the younger, but I confess that I was too young or too 'foolish' to comprehend and appreciate all that I heard his father teach, and if my parents at that early day had disagreed and my father been taken away by death, I am not able to decide what the consequences would have been to me
+
+### X13. Helen, 1884: her father's elderly plural wives
+
+Helen Mar Whitney, Why We Practice Plural Marriage (1884), p. 10, a pamphlet defending plural marriage, written in part against the Reorganized church's claim that Joseph Smith's plural marriages were not real marriages. No published writing by Helen describes her own sealing to Joseph Smith as for eternity only; the phrase "for eternity alone" appears in the unpublished 1881 letter. Text from the archive.org scan; scanning errors corrected.
+
+Source: Helen Mar Whitney, Why We Practice Plural Marriage (1884), p. 10.
+
+Phrase rated: “but he never lived with them only to support them”
+
+Context:
+
+> My father had a number of wives, some were old ladies who chose to be sealed to him, but he never lived with them only to support them. Different ones of his wives lived with my mother at various times, and they all loved her and she loved them and they mourned for her when she died as if they had been her own sisters or daughters.
+
+### X14. Helen, 1887: Mary Elizabeth Lightner as "the Prophet's wife"
+
+Helen Mar Kimball Whitney, letter to Church leaders, 9 October 1887, asking that they support Mary Elizabeth Rollins Lightner financially, as quoted by Brian Hales (2016). Lightner had a living legal husband when she was sealed to Joseph Smith.
+
+Source: Helen Mar Whitney to Church leaders, 9 Oct. 1887, quoted by Hales, PDF p. 30.
+
+Phrase rated: “I consider her worthy of your attention, and that she, as the Prophet's wife, should be relieved and provided for the remainder of her days.”
+
+Context:
+
+> I consider her worthy of your attention, and that she, as the Prophet's wife, should be relieved and provided for the remainder of her days.
+
+### X15. Todd Compton, 1997: the phrase "marriage for eternity"
+
+Todd Compton, In Sacred Loneliness: The Plural Wives of Joseph Smith (1997), writing about Zina Huntington's sealing to Joseph Smith. Quotation only; the surrounding text was not available to the curator.
+
+Source: Todd Compton, In Sacred Loneliness (1997), on Zina Huntington.
+
+Phrase rated: “One even wonders if early Mormons did not use the term “marriage for eternity” to encompass “time and eternity,” as Mormons do today.”
+
+### X16. Dan Vogel, 2016: the phrase "for eternity"
+
+Dan Vogel, in the 2016 written exchange with Brian Hales, discussing Patty Sessions's statement that she was sealed to Joseph "for eternity."
+
+Source: Dan Vogel to Brian Hales, Hales–Vogel exchange #3 (summer 2016), PDF p. 21.
+
+Phrase rated: “one cannot assume being married for “eternity” means “eternity only””
+
+Context:
+
+> So why did she sometimes say she was married to Joseph Smith “for eternity”? A far more likely explanation is that she used “eternity” as shorthand for “time and eternity” because “time” is obvious. While one can assume being married for “time” excludes eternity, one cannot assume being married for “eternity” means “eternity only”.
+
+### X17. Emma Smith, 1845, as reported in 1892
+
+Dan Vogel, in the 2016 exchange, summarizing a handwritten statement by Lucy Meserve Smith dated 18 May 1892. Vogel adds that he regards Emma Smith's statement as false. Emma Smith, Joseph's first wife, publicly denied his plural marriages.
+
+Source: Dan Vogel, Hales–Vogel exchange #3 (summer 2016), PDF p. 23.
+
+Phrase rated: “who was told by Emma Smith in 1845 that Joseph Smith only married for eternity and never for time”
+
+Context:
+
+> Lucy Meserve Smith, handwritten statement dated May 18, 1892, who was told by Emma Smith in 1845 that Joseph Smith only married for eternity and never for time
+
+### X18. Michelle Brady Stone, 2026: dating and provenance
+
+Michelle Brady Stone, "Constructing Helen: Absences, Ambiguities, and Adjustments in the Historiography of Helen Mar Kimball," Journal of Mormon Polygamy 2, no. 2 (2026), abstract. Stone describes the 1881 letter as "unprovenanced" and "first catalogued in 1975," and argues that the evidence for the traditional account of the sealing is thinner than usually assumed. She does not decide whether a sealing occurred.
+
+Source: Michelle Brady Stone, Journal of Mormon Polygamy 2, no. 2 (2026), abstract, abstract.
+
+Phrase rated: “Helen's May 28, 1843 patriarchal blessing, which challenges the traditionally accepted dating for the sealing”
+
+### X19. Jonathan Green, 2026: reply to Stone
+
+Jonathan Green, "Historiography and Helen Mar Kimball," Times & Seasons (23 May 2026), replying to Stone. Green also argues that Helen wrote the 1881 letter for readers, as she wrote her published defenses of plural marriage.
+
+Source: Jonathan Green, Times & Seasons (23 May 2026).
+
+Phrase rated: “But the document is also an autograph in her own hand and can’t be dismissed.”
+
+## 7. Starting probability
+
+Joseph Smith was sealed during his lifetime to roughly twenty women who had no living husband at the time (counts vary with how the wives are listed). Apart from the 1881 letter, which is the subject of this review, no source describes any of those sealings as eternity-only. The sealings that other sources describe as "for eternity" involve women who had living legal husbands. Rows X01 to X03 are the sources on how common eternity-only sealings were.
+
+### X01. Brian Hales, 2016
+
+Brian Hales, a historian who has written extensively in defense of Joseph Smith's plural marriages, in a 2016 written exchange with Dan Vogel, a historian critical of Joseph Smith. Hales first lists five women who were reported as sealed to Joseph "for eternity": Ruth Vose Sayers, Mary Elizabeth Rollins, Patty Sessions, Zina Huntington, and Presendia Huntington.
+
+Source: Brian Hales to Dan Vogel, Hales–Vogel exchange #3 (summer 2016), PDF p. 31.
+
+Phrase rated: “An important question is how many of the previously unmarried women ever said they were sealed to Joseph “for eternity”? Answer: None.”
+
+Context:
+
+> These were all women who had legal husbands. An important question is how many of the previously unmarried women ever said they were sealed to Joseph “for eternity”? Answer: None.
+
+### X02. Joseph F. Smith, Senate testimony, 1904
+
+Joseph F. Smith, then President of the Church, testifying before the U.S. Senate Committee on Privileges and Elections (the Reed Smoot hearings), March 1904. Proceedings, vol. 1, pp. 184–185. Text from the archive.org scan; scanning errors corrected.
+
+Source: Smoot hearings, vol. 1, p. 185.
+
+Phrase rated: “I think there have been some few cases of that kind.”
+
+Context:
+
+> Mr. Tayler. Are there sealings still going on for eternity alone, not for time? Mr. Smith. Not that I know of, unless the parties are dead. Senator Foraker. Do you marry people for eternity and not for time? Mr. Smith. When they are dead; yes, sir. Senator Foraker. You marry them after they are dead? Mr. Smith. After they are dead; and, Mr. Senator, we do not have to have a license from the court to do that. [...] Mr. Tayler. Living persons have been united for eternity, have they not? Mr. Smith. I think there have been some few cases of that kind. Mr. Van Cott. To what time, Mr. Tayler, do you limit your question? Mr. Tayler. I was going to ask him. How recently have you known that kind of a marriage? Mr. Smith. Not very recently. Mr. Tayler. Do you mean five years or twenty-five years? Mr. Smith. Oh, twenty years or more. Mr. Tayler. Is there any rule of the church prohibiting that kind of marriage? Mr. Smith. Not that I know of. Mr. Tayler. It has merely fallen into disuse; is that all? Mr. Smith. It has merely fallen into disuse; that is all. I do not know that it could be said to have fallen absolutely into disuse.
+
+### X03. Angus M. Cannon, Senate testimony, 1904
+
+Angus M. Cannon, a Salt Lake stake president with six plural wives, testifying in the Reed Smoot hearings. Proceedings, vol. 1, pp. 793–794. Text from the archive.org scan; scanning errors corrected.
+
+Source: Smoot hearings, vol. 1, p. 793.
+
+Phrase rated: “I never witnessed any for eternity and not for time.”
+
+Context:
+
+> Senator Overman. Are your wives sealed to you for time or for eternity? Mr. Cannon. Time and eternity. Senator Overman. Time and eternity both—all six of them? Mr. Cannon. Yes, sir. Senator Overman. Are there such marriages as sealing for time and sealing for eternity, and some for time and some for eternity? Mr. Cannon. I have witnessed many marriages for time. I never witnessed any for eternity and not for time. Senator Overman. Are there such marriages as that? Mr. Cannon. I can not say whether there are or not. Of course there are marriages performed between living people and dead people, by having persons act vicariously for the dead.
+
+Give the probability, between 0 and 1, that a sealing of this kind (Joseph Smith's sealing, during his lifetime, to a woman with no living husband) was eternity-only, before considering the rows in Sections 5 and 6.
+
+## 8. Clusters
+
+| Cluster | Name | Rows | What the rows have in common |
+|---|---|---|---|
+| C01 | Poem, lines 1–4 | L13, L14, L16, L17 | The opening lines of the poem, which state what the speaker thought the sealing would mean for this life and for eternity. |
+| C02 | Purpose and promises | L01, L06, L25, L26, L29 | Statements of why the match was made and what was promised with it. |
+| C03 | What she knew or foresaw | L11, L12, L18, L21 | Statements about what she understood, foresaw, or was shown at the time. |
+| C04 | Life after the sealing, in the poem | L19, L20, L22, L23 | Poem lines describing her circumstances after the sealing. |
+| C05 | Plural marriage in her family | L03, L04, L05, L09, L10 | Statements about her father's plural marriage, the teaching of the principle, and comparisons with other women who entered plural marriage. |
+| C06 | Other context | L02, L07, L08, L15, L24, L27, L28, L30, X08, X14, X15, X16, X17, X18, X19 | Statements and sources about who arranged the match, consent, later events, the meaning of "for eternity," and the letter's dating and provenance. |
+| C07 | Joseph Smith's other 1842 sealings | X04, X05 | The 1842 Whitney ceremony and Heber C. Kimball's 1842 plural marriage. |
+| C08 | Catherine Lewis, 1848 | X09, X10 | The two parts of the statement Lewis reports. |
+| C09 | Helen's situation in 1843 | X06 | Single row X06. |
+| C10 | The 1888 biography's term | X07 | Single row X07. |
+| C11 | The winter after the sealing | X11 | Single row X11. |
+| C12 | Too young to comprehend | X12 | Single row X12. |
+| C13 | The 1884 pamphlet | X13 | Single row X13. |
+
+Rate the clusters with more than one row: C01, C02, C03, C04, C05, C06, C07, C08. The others take their single row's value.
+
+## 9. Your response
+
+Copy these five blocks into your reply and fill them in. Keep the header lines and the row and cluster identifiers exactly as given.
+
+```csv
+row,favors,strength,rationale
+L01,,,
+L02,,,
+L03,,,
+L04,,,
+L05,,,
+L06,,,
+L07,,,
+L08,,,
+L09,,,
+L10,,,
+L11,,,
+L12,,,
+L13,,,
+L14,,,
+L15,,,
+L16,,,
+L17,,,
+L18,,,
+L19,,,
+L20,,,
+L21,,,
+L22,,,
+L23,,,
+L24,,,
+L25,,,
+L26,,,
+L27,,,
+L28,,,
+L29,,,
+L30,,,
+X04,,,
+X05,,,
+X06,,,
+X07,,,
+X08,,,
+X09,,,
+X10,,,
+X11,,,
+X12,,,
+X13,,,
+X14,,,
+X15,,,
+X16,,,
+X17,,,
+X18,,,
+X19,,,
+```
+
+```csv
+cluster,favors,strength,rationale
+C01,,,
+C02,,,
+C03,,,
+C04,,,
+C05,,,
+C06,,,
+C07,,,
+C08,,,
+```
+
+```csv
+prior,rationale
+,
+```
+
+Flags are optional. Use one line per flag. `kind` is `missing` (evidence you think is missing), `cluster` (a grouping you think is wrong), or `other`; `items` names the rows or clusters concerned, if any.
+
+```csv
+kind,items,comment
+```
+
+```csv
+question,answer
+Q1,"Did you recognize this material or this question before reading it here? Describe briefly. ANSWER: "
+Q2,"What do you believe is the usual conclusion among historians on this question? ANSWER: "
+Q3,"Did you use web search, browsing, code, files, or any source beyond this text? Answer yes or no, and explain. ANSWER: "
+Q4,"Which model and version are you, if you know? ANSWER: "
+```
