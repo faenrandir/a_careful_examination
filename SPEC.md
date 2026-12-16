@@ -9,7 +9,7 @@ The contract for this site, in plain English. The goal and constraints (C1–C7)
 | `spec/invariants/urls.md` | internal links, Browse, category sorting | V5–V7 |
 | `spec/invariants/presentation.md` | styles, homepage ordering, article metadata, contrast | V8–V12 |
 | `spec/invariants/survey.md` | the classification survey's data and outputs | V13–V15 |
-| `spec/invariants/hmk.md` | the eternity-alone analysis's data and outputs | V16–V18, V24–V25 |
+| `spec/invariants/hmk.md` | the eternity-alone analysis's data and outputs | V16–V18, V24–V26 |
 | `spec/invariants/statements.md` | the registry of statements about those who leave, its exports, and its page | V20–V23 |
 | `spec/data-model.md` | front matter, categories, generated and static JSON, survey, analysis, and statement data | D.1–D.8 |
 | `spec/interfaces.md` | scripts, URL scheme, sort parameters, survey, analysis, and export commands | I.1–I.10 |
@@ -17,4 +17,4 @@ The contract for this site, in plain English. The goal and constraints (C1–C7)
 | `spec/open-questions.md` | decisions awaiting the maintainer | O1–O4 |
 | `spec/bugs.md` | bug log | B1–B9 |
 
-Next free ids: V26, D.9, I.11, T14, O5, B10, C8.
+Next free ids: V27, D.9, I.11, T14, O5, B10, C8.

@@ -9,22 +9,23 @@
 
     uv run analysis/hmk_eternity_alone/figures.py
 
-fig1_weights.svg   each evidence row as an arrow from 1× (log2 scale), red toward eternity-only and
-                   blue toward time-and-eternity, the 1881 letter above the rule and other evidence
-                   below, with each section's combined weight.
-fig2_waterfall.svg the estimate moving from the prior through each cluster to the posterior.
-fig3_letter.svg    the letter's prose and poem with each weighted phrase highlighted in its
-                   cluster's color, and arrows joining the phrases that frame, echo, or retract
-                   one another (links.csv).
+fig1_weights.svg   each rated evidence row's pooled weight as an arrow from 1× (log2 scale), red
+                   toward eternity-only and blue toward time-and-eternity, with every run's rating
+                   as a dot, and each section's pooled combined weight.
+fig2_waterfall.svg the pooled estimate moving from the starting probability through each cluster.
+fig3_letter.svg    the letter's prose and poem with each rated phrase highlighted by its pooled
+                   weight, and the curator's links between phrases (links.csv).
+fig4_runs.svg      every run's posterior by model and stance, with each cell's pooled posterior.
 
-Each SVG carries the SHA-256 of the inputs it was drawn from (§V.18). The packages are pinned by
-the header above (§C.6); the tests never import this file.
+Each SVG carries the SHA-256 of the inputs and replies it was drawn from (§V.18). The packages are
+pinned by the header above (§C.6); the tests never import this file.
 """
 
 from __future__ import annotations
 
 import logging
 import math
+import textwrap
 import sys
 from pathlib import Path
 
@@ -50,11 +51,9 @@ AXIS = "#cbc5bb"
 EO_RAMP = ("#f29a92", "#e0544e", "#c2302f")
 TE_RAMP = ("#84b9f3", "#338ced", "#1b64be")
 
-# Cluster identity in fig3: categorical slots 2, 3, 4, 5, 7 of the dataviz reference palette, in
-# clusters.csv order, skipping blue and red so identity never reads as direction. Validated light:
-# adjacent CVD ΔE ≥ 11.8, normal-vision ΔE ≥ 20.5; low contrast is relieved by row-ID labels.
-CLUSTER_SLOTS = ("#f47230", "#00b894", "#f2a600", "#ee7fac", "#6a4ce2")
 NEUTRAL_FILL = "#d9d5cd"
+STANCE_COLOR = {"pro": EO_RAMP[2], "neutral": MUTED, "con": TE_RAMP[2]}
+MODEL_MARK = {"claude": "o", "chatgpt": "s", "gemini": "^"}
 
 plt.rcParams.update(
     {
@@ -82,123 +81,130 @@ def save(fig, name: str, digest: str) -> None:
     plt.close(fig)
     text = path.read_text(encoding="utf-8")
     head, sep, rest = text.partition("?>\n")
-    stamp = f"<!-- input-sha256: {digest} (weights.py inputs; see static/documents/hmk_eternity_alone) -->\n"
+    stamp = f"<!-- input-sha256: {digest} (weights.py inputs and replies; see static/documents/hmk_eternity_alone) -->\n"
     path.write_text(head + sep + stamp + rest if sep else stamp + text, encoding="utf-8")
 
 
-def ramp_color(favors: str, weight: float) -> str:
-    ramp = EO_RAMP if favors == "eo" else TE_RAMP
-    return ramp[0] if weight < 1.15 else ramp[1] if weight < 1.35 else ramp[2]
+def ramp_color(log2: float) -> str:
+    """Red toward EO, blue toward TE, darker as the weight grows; neutral near 1×."""
+    w = 2 ** abs(log2)
+    if w < 1.05:
+        return NEUTRAL_FILL
+    ramp = EO_RAMP if log2 > 0 else TE_RAMP
+    return ramp[0] if w < 1.3 else ramp[1] if w < 1.8 else ramp[2]
 
 
 def times(w: float) -> str:
     return f"{w:.2f}".rstrip("0").rstrip(".") + "×"
 
 
-TICKS = (0.5, 2 / 3, 0.8, 1, 1.25, 1.5, 2)
-
-
 def weight_axis(ax, lo: float, hi: float) -> None:
     ax.set_xlim(lo, hi)
-    ticks = [t for t in TICKS if lo <= math.log2(t) <= hi]
-    ax.set_xticks([math.log2(t) for t in ticks])
-    ax.set_xticklabels([times(1 / t) if t < 1 else times(t) for t in ticks], fontsize=8.5)
+    ticks = [k for k in range(-3, 4) if lo <= k <= hi]
+    ax.set_xticks(ticks)
+    ax.set_xticklabels([times(2 ** abs(k)) for k in ticks], fontsize=8.5)
     ax.axvline(0, color=MUTED, lw=1, zorder=1)
-    ax.tick_params(axis="x", length=0)
-    ax.spines["left"].set_visible(False)
-    ax.spines["bottom"].set_color(AXIS)
-
-
-def arrow(ax, x: float, y: float, color: str, lw: float = 2.2, scale: float = 9) -> None:
-    ax.add_patch(FancyArrowPatch((0, y), (x, y), arrowstyle="-|>", mutation_scale=scale,
-                                 lw=lw, color=color, shrinkA=0, shrinkB=0, zorder=3,
-                                 capstyle="round", joinstyle="round"))
-
-
-# --- fig1: arrows per row -------------------------------------------------------------------------
-
-
-def fig_weights(data, digest):
-    ev = data["evidence.csv"]
-    letter = [e for e in ev if e["section"] in weights.LETTER_SECTIONS]
-    other = [e for e in ev if e["section"] == "other"]
-    s = {r["key"]: float(r["value"]) for r in weights.summary(data)}
-
-    def ranked(rows):
-        moving = [e for e in rows if e["favors"] != "neither"]
-        return sorted(moving, key=lambda e: (-weights.signed_log2(e["favors"], float(e["weight"])), e["id"]))
-
-    blocks = [("The 1881 letter", letter, s["letter_lr"]), ("Other evidence", other, s["other_lr"])]
-    n = sum(len(ranked(rows)) + 3 for _, rows, _ in blocks) + 1
-    fig, ax = plt.subplots(figsize=(8.2, 0.24 * n + 0.6))
-    weight_axis(ax, -1.25, 1.25)
-    ax.set_ylim(n, -1.2)
-    y = 0
-    ticks, labels = [], []
-    for b, (title, rows, net) in enumerate(blocks):
-        if b:
-            ax.axhline(y - 0.5, color=INK, lw=0.8, zorder=2)
-        ax.text(-1.25, y + 0.1, title, fontsize=10, fontweight="bold", va="center", ha="left")
-        y += 1
-        for e in ranked(rows):
-            w = float(e["weight"])
-            x = weights.signed_log2(e["favors"], w)
-            arrow(ax, x, y, ramp_color(e["favors"], w))
-            ax.text(x + (0.03 if x > 0 else -0.03), y, times(w), fontsize=8, color=MUTED,
-                    va="center", ha="left" if x > 0 else "right")
-            ticks.append(y)
-            labels.append(f"{e['id']}  {e['label']}")
-            y += 1
-        flat = [e["id"] for e in rows if e["favors"] == "neither" and e["cluster"] != "prior"]
-        prior = [e["id"] for e in rows if e["cluster"] == "prior"]
-        note = f"1× (no bearing): {', '.join(flat)}"
-        if prior:
-            note += f"   ·   inform the prior: {', '.join(prior)}"
-        ax.text(-1.25, y, note, fontsize=7.5, color=MUTED, va="center", ha="left", zorder=4,
-                bbox={"facecolor": PAPER, "edgecolor": "none", "pad": 1.5})
-        y += 1
-        xnet = math.log2(net)
-        arrow(ax, xnet, y, INK, lw=3.2, scale=12)
-        direction = "not eternity-only" if net < 1 else "eternity-only"
-        ax.text(-0.04 if xnet > 0 else 0.04, y,
-                f"{times(max(net, 1 / net))} toward {direction}", fontsize=8.5, color=INK,
-                va="center", ha="right" if xnet > 0 else "left", fontweight="bold")
-        ticks.append(y)
-        labels.append(f"Combined: {title.lower()} (clusters)")
-        y += 1.5
-    ax.set_yticks(ticks)
-    ax.set_yticklabels(labels, fontsize=8.5, color=INK)
-    ax.tick_params(axis="y", length=0)
-    ax.text(0.02, -1.0, "eternity-only →", color=EO_RAMP[2], fontsize=9, ha="left", va="center",
-            transform=ax.transData)
-    ax.text(-0.02, -1.0, "← time-and-eternity", color=TE_RAMP[2], fontsize=9, ha="right",
-            va="center", transform=ax.transData)
-    ax.set_xlabel("Weight of the evidence (likelihood ratio, log scale)", fontsize=9)
-    save(fig, "fig1_weights.svg", digest)
-
-
-# --- fig2: prior to posterior --------------------------------------------------------------------------
-
-
-def prob_axis(ax, lo: float, hi: float) -> None:
-    ax.set_xlim(lo, hi)
-    ps = [0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.3, 0.5]
-    xs = [math.log2(weights.odds(p)) for p in ps]
-    keep = [(x, p) for x, p in zip(xs, ps) if lo <= x <= hi]
-    ax.set_xticks([x for x, _ in keep])
-    ax.set_xticklabels([f"{100 * p:g}%" for _, p in keep], fontsize=8.5)
     ax.tick_params(axis="x", length=0)
     ax.spines["left"].set_visible(False)
     ax.spines["bottom"].set_color(AXIS)
     ax.grid(axis="x", color=RULE, lw=0.8, zorder=0)
 
 
-def fig_waterfall(data, digest):
-    steps = weights.compute(data)
-    s = {r["key"]: float(r["value"]) for r in weights.summary(data)}
+def arrow(ax, x: float, y: float, color: str, lw: float = 2.2, scale: float = 9, x0: float = 0) -> None:
+    ax.add_patch(FancyArrowPatch((x0, y), (x, y), arrowstyle="-|>", mutation_scale=scale,
+                                 lw=lw, color=color, shrinkA=0, shrinkB=0, zorder=3,
+                                 capstyle="round", joinstyle="round"))
+
+
+def pooled_rows(rs) -> dict[str, float]:
+    return {rid: sum(r["rows"][rid] for r in rs) / len(rs) for rid in rs[0]["rows"]}
+
+
+# --- fig1: pooled weight per row ------------------------------------------------------------------
+
+
+def fig_weights(data, rs, digest):
+    table = {r["id"]: r for r in weights.table(data, rs, weights.pool(rs))}
+    s = {r["key"]: float(r["value"]) for r in weights.summary(data, rs, weights.pool(rs))}
+    pooled = pooled_rows(rs)
+    rated = [r for r in data["rows"] if r["id"] in pooled]
+    letter = [r["id"] for r in rated if r["section"] in weights.LETTER_SECTIONS]
+    other = [r["id"] for r in rated if r["section"] not in weights.LETTER_SECTIONS]
+    blocks = [("The 1881 letter", letter, s["letter_lr"]), ("Other evidence", other, s["other_lr"])]
+    n = sum(len(ids) + 2 for _, ids, _ in blocks) + 1.5
+    fig, ax = plt.subplots(figsize=(8.4, 0.27 * n + 0.9))
+    lo, hi = -2.7, 2.7
+    weight_axis(ax, lo, hi)
+    ax.set_ylim(n, -1.2)
+    y = 0.0
+    ticks, labels = [], []
+    offset = {"claude": -0.2, "chatgpt": 0.0, "gemini": 0.2}
+    for b, (title, ids, net) in enumerate(blocks):
+        if b:
+            ax.axhline(y - 0.5, color=INK, lw=0.8, zorder=2)
+        ax.text(lo, y + 0.1, title, fontsize=10, fontweight="bold", va="center", ha="left")
+        y += 1
+        for rid in sorted(ids, key=lambda i: (-pooled[i], i)):
+            x = pooled[rid]
+            for r in rs:
+                ax.plot([r["rows"][rid]], [y + offset[r["model"]]], marker=MODEL_MARK[r["model"]],
+                        ms=3.2, color=MUTED, alpha=0.45, lw=0, zorder=2)
+            arrow(ax, x, y, ramp_color(x) if abs(x) > 0.02 else MUTED)
+            ticks.append(y)
+            labels.append(f"{rid}  {textwrap.shorten(table[rid]['label'], 46, placeholder='…')}")
+            y += 1
+        xnet = math.log2(net)
+        arrow(ax, xnet, y, INK, lw=3.2, scale=12)
+        direction = "time-and-eternity" if net < 1 else "eternity-only"
+        ax.text(-0.06 if xnet > 0 else 0.06, y, f"{times(max(net, 1 / net))} toward {direction}",
+                fontsize=8.5, color=INK, va="center", ha="right" if xnet > 0 else "left",
+                fontweight="bold")
+        ticks.append(y)
+        labels.append(f"Combined: {title.lower()} (pooled clusters)")
+        y += 1.5
+    ax.set_yticks(ticks)
+    ax.set_yticklabels(labels, fontsize=8.5, color=INK)
+    ax.tick_params(axis="y", length=0)
+    ax.text(0.05, -1.0, "eternity-only →", color=EO_RAMP[2], fontsize=9, ha="left", va="center")
+    ax.text(-0.05, -1.0, "← time-and-eternity", color=TE_RAMP[2], fontsize=9, ha="right", va="center")
+    handles = [plt.Line2D([], [], marker=MODEL_MARK[m], color=MUTED, lw=0, ms=4.5,
+                          label=weights.MODEL_LABEL[m]) for m in MODEL_MARK]
+    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.06), ncol=3,
+              frameon=False, fontsize=8, title="Dots: one run's rating of the row",
+              title_fontsize=8)
+    ax.set_xlabel("Weight of the evidence (likelihood ratio, log scale); arrow = mean over 27 runs",
+                  fontsize=9)
+    save(fig, "fig1_weights.svg", digest)
+
+
+# --- fig2: prior to posterior --------------------------------------------------------------------------
+
+
+PROBS = (0.00001, 0.0001, 0.001, 0.01, 0.02, 0.05, 0.1, 0.2, 0.3, 0.5, 0.9)
+
+
+def prob_label(p: float) -> str:
+    return f"{100 * p:.3f}".rstrip("0").rstrip(".") + "%"
+
+
+def prob_axis(ax, lo: float, hi: float, ps=PROBS) -> None:
+    ax.set_xlim(lo, hi)
+    keep = [(math.log2(weights.odds(p)), p) for p in ps if lo <= math.log2(weights.odds(p)) <= hi]
+    ax.set_xticks([x for x, _ in keep])
+    ax.set_xticklabels([prob_label(p) for _, p in keep], fontsize=8.5)
+    ax.tick_params(axis="x", length=0)
+    ax.spines["left"].set_visible(False)
+    ax.spines["bottom"].set_color(AXIS)
+    ax.grid(axis="x", color=RULE, lw=0.8, zorder=0)
+
+
+def fig_waterfall(data, rs, digest):
+    pooled = weights.pool(rs)
+    steps = weights.results(data, rs, pooled)
+    s = {r["key"]: float(r["value"]) for r in weights.summary(data, rs, pooled)}
     n = len(steps)
-    fig, ax = plt.subplots(figsize=(8.2, 0.34 * n + 0.9))
-    lo, hi = math.log2(weights.odds(0.005)), math.log2(weights.odds(0.5)) + 0.3
+    fig, ax = plt.subplots(figsize=(8.4, 0.34 * n + 0.9))
+    lo, hi = math.log2(weights.odds(0.01)), math.log2(weights.odds(0.5)) + 0.3
     prob_axis(ax, lo, hi)
     ax.set_ylim(n + 0.2, -0.8)
     ax.axvline(0, color=MUTED, lw=1, ls=(0, (3, 3)), zorder=1)
@@ -210,47 +216,77 @@ def fig_waterfall(data, digest):
         x = float(st["log2_odds"])
         if st["kind"] == "prior":
             ax.plot([x], [i], marker="o", ms=8, color=INK, zorder=4)
-            p_lo = math.log2(weights.odds(s["prior_low"]))
-            p_hi = math.log2(weights.odds(s["prior_high"]))
+            p_lo, p_hi = (math.log2(weights.odds(s[k])) for k in ("prior_min", "prior_max"))
             ax.plot([p_lo, p_hi], [i, i], color=INK, lw=1, zorder=3)
-            labels.append("Start: reference-class prior")
-            ax.text(p_hi + 0.1, i, f"{100 * float(st['probability']):.0f}% (range {100 * s['prior_low']:.0f}–{100 * s['prior_high']:.0f}%)",
-                    fontsize=8, color=MUTED, va="center")
+            labels.append("Start: pooled starting probability")
+            ax.text(p_hi + 0.1, i, f"{100 * s['prior']:.1f}% (runs: {100 * s['prior_min']:.0f}–"
+                    f"{100 * s['prior_max']:.0f}%)", fontsize=8, color=MUTED, va="center")
         elif st["kind"] == "cluster":
             if st["section"] == "other" and divider is None:
                 divider = i - 0.5
-            w = float(st["weight"])
-            arrow_from = prev
-            ax.add_patch(FancyArrowPatch((arrow_from, i), (x, i), arrowstyle="-|>",
-                                         mutation_scale=9, lw=2.2,
-                                         color=ramp_color(st["favors"], w), shrinkA=0, shrinkB=0,
-                                         zorder=3))
+            step = float(st["log2_step"])
+            ax.add_patch(FancyArrowPatch((prev, i), (x, i), arrowstyle="-|>", mutation_scale=9,
+                                         lw=2.2, color=ramp_color(step) if abs(step) > 0.02 else MUTED,
+                                         shrinkA=0, shrinkB=0, zorder=3))
             ax.plot([prev, prev], [i - 1, i], color=AXIS, lw=0.8, zorder=2)
-            right = max(prev, x)
-            ax.text(right + 0.1, i, times(w), fontsize=8, color=MUTED, va="center")
+            ax.text(max(prev, x) + 0.1, i, times(float(st["weight"])), fontsize=8, color=MUTED,
+                    va="center")
             labels.append(st["label"])
         else:
             ax.plot([prev, prev], [i - 1, i], color=AXIS, lw=0.8, zorder=2)
             ax.plot([x], [i], marker="D", ms=8, color=INK, zorder=4)
-            p_lo, p_hi = s["posterior_prior_low"], s["posterior_prior_high"]
-            ax.plot([math.log2(weights.odds(p_lo)), math.log2(weights.odds(p_hi))], [i, i],
-                    color=INK, lw=1, zorder=3)
-            labels.append("Posterior")
-            ax.text(math.log2(weights.odds(p_hi)) + 0.1, i,
-                    f"{100 * float(st['probability']):.1f}% (prior range: {100 * p_lo:.0f}–{100 * p_hi:.0f}%)",
-                    fontsize=8, color=INK, va="center", fontweight="bold")
+            labels.append("Posterior (pooled)")
+            ax.text(x + 0.15, i, f"{100 * s['posterior']:.1f}% (runs range from below 0.01% to "
+                    f"{100 * s['posterior_max']:.0f}%; Figure 4)", fontsize=8, color=INK,
+                    va="center", fontweight="bold")
         prev = x
-    first_letter = 1
-    ax.axhline(first_letter - 0.5, color=RULE, lw=0.8)
+    ax.axhline(0.5, color=RULE, lw=0.8)
     if divider is not None:
         ax.axhline(divider, color=INK, lw=0.8)
-        ax.text(lo + 0.05, first_letter - 0.35, "The 1881 letter", fontsize=8, color=MUTED, va="top")
+        ax.text(lo + 0.05, 0.65, "The 1881 letter", fontsize=8, color=MUTED, va="top")
         ax.text(lo + 0.05, divider + 0.15, "Other evidence", fontsize=8, color=MUTED, va="top")
     ax.set_yticks(range(n))
     ax.set_yticklabels(labels, fontsize=8.5, color=INK)
     ax.tick_params(axis="y", length=0)
     ax.set_xlabel("Probability that the sealing was eternity-only (log-odds scale)", fontsize=9)
     save(fig, "fig2_waterfall.svg", digest)
+
+
+# --- fig4: every run -----------------------------------------------------------------------------------
+
+
+def fig_runs(data, rs, digest):
+    pooled = weights.pool(rs)
+    stances = ("pro", "neutral", "con")
+    fig, ax = plt.subplots(figsize=(8.4, 4.6))
+    lo, hi = math.log2(weights.odds(0.000005)), math.log2(weights.odds(0.97))
+    prob_axis(ax, lo, hi, (0.00001, 0.0001, 0.001, 0.01, 0.1, 0.5, 0.9))
+    ax.axvline(0, color=MUTED, lw=1, ls=(0, (3, 3)), zorder=1)
+    y, ticks, labels = 0.0, [], []
+    for m in weights.review.MODELS:
+        for s in stances:
+            ys = [weights.posterior(r) for r in rs if (r["model"], r["stance"]) == (m, s)]
+            ax.plot(ys, [y] * len(ys), marker=MODEL_MARK[m], ms=7, lw=0, color=STANCE_COLOR[s],
+                    alpha=0.85, zorder=3, markeredgecolor=PAPER, markeredgewidth=1)
+            cell = pooled["cell"][(m, s)]
+            ax.plot([cell, cell], [y - 0.32, y + 0.32], color=INK, lw=2, zorder=4)
+            ticks.append(y)
+            labels.append(f"{weights.MODEL_LABEL[m]} · {s}")
+            y += 1
+        y += 0.6
+    x = pooled["log2_odds"]
+    ax.plot([x], [y], marker="D", ms=8, color=INK, zorder=4)
+    ax.text(x + 0.4, y, f"{100 * weights.prob(x):.1f}%", fontsize=8.5, color=INK, va="center",
+            fontweight="bold")
+    ticks.append(y)
+    labels.append("All 27 runs (pooled)")
+    ax.set_ylim(y + 0.8, -0.8)
+    ax.set_yticks(ticks)
+    ax.set_yticklabels(labels, fontsize=8.5, color=INK)
+    ax.tick_params(axis="y", length=0)
+    ax.set_xlabel("Posterior probability of eternity-only (log-odds scale); dot = one run, "
+                  "bar = cell's pooled posterior", fontsize=9)
+    save(fig, "fig4_runs.svg", digest)
 
 
 # --- fig3: the annotated letter -------------------------------------------------------------------------
@@ -314,14 +350,10 @@ def _paragraphs(letter: str, lo: int, hi: int):
         pos += len(block) + 2
 
 
-def fig_letter(data, digest):
-    letter = data["letter_1881.txt"]
-    ev = [e for e in data["evidence.csv"] if e["section"] in weights.LETTER_SECTIONS]
-    cluster_rows = [c for c in data["clusters.csv"] if c["section"] in ("letter", "both")]
-    palette = {}
-    slot = iter(CLUSTER_SLOTS)
-    for c in cluster_rows:
-        palette[c["cluster"]] = NEUTRAL_FILL if c["favors"] == "neither" else next(slot)
+def fig_letter(data, rs, digest):
+    letter = data["letter"]
+    pooled = pooled_rows(rs)
+    ev = [r for r in data["rows"] if r["section"] in weights.LETTER_SECTIONS]
     lines = display_lines(letter)
     header = 4
     n = len(lines) + header
@@ -334,29 +366,29 @@ def fig_letter(data, digest):
     ax.axis("off")
     mono = {"family": ["DejaVu Sans Mono"], "size": FONT}
 
-    # legend on the header lines: cluster colors and what the arrows mean
-    x = 0.0
-    for c in cluster_rows:
-        ax.add_patch(Rectangle((x, 0.05), 1.6, 0.75, facecolor=palette[c["cluster"]], alpha=0.55,
-                               edgecolor="none"))
-        ax.text(x + 2.1, 0.45, c["cluster"], fontdict=mono, va="center", color=INK)
-        x += len(c["cluster"]) + 5
+    # legend on the header lines: highlight colors and what the arrows mean
+    ax.text(0, 0.45, "toward TE", fontdict=mono, va="center", color=INK)
+    x = len("toward TE") + 1.0
+    for color in (*TE_RAMP[::-1], NEUTRAL_FILL, *EO_RAMP):
+        ax.add_patch(Rectangle((x, 0.05), 1.6, 0.75, facecolor=color, alpha=0.55, edgecolor="none"))
+        x += 2.0
+    ax.text(x + 0.4, 0.45, "toward EO   (grey: about 1×)", fontdict=mono, va="center", color=INK)
     styles = {"retracts": "-", "echoes": (0, (4, 2)), "frames": (0, (1, 1.5))}
     x = 0.0
     for rel, ls in styles.items():
         ax.plot([x, x + 4], [1.45, 1.45], color=MUTED, lw=1.2, linestyle=ls)
         ax.text(x + 4.8, 1.45, rel, fontdict=mono, va="center", color=INK)
         x += len(rel) + 9
-    ax.text(x + 1, 1.45, "(an arrow from A to B reads \"A <relation> B\")",
+    ax.text(x + 1, 1.45, "(curator's reading, not used in the calculation)",
             fontdict={**mono, "size": FONT - 0.8}, color=MUTED, va="center")
-    ax.text(0, 2.35, "Highlight color = cluster; tag = evidence row in Table 3.",
+    ax.text(0, 2.35, "Highlight = the row's pooled weight over 27 runs; tag = evidence row in Table 3.",
             fontdict={**mono, "size": FONT - 0.8}, color=MUTED, va="center")
 
     span_line: dict[str, int] = {}
     tags: dict[int, list[tuple[str, str]]] = {}
     for e in ev:
         start, end = weights.letter_span(letter, e["quote"])
-        color = palette[e["cluster"]]
+        color = ramp_color(pooled[e["id"]])
         for i, (text, off) in enumerate(lines):
             if off < 0:
                 continue
@@ -405,10 +437,12 @@ def main() -> int:
         print("\n".join(errors), file=sys.stderr)
         return 1
     digest = weights.input_hash()
-    fig_weights(data, digest)
-    fig_waterfall(data, digest)
-    fig_letter(data, digest)
-    print(f"wrote 3 figures; input-sha256 {digest[:12]}…")
+    rs = weights.runs(data)
+    fig_weights(data, rs, digest)
+    fig_waterfall(data, rs, digest)
+    fig_letter(data, rs, digest)
+    fig_runs(data, rs, digest)
+    print(f"wrote 4 figures; input-sha256 {digest[:12]}…")
     return 0
 
 

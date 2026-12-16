@@ -1,15 +1,21 @@
 step,kind,cluster,section,label,favors,weight,log2_step,log2_odds,probability
-0,prior,prior,other,Starting estimate (reference class),,0.10,,-3.170,0.100
-1,cluster,belief,letter,"Her belief at 14: eternity alone, free in this life",eo,2.0,1.000,-2.170,0.182
-2,cluster,motive,letter,Eternal and dynastic motive,eo,1.2,0.263,-1.907,0.211
-3,cluster,restriction,letter,Life in time was not her own,te,1.5,-0.585,-2.492,0.151
-4,cluster,naive,letter,The belief framed as naive,te,1.4,-0.485,-2.977,0.113
-5,cluster,same-path,letter,The same step and path as other plural wives,te,1.4,-0.485,-3.463,0.083
-6,cluster,age-dynastic,other,"Age 14, living at home, dynastic link",eo,1.2,0.263,-3.200,0.098
-7,cluster,lewis,other,Catherine Lewis (1848),te,1.4,-0.485,-3.685,0.072
-8,cluster,practice,other,Joseph's practice with other sealings,te,1.3,-0.379,-4.064,0.056
-9,cluster,exponent-1882,other,Kept from the dances (1882),te,1.1,-0.138,-4.201,0.052
-10,cluster,public-silence,other,Never called her own sealing eternity-only in print,te,1.1,-0.138,-4.339,0.047
-11,cluster,family-1888,other,Family biography calls it celestial marriage,te,1.05,-0.070,-4.409,0.045
-12,cluster,pamphlet-1882,other,Too young to comprehend (1882),te,1.05,-0.070,-4.479,0.043
-13,posterior,,,Posterior,,,,-4.479,0.043
+0,prior,,,Starting probability,,,,-2.525,0.148
+1,cluster,C01,letter,"Poem, lines 1–4",eo,2.194,1.134,-1.392,0.276
+2,cluster,C08,letter,Her age,eo,1.466,0.552,-0.840,0.358
+3,cluster,C02,letter,Purpose and promises,eo,1.179,0.238,-0.602,0.397
+4,cluster,C05,letter,Her father's plural marriage and the teaching,te,2.081,-1.058,-1.659,0.240
+5,cluster,C04,letter,"Life after the sealing, in the poem",te,1.825,-0.868,-2.527,0.148
+6,cluster,C03,letter,What she says she understood or foresaw,te,1.751,-0.808,-3.336,0.090
+7,cluster,C06,letter,Who proposed the sealing and how the family responded,te,1.202,-0.266,-3.601,0.076
+8,cluster,C07,letter,"Consolation and later events, in the letter",te,1.021,-0.029,-3.630,0.075
+9,cluster,C18,other,"Emma Smith, 1845, as reported by Lucy Meserve Smith in 1892",eo,1.251,0.323,-3.307,0.092
+10,cluster,C17,other,"Helen, 1887 letter about Mary Elizabeth Lightner",eo,1.041,0.058,-3.250,0.095
+11,cluster,C16,other,"Helen, 1884 pamphlet",eo,1.001,0.002,-3.248,0.095
+12,cluster,C09,other,The 1842 Whitney ceremony (Sarah Ann Whitney),te,2.180,-1.124,-4.372,0.046
+13,cluster,C13,other,"Catherine Lewis, 1848",te,1.665,-0.736,-5.108,0.028
+14,cluster,C14,other,"Helen, 1882: the winter of 1843",te,1.132,-0.179,-5.287,0.025
+15,cluster,C10,other,Heber C. Kimball's 1842 plural marriage,te,1.043,-0.060,-5.347,0.024
+16,cluster,C12,other,"Heber C. Kimball's letter, July 1843",te,1.034,-0.048,-5.395,0.023
+17,cluster,C15,other,"Helen, 1882 pamphlet",te,1.021,-0.030,-5.425,0.023
+18,cluster,C11,other,The 1888 biography's description of the sealing,te,1.014,-0.020,-5.445,0.022
+19,posterior,,,Posterior,,,,-5.445,0.022

@@ -17,7 +17,8 @@ import weights  # noqa: E402
 
 
 def test_evidence_rows_are_complete_and_quote_the_letter():
-    """§V.16: every row uses the codebook, every letter quote occurs once, clusters bound their rows."""
+    """§V.16: every row uses the codebook, letter quotes occur once without overlap, and the replies
+    are valid and balanced."""
     errors = weights.validate(weights.load())
     assert not errors, "\n".join(errors)
 
@@ -25,23 +26,49 @@ def test_evidence_rows_are_complete_and_quote_the_letter():
 def test_validation_catches_a_misquoted_letter_row():
     """§V.16: a letter quote that is not in the transcript fails validation."""
     data = weights.load()
-    data["evidence.csv"] = [dict(r) for r in data["evidence.csv"]]
-    row = next(r for r in data["evidence.csv"] if r["id"] == "L14")
+    data["rows"] = [dict(r) for r in data["rows"]]
+    row = next(r for r in data["rows"] if r["id"] == "L14")
     row["quote"] = "The step I now am taking is for eternity alone"
     assert any("L14 quote" in e for e in weights.validate(data))
 
 
-def test_validation_catches_a_cluster_heavier_than_its_rows():
-    """§V.16: a cluster weight above the product of its rows fails validation."""
+def test_validation_catches_an_unbalanced_design():
+    """§V.16: a missing reply leaves its model × stance cell short, which fails validation."""
     data = weights.load()
-    data["clusters.csv"] = [dict(c) for c in data["clusters.csv"]]
-    belief = next(c for c in data["clusters.csv"] if c["cluster"] == "belief")
-    belief["weight"] = belief["high"] = "9.0"
-    assert any("belief weight must lie between" in e for e in weights.validate(data))
+    data["replies"] = {k: v for k, v in data["replies"].items() if k != "gemini_con_r3"}
+    errors = weights.validate(data)
+    assert any("same number of runs" in e for e in errors)
+    assert any("gemini_con_r3 has no reply" in e for e in errors)
+
+
+def test_pooling_is_the_mean_of_the_runs_log_odds():
+    """§V.26: each run's posterior is its prior times its cluster weights, a one-row cluster takes
+    its row's rating, the pooled log odds is the mean over runs, and the variance splits exactly."""
+    s = {"clusters": [{"id": "K1", "code": "K1"}, {"id": "K2", "code": "K2"}],
+         "members": {"K1": ["A", "B"], "K2": ["C"]}}
+    runs = []
+    # log2 posterior odds = model (+1/-1) + stance (+3/-1) + repeat (+1/-1), with no interaction.
+    for model, a in (("m1", 1), ("m2", -1)):
+        for stance, b in (("s1", 3), ("s2", -1)):
+            for repeat, e in ((1, 1), (2, -1)):
+                reply = {"prior": 2 / 3 if e > 0 else 1 / 3,
+                         "rows": {"A": ("eo", 4.0, "", ""), "B": ("neither", 1.0, "", ""),
+                                  "C": ("eo", 8.0, "", "") if b > 0 else ("te", 2.0, "", "")},
+                         "clusters": {"K1": ("eo", 2.0, "", "") if a > 0 else ("te", 2.0, "", "")}}
+                run = weights.run_ratings(reply, s)
+                assert abs(weights.posterior(run) - (a + b + e)) < 1e-12
+                runs.append({"model": model, "stance": stance, **run})
+    pooled = weights.pool(runs)
+    assert abs(pooled["log2_odds"] - 1) < 1e-12 and abs(weights.prob(pooled["log2_odds"]) - 2 / 3) < 1e-12
+    assert abs(pooled["prior"]) < 1e-12
+    assert abs(pooled["clusters"]["K1"]) < 1e-12 and abs(pooled["clusters"]["K2"] - 1) < 1e-12
+    want = {"model": 8, "stance": 32, "interaction": 0, "repeat": 8, "total": 48}
+    for k, v in want.items():
+        assert abs(pooled["ss"][k] - v) < 1e-9, (k, pooled["ss"][k])
 
 
 def test_results_regenerate_from_inputs():
-    """§V.17: weights.py reproduces results.csv, summary.csv and table.csv byte for byte."""
+    """§V.17: weights.py reproduces every output file byte for byte."""
     for name, text in weights.outputs(weights.load()).items():
         checked_in = (weights.DATA_DIR / name).read_text(encoding="utf-8")
         assert checked_in == text, f"{name} is stale; run python3 analysis/hmk_eternity_alone/weights.py"
@@ -63,14 +90,9 @@ def test_figures_carry_current_input_hash():
 # --- the blinded review (§V.24, §V.25) ------------------------------------------------------------
 
 
-def _shingles(text: str, n: int = 8) -> set[str]:
-    words = re.findall(r"[a-z0-9]+", text.lower().replace("\u2019", "'"))
-    return {" ".join(words[i:i + n]) for i in range(len(words) - n + 1)}
-
-
 def test_prompts_regenerate_and_carry_no_judgment():
-    """§V.24: the prompts regenerate, differ only in stance, leak no curator reasoning, and match
-    the hash frozen in protocol.md."""
+    """§V.24: the prompts regenerate, differ only in stance, show no weights, and match the hash
+    frozen in protocol.md."""
     data = build_dossier.load()
     assert not build_dossier.validate(data)
     prompts = build_dossier.outputs(data)
@@ -83,15 +105,7 @@ def test_prompts_regenerate_and_carry_no_judgment():
     bodies = {re.sub(f"{start}.*?{end}", "", text, flags=re.S) for text in stances}
     assert len(bodies) == 1, "the prompts differ outside the stance paragraph"
 
-    sources = data["letter"] + " ".join(r["quote"] for r in data["rows"])
-    sources += " ".join(i["context"] for i in data["items"])
-    allowed = _shingles(sources)
-    judged = [r.get("note", "") for r in weights.read_csv("evidence.csv")]
-    judged += [r.get("reason", "") for r in weights.read_csv("clusters.csv")]
-    curator = set().union(*(_shingles(j) for j in judged)) - allowed
     prompt = prompts["prompt_neutral.md"]
-    leaked = curator & _shingles(prompt)
-    assert not leaked, f"curator reasoning in the prompts: {sorted(leaked)[:5]}"
     assert not re.search(r"\d\s*×", prompt), "a weight-like value appears in the prompts"
 
     protocol = (build_dossier.REVIEW_DIR / "protocol.md").read_text(encoding="utf-8")

@@ -63,7 +63,7 @@ Remove the top-level `categories`, `[extra] doctype`, and `[extra] maintopic` fi
 ### T13 — Replace the author's weights with blinded AI reviewers
 
 **Status:** in progress
-**Refs:** T11,V24,V25,D7
+**Refs:** T11,V24,V25,V26,D7
 
 Replace the author's weights with 27 blinded reviews (3 models × 3 stances × 3 repeats) from
 one dossier free of curator judgment, frozen before any run; pool as mean log posterior odds and

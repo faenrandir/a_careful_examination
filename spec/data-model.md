@@ -55,18 +55,19 @@ considered, with `found_via`, `decision`, and `reason`); `search_log.csv` (every
 Outputs, written by `analysis/mormonism_classification/`: `results.csv`, `table.csv`, and
 `fig*.svg`. The allowed values of each coded column are the constants in `survey.py`.
 
-### D.7 — Weighted evidence on Helen Mar Kimball's sealing
+### D.7 — Blinded reviews of Helen Mar Kimball's sealing
 
 `static/documents/hmk_eternity_alone/` holds the analysis data, published with the site. Inputs,
-curated by hand: `letter_1881.txt` (the 1881 transcript); `evidence.csv` (one row per phrase or
-datum: `favors` eo, te or neither, `weight` ≥ 1 as a likelihood ratio, `cluster`, verbatim `quote`,
-source, `verification`); `clusters.csv` (one combined weight and range per group of correlated
-rows, plus the prior); `reliance.csv` (who cites the letter, and how); `links.csv` (phrases that
-frame, echo, or retract one another). Rows never multiply; only cluster weights combine with the
-prior. Outputs, written by `analysis/hmk_eternity_alone/`: `results.csv`, `summary.csv`,
-`table.csv`, and `fig*.svg`. The blinded review is in `review/`: `rows.csv` (each item a reviewer
-sees, and its cluster), `items.csv` (neutral facts, source context, cluster descriptions), the generated `prompt_*.md`, `protocol.md`, the pasted replies
-`responses/<model>_<stance>_r<n>.md`, and `run_log.csv`.
+curated by hand: `letter_1881.txt` (the 1881 transcript); `review/rows.csv` (each phrase or datum a
+reviewer sees, its verbatim `quote`, source, and cluster, or `prior` or `commentary` if unrated);
+`review/items.csv` (neutral facts, source context, and the clusters' codes and descriptions);
+`evidence.csv` (each row's `url`, `verification`, and, for letter rows, a short `label`);
+`reliance.csv` (who cites the letter, and how); `links.csv` (phrases that frame, echo, or retract
+one another). The review in `review/`: the generated `prompt_*.md`, `protocol.md`, the replies
+`responses/<model>_<stance>_r<n>.md`, and `run_log.csv`. A rating is `favors` eo, te or neither
+with `strength` ≥ 1 as a likelihood ratio; only cluster ratings combine with the prior. Outputs,
+written by `analysis/hmk_eternity_alone/`: `results.csv`, `clusters.csv`, `table.csv`,
+`reviewers.csv`, `cells.csv`, `ratings.csv`, `flags.csv`, `summary.csv`, and `fig*.svg`.
 
 ### D.8 — Statements about those who leave
 
