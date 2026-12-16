@@ -60,15 +60,6 @@ counts and work without JavaScript (§C.4). Blocked by §O.1.
 Remove the top-level `categories`, `[extra] doctype`, and `[extra] maintopic` fields listed in
 §D.1 after checking that no template reads them.
 
-### T13 — Replace the author's weights with blinded AI reviewers
-
-**Status:** in progress
-**Refs:** T11,V24,V25,V26,D7
-
-Replace the author's weights with 27 blinded reviews (3 models × 3 stances × 3 repeats) from
-one dossier free of curator judgment, frozen before any run; pool as mean log posterior odds and
-rewrite the results. Procedure: `review/protocol.md` (§D.7).
-
 ## Done
 
 ### T1 — Fix the taxonomy index pages
@@ -108,7 +99,7 @@ figures in `static/documents/mormonism_classification/`; article at
 clusters. The letter alone nets 1.23× against eternity-only; with a 10% reference-class prior the
 posterior is 4.3% (2–9% over the prior's range). Data and figures in
 `static/documents/hmk_eternity_alone/`; article at `/helen-mar-kimball-eternity-alone/`. See the
-commit citing §T.11.
+commit citing §T.11. Its weights were replaced by §T.13.
 
 ### T12 — Build the leaving-statements page from a registry
 
@@ -120,3 +111,13 @@ The four statement sections of /how-those-who-leave-are-viewed/ now render from
 dates, a status, and codes. All 114 published anchors and every earlier quotation survive. The
 page adds date orders and source-type and status filters, and links CSV and JSON exports. See the
 commit citing §T.12.
+
+### T13 — Replace the author's weights with blinded AI reviewers
+
+**Status:** done
+**Refs:** T11,V24,V25,V26,D7
+
+27 runs (Claude Fable 5.2, GPT-6.3 Astra, Gemini 4 Argon × pro, neutral, con × 3) rated 44
+rows and 18 clusters from a frozen dossier. Pooled P(EO) = 2.2% from a 14.8% start; stance
+explains 56% of the variance; exploratory overlap corrections give 2.5–8.6%. Procedure:
+`review/protocol.md`; article at `/helen-mar-kimball-eternity-alone/`. See the commit citing §T.13.
