@@ -18,6 +18,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -27,6 +28,9 @@ import review
 URL = "https://openrouter.ai/api/v1/chat/completions"
 API_MODELS = {"chatgpt": "openai/gpt-6.3-astra"}
 EFFORT = "high"
+# Caps reasoning plus reply. OpenRouter holds credit for the maximum before it answers, so an
+# uncapped request can be refused (402) even when the reply would cost far less.
+MAX_TOKENS = 48_000
 
 
 def paths(model: str, stance: str, repeat: int) -> tuple[Path, Path]:
@@ -37,7 +41,7 @@ def paths(model: str, stance: str, repeat: int) -> tuple[Path, Path]:
 def request_body(model: str, messages: list[dict]) -> dict:
     """The request: a pinned model, the conversation so far, and the reasoning effort. Nothing else."""
     return {"model": API_MODELS[model], "messages": messages, "reasoning": {"effort": EFFORT},
-            "usage": {"include": True}}
+            "max_tokens": MAX_TOKENS, "usage": {"include": True}}
 
 
 def first_messages(stance: str) -> list[dict]:
@@ -52,8 +56,11 @@ def post(body: dict) -> dict:
     req = urllib.request.Request(URL, data=json.dumps(body).encode("utf-8"), method="POST",
                                  headers={"Authorization": f"Bearer {key}",
                                           "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=1800) as resp:
-        return json.load(resp)
+    try:
+        with urllib.request.urlopen(req, timeout=1800) as resp:
+            return json.load(resp)
+    except urllib.error.HTTPError as e:
+        sys.exit(f"OpenRouter refused the request: HTTP {e.code}\n{e.read().decode('utf-8', 'replace')}")
 
 
 def exchange(model: str, messages: list[dict], record: dict) -> str:

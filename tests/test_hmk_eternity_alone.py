@@ -160,5 +160,5 @@ def test_api_run_sends_only_the_prompt():
         prompt = (build_dossier.REVIEW_DIR / f"prompt_{stance}.md").read_text(encoding="utf-8")
         assert messages == [{"role": "user", "content": prompt}]
         body = run_api.request_body("chatgpt", messages)
-        assert set(body) == {"model", "messages", "reasoning", "usage"}
+        assert set(body) == {"model", "messages", "reasoning", "max_tokens", "usage"}
         assert body["model"] == run_api.API_MODELS["chatgpt"] and ":" not in body["model"]
