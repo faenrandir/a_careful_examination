@@ -52,7 +52,8 @@ then draws the figures from the same computation.
 weights with the prior, and writes `results.csv`, `summary.csv`, and `table.csv`; it exits 1 and
 names each bad row if validation fails. `uv run analysis/hmk_eternity_alone/figures.py` then draws
 the figures. `build_dossier.py` writes the reviewer prompts; `review.py check <reply.md>…`
-validates replies (§V.25): exit 0 if all pass, 1 with a correction message, 2 to discard.
+validates replies (§V.25): exit 0 if all pass, 1 with a correction message, 2 to discard. `run_api.py
+run|correct <model> <stance> <n>` runs an API reviewer through OpenRouter and saves its reply.
 
 ### I.9 — Statement export command
 

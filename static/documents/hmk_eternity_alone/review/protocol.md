@@ -14,11 +14,15 @@ much the conclusion depends on who does the judging.
 
 ## 2. Design
 
-- **Models:** Claude (Anthropic), ChatGPT (OpenAI), and Gemini (Google). Each runs in its
-  vendor's own chat app. Before the first run, the person running the reviews chooses one named
-  model per vendor, the strongest they can use for all nine of that vendor's runs, and turns off
-  any automatic model picker. All nine runs use that model, and the model name shown in the app is
-  recorded for every run.
+- **Models:** one named model per vendor, used for all nine of that vendor's runs, at high
+  reasoning effort:
+  - Claude (Anthropic): Claude Fable 5.2, in an incognito chat at claude.ai;
+  - ChatGPT (OpenAI): GPT-6.3 Astra (`openai/gpt-6.3-astra`), through the OpenRouter API by
+    `analysis/hmk_eternity_alone/run_api.py`, because the free ChatGPT app cannot pin a model;
+  - Gemini (Google): the strongest named model in Google AI Studio's model menu, chosen before the
+    first Gemini run and named here.
+
+  The model name shown in the app, or returned by the API, is recorded for every run.
 - **Stances:** pro (moderately inclined toward eternity-only), neutral, and con (moderately
   inclined toward time-and-eternity). The stance paragraphs are the only difference between
   `prompt_pro.md`, `prompt_neutral.md`, and `prompt_con.md`.
@@ -53,21 +57,28 @@ The curator wrote the facts and the cluster descriptions. A reviewer never sees:
 
 ## 4. Running a review
 
-1. Open a new chat with memory and personalization off:
-   - Claude: an incognito chat at claude.ai, with web search turned off in the tools menu.
-   - ChatGPT: a Temporary Chat, with memory off and web search not selected.
-   - Gemini: a new chat in Google AI Studio, with "Grounding with Google Search" and every other
-     tool turned off. Use AI Studio, not the Gemini app, because the app may search on its own.
+1. Start each run fresh, with memory and personalization off:
+   - Claude: an incognito chat at claude.ai, outside any project, with Claude Fable 5.2 selected,
+     extended thinking on at its high setting, and web search, connectors, and every other tool
+     turned off in the tools menu.
+   - ChatGPT: `python3 analysis/hmk_eternity_alone/run_api.py run chatgpt <stance> <n>`, which
+     sends the request with no system prompt, tools, or web search, and saves the reply and the
+     full exchange in `responses/`.
+   - Gemini: a new chat in Google AI Studio, with the chosen model selected, thinking at its high
+     setting, and "Grounding with Google Search" and every other tool turned off. Use AI Studio,
+     not the Gemini app, which offers only an automatic model choice and may search on its own.
 2. Never run a review inside the site's repository or in a coding agent that can read it. Project
    instruction files, memory, and the published first version would leak into the review.
-3. Attach the prompt file for the run's stance to the first message, whose only text is "Follow
-   the instructions in the attached file." Every run is delivered this way.
+3. In the apps, attach the prompt file for the run's stance to the first message, whose only text
+   is "Follow the instructions in the attached file." The API has no attachments, so `run_api.py`
+   sends the prompt file's text itself as the only message.
 4. Copy the whole reply and save it as `responses/<model>_<stance>_r<n>.md`. Use `claude`,
    `chatgpt`, or `gemini` for the model, `pro`, `neutral`, or `con` for the stance, and 1, 2, or 3
-   for the repeat.
+   for the repeat. `run_api.py` saves API replies itself.
 5. Run `python3 analysis/hmk_eternity_alone/review.py check <file>`.
-   - If it prints a correction message, send that message, unchanged, to the same chat. Then
-     replace the file with the corrected reply and record the correction in `run_log.csv`.
+   - If it prints a correction message, send that message, unchanged, to the same chat, replace
+     the file with the corrected reply, and record the correction in `run_log.csv`. For an API
+     run, `run_api.py correct chatgpt <stance> <n>` sends the message and replaces the file.
    - If it says to discard the reply, or if the app shows any sign of web search, citations, or
      tool use, delete the file and run that repeat again in a new chat. Record the discarded
      attempt in `run_log.csv`.
@@ -235,6 +246,13 @@ is now attached to a fixed one-line message, for all three models alike, instead
 step 3). Each vendor's runs now use one named model chosen in advance, with automatic model
 pickers off, so that the repeat term measures sampling alone (§2). The prompt files and their hash
 are unchanged.
+
+**Second amendment before any run, 15 December 2026.** The free Gemini app offers only an
+automatic model choice and free ChatGPT offers none, so neither can meet the first amendment's
+one-model rule. Claude now runs as Claude Fable 5.2 at claude.ai, GPT as GPT-6.3 Astra through
+the OpenRouter API, and Gemini as a model chosen in AI Studio's menu, all at high reasoning effort
+(§2, §4). The routes differ: the apps add their own system prompts, and the API run adds none. The
+prompt files and their hash are unchanged.
 
 ## 8. Deviations
 

@@ -147,3 +147,18 @@ def test_reply_validation():
     assert check(_reply(q3="Yes, I searched."))[1], "a reported search must be fatal"
     assert review.run_name(Path("gemini_con_r3.md")) == {"model": "gemini", "stance": "con", "repeat": 3}
     assert review.run_name(Path("gemini_skeptic_r3.md")) is None
+
+
+def test_api_run_sends_only_the_prompt():
+    """§V.24: an API run sends the stance's prompt file unchanged as the only message, to a pinned
+    model, with no system prompt, tools, plugins, or web search."""
+    sys.path.insert(0, str(REPO_ROOT / "analysis" / "hmk_eternity_alone"))
+    import run_api
+
+    for stance in build_dossier.STANCES:
+        messages = run_api.first_messages(stance)
+        prompt = (build_dossier.REVIEW_DIR / f"prompt_{stance}.md").read_text(encoding="utf-8")
+        assert messages == [{"role": "user", "content": prompt}]
+        body = run_api.request_body("chatgpt", messages)
+        assert set(body) == {"model", "messages", "reasoning", "usage"}
+        assert body["model"] == run_api.API_MODELS["chatgpt"] and ":" not in body["model"]
