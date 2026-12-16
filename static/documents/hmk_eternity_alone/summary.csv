@@ -23,5 +23,8 @@ share_model,0.141,Share of the variance in log posterior odds due to model
 share_stance,0.558,Share of the variance in log posterior odds due to stance
 share_interaction,0.278,Share of the variance in log posterior odds due to interaction
 share_repeat,0.023,Share of the variance in log posterior odds due to repeat
+exploratory_drop_c14,0.025,"Exploratory, not registered: pooled posterior with C14 dropped as a repeat of C04"
+exploratory_merge_c03_c05,0.074,"Exploratory, not registered: pooled posterior with C03, C04 and C05 merged into their strongest, and C14 dropped"
+exploratory_merge_c01_c05,0.086,"Exploratory, not registered: pooled posterior with C01 to C05 merged into their strongest, and C14 dropped"
 breakeven_prior,0.883,Starting probability that would give a 50% posterior with the pooled weights
 breakeven_top_weight,95.564,"Weight the cluster most favorable to EO (Poem, lines 1–4) would need for a 50% posterior"

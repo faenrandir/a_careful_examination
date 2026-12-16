@@ -53,6 +53,16 @@ VERIFICATION = ("transcript", "retrieved", "secondary", "site-notes")
 STANCES = ("relies", "reports", "betrothal", "time-and-eternity", "this-life-effect", "base-rate")
 RELATIONS = ("frames", "echoes", "retracts")
 MODEL_LABEL = {"claude": "Claude Fable 5.2", "chatgpt": "GPT-6.3 Astra", "gemini": "Gemini 4 Argon"}
+# Exploratory only, chosen after the runs from the reviewers' flags and not part of the registered
+# protocol: every run flagged that these letter clusters tell one story and that C14 repeats C04.
+# Each case keeps the strongest cluster of a merged group (in signed log2) and drops the others.
+EXPLORATORY = (
+    ("drop_c14", (), ("C14",), "C14 dropped as a repeat of C04"),
+    ("merge_c03_c05", ("C03", "C04", "C05"), ("C14",),
+     "C03, C04 and C05 merged into their strongest, and C14 dropped"),
+    ("merge_c01_c05", ("C01", "C02", "C03", "C04", "C05"), ("C14",),
+     "C01 to C05 merged into their strongest, and C14 dropped"),
+)
 UNRATED_LABEL = {"prior": "Starting probability (not rated as evidence)",
                  "commentary": "Modern commentary (not rated)"}
 
@@ -250,6 +260,14 @@ def pool(runs: list[dict]) -> dict:
     return {"log2_odds": grand, "prior": mean(r["prior"] for r in runs),
             "clusters": {c: mean(r["clusters"][c] for r in runs) for c in codes},
             "cell": cell, "by_model": by_model, "by_stance": by_stance, "ss": ss}
+
+
+def merged_posterior(run: dict, merge: tuple[str, ...], drop: tuple[str, ...]) -> float:
+    """A run's log2 posterior odds with the clusters in `merge` replaced by the strongest of them
+    and the clusters in `drop` left out (exploratory; see EXPLORATORY)."""
+    kept = {c: v for c, v in run["clusters"].items() if c not in merge and c not in drop}
+    merged = max((run["clusters"][c] for c in merge), key=abs, default=0.0)
+    return run["prior"] + sum(kept.values()) + merged
 
 
 def runs(data: dict) -> list[dict]:
@@ -452,6 +470,9 @@ def summary(data: dict, rs: list[dict], pooled: dict) -> list[dict[str, str]]:
           for s in build_dossier.STANCES),
         *((f"share_{k}", ss[k] / ss["total"], f"Share of the variance in log posterior odds due to {k}")
           for k in ("model", "stance", "interaction", "repeat")),
+        *((f"exploratory_{key}", prob(mean(merged_posterior(r, merge, drop) for r in rs)),
+           f"Exploratory, not registered: pooled posterior with {what}")
+          for key, merge, drop, what in EXPLORATORY),
         ("breakeven_prior", prob(-evidence), "Starting probability that would give a 50% posterior with the pooled weights"),
         ("breakeven_top_weight", 2 ** (pooled["clusters"][top] - pooled["log2_odds"]),
          f"Weight the cluster most favorable to EO ({labels[top]}) would need for a 50% posterior"),
