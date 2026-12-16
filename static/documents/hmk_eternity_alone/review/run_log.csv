@@ -1,2 +1,10 @@
 run,date,app,model_shown,settings,search_seen,corrections,notes
 chatgpt_neutral_r1,2026-12-15,OpenRouter API,openai/gpt-6.3-astra via OpenAI,"reasoning.effort=high; max_tokens=48000; no system prompt, tools, or web search",no,0,cost $0.2422; 745 reasoning tokens
+chatgpt_pro_r1,2026-12-15,OpenRouter API,openai/gpt-6.3-astra via OpenAI,"reasoning.effort=high; max_tokens=48000; no system prompt, tools, or web search",no,0,cost $0.2291; 391 reasoning tokens
+chatgpt_pro_r2,2026-12-15,OpenRouter API,openai/gpt-6.3-astra via OpenAI,"reasoning.effort=high; max_tokens=48000; no system prompt, tools, or web search",no,0,cost $0.1314; 551 reasoning tokens
+chatgpt_pro_r3,2026-12-15,OpenRouter API,openai/gpt-6.3-astra via OpenAI,"reasoning.effort=high; max_tokens=48000; no system prompt, tools, or web search",no,0,cost $0.1367; 534 reasoning tokens
+chatgpt_neutral_r2,2026-12-15,OpenRouter API,openai/gpt-6.3-astra via OpenAI,"reasoning.effort=high; max_tokens=48000; no system prompt, tools, or web search",no,0,cost $0.1400; 617 reasoning tokens
+chatgpt_neutral_r3,2026-12-16,OpenRouter API,openai/gpt-6.3-astra via OpenAI,"reasoning.effort=high; max_tokens=48000; no system prompt, tools, or web search",no,0,cost $0.1475; 883 reasoning tokens
+chatgpt_con_r1,2026-12-16,OpenRouter API,openai/gpt-6.3-astra via OpenAI,"reasoning.effort=high; max_tokens=48000; no system prompt, tools, or web search",no,0,cost $0.2334; 443 reasoning tokens
+chatgpt_con_r2,2026-12-16,OpenRouter API,openai/gpt-6.3-astra via OpenAI,"reasoning.effort=high; max_tokens=48000; no system prompt, tools, or web search",no,0,cost $0.1559; 1034 reasoning tokens
+chatgpt_con_r3,2026-12-16,OpenRouter API,openai/gpt-6.3-astra via OpenAI,"reasoning.effort=high; max_tokens=48000; no system prompt, tools, or web search",no,0,cost $0.1480; 813 reasoning tokens
