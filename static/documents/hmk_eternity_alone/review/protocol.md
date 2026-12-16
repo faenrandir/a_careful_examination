@@ -15,14 +15,12 @@ much the conclusion depends on who does the judging.
 ## 2. Design
 
 - **Models:** one named model per vendor, used for all nine of that vendor's runs, at high
-  reasoning effort:
-  - Claude (Anthropic): Claude Fable 5.2, in an incognito chat at claude.ai;
-  - ChatGPT (OpenAI): GPT-6.3 Astra (`openai/gpt-6.3-astra`), through the OpenRouter API by
-    `analysis/hmk_eternity_alone/run_api.py`, because the free ChatGPT app cannot pin a model;
-  - Gemini (Google): the strongest named model in Google AI Studio's model menu, chosen before the
-    first Gemini run and named here.
+  reasoning effort, through the OpenRouter API by `analysis/hmk_eternity_alone/run_api.py`:
+  - Claude (Anthropic): Claude Fable 5.2 (`anthropic/claude-fable-5.2`);
+  - ChatGPT (OpenAI): GPT-6.3 Astra (`openai/gpt-6.3-astra`);
+  - Gemini (Google): Gemini 4 Argon (`google/gemini-4-argon`).
 
-  The model name shown in the app, or returned by the API, is recorded for every run.
+  The model and provider returned by the API are recorded for every run.
 - **Stances:** pro (moderately inclined toward eternity-only), neutral, and con (moderately
   inclined toward time-and-eternity). The stance paragraphs are the only difference between
   `prompt_pro.md`, `prompt_neutral.md`, and `prompt_con.md`.
@@ -57,38 +55,28 @@ The curator wrote the facts and the cluster descriptions. A reviewer never sees:
 
 ## 4. Running a review
 
-1. Start each run fresh, with memory and personalization off:
-   - Claude: an incognito chat at claude.ai, outside any project, with Claude Fable 5.2 selected,
-     extended thinking on at its high setting, and web search, connectors, and every other tool
-     turned off in the tools menu.
-   - ChatGPT: `python3 analysis/hmk_eternity_alone/run_api.py run chatgpt <stance> <n>`, which
-     sends the request with no system prompt, tools, or web search, and saves the reply and the
-     full exchange in `responses/`.
-   - Gemini: a new chat in Google AI Studio, with the chosen model selected, thinking at its high
-     setting, and "Grounding with Google Search" and every other tool turned off. Use AI Studio,
-     not the Gemini app, which offers only an automatic model choice and may search on its own.
-2. Never run a review inside the site's repository or in a coding agent that can read it. Project
-   instruction files, memory, and the published first version would leak into the review.
-3. In the apps, attach the prompt file for the run's stance to the first message, whose only text
-   is "Follow the instructions in the attached file." The API has no attachments, so `run_api.py`
-   sends the prompt file's text itself as the only message.
-4. Copy the whole reply and save it as `responses/<model>_<stance>_r<n>.md`. Use `claude`,
+1. Run `python3 analysis/hmk_eternity_alone/run_api.py run <model> <stance> <n>`, with `claude`,
    `chatgpt`, or `gemini` for the model, `pro`, `neutral`, or `con` for the stance, and 1, 2, or 3
-   for the repeat. `run_api.py` saves API replies itself.
-5. Run `python3 analysis/hmk_eternity_alone/review.py check <file>`.
-   - If it prints a correction message, send that message, unchanged, to the same chat, replace
-     the file with the corrected reply, and record the correction in `run_log.csv`. For an API
-     run, `run_api.py correct chatgpt <stance> <n>` sends the message and replaces the file.
-   - If it says to discard the reply, or if the app shows any sign of web search, citations, or
-     tool use, delete the file and run that repeat again in a new chat. Record the discarded
-     attempt in `run_log.csv`.
-6. Add one row to `run_log.csv` for the run. Its columns: the file stem, the date, the app, the
-   model name as shown, the settings used, whether any search was seen (`no` or a description),
-   the number of corrections, and notes.
+   for the repeat. Each run is a new conversation with no memory, system prompt, tools, or web
+   search.
+2. Never run a review in a coding agent or chat that can read the site's repository. Project
+   instruction files, memory, and the published first version would leak into the review.
+3. The prompt file's text for the run's stance is the only message. Nothing is added.
+4. The script saves the reply as `responses/<model>_<stance>_r<n>.md` and the full exchange
+   (requests, raw responses, served model, provider, token use, cost) beside it as `.json`.
+5. The script then runs `review.py check` on the reply (§V.25).
+   - If it prints a correction message, `run_api.py correct <model> <stance> <n>` sends that
+     message, unchanged, in the same conversation and replaces the reply.
+   - If it says to discard the reply, or if the reply shows any sign of web search, citations, or
+     tool use, delete the `.md` and `.json` files and run that repeat again. The discarded
+     attempt's row stays in `run_log.csv`.
+6. The script writes one row per run in `run_log.csv`: the file stem, the date, the route, the
+   served model and provider, the settings, whether any search was seen, the number of
+   corrections, and the cost and reasoning tokens.
 7. Never show one reviewer's reply to another reviewer.
 
-These steps can't technically stop a chat app from using the internet. The reply's disclosure
-answers and the app's own indicators are the only checks. This is a limitation of the design.
+The requests carry no tools and no web-search option, so a reviewer cannot search. The reply's
+disclosure answers still record whether the model recognized the material from its training.
 
 ## 5. Validation
 
@@ -253,6 +241,12 @@ one-model rule. Claude now runs as Claude Fable 5.2 at claude.ai, GPT as GPT-6.3
 the OpenRouter API, and Gemini as a model chosen in AI Studio's menu, all at high reasoning effort
 (§2, §4). The routes differ: the apps add their own system prompts, and the API run adds none. The
 prompt files and their hash are unchanged.
+
+**Third amendment, 16 December 2026.** Made after the nine GPT runs and before any Claude or Gemini
+run. Claude (Fable 5.2) and Gemini (Gemini 4 Argon) now run through the OpenRouter API by the same
+script as GPT, so all three models receive the same single message, with no app system prompt, at
+the same reasoning effort (§2, §4). This removes the difference in route that the second amendment
+noted. The GPT runs are unaffected. The prompt files and their hash are unchanged.
 
 ## 8. Deviations
 

@@ -4,13 +4,14 @@
     python3 analysis/hmk_eternity_alone/run_api.py run chatgpt neutral 1
     python3 analysis/hmk_eternity_alone/run_api.py correct chatgpt neutral 1
 
+<model> is claude, chatgpt, or gemini.
+
 `run` sends the stance's prompt file, unchanged, as the only message: no system prompt, no tools,
 no web search. It saves the reply as responses/<model>_<stance>_r<n>.md, where review.py reads
 it, and the whole exchange (requests, raw responses, served model, provider, token use) beside it
 as <model>_<stance>_r<n>.json, and writes its row in run_log.csv. `correct` checks the reply with review.py and, if it has problems,
-sends the correction message in the same conversation and replaces the reply. Only models listed
-in API_MODELS run here; the others run in their vendors' apps (protocol §4). Standard library only
-(§C.6).
+sends the correction message in the same conversation and replaces the reply. All three reviewer models
+run here (protocol §2). Standard library only (§C.6).
 """
 
 from __future__ import annotations
@@ -28,7 +29,8 @@ import build_dossier
 import review
 
 URL = "https://openrouter.ai/api/v1/chat/completions"
-API_MODELS = {"chatgpt": "openai/gpt-6.3-astra"}
+API_MODELS = {"claude": "anthropic/claude-fable-5.2", "chatgpt": "openai/gpt-6.3-astra",
+              "gemini": "google/gemini-4-argon"}
 EFFORT = "high"
 # Caps reasoning plus reply. OpenRouter holds credit for the maximum before it answers, so an
 # uncapped request can be refused (402) even when the reply would cost far less.
