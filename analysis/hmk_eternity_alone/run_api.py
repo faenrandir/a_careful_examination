@@ -7,7 +7,7 @@
 `run` sends the stance's prompt file, unchanged, as the only message: no system prompt, no tools,
 no web search. It saves the reply as responses/<model>_<stance>_r<n>.md, where review.py reads
 it, and the whole exchange (requests, raw responses, served model, provider, token use) beside it
-as <model>_<stance>_r<n>.json. `correct` checks the reply with review.py and, if it has problems,
+as <model>_<stance>_r<n>.json, and writes its row in run_log.csv. `correct` checks the reply with review.py and, if it has problems,
 sends the correction message in the same conversation and replaces the reply. Only models listed
 in API_MODELS run here; the others run in their vendors' apps (protocol §4). Standard library only
 (§C.6).
@@ -15,6 +15,8 @@ in API_MODELS run here; the others run in their vendors' apps (protocol §4). St
 
 from __future__ import annotations
 
+import csv
+import datetime
 import json
 import os
 import sys
@@ -75,6 +77,36 @@ def exchange(model: str, messages: list[dict], record: dict) -> str:
     return choice["message"]["content"]
 
 
+def log(record: dict, corrections: int) -> None:
+    """Add or update this run's row in run_log.csv (protocol §4, step 6)."""
+    path = build_dossier.REVIEW_DIR / "run_log.csv"
+    stem = f"{record['model']}_{record['stance']}_r{record['repeat']}"
+    first = record["exchanges"][0]
+    raw = first["response"]
+    cost = sum(x["response"].get("usage", {}).get("cost", 0) for x in record["exchanges"])
+    reasoning = sum(x["response"].get("usage", {}).get("completion_tokens_details", {})
+                    .get("reasoning_tokens", 0) for x in record["exchanges"])
+    row = {"run": stem, "date": datetime.date.today().isoformat(), "app": "OpenRouter API",
+           "model_shown": f"{raw.get('model')} via {raw.get('provider')}",
+           "settings": f"reasoning.effort={EFFORT}; max_tokens={MAX_TOKENS}; "
+                       "no system prompt, tools, or web search",
+           "search_seen": "no", "corrections": str(corrections),
+           "notes": f"cost ${cost:.4f}; {reasoning} reasoning tokens"}
+    with path.open(encoding="utf-8", newline="") as f:
+        reader = csv.DictReader(f)
+        fields, rows = reader.fieldnames, list(reader)
+    for i, r in enumerate(rows):
+        if r["run"] == stem and r["date"] == row["date"] and r["app"] == row["app"]:
+            rows[i] = row
+            break
+    else:
+        rows.append(row)
+    with path.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+
+
 def run(model: str, stance: str, repeat: int) -> int:
     md, js = paths(model, stance, repeat)
     if md.exists() or js.exists():
@@ -85,6 +117,7 @@ def run(model: str, stance: str, repeat: int) -> int:
     md.parent.mkdir(parents=True, exist_ok=True)
     md.write_text(reply, encoding="utf-8")
     js.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
+    log(record, 0)
     return review.check(md)
 
 
@@ -102,6 +135,7 @@ def correct(model: str, stance: str, repeat: int) -> int:
     md.write_text(reply, encoding="utf-8")
     js.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"corrections so far: {len(record['exchanges']) - 1}")
+    log(record, len(record["exchanges"]) - 1)
     return review.check(md)
 
 

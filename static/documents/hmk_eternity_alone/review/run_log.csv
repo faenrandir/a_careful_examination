@@ -1,1 +1,2 @@
 run,date,app,model_shown,settings,search_seen,corrections,notes
+chatgpt_neutral_r1,2026-12-15,OpenRouter API,openai/gpt-6.3-astra via OpenAI,"reasoning.effort=high; max_tokens=48000; no system prompt, tools, or web search",no,0,cost $0.2422; 745 reasoning tokens
