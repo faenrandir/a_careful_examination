@@ -29,7 +29,7 @@ import io
 import math
 import sys
 from pathlib import Path
-from statistics import mean
+from statistics import mean, median
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_dossier  # noqa: E402
@@ -63,6 +63,9 @@ EXPLORATORY = (
     ("merge_c01_c05", ("C01", "C02", "C03", "C04", "C05"), ("C14",),
      "C01 to C05 merged into their strongest, and C14 dropped"),
 )
+# Sensitivity only, added after the runs and not part of the registered protocol: the pooled
+# evidence applied to these starting probabilities instead of the reviewers' own.
+SENSITIVITY_PRIORS = (0.05, 0.25, 0.5, 0.75)
 UNRATED_LABEL = {"prior": "Starting probability (not rated as evidence)",
                  "commentary": "Modern commentary (not rated)"}
 
@@ -262,6 +265,24 @@ def pool(runs: list[dict]) -> dict:
             "cell": cell, "by_model": by_model, "by_stance": by_stance, "ss": ss}
 
 
+def sensitivity(runs: list[dict], pooled: dict) -> dict:
+    """Checks reported beside the registered estimate and not part of it (§V.26): two other pooling
+    rules over all runs and over the neutral runs, the pool without each model, and the pooled
+    evidence applied to the starting probabilities in SENSITIVITY_PRIORS."""
+    probs = [prob(posterior(r)) for r in runs]
+    neutral = [prob(posterior(r)) for r in runs if r["stance"] == "neutral"]
+    evidence = sum(pooled["clusters"].values())
+    models = list(dict.fromkeys(r["model"] for r in runs))
+    return {
+        "linear": mean(probs),
+        "median": median(probs),
+        "neutral_linear": mean(neutral),
+        "neutral_median": median(neutral),
+        "without": {m: prob(mean(posterior(r) for r in runs if r["model"] != m)) for m in models},
+        "from_prior": {p: prob(math.log2(odds(p)) + evidence) for p in SENSITIVITY_PRIORS},
+    }
+
+
 def merged_posterior(run: dict, merge: tuple[str, ...], drop: tuple[str, ...]) -> float:
     """A run's log2 posterior odds with the clusters in `merge` replaced by the strongest of them
     and the clusters in `drop` left out (exploratory; see EXPLORATORY)."""
@@ -447,6 +468,7 @@ def summary(data: dict, rs: list[dict], pooled: dict) -> list[dict[str, str]]:
     evidence = part["letter"] + part["other"]
     top = max(pooled["clusters"], key=lambda c: pooled["clusters"][c])
     ss = pooled["ss"]
+    sens = sensitivity(rs, pooled)
     rows = [
         ("runs", len(rs), "Reviewer runs pooled (models × stances × repeats)"),
         ("prior", prob(pooled["prior"]), "Pooled starting probability of eternity-only (mean of the runs' log odds)"),
@@ -473,6 +495,21 @@ def summary(data: dict, rs: list[dict], pooled: dict) -> list[dict[str, str]]:
         *((f"exploratory_{key}", prob(mean(merged_posterior(r, merge, drop) for r in rs)),
            f"Exploratory, not registered: pooled posterior with {what}")
           for key, merge, drop, what in EXPLORATORY),
+        ("sensitivity_linear", sens["linear"],
+         "Sensitivity, not registered: mean of the runs' posterior probabilities"),
+        ("sensitivity_median", sens["median"],
+         "Sensitivity, not registered: median of the runs' posterior probabilities"),
+        ("sensitivity_neutral_linear", sens["neutral_linear"],
+         "Sensitivity, not registered: mean of the neutral runs' posterior probabilities"),
+        ("sensitivity_neutral_median", sens["neutral_median"],
+         "Sensitivity, not registered: median of the neutral runs' posterior probabilities"),
+        *((f"sensitivity_without_{m}", sens["without"][m],
+           f"Sensitivity, not registered: pooled posterior without the {MODEL_LABEL[m]} runs")
+          for m in review.MODELS),
+        *((f"sensitivity_prior_{round(100 * p):02d}", sens["from_prior"][p],
+           f"Sensitivity, not registered: posterior from a starting probability of "
+           f"{round(100 * p)}% with the pooled weights")
+          for p in SENSITIVITY_PRIORS),
         ("breakeven_prior", prob(-evidence), "Starting probability that would give a 50% posterior with the pooled weights"),
         ("breakeven_top_weight", 2 ** (pooled["clusters"][top] - pooled["log2_odds"]),
          f"Weight the cluster most favorable to EO ({labels[top]}) would need for a 50% posterior"),

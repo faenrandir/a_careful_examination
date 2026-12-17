@@ -67,6 +67,28 @@ def test_pooling_is_the_mean_of_the_runs_log_odds():
         assert abs(pooled["ss"][k] - v) < 1e-9, (k, pooled["ss"][k])
 
 
+def test_sensitivity_rows_come_from_the_same_runs():
+    """§V.26: the sensitivity rows are the mean and median of the runs' probabilities, over all runs
+    and over the neutral runs, the pool without each model, and the pooled weights applied to other
+    starting probabilities."""
+    # log2 posterior odds: m1 neutral 0, m1 pro 2, m2 neutral -2, m2 pro 4; one cluster, prior 0.
+    logs = {("m1", "neutral"): 0, ("m1", "pro"): 2, ("m2", "neutral"): -2, ("m2", "pro"): 4}
+    runs = [{"model": m, "stance": s, "prior": 0.0, "clusters": {"K": v}} for (m, s), v in logs.items()]
+    pooled = weights.pool(runs)
+    assert abs(pooled["log2_odds"] - 1) < 1e-12
+    sens = weights.sensitivity(runs, pooled)
+    p = {k: weights.prob(v) for k, v in logs.items()}
+    assert abs(sens["linear"] - sum(p.values()) / 4) < 1e-12
+    assert abs(sens["median"] - (p[("m1", "neutral")] + p[("m1", "pro")]) / 2) < 1e-12
+    assert abs(sens["neutral_linear"] - (p[("m1", "neutral")] + p[("m2", "neutral")]) / 2) < 1e-12
+    assert abs(sens["neutral_median"] - sens["neutral_linear"]) < 1e-12
+    assert abs(sens["without"]["m1"] - weights.prob(1)) < 1e-12
+    assert abs(sens["without"]["m2"] - weights.prob(1)) < 1e-12
+    # The pooled evidence is 1 in log2 (odds × 2), so a 50% start ends at 2/3 and 25% at 2/5.
+    assert abs(sens["from_prior"][0.5] - 2 / 3) < 1e-12
+    assert abs(sens["from_prior"][0.25] - 0.4) < 1e-12
+
+
 def test_results_regenerate_from_inputs():
     """§V.17: weights.py reproduces every output file byte for byte."""
     for name, text in weights.outputs(weights.load()).items():

@@ -49,6 +49,9 @@ Test: tests/test_hmk_eternity_alone.py::test_reply_validation
 
 Each run's log posterior odds is its starting log odds plus its clusters' signed log weights, where
 a one-row cluster takes its row's rating. The pooled log odds is the mean over runs, and the model,
-stance, model × stance, and repeat sums of squares add to the total.
+stance, model × stance, and repeat sums of squares add to the total. The unregistered sensitivity
+rows come from the same runs: the mean and median of the runs' probabilities, over all runs and over
+the neutral runs, the pool without each model, and the pooled cluster weights applied to other
+starting probabilities.
 
 Test: tests/test_hmk_eternity_alone.py::test_pooling_is_the_mean_of_the_runs_log_odds
