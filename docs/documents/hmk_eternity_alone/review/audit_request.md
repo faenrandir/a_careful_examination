@@ -317,15 +317,15 @@ Context:
 
 ### X17. Emma Smith, 1845, as reported in 1892
 
-Dan Vogel, in the 2016 exchange, summarizing a handwritten statement by Lucy Meserve Smith dated 18 May 1892, which reports what Emma Smith, Joseph's first wife, told her in 1845. Emma Smith publicly denied that Joseph practiced plural marriage.
+A handwritten statement by Lucy Meserve Smith dated 18 May 1892, reporting what Emma Smith, Joseph's first wife, told her in Nauvoo, as quoted by Brian Hales in the 2016 exchange with Dan Vogel. The bracketed words are Hales's, and his added emphasis is not shown. Vogel, in the same exchange, dates the conversation to 1845. Emma Smith publicly denied that Joseph practiced plural marriage.
 
-Source: Dan Vogel, Hales–Vogel exchange #3 (summer 2016), PDF p. 23.
+Source: Lucy Meserve Smith, statement, 18 May 1892, quoted by Brian Hales, Hales–Vogel exchange #3 (summer 2016), PDF p. 31.
 
-Phrase rated: “who was told by Emma Smith in 1845 that Joseph Smith only married for eternity and never for time”
+Phrase rated: “they [Joseph's plural wives] were only sealed for eternity, they were not to live with them and have children”
 
 Context:
 
-> Lucy Meserve Smith, handwritten statement dated May 18, 1892, who was told by Emma Smith in 1845 that Joseph Smith only married for eternity and never for time
+> "Emma had told me... they [Joseph's plural wives] were only sealed for eternity, they were not to live with them and have children."
 
 ### X20. Helen, 1882 pamphlet: plural marriage as "a spiritual order"
 
@@ -393,7 +393,7 @@ Key passage: “But the document is also an autograph in her own hand and can’
 
 ## 8. Starting probability
 
-Joseph Smith was sealed during his lifetime to roughly twenty women who had no living husband at the time (counts vary with how the wives are listed). The group includes widows as well as women who had never married. Many of them left no surviving account of the terms of their sealing. The 1881 letter is left out of this section because its rows are rated in Section 5. None of the other sources gathered for this review, which are not an exhaustive search of the record, describes any of those sealings as eternity-only. In X01, Hales says that the women reported as sealed "for eternity" all had legal husbands, and he asks about the previously unmarried women, who are one part of this group. Rows X01 to X03 are the sources found on how common eternity-only sealings were. In setting the starting probability, consider how comparable these women are to Helen, how complete the surviving record is, and how likely an eternity-only sealing would have been to leave a record that survives.
+Joseph Smith was sealed during his lifetime to roughly twenty women who had no living husband at the time (counts vary with how the wives are listed). The group includes widows as well as women who had never married. Many of them left no surviving account of the terms of their sealing. The 1881 letter is left out of this section because its rows are rated in Section 5. X17 reports Emma Smith saying that Joseph Smith's plural wives "were only sealed for eternity"; it is left out of this section because it is rated in Section 6. None of the other sources gathered for this review, which are not an exhaustive search of the record, describes any of those sealings as eternity-only. In X01, Hales says that the women reported as sealed "for eternity" all had legal husbands, and he asks about the previously unmarried women, who are one part of this group. Rows X01 to X03 are the sources found on how common eternity-only sealings were. In setting the starting probability, consider how comparable these women are to Helen, how complete the surviving record is, and how likely an eternity-only sealing would have been to leave a record that survives.
 
 ### X01. Brian Hales, 2016
 

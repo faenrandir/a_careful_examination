@@ -1,0 +1,5 @@
+model,runs,posterior_first,posterior_repeat,posterior_change_log2,prior_first,prior_repeat,prior_change_log2,x17_first,x17_repeat
+Claude Fable 5.2,9,0.82%,0.58%,-0.49,12%,13%,0.21,1.2× → EO,1.26× → EO
+GPT-6.3 Astra,9,12%,14%,0.24,17%,18%,0.06,1.28× → EO,1.53× → EO
+Gemini 4 Argon,9,1.1%,0.72%,-0.56,16%,16%,-0.01,1.28× → EO,1.37× → EO
+All models,27,2.2%,1.9%,-0.27,15%,16%,0.09,1.25× → EO,1.38× → EO

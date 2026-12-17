@@ -1,19 +1,19 @@
 cluster,section,label,rows,description,favors,log2,weight,range,range_neutral,runs_eo,runs_te
-C01,letter,"Poem, lines 1–4",L12 L13 L14 L15 L16 L17,"The poem's first four lines, in which Helen, writing in 1881, says what she thought at the time the sealing would mean for this life and for eternity.",eo,1.134,2.19× → EO,2× → TE to 4× → EO,1.4× → TE to 3× → EO,24,3
-C02,letter,Purpose and promises,L01 L06 L25 L26 L29,Statements of why the sealing was proposed and what was promised with it.,eo,0.238,1.18× → EO,1.2× → TE to 2.5× → EO,1.0× to 1.2× → EO,14,4
-C03,letter,What she says she understood or foresaw,L11 L18 L21,Statements in the 1881 letter about what she says she understood or foresaw when the sealing was made.,te,-0.808,1.75× → TE,4.5× → TE to 1.25× → TE,2.7× → TE to 1.25× → TE,0,27
-C04,letter,"Life after the sealing, in the poem",L19 L20 L22 L23,Poem lines describing her circumstances after the sealing.,te,-0.868,1.82× → TE,4.5× → TE to 1.25× → TE,2.2× → TE to 1.25× → TE,0,27
-C05,letter,Her father's plural marriage and the teaching,L03 L04 L05 L09 L10,"Statements about her father's plural marriage, the teaching of the principle, and the older women her mother had seen take the same step.",te,-1.058,2.08× → TE,5.5× → TE to 1.45× → TE,3.5× → TE to 1.45× → TE,0,27
-C06,letter,Who proposed the sealing and how the family responded,L02 L07 L08 L27,Statements in the letter about who proposed the sealing and how Helen and her parents responded.,te,-0.266,1.2× → TE,2.6× → TE to 2× → EO,1.4× → TE to 1.0×,2,18
-C07,letter,"Consolation and later events, in the letter",L24 L28 L30,The poem's consolation and the letter's account of events after Joseph Smith's death.,te,-0.029,1.02× → TE,1.4× → TE to 1.2× → EO,1.0×,4,5
-C08,letter,Her age,L31,Single row L31.,eo,0.552,1.47× → EO,1.0× to 2× → EO,1.2× → EO to 1.6× → EO,26,0
-C09,other,The 1842 Whitney ceremony (Sarah Ann Whitney),X04,Single row X04.,te,-1.124,2.18× → TE,4× → TE to 1.5× → TE,2.5× → TE to 1.5× → TE,0,27
-C10,other,Heber C. Kimball's 1842 plural marriage,X05,Single row X05.,te,-0.060,1.04× → TE,1.5× → TE to 1.6× → EO,1.3× → TE to 1.0×,3,11
-C11,other,The 1888 biography's description of the sealing,X06 X07,Two phrases from one sentence of the 1888 biography.,te,-0.020,1.01× → TE,1.6× → TE to 1.4× → EO,1.2× → TE to 1.2× → EO,10,10
-C12,other,"Heber C. Kimball's letter, July 1843",X08,Single row X08.,te,-0.048,1.03× → TE,1.3× → TE to 1.0×,1.0×,0,5
-C13,other,"Catherine Lewis, 1848",X09 X10,Two parts of the statement Lewis attributes to an unnamed daughter of Kimball.,te,-0.736,1.67× → TE,3× → TE to 1.3× → EO,2× → TE to 1.0×,2,24
-C14,other,"Helen, 1882: the winter of 1843",X11,Single row X11.,te,-0.179,1.13× → TE,3× → TE to 2× → EO,1.5× → TE to 1.0×,6,14
-C15,other,"Helen, 1882 pamphlet",X12 X20,Two phrases from one paragraph of the 1882 pamphlet.,te,-0.030,1.02× → TE,2.3× → TE to 2× → EO,1.3× → TE to 1.2× → EO,13,9
-C16,other,"Helen, 1884 pamphlet",X13,Single row X13.,eo,0.002,1.0×,1.8× → TE to 1.3× → EO,1.0× to 1.2× → EO,6,4
-C17,other,"Helen, 1887 letter about Mary Elizabeth Lightner",X14,Single row X14.,eo,0.058,1.04× → EO,1.3× → TE to 1.5× → EO,1.0× to 1.1× → EO,6,3
-C18,other,"Emma Smith, 1845, as reported by Lucy Meserve Smith in 1892",X17,Single row X17.,eo,0.323,1.25× → EO,1.1× → EO to 1.4× → EO,1.15× → EO to 1.3× → EO,27,0
+C01,letter,"Poem, lines 1–4",L12 L13 L14 L15 L16 L17,"The poem's first four lines, in which Helen, writing in 1881, says what she thought at the time the sealing would mean for this life and for eternity.",eo,1.080,2.11× → EO,1.8× → TE to 4.2× → EO,1.2× → TE to 3.5× → EO,21,5
+C02,letter,Purpose and promises,L01 L06 L25 L26 L29,Statements of why the sealing was proposed and what was promised with it.,eo,0.251,1.19× → EO,1.2× → TE to 2.2× → EO,1.0× to 1.3× → EO,17,5
+C03,letter,What she says she understood or foresaw,L11 L18 L21,Statements in the 1881 letter about what she says she understood or foresaw when the sealing was made.,te,-0.806,1.75× → TE,3.5× → TE to 1.25× → TE,2.4× → TE to 1.25× → TE,0,27
+C04,letter,"Life after the sealing, in the poem",L19 L20 L22 L23,Poem lines describing her circumstances after the sealing.,te,-0.812,1.76× → TE,4.5× → TE to 1.25× → TE,1.9× → TE to 1.25× → TE,0,27
+C05,letter,Her father's plural marriage and the teaching,L03 L04 L05 L09 L10,"Statements about her father's plural marriage, the teaching of the principle, and the older women her mother had seen take the same step.",te,-1.066,2.09× → TE,5× → TE to 1.4× → TE,2.4× → TE to 1.6× → TE,0,27
+C06,letter,Who proposed the sealing and how the family responded,L02 L07 L08 L27,Statements in the letter about who proposed the sealing and how Helen and her parents responded.,te,-0.294,1.23× → TE,2.5× → TE to 1.2× → EO,1.6× → TE to 1.0×,1,19
+C07,letter,"Consolation and later events, in the letter",L24 L28 L30,The poem's consolation and the letter's account of events after Joseph Smith's death.,te,-0.049,1.03× → TE,1.8× → TE to 1.2× → EO,1.0×,4,7
+C08,letter,Her age,L31,Single row L31.,eo,0.479,1.39× → EO,1.0× to 1.85× → EO,1.0× to 1.4× → EO,24,0
+C09,other,The 1842 Whitney ceremony (Sarah Ann Whitney),X04,Single row X04.,te,-1.242,2.37× → TE,4× → TE to 1.8× → TE,2.5× → TE to 1.8× → TE,0,27
+C10,other,Heber C. Kimball's 1842 plural marriage,X05,Single row X05.,te,-0.100,1.07× → TE,2× → TE to 1.2× → EO,1.3× → TE to 1.0×,3,9
+C11,other,The 1888 biography's description of the sealing,X06 X07,Two phrases from one sentence of the 1888 biography.,te,-0.008,1.01× → TE,1.4× → TE to 1.35× → EO,1.0×,8,9
+C12,other,"Heber C. Kimball's letter, July 1843",X08,Single row X08.,te,-0.077,1.05× → TE,1.6× → TE to 1.0×,1.0×,0,4
+C13,other,"Catherine Lewis, 1848",X09 X10,Two parts of the statement Lewis attributes to an unnamed daughter of Kimball.,te,-0.862,1.82× → TE,4× → TE to 1.5× → EO,2.1× → TE to 1.1× → TE,1,26
+C14,other,"Helen, 1882: the winter of 1843",X11,Single row X11.,te,-0.236,1.18× → TE,2.5× → TE to 1.6× → EO,1.5× → TE to 1.0×,7,15
+C15,other,"Helen, 1882 pamphlet",X12 X20,Two phrases from one paragraph of the 1882 pamphlet.,te,-0.042,1.03× → TE,2× → TE to 1.7× → EO,1.2× → TE to 1.0×,12,8
+C16,other,"Helen, 1884 pamphlet",X13,Single row X13.,te,-0.023,1.02× → TE,2× → TE to 1.5× → EO,1.2× → TE to 1.15× → EO,7,6
+C17,other,"Helen, 1887 letter about Mary Elizabeth Lightner",X14,Single row X14.,eo,0.056,1.04× → EO,1.2× → TE to 1.5× → EO,1.0× to 1.2× → EO,7,5
+C18,other,"Emma Smith, 1845, as reported by Lucy Meserve Smith in 1892",X17,Single row X17.,eo,0.469,1.38× → EO,1.15× → EO to 1.65× → EO,1.15× → EO to 1.45× → EO,27,0

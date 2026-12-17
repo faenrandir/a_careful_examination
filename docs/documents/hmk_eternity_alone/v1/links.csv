@@ -1,0 +1,9 @@
+from_id,to_id,relation
+L12,L14,frames
+L14,L09,echoes
+L18,L11,echoes
+L22,L13,retracts
+L23,L16,retracts
+L20,L15,retracts
+L19,L17,retracts
+L29,L06,echoes
