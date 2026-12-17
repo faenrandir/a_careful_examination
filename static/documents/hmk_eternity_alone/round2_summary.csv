@@ -1,0 +1,17 @@
+key,value,meaning
+runs,42,Second-round runs
+posterior_baseline,0.055,"Pooled posterior, baseline arm (each model counts once)"
+posterior_holistic,0.106,"Pooled posterior, whole letter arm (each model counts once)"
+posterior_redacted,0.134,"Pooled posterior, redacted letter arm (each model counts once)"
+posterior_advocate,0.475,"Pooled posterior, advocate's dossier arm (each model counts once)"
+posterior_holistic_product,0.097,Pooled posterior from the whole-letter arm's starting probability and two ratios
+gap_letter_log2,0.666,"Whole-letter weight minus the baseline's letter clusters multiplied, pooled, in log2 (positive is toward EO)"
+gap_evidence_log2,0.788,The same for all the evidence
+coherence_log2,0.147,Whole-letter arm: stated overall log2 odds minus the product of its starting odds and two ratios
+redacted_letter_lr,3.716,Pooled weight of the redacted letter (EO over TE)
+predicted_redacted_letter_lr,3.937,The baseline's weight for the letter clusters the redacted arm keeps
+redaction_check,favors EO,Preregistered check: the redacted letter's pooled weight favors EO
+c01_baseline_lr,2.688,Pooled C01 weight in the baseline
+c01_redacted_lr,3.143,Pooled C01 weight in the redacted arm
+dossier_effect_log2,3.972,Advocate's-dossier pooled log2 odds minus the baseline's
+arms_above_half,none,Arms whose pooled posterior exceeds 50% (preregistered robustness rule)

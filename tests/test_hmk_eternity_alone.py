@@ -205,6 +205,25 @@ def test_api_run_sends_only_the_prompt():
             assert body["model"] == run_api.API_MODELS[model] and ":" not in body["model"]
 
 
+def test_provider_error_is_retried_not_saved(monkeypatch):
+    """§V.25: a response that ends in a provider error with no text is kept as a provider error and
+    the request is sent again; only the next response becomes the reply (§B.13)."""
+    sys.path.insert(0, str(REPO_ROOT / "analysis" / "hmk_eternity_alone"))
+    import run_api
+
+    error = {"model": "m", "provider": "p", "choices": [
+        {"finish_reason": "error", "message": {"role": "assistant", "content": None}}]}
+    good = {"model": "m", "provider": "p", "choices": [
+        {"finish_reason": "stop", "message": {"role": "assistant", "content": "the reply"}}]}
+    responses = [error, good]
+    monkeypatch.setattr(run_api, "post", lambda body: responses.pop(0))
+    monkeypatch.setattr(run_api.time, "sleep", lambda s: None)
+    record = {"exchanges": []}
+    assert run_api.exchange("grok", run_api.first_messages2("redacted"), record) == "the reply"
+    assert [x["response"] for x in record["exchanges"]] == [good]
+    assert [x["response"] for x in record["provider_errors"]] == [error]
+
+
 def test_correction_message_names_the_response_section():
     """§V.25: the correction message points at the prompt section that holds the response
     template, not at the clusters section (§B.10)."""
@@ -212,6 +231,18 @@ def test_correction_message_names_the_response_section():
                        ("holistic", build_dossier.REVIEW2_DIR / "prompt_holistic.md")):
         section = re.search(r"^## (\d+)\. Your response$", path.read_text(encoding="utf-8"), re.M)[1]
         assert f"exactly as in Section {section}." in review.correction_message(["x"], kind), kind
+
+
+def test_correction_message_names_unfenced_blocks():
+    """§V.25: a block whose header line stands outside every code fence is called unfenced in the
+    correction message, not missing (§B.12); a fenced reply is unchanged."""
+    text = (build_dossier.REVIEW_DIR / "responses" / "claude_neutral_r1.md").read_text(encoding="utf-8")
+    bare = re.sub(r"^\s*```[^\n]*$", "", text, flags=re.M)
+    errors, fatal = review.validate(review.parse(bare))
+    assert not fatal and len(errors) == 4
+    assert all("not inside a fenced code block" in e for e in errors), errors
+    assert "fenced code block" in review.correction_message(errors)
+    assert review.parse(text)["unfenced"] == set() and review.validate(review.parse(text)) == ([], [])
 
 
 def _rated_arm_rows_are_valid(arm: str) -> list[str]:
@@ -356,3 +387,15 @@ def test_round2_comparisons_follow_the_protocol():
     assert sorted(r["posterior"] for r in baseline if r["model"] == "claude") == sorted(
         weights.posterior(r) for r in rs1 if r["model"] == "claude" and r["stance"] == "neutral")
     assert [r for r in baseline if r["model"] == "grok"] == [added]
+
+
+def test_rerun_compares_with_the_first_runs():
+    """§V.29: the repeated first round is compared with v1/ by model and pooled, and v1/ compared
+    with itself shows no change."""
+    v1 = weights.load(weights.V1_DIR)
+    rows = weights.rerun(v1, weights.runs(v1), None)
+    assert [r["model"] for r in rows] == [weights.MODEL_LABEL[m] for m in review.MODELS] + ["All models"]
+    for r in rows:
+        assert abs(float(r["posterior_change_log2"])) == 0 and abs(float(r["prior_change_log2"])) == 0
+        assert r["x17_first"] == r["x17_repeat"]
+    assert rows[-1]["runs"] == "27"

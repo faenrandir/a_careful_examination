@@ -13,6 +13,7 @@ Checks the inputs in static/documents/hmk_eternity_alone/ and every reply in rev
     ratings.csv    every rating of every run, with its rationale
     flags.csv      every flag the reviewers raised, unedited
     summary.csv    the headline numbers
+    rerun.csv      the first round compared with its first runs, kept in v1/ (protocol §8)
 
 and, once every second-round reply is present (§T.14, review2/protocol.md):
 
@@ -47,7 +48,9 @@ RESPONSES = Path("review") / "responses"
 INPUTS = ("evidence.csv", "reliance.csv", "links.csv", "letter_1881.txt", "review/rows.csv",
           "review/items.csv", "review/run_log.csv")
 OUTPUTS = ("results.csv", "clusters.csv", "table.csv", "reviewers.csv", "cells.csv",
-           "ratings.csv", "flags.csv", "summary.csv")
+           "ratings.csv", "flags.csv", "summary.csv", "rerun.csv")
+V1_DIR = DATA_DIR / "v1"
+RERUN_CLUSTER = "C18"  # X17, one of the two corrections (review/protocol.md §8)
 
 EVIDENCE_COLUMNS = ("id", "label", "url", "verification")
 RELIANCE_COLUMNS = ("id", "author", "work", "year", "stance", "quote", "locator", "url",
@@ -98,10 +101,17 @@ def load(data_dir: Path = DATA_DIR) -> dict:
     return data
 
 
+INPUTS2 = ("review2/advocate/rows.csv", "review2/advocate/items.csv", "review2/run_log.csv")
+
+
 def input_hash(data_dir: Path = DATA_DIR) -> str:
-    """SHA-256 over the inputs and the replies, in a fixed order; every figure carries it (§V.18)."""
+    """SHA-256 over both rounds' inputs and replies, in a fixed order; every figure carries it
+    (§V.18). A second-round file that does not exist yet is left out."""
     digest = hashlib.sha256()
-    names = [*INPUTS, *(str(p.relative_to(data_dir)) for p in reply_paths(data_dir))]
+    replies2 = sorted((data_dir / "review2" / "responses").glob("*.md"))
+    names = [*INPUTS, *(str(p.relative_to(data_dir)) for p in reply_paths(data_dir)),
+             *(n for n in INPUTS2 if (data_dir / n).exists()),
+             *(str(p.relative_to(data_dir)) for p in replies2)]
     for name in names:
         digest.update(name.encode())
         digest.update((data_dir / name).read_bytes())
@@ -531,7 +541,30 @@ def summary(data: dict, rs: list[dict], pooled: dict) -> list[dict[str, str]]:
             for k, v, m in rows]
 
 
+def rerun(data: dict, rs: list[dict], pooled: dict, v1_dir: Path = V1_DIR) -> list[dict[str, str]]:
+    """The repeated first round beside the first runs, by model and pooled (protocol §8, §V.29):
+    the posterior from the mean log odds, the starting probability from the mean starting log odds,
+    and X17's weight, each with the change in log2."""
+    first = runs(load(v1_dir))
+    out = []
+    for model in (*review.MODELS, None):
+        a = [r for r in first if model in (None, r["model"])]
+        b = [r for r in rs if model in (None, r["model"])]
+        post = (mean(posterior(r) for r in a), mean(posterior(r) for r in b))
+        start = (mean(r["prior"] for r in a), mean(r["prior"] for r in b))
+        x17 = (mean(r["clusters"][RERUN_CLUSTER] for r in a), mean(r["clusters"][RERUN_CLUSTER] for r in b))
+        out.append({"model": MODEL_LABEL[model] if model else "All models", "runs": str(len(b)),
+                    "posterior_first": percent(prob(post[0])), "posterior_repeat": percent(prob(post[1])),
+                    "posterior_change_log2": f"{post[1] - post[0]:.2f}",
+                    "prior_first": percent(prob(start[0])), "prior_repeat": percent(prob(start[1])),
+                    "prior_change_log2": f"{start[1] - start[0]:.2f}",
+                    "x17_first": factor(x17[0]), "x17_repeat": factor(x17[1])})
+    return out
+
+
 COLUMNS = {
+    "rerun.csv": ("model", "runs", "posterior_first", "posterior_repeat", "posterior_change_log2",
+                  "prior_first", "prior_repeat", "prior_change_log2", "x17_first", "x17_repeat"),
     "results.csv": ("step", "kind", "cluster", "section", "label", "favors", "weight", "log2_step",
                     "log2_odds", "probability"),
     "clusters.csv": ("cluster", "section", "label", "rows", "description", "favors", "log2",
@@ -547,7 +580,7 @@ COLUMNS = {
 }
 BUILDERS = {"results.csv": results, "clusters.csv": clusters, "table.csv": table,
             "reviewers.csv": reviewers, "cells.csv": cells, "ratings.csv": ratings,
-            "flags.csv": flags, "summary.csv": summary}
+            "flags.csv": flags, "summary.csv": summary, "rerun.csv": rerun}
 
 
 def to_csv(rows: list[dict[str, str]], columns) -> str:

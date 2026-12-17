@@ -60,18 +60,6 @@ counts and work without JavaScript (§C.4). Blocked by §O.1.
 Remove the top-level `categories`, `[extra] doctype`, and `[extra] maintopic` fields listed in
 §D.1 after checking that no template reads them.
 
-### T14 — Test the eternity-alone result against its decomposition, text, and dossier
-
-**Status:** in progress
-**Refs:** T13,B11,V24,V27,V28,V29,D7
-
-§T.13's dossier had two errors (§B.11; X17 now quotes Lucy Meserve Smith), so its 27 runs are
-repeated, `v1/` keeps the first, and the repeat is the headline. A neutral-only second round
-(`review2/protocol.md`) has three arms: a whole-letter rating against the product of its clusters, a
-redacted letter without C03 to C05, and a dossier edited by an eternity-only advocate. Six models
-run each arm twice; the three added ones also run the neutral prompt (42 runs). Maintainer
-decisions: 16 and 17 December 2026.
-
 ## Done
 
 ### T1 — Fix the taxonomy index pages
@@ -133,3 +121,14 @@ commit citing §T.12.
 rows and 18 clusters from a frozen dossier. Pooled P(EO) = 2.2% from a 14.8% start; stance
 explains 56% of the variance; exploratory overlap corrections give 2.5–8.6%. Procedure:
 `review/protocol.md`; article at `/helen-mar-kimball-eternity-alone/`. See the commit citing §T.13.
+
+### T14 — Test the eternity-alone result against its decomposition, text, and dossier
+
+**Status:** done
+**Refs:** T13,B11,B12,B13,V24,V25,V27,V28,V29,D7
+
+§T.13's dossier had two errors (§B.11), so its 27 runs were repeated with the corrected dossier;
+the repeat gives 1.9% (first runs 2.2%, kept in `v1/`). A neutral-only second round (42 runs, six
+models) gives 5.5% at baseline, 11% for the whole letter, 13% for the redacted letter (which still
+favors EO, 3.72×), and 48% for the advocate's dossier; no arm exceeds 50%. Article §6.6. See the
+commit citing §T.14.

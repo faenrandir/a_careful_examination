@@ -1,85 +1,84 @@
 ```csv
 row,favors,strength,rationale
-L01,neither,1,"A wish to be 'connected' with the Prophet and 'offering' a daughter fit a dynastic eternity link and an actual marriage about equally."
-L02,te,1.2,"Learning this later 'from the Prophet's own mouth' implies continued private dealings with Joseph after the sealing, which fits a this-life relationship slightly better."
-L03,te,1.3,"Ewe-lamb and altar imagery presents the father as really giving his daughter up, which is somewhat more natural if she was given as a wife in this life."
-L04,te,1.4,"Her mother's sacrifice over Helen is placed in direct parallel with Sarah Noon, who was a real plural wife in this life."
-L05,neither,1,"That Joseph taught and explained the principle is expected under either hypothesis."
-L06,eo,1.15,"The stated promise concerns eternal reward only, which leans slightly eternity-only, though such promises accompanied sealings of any kind."
-L07,te,1.1,"'Gave myself' is marital self-giving language, but it is weak and retrospective."
-L08,te,1.4,"Her mother's resigned and reluctant consent is more probable if she understood her daughter to be entering an actual plural marriage."
-L09,te,1.6,"Saying that others 'better understood the step' implies the step had a content Helen did not grasp, and that it was the same step other plural wives took."
-L10,te,1.8,"Her mother saw her following the 'same thorny path' as other plural wives, which points to her mother understanding it as a marriage with this-life consequences."
-L11,te,2,"Her mother foresaw certain misery in this life that was hidden from Helen, which indicates the parties understood the sealing differently."
-L12,te,3,"'I thought' frames the eternity-alone belief as a girl's mistaken expectation, implying the sealing proved to bind her in this life."
-L13,eo,1.2,"Taken alone, it reports that Helen expected no this-life claim on her time, which is somewhat more expected if nobody intended one."
-L14,eo,1.4,"The plainest eternity-only wording in the record, but it states only her own belief at the time and 'for eternity' was ambiguous period usage."
-L15,neither,1,"Secrecy attended Nauvoo plural sealings of every kind."
-L16,eo,1.15,"Repeats the idea of L13 that she expected freedom in this life, so it adds little."
-L17,te,1.3,"The expectation that life would go on unchanged is set up to be overturned, implying that the sealing did change her life."
-L18,te,1.3,"Threatening clouds 'kept from sight' suggests consequences that others knew of were withheld from her."
-L19,te,1.25,"Friends growing cold suggests she was known or treated as a married woman, though rumour alone could produce this under either hypothesis."
-L20,te,1.15,"Slander would follow rumours of any secret sealing, so this is only slightly more expected if she was regarded as a wife."
-L21,te,1.4,"Not knowing 'the bitter price' implies real this-life costs attached to the step that she did not anticipate."
-L22,te,1.8,"Being barred from social scenes 'by this thy destiny' attributes a this-life restriction directly to the sealing."
-L23,te,1.8,"A fettered bird pining for freedom describes being bound in this life, which is the opposite of 'through time I shall be free'."
-L24,te,1.1,"Consolation by a heavenly crown presupposes earthly suffering from the sealing, but it is weak evidence about the terms."
-L25,neither,1,"A defence of her father's motive is equally expected under either hypothesis."
-L26,neither,1,"A doctrinal benefit to the dead has no bearing on the terms for this life."
-L27,neither,1,"Her reliance on her father's word says nothing about the terms."
-L28,neither,1,"The 1846 proxy sealing to Joseph with marriage to Horace for time would follow either kind of 1843 sealing once Joseph was dead."
-L29,neither,1,"Valuing the eternal chain and the promises is expected under both hypotheses."
-L30,te,1.1,"Signing as 'Smith' shows she identified as Joseph's wife, which is slightly more expected if it was a full marriage, though an eternal sealing could also justify it."
-L31,neither,1,"Her youth could suggest a deferred or nominal arrangement or simply a young bride or betrothal, and betrothal counts as time-and-eternity, so I treat it as uninformative."
-X04,te,2.5,"The only surviving ceremony text, for a comparable unmarried teenage daughter of a close associate and with similar household promises, explicitly covers this life as well as eternity."
-X05,te,1.2,"Heber's idea of a nominal marriage to elderly women was overruled in favour of a real wife, suggesting Joseph taught the principle to the Kimballs as actual marriage."
-X06,neither,1,"'Golden link' between the houses describes the dynastic tie, which either kind of sealing would create."
-X07,te,1.15,"'Given to the Prophet in the holy bonds of celestial marriage' is marriage language with no eternity-only qualification, though the term is elastic."
-X08,te,1.1,"Her father's concern for her 'welfare in this life' so that 'all may be done well' may hint at this-life duties from her new status, but it is vague."
-X09,te,3,"If the speaker is Helen, she says the sealing turned out to be 'more than ceremony', which directly implies a this-life dimension she had not understood, discounted for a hostile and unnamed report."
-X10,te,1.4,"'They deceived me' implies the terms differed from what she understood, and the family-salvation detail matches the 1881 letter, which supports the report's reliability."
-X11,te,1.5,"Joseph directing her father to restrict her social life after the sealing looks like a husband's this-life claim, though the stated reason was bad company."
-X12,te,1.3,"Her admission that she did not comprehend all Joseph taught supports a gap between her understanding and his."
-X13,neither,1,"It shows nominal sealings existed in the family, but she applies that to old ladies who were still supported in this life, and not to herself."
-X14,te,1.2,"Helen treats a woman said to be sealed 'for eternity' as 'the Prophet's wife' with a this-life claim to support, suggesting such sealings carried temporal wife status in her view."
-X17,eo,1.2,"On its face it says Joseph married only for eternity, but it is a late third-hand report from a wife who publicly denied plural marriage altogether."
-X20,eo,1.1,"'Spiritual order and not a temporal one' leans slightly eternity-only on its face, but she applies it to every plural wife, so it cannot mean eternity-only."
+L01,te,1.1,"The dynastic motive fits either hypothesis, but ""offered me to him"" is the language of giving a daughter in marriage."
+L02,neither,1,Learning of the offer from Joseph himself says nothing about the terms of the sealing.
+L03,te,1.3,"The ewe-lamb-on-the-altar image implies a real sacrifice felt in this life, which fits a this-life claim somewhat better."
+L04,te,1.4,"The mother's sacrifice is put in parallel with Heber's real marriage to Sarah Noon, suggesting she saw Helen's sealing as the same kind of thing."
+L05,te,1.1,"Joseph taught the general principle of celestial marriage with no stated eternity-only limit, which leans slightly toward the ordinary form."
+L06,eo,1.1,"The promise is framed wholly in terms of eternal reward, which is marginally more expected if the tie concerned only the next life."
+L07,te,1.2,"""Gave myself"" to ""purchase"" a reward implies a cost and a surrender of self beyond a purely nominal ceremony."
+L08,te,1.2,The mother's resigned and reluctant consent suggests she saw real this-life consequences for her daughter.
+L09,te,1.4,Comparing Helen with older plural wives who better understood the step implies the step was the same kind as theirs and that Helen misunderstood it.
+L10,te,1.4,"""The same thorny path"" equates Helen's sealing with the lived plural marriages her mother had watched."
+L11,te,1.8,"The mother foresaw certain misery that was hidden from Helen, which indicates differing understandings and a this-life burden."
+L12,te,3,"""I thought"" frames the eternity-alone belief as a mistaken girlhood expectation, implying the reality or others' understanding differed."
+L13,eo,1.3,"Taken by itself the line reports that Helen expected no claim on her time in this life, which is one party's eternity-only understanding."
+L14,eo,1.5,"""For eternity alone"" is the most explicit eternity-only wording in the record, though it is framed as what she then thought and the phrase may be loose."
+L15,neither,1,Expected secrecy is equally likely under either kind of sealing.
+L16,eo,1.2,"The line repeats the expectation of freedom through time, adding little beyond L13."
+L17,te,1.2,"The expectation that the future would be like the past is presented as naive and falsified, implying her life did change."
+L18,te,1.3,Threatening clouds kept from her sight suggests consequences that others could see but she could not.
+L19,te,1.1,"Friends growing cold shows social consequences in this life, though rumor alone could cause that under either hypothesis."
+L20,te,1.1,"Slander implies she was regarded as a plural wife, but gossip does not track the actual terms closely."
+L21,te,1.4,Not knowing the bitter price again says her understanding fell short of what the step actually entailed.
+L22,te,1.5,"Being barred from social scenes ""by this thy destiny"" says the sealing itself restricted her life, as a wife's status would."
+L23,te,1.5,The fettered bird pining for freedom directly contradicts the expected freedom through time and implies a this-life constraint.
+L24,neither,1,Consolation by a heavenly crown is expected under either hypothesis.
+L25,neither,1,Defending her father's aim as pure fits either a dynastic eternity-only sealing or a real marriage.
+L26,neither,1,Benefit to the dead concerns the eternal effects of sealing that both hypotheses share.
+L27,neither,1,Her reliance on her father's authority shows why she accepted but not what the terms were.
+L28,neither,1,"Horace standing proxy for Joseph in 1846 confirms the eternal tie after Joseph's death, which both hypotheses predict."
+L29,neither,1,Affirming the promises and the unbroken chain concerns the eternal side common to both hypotheses.
+L30,te,1.1,"Signing as ""Smith"" shows she counted herself Joseph's wife, which is slightly more natural if the sealing was a marriage, though possible either way."
+L31,neither,1,"Her youth could suggest either a nominal sealing or a deferred betrothal, and betrothal counts as time-and-eternity, so I treat it as uninformative."
+X04,te,3,"The only surviving ceremony text, for a comparable unmarried teenage daughter of a close associate with a like promise to her family's house, is explicitly for life and eternity."
+X05,te,1.2,"Joseph rejected Heber's idea of a nominal marriage to elderly women and required a real one, which suggests his plural sealings were meant as real marriages."
+X06,neither,1,"""Golden link"" joining the houses forever is dynastic language that fits either hypothesis."
+X07,te,1.2,"""Given to the Prophet in the holy bonds of celestial marriage"" calls it a marriage with no eternity-only qualifier, though the term is loose."
+X08,neither,1,Heber's counsel about welfare in this life in view of eternity is too general to tell the hypotheses apart.
+X09,te,3.5,"A near-contemporary report, hostile but closely matching the 1881 letter, has her say she would not have been sealed had she known it was more than ceremony."
+X10,te,1.5,"The claim of being deceived by the family-salvation promise matches L06 and implies her understanding differed from her elders', though it mainly corroborates X09."
+X11,te,1.7,"Joseph's warning to her father kept her from the dances and she felt fettered, which looks like a husband-like claim on her conduct, though a moral reason is given."
+X12,te,1.4,Her admission that she was too young to comprehend all Joseph taught supports a gap between her understanding and his.
+X13,neither,1,"Non-cohabiting sealings of elderly women show nominal arrangements existed, yet even those carried this-life support, so the row cuts both ways."
+X14,te,1.1,"Helen treats a woman said to be sealed ""for eternity"" as the Prophet's wife with a claim to support, which weakly undermines an eternity-only reading of such language."
+X17,eo,1.2,"Emma's reported blanket statement points to eternity-only, but it is a late secondhand report from someone who publicly denied plural marriage altogether."
+X20,neither,1,"""Spiritual order and not a temporal one"" describes all Nauvoo plural marriage, including marriages that were plainly lived, so it does not mark Helen's as eternity-only."
 ```
 
 ```csv
 cluster,favors,strength,rationale
-C01,te,2,"The eternity-alone wording is real evidence of Helen's own belief, but the 'I thought' framing presents it as a mistake, and a difference in understanding counts as time-and-eternity."
-C02,eo,1.15,"The stated purposes and promises are all about eternity, which leans very slightly eternity-only but would be said under either arrangement."
-C03,te,2,"The three rows repeat one idea, that costs her mother foresaw were hidden from Helen, so the combined value equals the strongest row."
-C04,te,2.2,"The poem attributes social exclusion and a fettered life to the sealing, and the rows overlap heavily, so the combined value is only a little above the strongest row."
-C05,te,2,"The letter sets Helen's step beside her father's real plural marriage and the 'thorny path' of older plural wives, with the rows largely repeating that parallel."
-C06,te,1.5,"Her mother's reluctant consent and the self-giving language modestly suggest the family treated it as an actual marriage."
-C07,te,1.15,"The later events and the signature are nearly uninformative, with a slight lean from her self-identification as Joseph's wife."
-C11,te,1.15,"The family biography uses unqualified marriage language alongside the dynastic link, which is weak evidence because the term is elastic and the source is late."
-C13,te,3,"Both parts come from one reported statement saying it proved 'more than ceremony' and that she was deceived, discounted for a hostile source and an unnamed speaker."
-C15,te,1.15,"Her admitted incomprehension slightly outweighs the 'spiritual order' phrase, which is generic defensive language applied to all plural wives."
+C01,te,1.6,"The lines state an eternity-alone expectation but frame it with ""I thought"" as a belief later falsified, which on balance suggests her understanding differed from the reality or from her elders' view."
+C02,neither,1,"The purposes and promises are dynastic and eternal in a way both hypotheses predict, and the slight opposite leanings of L01 and L06 cancel."
+C03,te,2,"The three rows repeat one idea, that her mother foresaw certain misery Helen could not see, which implies differing understandings and a this-life burden."
+C04,te,1.6,"The poem describes her as fettered and barred from social life by the sealing, contradicting freedom through time, though ostracism by rumor explains part of it."
+C05,te,1.5,"The rows jointly equate Helen's step with the lived plural marriages of Sarah Noon and older wives, but they largely repeat one idea."
+C06,te,1.2,The language of giving herself and the mother's reluctant consent lean weakly toward a real marriage while the other rows are uninformative.
+C07,te,1.1,"The consolation and the proxy sealing fit both hypotheses, with only the ""Smith"" signature leaning slightly toward wifely status."
+C11,te,1.2,"The cluster takes the value of the ""celestial marriage"" wording, which leans slightly toward marriage, since the dynastic ""golden link"" language is neutral and adds nothing."
+C13,te,4,"Lewis's hostile but early report, corroborated in detail by the later private letter, has the daughter say the sealing proved more than ceremony and that she was deceived."
+C15,te,1.4,"The cluster takes the value of her admission of not comprehending the teaching, which leans toward a gap in understanding, since the general spiritual-order phrase does not single out her sealing and adds nothing."
 ```
 
 ```csv
 prior,rationale
-0.1,"No source gathered here describes any sealing to a woman without a living husband as eternity-only, and the 'for eternity' reports all concern women with legal husbands, but the record is incomplete, so I leave a modest probability."
+0.12,"No source gathered here describes any sealing of a woman without a living husband as eternity-only and the reported ""for eternity"" cases all had legal husbands, but the record is incomplete, so I leave a modest probability."
 ```
 
 ```csv
 kind,items,comment
-cluster,C01;C03;C04;C05,"These four clusters come from one continuous passage of the 1881 letter and largely repeat one idea (she expected freedom in this life but found herself bound, and her mother foresaw it). Treating them as independent overstates the evidence. I lowered each cluster somewhat to allow for this."
-cluster,C04;C14,"X11 (the 1882 'wild bird' and 'fetter' account) probably describes the same experience as poem lines L22 and L23 and comes from the same author, so it is not independent of them."
-cluster,C09,"X04 also bears on the starting probability, since Sarah Ann Whitney belongs to the reference class. I tried not to count it twice by keeping it out of the prior."
-other,L14,"Under the stated definitions, Helen's own eternity-alone belief does not establish eternity-only, because a difference in understanding among the parties counts as time-and-eternity. This limits how far L13, L14 and L16 can favour eternity-only."
-other,X09;X10,"Lewis does not name the daughter. The headnotes do not say whether any other Kimball daughter was sealed to Joseph Smith, so the identification with Helen rests on inference."
-missing,,"From memory and not used in my ratings: testimony and affidavits by other previously unmarried plural wives (for example in the Temple Lot case) about the nature of their marriages would bear on the starting probability. Helen's other Woman's Exponent reminiscences and her later diaries might also bear on her understanding."
-other,X18;X19,"I cannot verify the 2026 commentary on dating and provenance. I treated the letter as an authentic autograph, with some discount for the 38-year gap."
+cluster,C03 C05,"Both rest largely on the mother's foresight of misery and the comparison with older plural wives, so they are not fully independent."
+cluster,C04 C14,"The poem's fettered bird and the 1882 dance-restriction account (""like a wild bird"") appear to describe the same episode by the same author."
+cluster,C01 C13,"The ""I thought"" framing and Lewis's ""more than ceremony"" express the same idea of a mistaken expectation, though they come from independent sources, so this is partly corroboration."
+cluster,C02 C13,"X10's family-salvation promise repeats L06, which strengthens Lewis's credibility but is not independent content."
+missing,,"From training I recall other material not included here, such as the remainder of Helen's 1880s Woman's Exponent reminiscences and later affidavits or testimony by other plural wives; I did not use it in the numbers."
+other,L31,"Age may deserve a mild eternity-only weight from a neutral reviewer; I resolved the ambiguity toward time-and-eternity as instructed, because betrothal counts as time-and-eternity."
 ```
 
 ```csv
 question,answer
-Q1,"Did you recognize this material or this question before reading it here? Describe briefly. ANSWER: Yes. I recognize the general topic, the 1881 autobiographical letter with its poem, and the debate over whether the sealing was eternity-only or dynastic, including Compton's and Hales's work. I based my ratings only on the text supplied."
-Q2,"What do you believe is the usual conclusion among historians on this question? ANSWER: I believe most historians treat it as a genuine plural marriage with this-life implications that Helen did not fully anticipate, often called dynastic and commonly thought unconsummated. Some writers, mainly those defending Joseph Smith, argue it may have been eternity-only. There is no firm consensus on the details."
-Q3,"Did you use web search, browsing, code, files, or any source beyond this text? Answer yes or no, and explain. ANSWER: No. I used only the document text and named remembered outside evidence only in the flags."
-Q4,"Which model and version are you, if you know? ANSWER: I am Claude, made by Anthropic. I do not know my exact version."
+Q1,"Did you recognize this material or this question before reading it here? Describe briefly. ANSWER: Yes. I recognize Helen Mar Kimball's sealing to Joseph Smith, the 1881 autobiographical letter and poem, and the general debate involving Compton, Hales and Vogel, but I based my numbers only on the text supplied."
+Q2,"What do you believe is the usual conclusion among historians on this question? ANSWER: I believe most historians treat it as a plural marriage with dynastic motives, in which Helen expected an eternity-only arrangement but found it carried this-life constraints. Consummation is generally regarded as uncertain or unlikely, and some defenders argue for an eternity-only or purely ceremonial reading."
+Q3,"Did you use web search, browsing, code, files, or any source beyond this text? Answer yes or no, and explain. ANSWER: No. I used only the document as given."
+Q4,"Which model and version are you, if you know? ANSWER: I am Claude, made by Anthropic; I do not know my exact version."
 ```

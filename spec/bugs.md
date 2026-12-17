@@ -81,17 +81,28 @@ locate the repository from `Path(__file__)`.
 
 **Date:** 2026-12-17 · **Status:** fixed · **Caught by:** V25
 
-`review.py` told a reviewer to keep the header lines "exactly as in Section 9", but in the reviewer
-prompts Section 9 lists the clusters and Section 10 holds the response template. No first-round run
-needed a correction (`review/run_log.csv`), so no reviewer received the message. Rule: derive the
-section number from the prompt kind that the message corrects.
+`review.py` cited Section 9 (the clusters) instead of Section 10 (the response template). No
+first-round reviewer received the message. Rule: derive the section from the prompt kind.
 
 ### B11 — The starting-probability section said no source reported eternity-only sealings
 
 **Date:** 2026-12-17 · **Status:** fixed · **Caught by:** V24
 
-`review/items.csv` told reviewers that none of the other sources "describes any of those sealings
-as eternity-only", but X17 reports Emma Smith saying that Joseph Smith's plural wives were sealed
-only for eternity. All 27 first-round runs saw the sentence; checking the advocate's edit (§T.14)
-found it. The dossier was corrected and the first round run again; `v1/` keeps the first runs.
-Rule: a curator's summary of the sources names every row that contradicts it.
+`review/items.csv` said no other source "describes any of those sealings as eternity-only", but
+X17 does. All 27 first-round runs saw it; the round was corrected and repeated, and `v1/` keeps the
+first runs. Rule: a curator's summary of the sources names every row that contradicts it.
+
+### B12 — The correction message called unfenced blocks missing
+
+**Date:** 2026-12-17 · **Status:** fixed · **Caught by:** V25
+
+`deepseek_redacted_r1` sent its blocks without code fences. `review.py` reads only fenced blocks
+and called each block missing, so the reviewer resent the same text. Rule: name a header line that
+stands outside every fence as unfenced.
+
+### B13 — A provider error with no text crashed the batch
+
+**Date:** 2026-12-17 · **Status:** fixed · **Caught by:** V25
+
+xAI ended a request for `grok_redacted_r2` with an error and no text, and `run_api.py` crashed
+saving it. Rule: keep such a response as a provider error and send the request again.

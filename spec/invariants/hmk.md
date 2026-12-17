@@ -22,8 +22,8 @@ Test: tests/test_hmk_eternity_alone.py::test_results_regenerate_from_inputs
 
 ### V18 — Every analysis figure was drawn from the current data
 
-Each `fig*.svg` in the analysis folder carries the SHA-256 of the inputs and replies it was drawn
-from, and that hash equals the hash of the checked-in ones.
+Each `fig*.svg` in the analysis folder carries the SHA-256 of both rounds' inputs and replies, and
+that hash equals the hash of the checked-in ones.
 
 Test: tests/test_hmk_eternity_alone.py::test_figures_carry_current_input_hash
 
@@ -43,7 +43,8 @@ eo/te/neither, `strength` ≥ 1, exactly 1 for neither), gives a prior in (0, 1)
 disclosure questions. A cluster's signed log lies between the sums of its rows' negative and
 positive logs, and is no weaker than its strongest row when all point one way. Replies that
 report search or tools are discarded. The correction message names the prompt section that holds
-the response template.
+the response template, and calls a block whose header stands outside a code fence unfenced. A
+response with a provider error or no text is not a reply; `run_api.py` resends the request.
 
 Test: tests/test_hmk_eternity_alone.py::test_reply_validation
 
@@ -89,6 +90,6 @@ decomposition gap is the holistic letter log weight minus the baseline's summed 
 log weights, by model, then pooled. The redaction check reports whether the redacted letter's
 pooled weight favors EO, beside the baseline's weight for the clusters it keeps. The dossier
 effect is the advocate arm's pooled log odds minus the baseline's. Arms whose pooled posterior
-exceeds 50% are listed.
+exceeds 50% are listed. `rerun.csv` compares the repeated first round with `v1/` by model and pooled.
 
 Test: tests/test_hmk_eternity_alone.py::test_round2_comparisons_follow_the_protocol

@@ -16,6 +16,8 @@ fig2_waterfall.svg the pooled estimate moving from the starting probability thro
 fig3_letter.svg    the letter's prose and poem with each rated phrase highlighted by its pooled
                    weight, and the curator's links between phrases (links.csv).
 fig4_runs.svg      every run's posterior by model and stance, with each cell's pooled posterior.
+fig5_round2.svg    each model's result in each second-round arm, and each arm's pooled result
+                   (§T.14), once every second-round reply is present.
 
 Each SVG carries the SHA-256 of the inputs and replies it was drawn from (§V.18). The packages are
 pinned by the header above (§C.6); the tests never import this file.
@@ -54,6 +56,13 @@ TE_RAMP = ("#84b9f3", "#338ced", "#1b64be")
 NEUTRAL_FILL = "#d9d5cd"
 STANCE_COLOR = {"pro": EO_RAMP[2], "neutral": MUTED, "con": TE_RAMP[2]}
 MODEL_MARK = {"claude": "o", "chatgpt": "s", "gemini": "^"}
+
+# Second-round arms (fig5): identity, so categorical. The baseline is the reference, in ink. The
+# three arms take categorical slots that are neither red nor blue, which mean direction in the
+# other figures (aqua, yellow, violet: validate_palette.js --pairs all passes on PAPER; contrast
+# is below 3:1, so the legend, the marker shapes, and round2_models.csv carry identity too).
+ARM_STYLE = {"baseline": (INK, "D"), "holistic": ("#00b894", "o"), "redacted": ("#f2a600", "s"),
+             "advocate": ("#6a4ce2", "^")}
 
 plt.rcParams.update(
     {
@@ -430,6 +439,43 @@ def fig_letter(data, rs, digest):
         save(fig, "fig3_letter.svg", digest)
 
 
+def fig_round2(data, rs, digest) -> bool:
+    """Each model's mean posterior in each arm, and each arm's pooled result (protocol §6)."""
+    data2 = weights.load2()
+    if set(weights.planned2()) - set(data2["replies"]):
+        return False
+    rs2 = weights.runs2(data2)
+    cmp = weights.compare2(weights.baseline_runs(data, rs, rs2), rs2)
+    models = list(cmp["posterior"]["holistic"])
+    fig, ax = plt.subplots(figsize=(8.4, 4.4))
+    lo, hi = math.log2(weights.odds(0.005)), math.log2(weights.odds(0.985))
+    prob_axis(ax, lo, hi, (0.01, 0.1, 0.5, 0.9))
+    ax.axvline(0, color=MUTED, lw=1, ls=(0, (3, 3)), zorder=1)
+    offsets = dict(zip(weights.ARM_LABEL, (-0.27, -0.09, 0.09, 0.27)))
+    rows = [(weights.MODEL_LABEL[m], {a: cmp["posterior"][a][m] for a in weights.ARM_LABEL})
+            for m in models]
+    rows.append(("All models (each counts once)", cmp["pooled"]))
+    for y, (_, values) in enumerate(rows):
+        y = y + (0.6 if y == len(rows) - 1 else 0)
+        for arm, x in values.items():
+            color, mark = ARM_STYLE[arm]
+            ax.plot([min(max(x, lo), hi)], [y + offsets[arm]], marker=mark, ms=7.5, lw=0,
+                    color=color, zorder=3, markeredgecolor=PAPER, markeredgewidth=1)
+    ticks = [y + (0.6 if y == len(rows) - 1 else 0) for y in range(len(rows))]
+    ax.set_ylim(ticks[-1] + 0.7, -0.7)
+    ax.set_yticks(ticks)
+    ax.set_yticklabels([label for label, _ in rows], fontsize=8.5, color=INK)
+    ax.tick_params(axis="y", length=0)
+    handles = [plt.Line2D([], [], marker=ARM_STYLE[a][1], color=ARM_STYLE[a][0], lw=0, ms=7.5)
+               for a in weights.ARM_LABEL]
+    ax.legend(handles, list(weights.ARM_LABEL.values()), loc="lower center", ncol=4, frameon=False,
+              bbox_to_anchor=(0.5, 1.0), fontsize=8.5, handletextpad=0.3, columnspacing=1.4)
+    ax.set_xlabel("Posterior probability of eternity-only (log-odds scale); each marker is the mean "
+                  "log odds of the model's runs in that arm", fontsize=9)
+    save(fig, "fig5_round2.svg", digest)
+    return True
+
+
 def main() -> int:
     data = weights.load()
     errors = weights.validate(data)
@@ -442,7 +488,8 @@ def main() -> int:
     fig_waterfall(data, rs, digest)
     fig_letter(data, rs, digest)
     fig_runs(data, rs, digest)
-    print(f"wrote 4 figures; input-sha256 {digest[:12]}…")
+    drew = 5 if fig_round2(data, rs, digest) else 4
+    print(f"wrote {drew} figures; input-sha256 {digest[:12]}…")
     return 0
 
 

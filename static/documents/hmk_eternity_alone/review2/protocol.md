@@ -162,4 +162,14 @@ All weights are signed log2 likelihood ratios, positive toward eternity-only.
 
 ## 7. Deviations
 
-None.
+- **17 December 2026.** DeepSeek V4 Pro's first redacted-arm reply (`deepseek_redacted_r1`) gave
+  all five blocks with the template's header lines but without code fences. `review.py` reads only
+  fenced blocks, and its correction message told the reviewer that each block was missing or had
+  the wrong header, so the reviewer sent the same text again. The message was fixed to say that a
+  block whose header stands outside a fence must be put in one (§B.12), and the fixed message was
+  sent as a second correction in the same conversation. The corrected reply has the same ratings
+  and starting probability as the unfenced one. No prompt changed.
+- **17 December 2026.** xAI ended the first request for `grok_redacted_r2` with a provider error
+  and no text, at no charge, and `run_api.py` stopped without saving anything (§B.13). A response
+  with no text is not a reply, so the request was sent again as a new conversation; such responses
+  are now kept in the run's JSON under `provider_errors`.

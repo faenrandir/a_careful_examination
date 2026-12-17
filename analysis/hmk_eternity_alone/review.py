@@ -59,10 +59,28 @@ def _squash(line: str) -> str:
     return re.sub(r"\s+", "", line).lower()
 
 
+FENCED = re.compile(r"^\s*(?:```|~~~)[^\n]*\n(.*?)^\s*(?:```|~~~)\s*$", re.M | re.S)
+
+
+def unfenced(text: str) -> set[str]:
+    """The sections whose header line appears outside every fenced code block (§B.12)."""
+    lines = {_squash(ln) for ln in FENCED.sub("", text).splitlines()}
+    return {section for section, want in HEADERS.items() if _squash(want) in lines}
+
+
+def block_errors(reply: dict) -> list[str]:
+    """One error per missing block. A block whose header line stands outside a fence is named as
+    unfenced, not as missing (§B.12)."""
+    return [f"the {s} block is not inside a fenced code block: put a line ```csv before its header "
+            f"line and a line ``` after its last line" if s in reply["unfenced"] else
+            f"the {s} block is missing or its header line is not '{HEADERS[s]}'"
+            for s in reply["missing_blocks"]]
+
+
 def blocks(text: str) -> dict[str, list[list[str]]]:
     """The reply's CSV blocks, keyed by section, each as a list of data rows (header removed)."""
     found: dict[str, list[list[str]]] = {}
-    for body in re.findall(r"^\s*(?:```|~~~)[^\n]*\n(.*?)^\s*(?:```|~~~)\s*$", text, re.M | re.S):
+    for body in FENCED.findall(text):
         lines = [ln for ln in body.splitlines() if ln.strip()]
         if not lines:
             continue
@@ -92,6 +110,7 @@ def parse(text: str, kind: str = "rated") -> dict:
     and the rest. `kind` is the prompt's kind, which sets the blocks a reply must have."""
     b = blocks(text)
     reply = {"kind": kind, "missing_blocks": [s for s in REQUIRED[kind] if s not in b],
+             "unfenced": unfenced(text),
              "rows": {}, "clusters": {}, "parts": {}, "duplicates": [], "malformed": [],
              "prior": None, "prior_rationale": "", "posterior": None, "posterior_rationale": "",
              "flags": [], "disclosure": {}}
@@ -165,9 +184,7 @@ def validate(reply: dict, data: dict | None = None) -> tuple[list[str], list[str
     s = build_dossier.structure(data)
     errors: list[str] = []
     fatal: list[str] = []
-    for section in reply["missing_blocks"]:
-        errors.append(f"the {section} block is missing or its header line is not "
-                      f"'{HEADERS[section]}'")
+    errors += block_errors(reply)
     errors += [f"line not understood: {m}" for m in reply["malformed"]]
     errors += [f"{key} is rated more than once" for key in reply["duplicates"]]
 
@@ -231,9 +248,7 @@ def validate_holistic(reply: dict) -> tuple[list[str], list[str]]:
     strictly between 0 and 1 with rationales, and the disclosure answered."""
     errors: list[str] = []
     fatal: list[str] = []
-    for section in reply["missing_blocks"]:
-        errors.append(f"the {section} block is missing or its header line is not "
-                      f"'{HEADERS[section]}'")
+    errors += block_errors(reply)
     errors += [f"line not understood: {m}" for m in reply["malformed"]]
     errors += [f"{key} is rated more than once" for key in reply["duplicates"]]
     for part in build_dossier.PARTS:

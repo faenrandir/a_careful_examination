@@ -110,15 +110,27 @@ def post(body: dict) -> dict:
 
 
 def exchange(model: str, messages: list[dict], record: dict) -> str:
+    """Send one turn and return the reply's text. A response that ends in a provider error or has
+    no text is not a reply: it is kept in the record under provider_errors and the request is sent
+    again, up to RETRIES times, a minute apart (§V.25, §B.13)."""
     body = request_body(model, messages)
-    raw = post(body)
+    for attempt in range(RETRIES + 1):
+        raw = post(body)
+        choice = (raw.get("choices") or [{}])[0]
+        print(f"served by {raw.get('model')} via {raw.get('provider')}; "
+              f"finish {choice.get('finish_reason')}; usage {raw.get('usage')}")
+        text = (choice.get("message") or {}).get("content")
+        if text and choice.get("finish_reason") != "error":
+            break
+        record.setdefault("provider_errors", []).append({"request": body, "response": raw})
+        if attempt == RETRIES:
+            sys.exit("the provider returned an error and no reply; nothing was saved")
+        print("the provider returned an error and no reply; retrying in 60 s", file=sys.stderr)
+        time.sleep(60)
     record["exchanges"].append({"request": body, "response": raw})
-    choice = raw["choices"][0]
-    print(f"served by {raw.get('model')} via {raw.get('provider')}; "
-          f"finish {choice.get('finish_reason')}; usage {raw.get('usage')}")
     if choice.get("finish_reason") != "stop":
         print("warning: the reply did not finish normally", file=sys.stderr)
-    return choice["message"]["content"]
+    return text
 
 
 LOG_FIELDS = ("run", "date", "app", "model_shown", "settings", "search_seen", "corrections", "notes")
