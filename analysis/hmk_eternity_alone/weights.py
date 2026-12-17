@@ -381,11 +381,13 @@ def clusters(data: dict, rs: list[dict], pooled: dict) -> list[dict[str, str]]:
     for c in s["clusters"]:
         code = c["code"]
         values = [r["clusters"][code] for r in rs]
+        neutral = [r["clusters"][code] for r in rs if r["stance"] == "neutral"]
         out.append({"cluster": code, "section": sections[code], "label": c["label"],
                     "rows": " ".join(s["members"][c["id"]]), "description": c["facts"],
                     "favors": _favors(pooled["clusters"][code]),
                     "log2": f"{pooled['clusters'][code]:.3f}",
                     "weight": factor(pooled["clusters"][code]), "range": factor_range(values),
+                    "range_neutral": factor_range(neutral),
                     "runs_eo": str(sum(v > 0 for v in values)),
                     "runs_te": str(sum(v < 0 for v in values))})
     return out
@@ -398,12 +400,15 @@ def table(data: dict, rs: list[dict], pooled: dict) -> list[dict[str, str]]:
     out = []
     for r in data["rows"]:
         values = [run["rows"][r["id"]] for run in rs if r["id"] in run["rows"]]
+        neutral = [run["rows"][r["id"]] for run in rs
+                   if r["id"] in run["rows"] and run["stance"] == "neutral"]
         item = s["items"].get(r["id"])
         out.append({"id": r["id"], "section": r["section"],
                     "label": ev[r["id"]]["label"] or item["label"], "quote": r["quote"],
                     "cluster": labels[r["cluster"]],
                     "weight": factor(mean(values)) if values else "",
                     "range": factor_range(values) if values else "",
+                    "range_neutral": factor_range(neutral) if neutral else "",
                     "source": r["source"] + (f", {r['locator']}" if r["locator"] else ""),
                     "url": ev[r["id"]]["url"], "verification": ev[r["id"]]["verification"]})
     return out
@@ -522,9 +527,9 @@ COLUMNS = {
     "results.csv": ("step", "kind", "cluster", "section", "label", "favors", "weight", "log2_step",
                     "log2_odds", "probability"),
     "clusters.csv": ("cluster", "section", "label", "rows", "description", "favors", "log2",
-                     "weight", "range", "runs_eo", "runs_te"),
-    "table.csv": ("id", "section", "label", "quote", "cluster", "weight", "range", "source", "url",
-                  "verification"),
+                     "weight", "range", "range_neutral", "runs_eo", "runs_te"),
+    "table.csv": ("id", "section", "label", "quote", "cluster", "weight", "range", "range_neutral",
+                  "source", "url", "verification"),
     "reviewers.csv": ("run", "model", "stance", "repeat", "served", "prior", "letter_lr",
                       "other_lr", "log2_odds", "posterior"),
     "cells.csv": ("model", *build_dossier.STANCES, "all"),
