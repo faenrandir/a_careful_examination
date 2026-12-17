@@ -1,7 +1,7 @@
 +++
 title = "Was Helen Mar Kimball's Sealing to Joseph Smith \"for Eternity Alone\"? A Bayesian Weighing of the Evidence"
 path = "/helen-mar-kimball-eternity-alone/"
-updated = "2026-12-16"
+updated = "2026-12-17"
 description = "Helen Mar Kimball's 1881 autobiography and poem, and every other relevant source found, weighted as likelihood ratios by 27 blinded AI reviewer runs to estimate whether her 1843 sealing to Joseph Smith was for eternity only."
 [taxonomies]
 categories = [
