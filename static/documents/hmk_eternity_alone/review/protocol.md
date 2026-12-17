@@ -4,7 +4,7 @@ This protocol was frozen before any reviewer run. Changes made after that point 
 "Deviations" with their dates. The analysis it governs is "Was Helen Mar Kimball's Sealing to
 Joseph Smith 'for Eternity Alone'?" on *A Careful Examination*.
 
-prompts-sha256: 0135f733c92b3bde9fde9485d7d0808ea2d01a1739f89c0964071963e3fd9501
+prompts-sha256: d43bc076b65f4b3ce6c66292420b32dd4e268693bcc3a4c7a06ec04a47474651
 
 ## 1. Purpose
 
@@ -250,7 +250,26 @@ noted. The GPT runs are unaffected. The prompt files and their hash are unchange
 
 ## 8. Deviations
 
-None. The registered calculation is unchanged.
+The registered calculation is unchanged.
+
+- **17 December 2026.** After the 27 runs, two errors in the dossier were corrected, and every run
+  was repeated with the corrected prompts.
+  1. The starting-probability section said that none of the other sources gathered "describes any
+     of those sealings as eternity-only", but X17 reports Emma Smith saying that Joseph Smith's plural
+     wives were sealed only for eternity. The section now names X17 and says it is left out there
+     because it is rated in Section 6. The error was found while checking the second round's
+     advocate edit (`../review2/protocol.md`).
+  2. X17 quoted Dan Vogel's one-line summary of Lucy Meserve Smith's 1892 statement. It now quotes
+     her words as Brian Hales prints them in the same exchange (PDF p. 31).
+
+  The prompts' SHA-256 was 0135f733c92b3bde9fde9485d7d0808ea2d01a1739f89c0964071963e3fd9501. The
+  value above was recorded before any repeated run. `run_api.py batch1` repeated each run whose
+  saved request was not the current prompt. The first runs, their prompts, and their results are
+  kept in `../v1/`. The neutrality audit (Section 7) reviewed the first prompts.
+
+  The repeated runs are compared with the first runs by model and pooled: the pooled log posterior
+  odds, the mean starting log odds, and X17's weight. Each difference measures the two corrections
+  together, plus run-to-run variation; the two corrections' effects cannot be separated.
 
 Analyses added after the runs, reported beside the headline but not registered:
 

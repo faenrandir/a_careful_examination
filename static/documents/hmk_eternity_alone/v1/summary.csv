@@ -1,0 +1,41 @@
+key,value,meaning
+runs,27,Reviewer runs pooled (models × stances × repeats)
+prior,0.148,Pooled starting probability of eternity-only (mean of the runs' log odds)
+prior_min,0.080,Lowest starting probability of any run
+prior_max,0.250,Highest starting probability of any run
+letter_lr,0.465,Pooled weight of the 1881 letter (EO over TE; below 1 favors TE)
+other_lr,0.284,Pooled weight of the other evidence
+total_lr,0.132,Pooled weight of all evidence
+posterior,0.022,"Posterior probability of eternity-only, pooled over all runs"
+posterior_log2_odds,-5.445,"The same, as log2 odds"
+letter_only_posterior,0.075,Pooled posterior from the starting probability and the 1881 letter alone
+posterior_min,1.3e-05,Lowest posterior of any run
+posterior_max,0.912,Highest posterior of any run
+runs_above_half,3,Runs whose posterior exceeds 50%
+cells_above_half,1,Model × stance cells whose pooled posterior exceeds 50%
+posterior_claude,0.0082,"Pooled posterior, Claude Fable 5.2 runs"
+posterior_chatgpt,0.121,"Pooled posterior, GPT-6.3 Astra runs"
+posterior_gemini,0.011,"Pooled posterior, Gemini 4 Argon runs"
+posterior_pro,0.311,"Pooled posterior, pro stance runs"
+posterior_neutral,0.028,"Pooled posterior, neutral stance runs"
+posterior_con,0.00094,"Pooled posterior, con stance runs"
+share_model,0.141,Share of the variance in log posterior odds due to model
+share_stance,0.558,Share of the variance in log posterior odds due to stance
+share_interaction,0.278,Share of the variance in log posterior odds due to interaction
+share_repeat,0.023,Share of the variance in log posterior odds due to repeat
+exploratory_drop_c14,0.025,"Exploratory, not registered: pooled posterior with C14 dropped as a repeat of C04"
+exploratory_merge_c03_c05,0.074,"Exploratory, not registered: pooled posterior with C03, C04 and C05 merged into their strongest, and C14 dropped"
+exploratory_merge_c01_c05,0.086,"Exploratory, not registered: pooled posterior with C01 to C05 merged into their strongest, and C14 dropped"
+sensitivity_linear,0.146,"Sensitivity, not registered: mean of the runs' posterior probabilities"
+sensitivity_median,0.040,"Sensitivity, not registered: median of the runs' posterior probabilities"
+sensitivity_neutral_linear,0.044,"Sensitivity, not registered: mean of the neutral runs' posterior probabilities"
+sensitivity_neutral_median,0.021,"Sensitivity, not registered: median of the neutral runs' posterior probabilities"
+sensitivity_without_claude,0.037,"Sensitivity, not registered: pooled posterior without the Claude Fable 5.2 runs"
+sensitivity_without_chatgpt,0.0093,"Sensitivity, not registered: pooled posterior without the GPT-6.3 Astra runs"
+sensitivity_without_gemini,0.033,"Sensitivity, not registered: pooled posterior without the Gemini 4 Argon runs"
+sensitivity_prior_05,0.0069,"Sensitivity, not registered: posterior from a starting probability of 5% with the pooled weights"
+sensitivity_prior_25,0.042,"Sensitivity, not registered: posterior from a starting probability of 25% with the pooled weights"
+sensitivity_prior_50,0.117,"Sensitivity, not registered: posterior from a starting probability of 50% with the pooled weights"
+sensitivity_prior_75,0.284,"Sensitivity, not registered: posterior from a starting probability of 75% with the pooled weights"
+breakeven_prior,0.883,Starting probability that would give a 50% posterior with the pooled weights
+breakeven_top_weight,95.564,"Weight the cluster most favorable to EO (Poem, lines 1–4) would need for a 50% posterior"

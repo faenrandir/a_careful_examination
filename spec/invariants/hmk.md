@@ -31,7 +31,8 @@ Test: tests/test_hmk_eternity_alone.py::test_figures_carry_current_input_hash
 
 `build_dossier.py` regenerates the three `review/prompt_*.md` files byte for byte; they differ
 only inside the stance markers; they show no weight; and `review/protocol.md` records their
-SHA-256, frozen before any run.
+SHA-256, frozen before any run. The starting-probability section names X17, the rated row that
+reports Joseph Smith's sealings as eternity-only, and says it is not counted there.
 
 Test: tests/test_hmk_eternity_alone.py::test_prompts_regenerate_and_carry_no_judgment
 
@@ -41,7 +42,8 @@ Test: tests/test_hmk_eternity_alone.py::test_prompts_regenerate_and_carry_no_jud
 eo/te/neither, `strength` ≥ 1, exactly 1 for neither), gives a prior in (0, 1), and answers the
 disclosure questions. A cluster's signed log lies between the sums of its rows' negative and
 positive logs, and is no weaker than its strongest row when all point one way. Replies that
-report search or tools are discarded.
+report search or tools are discarded. The correction message names the prompt section that holds
+the response template.
 
 Test: tests/test_hmk_eternity_alone.py::test_reply_validation
 
@@ -55,3 +57,38 @@ the neutral runs, the pool without each model, and the pooled cluster weights ap
 starting probabilities.
 
 Test: tests/test_hmk_eternity_alone.py::test_pooling_is_the_mean_of_the_runs_log_odds
+
+### V27 — The second-round prompts differ from round 1's only as their arm states
+
+`build_dossier.py` regenerates every file in `review2/` that it writes, byte for byte, and
+`review2/protocol.md` records `prompt_hash2()`, frozen before any run. The baseline arm sends
+`review/prompt_neutral.md`. Up to its response section, the holistic prompt equals that prompt with
+`HOLISTIC_CHANGES`, the prior-section change, and the unrated-row wording reversed. The redacted
+letter is the 1881 letter with each `REDACTIONS` passage replaced by its marker and no text added,
+and the redacted arm keeps every row and cluster but those of C03, C04, and C05. The advocate
+prompt keeps round 1's rules and letter. Each rated arm's dossier passes §V.16's row checks.
+
+Test: tests/test_hmk_eternity_alone.py::test_round2_prompts_differ_only_as_their_arm_states
+
+### V28 — A second-round reply counts only if it rates its own arm validly
+
+`review.py check2` checks a rated arm's reply by §V.25 against that arm's rows and clusters. A
+holistic reply counts only if it rates `letter` and `other` once each by §V.25's rules, gives a
+starting and an overall probability in (0, 1), each with a rationale, and answers the disclosure
+questions. `weights.py` writes no second-round output until every planned run has a valid reply
+and one `review2/run_log.csv` row.
+
+Test: tests/test_hmk_eternity_alone.py::test_round2_reply_validation
+
+### V29 — The second-round comparisons follow the protocol
+
+A model's result in an arm is the mean of its runs' log posterior odds; a holistic run's result is
+its stated overall probability. An arm's pooled result is the mean over models, so each model counts
+once. A model's baseline is its round-1 neutral runs, or its baseline-arm runs if it was added. The
+decomposition gap is the holistic letter log weight minus the baseline's summed letter-cluster
+log weights, by model, then pooled. The redaction check reports whether the redacted letter's
+pooled weight favors EO, beside the baseline's weight for the clusters it keeps. The dossier
+effect is the advocate arm's pooled log odds minus the baseline's. Arms whose pooled posterior
+exceeds 50% are listed.
+
+Test: tests/test_hmk_eternity_alone.py::test_round2_comparisons_follow_the_protocol

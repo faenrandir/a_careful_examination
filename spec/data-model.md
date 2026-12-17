@@ -67,7 +67,13 @@ one another). The review in `review/`: the generated `prompt_*.md`, `protocol.md
 `responses/<model>_<stance>_r<n>.md`, and `run_log.csv`. A rating is `favors` eo, te or neither
 with `strength` ≥ 1 as a likelihood ratio; only cluster ratings combine with the prior. Outputs,
 written by `analysis/hmk_eternity_alone/`: `results.csv`, `clusters.csv`, `table.csv`,
-`reviewers.csv`, `cells.csv`, `ratings.csv`, `flags.csv`, `summary.csv`, and `fig*.svg`.
+`reviewers.csv`, `cells.csv`, `ratings.csv`, `flags.csv`, `summary.csv`, and `fig*.svg`. The
+second round (§T.14) is in `review2/`: `protocol.md`, the generated `prompt_<arm>.md` and
+`redacted/letter.txt`, the advocate's `request.md`, `reply.md`, `changes.csv` (each proposal, its
+decision, and the reason), `rows.csv`, and `items.csv`, the replies
+`responses/<model>_<arm>_r<n>.md`, and `run_log.csv`. Its outputs are `round2_runs.csv`,
+`round2_models.csv`, and `round2_summary.csv`. `v1/` keeps the first round as first run (§B.11), laid
+out like the folder itself, and is never edited.
 
 ### D.8 — Statements about those who leave
 

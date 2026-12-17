@@ -76,3 +76,22 @@ URL onto `docs/` without writing into it.
 `/home/jtprince/projects/a_careful_examination/` as the repository, so on a checkout elsewhere the
 search index step could not write `docs/search_index.json` and the build stopped. Rule: scripts
 locate the repository from `Path(__file__)`.
+
+### B10 — The correction message named the clusters section
+
+**Date:** 2026-12-17 · **Status:** fixed · **Caught by:** V25
+
+`review.py` told a reviewer to keep the header lines "exactly as in Section 9", but in the reviewer
+prompts Section 9 lists the clusters and Section 10 holds the response template. No first-round run
+needed a correction (`review/run_log.csv`), so no reviewer received the message. Rule: derive the
+section number from the prompt kind that the message corrects.
+
+### B11 — The starting-probability section said no source reported eternity-only sealings
+
+**Date:** 2026-12-17 · **Status:** fixed · **Caught by:** V24
+
+`review/items.csv` told reviewers that none of the other sources "describes any of those sealings
+as eternity-only", but X17 reports Emma Smith saying that Joseph Smith's plural wives were sealed
+only for eternity. All 27 first-round runs saw the sentence; checking the advocate's edit (§T.14)
+found it. The dossier was corrected and the first round run again; `v1/` keeps the first runs.
+Rule: a curator's summary of the sources names every row that contradicts it.

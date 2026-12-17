@@ -7,6 +7,9 @@ static/documents/hmk_eternity_alone/review/responses/<model>_<stance>_r<n>.md. T
 record: nothing is extracted into other files. `check` validates it against the dossier's structure
 and, if it fails, prints a correction message to send to the same chat. A reply that reports using
 search or tools cannot be corrected; it is discarded and run again in a fresh chat.
+
+`check2` does the same for a second-round reply, review2/responses/<model>_<arm>_r<n>.md (§T.14,
+§V.28), against its arm's dossier; a holistic reply gives two ratios and an overall probability.
 Standard library only (§C.6).
 """
 
@@ -22,8 +25,13 @@ from pathlib import Path
 import build_dossier
 
 RESPONSES_DIR = build_dossier.REVIEW_DIR / "responses"
+RESPONSES2_DIR = build_dossier.REVIEW2_DIR / "responses"
 MODELS = ("claude", "chatgpt", "gemini")
 REPEATS = (1, 2, 3)
+# Second round (§T.14): the round-1 models and three added ones, two repeats each.
+ADDED_MODELS = ("grok", "deepseek", "muse")
+MODELS2 = MODELS + ADDED_MODELS
+REPEATS2 = (1, 2)
 NAME = re.compile(r"^(?P<model>[a-z]+)_(?P<stance>[a-z]+)_r(?P<repeat>\d+)$")
 FAVORS = ("eo", "te", "neither")
 FLAG_KINDS = ("missing", "cluster", "other")
@@ -35,7 +43,13 @@ HEADERS = {
     "prior": build_dossier.PRIOR_HEADER,
     "flags": build_dossier.FLAG_HEADER,
     "disclosure": build_dossier.DISCLOSURE_HEADER,
+    "parts": build_dossier.PART_HEADER,
+    "posterior": build_dossier.POSTERIOR_HEADER,
 }
+REQUIRED = {"rated": ("rows", "clusters", "prior", "disclosure"),
+            "holistic": ("parts", "prior", "posterior", "disclosure")}
+# The section of each kind of prompt that holds the response template.
+RESPONSE_SECTION = {"rated": 10, "holistic": 9}
 
 
 # --- parsing ------------------------------------------------------------------------------------
@@ -73,13 +87,15 @@ def signed_log2(favors: str, strength: float) -> float:
     return {"eo": 1, "te": -1}.get(favors, 0) * math.log2(strength)
 
 
-def parse(text: str) -> dict:
-    """The reply as ratings: rows and clusters as (favors, strength, rationale), and the rest."""
+def parse(text: str, kind: str = "rated") -> dict:
+    """The reply as ratings: rows, clusters and holistic parts as (favors, strength, rationale, raw),
+    and the rest. `kind` is the prompt's kind, which sets the blocks a reply must have."""
     b = blocks(text)
-    reply = {"missing_blocks": [s for s in ("rows", "clusters", "prior", "disclosure") if s not in b],
-             "rows": {}, "clusters": {}, "duplicates": [], "malformed": [], "prior": None,
-             "prior_rationale": "", "flags": [], "disclosure": {}}
-    for section in ("rows", "clusters"):
+    reply = {"kind": kind, "missing_blocks": [s for s in REQUIRED[kind] if s not in b],
+             "rows": {}, "clusters": {}, "parts": {}, "duplicates": [], "malformed": [],
+             "prior": None, "prior_rationale": "", "posterior": None, "posterior_rationale": "",
+             "flags": [], "disclosure": {}}
+    for section in ("rows", "clusters", "parts"):
         for row in b.get(section, []):
             if len(row) < 3:
                 reply["malformed"].append(f"{section}: {','.join(row)}")
@@ -94,6 +110,10 @@ def parse(text: str) -> dict:
     if prior_rows:
         reply["prior"] = _strength(prior_rows[0][0]) if prior_rows[0] else None
         reply["prior_rationale"] = ",".join(prior_rows[0][1:]).strip()
+    posterior_rows = b.get("posterior", [])
+    if posterior_rows:
+        reply["posterior"] = _strength(posterior_rows[0][0]) if posterior_rows[0] else None
+        reply["posterior_rationale"] = ",".join(posterior_rows[0][1:]).strip()
     for row in b.get("flags", []):
         reply["flags"].append({"kind": row[0].lower() if row else "",
                                "items": row[1] if len(row) > 1 else "",
@@ -183,7 +203,12 @@ def validate(reply: dict, data: dict | None = None) -> tuple[list[str], list[str
                           f"row; all its rows point the same way")
     errors += [f"cluster {k} is not one of {', '.join(codes)}" for k in reply["clusters"]
                if k not in codes]
+    _check_common(reply, errors, fatal)
+    return errors, fatal
 
+
+def _check_common(reply: dict, errors: list[str], fatal: list[str]) -> None:
+    """The checks every reply shares: the starting probability, flags, and disclosure."""
     if "prior" not in reply["missing_blocks"]:
         p = reply["prior"]
         if p is None or not 0 < p < 1:
@@ -193,13 +218,39 @@ def validate(reply: dict, data: dict | None = None) -> tuple[list[str], list[str
     for f in reply["flags"]:
         if f["kind"] not in FLAG_KINDS:
             errors.append(f"flag kind must be missing, cluster or other, not {f['kind']!r}")
-
     if "disclosure" not in reply["missing_blocks"]:
         for q, _ in build_dossier.DISCLOSURE_QUESTIONS:
             if not reply["disclosure"].get(q):
                 errors.append(f"disclosure question {q} is not answered")
         if reply["disclosure"].get("Q3", "").lower().startswith("yes"):
             fatal.append("the reviewer reports using search, tools or outside sources (Q3)")
+
+
+def validate_holistic(reply: dict) -> tuple[list[str], list[str]]:
+    """A holistic reply (§V.28): both parts rated once, a starting and an overall probability
+    strictly between 0 and 1 with rationales, and the disclosure answered."""
+    errors: list[str] = []
+    fatal: list[str] = []
+    for section in reply["missing_blocks"]:
+        errors.append(f"the {section} block is missing or its header line is not "
+                      f"'{HEADERS[section]}'")
+    errors += [f"line not understood: {m}" for m in reply["malformed"]]
+    errors += [f"{key} is rated more than once" for key in reply["duplicates"]]
+    for part in build_dossier.PARTS:
+        if part not in reply["parts"]:
+            if "parts" not in reply["missing_blocks"]:
+                errors.append(f"part {part} is not rated")
+        else:
+            _check_rating(part, reply["parts"][part], errors, "part")
+    errors += [f"part {k} is not one of {', '.join(build_dossier.PARTS)}" for k in reply["parts"]
+               if k not in build_dossier.PARTS]
+    if "posterior" not in reply["missing_blocks"]:
+        p = reply["posterior"]
+        if p is None or not 0 < p < 1:
+            errors.append("the overall probability must be a number strictly between 0 and 1")
+        if not reply["posterior_rationale"]:
+            errors.append("give a one-sentence rationale for the overall probability")
+    _check_common(reply, errors, fatal)
     return errors, fatal
 
 
@@ -212,11 +263,44 @@ def run_name(path: Path) -> dict | None:
     return {"model": m["model"], "stance": m["stance"], "repeat": int(m["repeat"])}
 
 
-def correction_message(errors: list[str]) -> str:
+def run_name2(path: Path) -> dict | None:
+    """model, arm and repeat from a second-round reply's file name, or None (§T.14)."""
+    m = NAME.match(path.stem)
+    if not m or m["model"] not in MODELS2 or m["stance"] not in build_dossier.ARMS \
+            or int(m["repeat"]) not in REPEATS2:
+        return None
+    return {"model": m["model"], "arm": m["stance"], "repeat": int(m["repeat"])}
+
+
+def plan2() -> list[tuple[str, str, int]]:
+    """Every second-round run (model, arm, repeat) in order: the baseline arm for the added models
+    only, then each other arm for every model, repeat 1 before repeat 2 (§T.14)."""
+    out = []
+    for arm in build_dossier.ARMS:
+        models = ADDED_MODELS if arm == "baseline" else MODELS2
+        out += [(m, arm, n) for n in REPEATS2 for m in models]
+    return out
+
+
+def arm_kind(arm: str) -> str:
+    return "holistic" if arm == "holistic" else "rated"
+
+
+def validate2(text: str, arm: str) -> tuple[list[str], list[str]]:
+    """A second-round reply checked against its arm's dossier (§V.28)."""
+    reply = parse(text, arm_kind(arm))
+    if arm == "holistic":
+        return validate_holistic(reply)
+    return validate(reply, build_dossier.load_arm(arm))
+
+
+def correction_message(errors: list[str], kind: str = "rated") -> str:
+    """The message sent to the same chat. It names the prompt section that holds the response
+    template (§B.10)."""
     lines = ["Thank you. Your reply has these problems:", ""]
     lines += [f"- {e}" for e in errors]
     lines += ["", "Please send all five CSV blocks again with these problems fixed. Do not change "
-              "any other value. Keep the header lines exactly as in Section 9."]
+              f"any other value. Keep the header lines exactly as in Section {RESPONSE_SECTION[kind]}."]
     return "\n".join(lines)
 
 
@@ -238,11 +322,30 @@ def check(path: Path) -> int:
     return 0
 
 
+def check2(path: Path) -> int:
+    name = run_name2(path)
+    if name is None:
+        print(f"{path.name}: name it <model>_<arm>_r<n>.md with model in {MODELS2}, arm in "
+              f"{build_dossier.ARMS} and n in {REPEATS2}", file=sys.stderr)
+        return 1
+    errors, fatal = validate2(path.read_text(encoding="utf-8"), name["arm"])
+    if fatal:
+        print(f"{path.name}: DISCARD and rerun in a fresh chat: {'; '.join(fatal)}")
+        return 2
+    if errors:
+        print(f"{path.name}: {len(errors)} problems:\n")
+        print(correction_message(errors, arm_kind(name["arm"])))
+        return 1
+    print(f"{path.name}: OK")
+    return 0
+
+
 def main(argv: list[str]) -> int:
-    if len(argv) < 3 or argv[1] != "check":
+    if len(argv) < 3 or argv[1] not in ("check", "check2"):
         print(__doc__, file=sys.stderr)
         return 1
-    return max(check(Path(p)) for p in argv[2:])
+    checker = check if argv[1] == "check" else check2
+    return max(checker(Path(p)) for p in argv[2:])
 
 
 if __name__ == "__main__":

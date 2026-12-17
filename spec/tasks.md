@@ -60,6 +60,18 @@ counts and work without JavaScript (§C.4). Blocked by §O.1.
 Remove the top-level `categories`, `[extra] doctype`, and `[extra] maintopic` fields listed in
 §D.1 after checking that no template reads them.
 
+### T14 — Test the eternity-alone result against its decomposition, text, and dossier
+
+**Status:** in progress
+**Refs:** T13,B11,V24,V27,V28,V29,D7
+
+§T.13's dossier had two errors (§B.11; X17 now quotes Lucy Meserve Smith), so its 27 runs are
+repeated, `v1/` keeps the first, and the repeat is the headline. A neutral-only second round
+(`review2/protocol.md`) has three arms: a whole-letter rating against the product of its clusters, a
+redacted letter without C03 to C05, and a dossier edited by an eternity-only advocate. Six models
+run each arm twice; the three added ones also run the neutral prompt (42 runs). Maintainer
+decisions: 16 and 17 December 2026.
+
 ## Done
 
 ### T1 — Fix the taxonomy index pages

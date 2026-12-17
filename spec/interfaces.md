@@ -54,6 +54,9 @@ fails. `uv run analysis/hmk_eternity_alone/figures.py` then draws
 the figures. `build_dossier.py` writes the reviewer prompts; `review.py check <reply.md>…`
 validates replies (§V.25): exit 0 if all pass, 1 with a correction message, 2 to discard. `run_api.py
 run|correct <model> <stance> <n>` runs an API reviewer through OpenRouter and saves its reply.
+`run_api.py batch1` repeats every first-round reply not made with the current prompt. For the
+second round (§T.14), `review.py check2` validates replies (§V.28), and `run_api.py advocate`, `run2|correct2 <model> <arm> <n>`, and `batch2` send the advocate's request and the
+reviewer runs. `run_api.py` reads the key from `OPENROUTER_API_KEY` or `~/.config/openrouter/key`.
 
 ### I.9 — Statement export command
 

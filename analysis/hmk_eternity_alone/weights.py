@@ -14,6 +14,12 @@ Checks the inputs in static/documents/hmk_eternity_alone/ and every reply in rev
     flags.csv      every flag the reviewers raised, unedited
     summary.csv    the headline numbers
 
+and, once every second-round reply is present (§T.14, review2/protocol.md):
+
+    round2_runs.csv     each second-round run's ratings and posterior
+    round2_models.csv   each model's pooled result in each arm, beside its baseline
+    round2_summary.csv  the preregistered second-round comparisons
+
 A rating is a likelihood ratio P(evidence | EO) / P(evidence | TE), given as a strength >= 1 and the
 hypothesis it favors. Rows from one source are correlated, so only cluster ratings combine with the
 starting probability; a cluster with one row takes that row's rating. The headline is the mean of
@@ -52,7 +58,8 @@ LETTER_SECTIONS = build_dossier.LETTER_SECTIONS
 VERIFICATION = ("transcript", "retrieved", "secondary", "site-notes")
 STANCES = ("relies", "reports", "betrothal", "time-and-eternity", "this-life-effect", "base-rate")
 RELATIONS = ("frames", "echoes", "retracts")
-MODEL_LABEL = {"claude": "Claude Fable 5.2", "chatgpt": "GPT-6.3 Astra", "gemini": "Gemini 4 Argon"}
+MODEL_LABEL = {"claude": "Claude Fable 5.2", "chatgpt": "GPT-6.3 Astra", "gemini": "Gemini 4 Argon",
+               "grok": "Grok 4.7", "deepseek": "DeepSeek V4 Pro", "muse": "Muse Spark 1.3"}
 # Exploratory only, chosen after the runs from the reviewers' flags and not part of the registered
 # protocol: every run flagged that these letter clusters tell one story and that C14 repeats C04.
 # Each case keeps the strongest cluster of a merged group (in signed log2) and drops the others.
@@ -176,8 +183,9 @@ def validate(data: dict) -> list[str]:
 
 
 def letter_span(letter: str, quote: str) -> tuple[int, int]:
-    start = letter.index(quote)
-    return start, start + len(quote)
+    text = build_dossier.letter_text(quote)
+    start = letter.index(text)
+    return start, start + len(text)
 
 
 def validate_replies(data: dict) -> list[str]:
@@ -551,15 +559,238 @@ def to_csv(rows: list[dict[str, str]], columns) -> str:
 
 
 def outputs(data: dict) -> dict[str, str]:
-    """The text of every output file, keyed by file name (§V.17)."""
+    """The text of every round-1 output file, keyed by file name (§V.17)."""
     rs = runs(data)
     pooled = pool(rs)
     return {name: to_csv(BUILDERS[name](data, rs, pooled), COLUMNS[name]) for name in OUTPUTS}
 
 
+# --- second round (§T.14, §V.28, §V.29) ------------------------------------------------------------
+
+ROUND2_OUTPUTS = ("round2_runs.csv", "round2_models.csv", "round2_summary.csv")
+ARM_LABEL = {"baseline": "Baseline", "holistic": "Whole letter", "redacted": "Redacted letter",
+             "advocate": "Advocate's dossier"}
+
+
+def load2(data_dir: Path = DATA_DIR) -> dict:
+    """The second round's replies and run log."""
+    responses = data_dir / "review2" / "responses"
+    log_path = data_dir / "review2" / "run_log.csv"
+    return {"replies": {q.stem: q.read_text(encoding="utf-8")
+                        for q in sorted(responses.glob("*.md"))} if responses.exists() else {},
+            "run_log": read_csv("review2/run_log.csv", data_dir) if log_path.exists() else []}
+
+
+def planned2() -> list[str]:
+    return [f"{m}_{a}_r{n}" for m, a, n in review.plan2()]
+
+
+def validate2(data2: dict) -> list[str]:
+    """Every second-round reply is a planned run, passes its arm's check (§V.28), and has exactly one
+    log row, and every planned run has a reply."""
+    errors = []
+    logged = [r["run"] for r in data2["run_log"]]
+    planned = planned2()
+    for name, text in data2["replies"].items():
+        run = review.run_name2(Path(name + ".md"))
+        if run is None or name not in planned:
+            errors.append(f"review2/responses: {name}.md is not a planned run")
+            continue
+        problems, fatal = review.validate2(text, run["arm"])
+        errors += [f"review2/responses: {name}: {e}" for e in problems + fatal]
+        if logged.count(name) != 1:
+            errors.append(f"review2/run_log.csv: {name} needs exactly one row")
+    errors += [f"review2/responses: {name}.md is missing" for name in planned
+               if name not in data2["replies"]]
+    return errors
+
+
+def _log2_odds(p: float) -> float:
+    return math.log2(odds(p))
+
+
+def letter_split(clusters: dict[str, float], sections: dict[str, str], kept: tuple[str, ...]) -> dict:
+    """A rated run's letter and other weights, its C01 rating, and its weight over the letter
+    clusters that the redacted arm keeps (all signed log2)."""
+    return {"letter": sum(v for c, v in clusters.items() if sections[c] == "letter"),
+            "other": sum(v for c, v in clusters.items() if sections[c] != "letter"),
+            "c01": clusters.get("C01"),
+            "kept_letter": sum(v for c, v in clusters.items() if c in kept)}
+
+
+def kept_letter_clusters(data_dir: Path = DATA_DIR) -> tuple[str, ...]:
+    arm = build_dossier.load_arm("redacted", data_dir)
+    return tuple(c for c, sec in section_of(arm).items() if sec == "letter")
+
+
+def runs2(data2: dict, data_dir: Path = DATA_DIR) -> list[dict]:
+    """Every second-round run as signed log2 values. A rated run has its prior, clusters, letter and
+    other weights, and posterior; a holistic run has its prior, its two ratios, their product, and
+    its stated overall probability, which is the arm's result."""
+    kept = kept_letter_clusters(data_dir)
+    log = {r["run"]: r for r in data2["run_log"]}
+    out = []
+    for name, text in data2["replies"].items():
+        run = review.run_name2(Path(name + ".md"))
+        reply = review.parse(text, review.arm_kind(run["arm"]))
+        base = {"run": name, **run, "served": log.get(name, {}).get("model_shown", "")}
+        if run["arm"] == "holistic":
+            letter = review.signed_log2(*reply["parts"]["letter"][:2])
+            other = review.signed_log2(*reply["parts"]["other"][:2])
+            prior = _log2_odds(reply["prior"])
+            out.append({**base, "prior": prior, "letter": letter, "other": other, "c01": None,
+                        "product": prior + letter + other,
+                        "posterior": _log2_odds(reply["posterior"])})
+        else:
+            arm = build_dossier.load_arm(run["arm"], data_dir)
+            r = run_ratings(reply, build_dossier.structure(arm))
+            out.append({**base, "prior": r["prior"], "clusters": r["clusters"],
+                        **letter_split(r["clusters"], section_of(arm), kept),
+                        "posterior": posterior(r)})
+    order = {m: i for i, m in enumerate(review.MODELS2)} | {a: i for i, a in enumerate(build_dossier.ARMS)}
+    return sorted(out, key=lambda r: (order[r["arm"]], order[r["model"]], r["repeat"]))
+
+
+def baseline_runs(data: dict, rs1: list[dict], rs2: list[dict]) -> list[dict]:
+    """Each model's baseline: round 1's neutral runs for the round-1 models, and the baseline arm for
+    the added models (§T.14)."""
+    sections = section_of(data)
+    kept = kept_letter_clusters()
+    out = [{"model": r["model"], "arm": "baseline", "prior": r["prior"], "posterior": posterior(r),
+            **letter_split(r["clusters"], sections, kept)}
+           for r in rs1 if r["stance"] == "neutral"]
+    return out + [r for r in rs2 if r["arm"] == "baseline"]
+
+
+def model_means(rs: list[dict], key: str) -> dict[str, float]:
+    """The mean of `key` over each model's runs, for the models present, in panel order."""
+    return {m: mean(r[key] for r in rs if r["model"] == m)
+            for m in review.MODELS2 if any(r["model"] == m for r in rs)}
+
+
+def pooled_over_models(means: dict[str, float]) -> float:
+    """Each model counts once, whatever its number of runs (§V.29)."""
+    return mean(means.values())
+
+
+def compare2(base: list[dict], rs2: list[dict]) -> dict:
+    """The preregistered second-round comparisons (review2/protocol.md §5), in signed log2."""
+    arm = {a: [r for r in rs2 if r["arm"] == a] for a in ("holistic", "redacted", "advocate")}
+    post = {"baseline": model_means(base, "posterior")} | {
+        a: model_means(rs, "posterior") for a, rs in arm.items()}
+    letter = {"baseline": model_means(base, "letter")} | {
+        a: model_means(rs, "letter") for a, rs in arm.items()}
+    evidence_base = {m: letter["baseline"][m] + v for m, v in model_means(base, "other").items()}
+    evidence_hol = {m: letter["holistic"][m] + v for m, v in model_means(arm["holistic"], "other").items()}
+    out = {
+        "posterior": post,
+        "letter": letter,
+        "predicted_redacted": model_means(base, "kept_letter"),
+        "c01": {"baseline": model_means(base, "c01"), "redacted": model_means(arm["redacted"], "c01")},
+        "holistic_product": model_means(arm["holistic"], "product"),
+        "gap_letter": {m: letter["holistic"][m] - letter["baseline"][m] for m in letter["holistic"]},
+        "gap_evidence": {m: evidence_hol[m] - evidence_base[m] for m in evidence_hol},
+    }
+    out["coherence"] = {m: post["holistic"][m] - out["holistic_product"][m] for m in post["holistic"]}
+    out["dossier_effect"] = {m: post["advocate"][m] - post["baseline"][m] for m in post["advocate"]}
+    out["pooled"] = {a: pooled_over_models(v) for a, v in post.items()}
+    return out
+
+
+def round2_runs(rs2: list[dict]) -> list[dict[str, str]]:
+    return [{"run": r["run"], "model": r["model"], "arm": r["arm"], "repeat": str(r["repeat"]),
+             "served": r["served"], "prior": _num(prob(r["prior"])),
+             "letter_lr": _num(2 ** r["letter"]), "other_lr": _num(2 ** r["other"]),
+             "c01": factor(r["c01"]) if r["c01"] is not None else "",
+             "product_posterior": _num(prob(r["product"])) if "product" in r else "",
+             "log2_odds": f"{r['posterior']:.3f}", "posterior": _num(prob(r["posterior"]))}
+            for r in rs2]
+
+
+def round2_models(cmp: dict) -> list[dict[str, str]]:
+    out = []
+    for m in cmp["posterior"]["holistic"]:
+        out.append({"model": MODEL_LABEL[m],
+                    **{a: percent(prob(cmp["posterior"][a][m])) for a in ARM_LABEL},
+                    "letter_baseline": factor(cmp["letter"]["baseline"][m]),
+                    "letter_holistic": factor(cmp["letter"]["holistic"][m]),
+                    "letter_redacted": factor(cmp["letter"]["redacted"][m]),
+                    "letter_predicted": factor(cmp["predicted_redacted"][m]),
+                    "c01_baseline": factor(cmp["c01"]["baseline"][m]),
+                    "c01_redacted": factor(cmp["c01"]["redacted"][m])})
+    pooled = {a: pooled_over_models(cmp["posterior"][a]) for a in ARM_LABEL}
+    out.append({"model": "All models", **{a: percent(prob(pooled[a])) for a in ARM_LABEL},
+                **{f"letter_{a}": factor(pooled_over_models(cmp["letter"][a]))
+                   for a in ("baseline", "holistic", "redacted")},
+                "letter_predicted": factor(pooled_over_models(cmp["predicted_redacted"])),
+                "c01_baseline": factor(pooled_over_models(cmp["c01"]["baseline"])),
+                "c01_redacted": factor(pooled_over_models(cmp["c01"]["redacted"]))})
+    return out
+
+
+def round2_summary(cmp: dict, rs2: list[dict]) -> list[dict[str, str]]:
+    pooled = cmp["pooled"]
+    p = {k: pooled_over_models(v) for k, v in cmp.items()
+         if k in ("gap_letter", "gap_evidence", "coherence", "dossier_effect", "predicted_redacted")}
+    redacted_letter = pooled_over_models(cmp["letter"]["redacted"])
+    above = [a for a, v in pooled.items() if v > 0]
+    rows = [
+        ("runs", len(rs2), "Second-round runs"),
+        *((f"posterior_{a}", prob(pooled[a]), f"Pooled posterior, {ARM_LABEL[a].lower()} arm "
+           "(each model counts once)") for a in ARM_LABEL),
+        ("posterior_holistic_product", prob(pooled_over_models(cmp["holistic_product"])),
+         "Pooled posterior from the whole-letter arm's starting probability and two ratios"),
+        ("gap_letter_log2", p["gap_letter"], "Whole-letter weight minus the baseline's letter "
+         "clusters multiplied, pooled, in log2 (positive is toward EO)"),
+        ("gap_evidence_log2", p["gap_evidence"], "The same for all the evidence"),
+        ("coherence_log2", p["coherence"], "Whole-letter arm: stated overall log2 odds minus the "
+         "product of its starting odds and two ratios"),
+        ("redacted_letter_lr", 2 ** redacted_letter, "Pooled weight of the redacted letter "
+         "(EO over TE)"),
+        ("predicted_redacted_letter_lr", 2 ** p["predicted_redacted"], "The baseline's weight for "
+         "the letter clusters the redacted arm keeps"),
+        ("redaction_check", "favors EO" if redacted_letter > 0 else "does not favor EO",
+         "Preregistered check: the redacted letter's pooled weight favors EO"),
+        ("c01_baseline_lr", 2 ** pooled_over_models(cmp["c01"]["baseline"]),
+         "Pooled C01 weight in the baseline"),
+        ("c01_redacted_lr", 2 ** pooled_over_models(cmp["c01"]["redacted"]),
+         "Pooled C01 weight in the redacted arm"),
+        ("dossier_effect_log2", p["dossier_effect"], "Advocate's-dossier pooled log2 odds minus "
+         "the baseline's"),
+        ("arms_above_half", " ".join(above) or "none", "Arms whose pooled posterior exceeds 50% "
+         "(preregistered robustness rule)"),
+    ]
+    return [{"key": k, "value": v if isinstance(v, str) else str(v) if isinstance(v, int) else _num(v),
+             "meaning": m} for k, v, m in rows]
+
+
+COLUMNS.update({
+    "round2_runs.csv": ("run", "model", "arm", "repeat", "served", "prior", "letter_lr", "other_lr",
+                        "c01", "product_posterior", "log2_odds", "posterior"),
+    "round2_models.csv": ("model", *ARM_LABEL, "letter_baseline", "letter_holistic",
+                          "letter_redacted", "letter_predicted", "c01_baseline", "c01_redacted"),
+    "round2_summary.csv": ("key", "value", "meaning"),
+})
+
+
+def outputs2(data: dict, data2: dict) -> dict[str, str]:
+    """The second round's output files, once every planned reply is present (§V.29)."""
+    if set(planned2()) - set(data2["replies"]):
+        return {}
+    rs2 = runs2(data2)
+    cmp = compare2(baseline_runs(data, runs(data), rs2), rs2)
+    rows = {"round2_runs.csv": round2_runs(rs2), "round2_models.csv": round2_models(cmp),
+            "round2_summary.csv": round2_summary(cmp, rs2)}
+    return {name: to_csv(rows[name], COLUMNS[name]) for name in ROUND2_OUTPUTS}
+
+
 def main() -> int:
     data = load()
     errors = validate(data)
+    data2 = load2()
+    present = len(data2["replies"])
+    if present:
+        errors += [e for e in validate2(data2) if not e.endswith(".md is missing")]
     if errors:
         print("\n".join(errors), file=sys.stderr)
         print(f"{len(errors)} validation errors", file=sys.stderr)
@@ -569,6 +800,13 @@ def main() -> int:
     s = {r["key"]: r["value"] for r in summary(data, runs(data), pool(runs(data)))}
     print(f"{s['runs']} runs; prior {s['prior']}, letter LR {s['letter_lr']}, other LR "
           f"{s['other_lr']}, posterior {s['posterior']}; wrote {', '.join(OUTPUTS)}")
+    out2 = outputs2(data, data2)
+    for name, text in out2.items():
+        (DATA_DIR / name).write_text(text, encoding="utf-8")
+    if out2:
+        print(f"second round: {present} runs; wrote {', '.join(out2)}")
+    else:
+        print(f"second round: {present} of {len(planned2())} replies present; no outputs yet")
     return 0
 
 

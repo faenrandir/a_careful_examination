@@ -130,6 +130,10 @@ def test_prompts_regenerate_and_carry_no_judgment():
     prompt = prompts["prompt_neutral.md"]
     assert not re.search(r"\d\s*×", prompt), "a weight-like value appears in the prompts"
 
+    prior = next(i for i in data["items"] if i["id"] == "prior")["facts"]
+    assert "X17" in prior and "rated in Section 6" in prior, (
+        "the starting-probability section must name X17, which reports eternity-only sealings (§B.11)")
+
     protocol = (build_dossier.REVIEW_DIR / "protocol.md").read_text(encoding="utf-8")
     frozen = re.search(r"prompts-sha256: ([0-9a-f]{64})", protocol)
     assert frozen and frozen.group(1) == build_dossier.prompt_hash(), (
@@ -199,3 +203,156 @@ def test_api_run_sends_only_the_prompt():
             body = run_api.request_body(model, messages)
             assert set(body) == {"model", "messages", "reasoning", "max_tokens", "usage"}
             assert body["model"] == run_api.API_MODELS[model] and ":" not in body["model"]
+
+
+def test_correction_message_names_the_response_section():
+    """§V.25: the correction message points at the prompt section that holds the response
+    template, not at the clusters section (§B.10)."""
+    for kind, path in (("rated", build_dossier.REVIEW_DIR / "prompt_neutral.md"),
+                       ("holistic", build_dossier.REVIEW2_DIR / "prompt_holistic.md")):
+        section = re.search(r"^## (\d+)\. Your response$", path.read_text(encoding="utf-8"), re.M)[1]
+        assert f"exactly as in Section {section}." in review.correction_message(["x"], kind), kind
+
+
+def _rated_arm_rows_are_valid(arm: str) -> list[str]:
+    """§V.16's row checks on one rated arm's dossier: the dossier's own checks, letter quotes that
+    do not overlap, and no cluster that mixes letter and other rows."""
+    data = build_dossier.load_arm(arm)
+    errors = build_dossier.validate(data)
+    spans = sorted((*weights.letter_span(data["letter"], r["quote"]), r["id"])
+                   for r in data["rows"] if r["section"] in build_dossier.LETTER_SECTIONS)
+    errors += [f"{a} and {b} overlap" for (_, end, a), (start, _, b) in zip(spans, spans[1:])
+               if start < end]
+    errors += [f"{c} mixes letter and other rows" for c, s in weights.section_of(data).items()
+               if s == "mixed"]
+    return errors
+
+
+def test_round2_prompts_differ_only_as_their_arm_states():
+    """§V.27: the round-2 files regenerate and match the frozen hash; the holistic prompt is round
+    1's neutral prompt with only the stated changes; the redacted letter only removes text; and each
+    rated arm's dossier passes the row checks."""
+    review2 = build_dossier.REVIEW2_DIR
+    written = build_dossier.outputs2()
+    assert "prompt_advocate.md" in written, "the advocate arm's rows and items are missing"
+    for name, text in written.items():
+        assert (review2 / name).read_text(encoding="utf-8") == text, name
+    protocol = (review2 / "protocol.md").read_text(encoding="utf-8")
+    assert f"round2-prompts-sha256: {build_dossier.prompt_hash2()}\n" in protocol
+    assert build_dossier.arm_prompt_path("baseline") == build_dossier.REVIEW_DIR / "prompt_neutral.md"
+
+    neutral = (build_dossier.REVIEW_DIR / "prompt_neutral.md").read_text(encoding="utf-8")
+    head = written["prompt_holistic.md"].split("## 9. Your response")[0]
+    for old, new in (*build_dossier.HOLISTIC_CHANGES, build_dossier.HOLISTIC_PRIOR_CHANGE):
+        assert head.count(new) == 1, new[:60]
+        head = head.replace(new, old)
+    head = head.replace("letter above. The curator",
+                        "letter above. Rate each one in the context of the whole letter. The curator")
+    want = neutral.split("## 9. Clusters")[0].split("\n")
+    got = head.split("\n")
+    assert len(got) == len(want)
+    for w, g in zip(want, got):
+        assert g == w or (w.startswith("Phrase rated: ") and g == "Key passage: " + w[14:]), (w, g)
+
+    letter = build_dossier.load()["letter"]
+    redacted = written["redacted/letter.txt"]
+    assert "[…]" not in letter and redacted.count("[…]") == len(build_dossier.REDACTIONS)
+    position = 0
+    for piece in re.split(r" ?\[…\] ?", redacted):
+        found = letter.find(piece, position)
+        assert found >= position, piece[:60]
+        position = found + len(piece)
+    base = build_dossier.load()
+    arm = build_dossier.load_arm("redacted")
+    removed = set(build_dossier.REDACTED_CLUSTERS)
+    assert [r["id"] for r in arm["rows"]] == [r["id"] for r in base["rows"]
+                                              if r["cluster"] not in removed]
+    assert {r["id"] for r in base["rows"] if r["cluster"] in removed} == {
+        "L03", "L04", "L05", "L09", "L10", "L11", "L18", "L19", "L20", "L21", "L22", "L23"}
+
+    advocate = written["prompt_advocate.md"]
+    assert advocate.split("## 4. ")[0] == neutral.split("## 4. ")[0]
+    assert advocate.split("````text")[1].split("````")[0] == neutral.split("````text")[1].split("````")[0]
+    for name in ("redacted", "advocate"):
+        assert _rated_arm_rows_are_valid(name) == [], name
+
+
+def _holistic_reply(letter="te,3", other="te,2", prior="0.1", posterior="0.02", q3="No, none."):
+    """A complete holistic reply in the template's format."""
+    return "\n".join([
+        "```csv", build_dossier.PART_HEADER, f"letter,{letter},a reason",
+        f'other,{other},"a reason, with a comma"', "```",
+        "```csv", build_dossier.PRIOR_HEADER, f"{prior},a reason", "```",
+        "```csv", build_dossier.POSTERIOR_HEADER, f"{posterior},a reason", "```",
+        "```csv", build_dossier.FLAG_HEADER, "```",
+        "```csv", build_dossier.DISCLOSURE_HEADER, "Q1,No", "Q2,Unsure", f'Q3,"{q3}"',
+        "Q4,a model", "```"])
+
+
+def test_round2_reply_validation():
+    """§V.28: a holistic reply needs both parts, valid ratings, and both probabilities; a rated arm's
+    reply is checked against that arm's rows; and no output is written until every run is in."""
+    assert review.validate2(_holistic_reply(), "holistic") == ([], [])
+    text = _holistic_reply().replace("letter,te,3,a reason\n", "")
+    assert any("part letter is not rated" in e for e in review.validate2(text, "holistic")[0])
+    assert any("strength 1 exactly" in e
+               for e in review.validate2(_holistic_reply(other="neither,2"), "holistic")[0])
+    assert any("overall probability" in e
+               for e in review.validate2(_holistic_reply(posterior="1"), "holistic")[0])
+    text = _holistic_reply().replace(build_dossier.POSTERIOR_HEADER, "overall,rationale")
+    assert any("posterior block" in e for e in review.validate2(text, "holistic")[0])
+    assert review.validate2(_holistic_reply(q3="Yes, I searched."), "holistic")[1]
+
+    # The round-1 reply rates rows L03 to L23 that the redacted arm removes.
+    errors, _ = review.validate2(_reply(), "redacted")
+    assert any("L03" in e for e in errors)
+    assert review.validate2(_reply(), "baseline") == ([], [])
+
+    assert review.run_name2(Path("grok_holistic_r2.md")) == {
+        "model": "grok", "arm": "holistic", "repeat": 2}
+    for bad in ("grok_holistic_r3.md", "claude_pro_r1.md", "gpt_holistic_r1.md"):
+        assert review.run_name2(Path(bad)) is None, bad
+    assert len(review.plan2()) == 42
+    assert {m for m, a, _ in review.plan2() if a == "baseline"} == set(review.ADDED_MODELS)
+
+    data2 = {"replies": {"grok_holistic_r1": _holistic_reply()}, "run_log": []}
+    errors = weights.validate2(data2)
+    assert any("grok_holistic_r1 needs exactly one row" in e for e in errors)
+    assert any("muse_advocate_r2.md is missing" in e for e in errors)
+    assert weights.outputs2(weights.load(), data2) == {}
+
+
+def test_round2_comparisons_follow_the_protocol():
+    """§V.29: each model counts once in an arm's pool; the gap, coherence, redaction check, dossier
+    effect, and robustness list are computed as preregistered."""
+    def run(model, arm, posterior, **kw):
+        return {"model": model, "arm": arm, "posterior": posterior, **kw}
+
+    base = [run("claude", "baseline", -4, letter=-2, other=-1, c01=1, kept_letter=1),
+            run("claude", "baseline", -6, letter=-2, other=-1, c01=1, kept_letter=3),
+            run("grok", "baseline", -2, letter=0, other=-1, c01=2, kept_letter=1)]
+    rs2 = [run("claude", "holistic", -3, letter=-1, other=-1, c01=None, product=-4),
+           run("grok", "holistic", -1, letter=1, other=0, c01=None, product=-0.5),
+           run("claude", "redacted", -1, letter=1, other=-1, c01=2),
+           run("grok", "redacted", 0, letter=-1, other=-1, c01=0),
+           run("claude", "advocate", 2, letter=1, other=1, c01=1),
+           run("grok", "advocate", 4, letter=1, other=1, c01=1)]
+    cmp = weights.compare2(base, rs2)
+    assert cmp["pooled"] == {"baseline": -3.5, "holistic": -2, "redacted": -0.5, "advocate": 3}
+    assert cmp["gap_letter"] == {"claude": 1, "grok": 1}
+    assert cmp["gap_evidence"] == {"claude": 1, "grok": 2}
+    assert cmp["coherence"] == {"claude": 1, "grok": -0.5}
+    assert cmp["dossier_effect"] == {"claude": 7, "grok": 6}
+    assert cmp["predicted_redacted"] == {"claude": 2, "grok": 1}
+    rows = {r["key"]: r["value"] for r in weights.round2_summary(cmp, rs2)}
+    assert rows["redaction_check"] == "does not favor EO"
+    assert rows["arms_above_half"] == "advocate"
+    assert rows["gap_evidence_log2"] == "1.500" and rows["dossier_effect_log2"] == "6.500"
+
+    data = weights.load()
+    rs1 = weights.runs(data)
+    added = run("grok", "baseline", 0.5)
+    baseline = weights.baseline_runs(data, rs1, [added, rs2[0]])
+    assert sorted(r["posterior"] for r in baseline if r["model"] == "claude") == sorted(
+        weights.posterior(r) for r in rs1 if r["model"] == "claude" and r["stance"] == "neutral")
+    assert [r for r in baseline if r["model"] == "grok"] == [added]
