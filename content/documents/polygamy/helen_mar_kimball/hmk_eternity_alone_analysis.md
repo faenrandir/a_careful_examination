@@ -288,7 +288,7 @@ The betrothal reading fits most of the evidence that is cited for eternity-only:
 
 | Argument | Assessment | Reason |
 |---|---|---|
-| Helen called the sealing "for eternity alone," so it was eternity-only (Gospel Topics essay, Church History Topics, popular apologetics) | Weak | The reviewers weighted the poem's opening 2.11× toward EO, the strongest cluster for it, but the rest of the letter outweighs it. The pooled estimate is 1.9%, and 24 of 27 runs lie below 50%. Every second-round arm stays below 50%, but a dossier edited by an eternity-only advocate raises the six models' estimate to 48% (Section 6.6). |
+| Helen called the sealing "for eternity alone," so it was eternity-only (Gospel Topics essay, Church History Topics, popular apologetics) | Overstated | The phrase is the strongest single item for eternity-only (2.11×), but the poem presents it as her belief at fourteen and the rest of the letter outweighs it. No analysis here puts eternity-only above 50%: 1.9% pooled, 5.5% to 13% in the second round's neutral arms, and 48% on a dossier edited by an eternity-only advocate (Section 6.6). |
 | The sealing was a betrothal (Laura Harris Hales) | Best supported of the apologetic readings | Fits her age, residence, and restriction without needing eternity-only. It is a time-and-eternity sealing. |
 | The sealing was time-and-eternity but unconsummated (FAIR wiki, Brian Hales) | Consistent with this analysis on scope | Consummation is reserved for the later analysis. |
 | Several of Joseph's wives were sealed for eternity only, so Helen may have been | Weak as applied to Helen | The cases involve women with living husbands; Hales himself finds no unmarried woman who said "for eternity." |
