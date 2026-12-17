@@ -250,4 +250,14 @@ noted. The GPT runs are unaffected. The prompt files and their hash are unchange
 
 ## 8. Deviations
 
-None yet.
+None. The registered calculation is unchanged.
+
+Analyses added after the runs, reported beside the headline but not registered:
+
+- **16 December 2026.** An exploratory check of the cluster overlaps the reviewers flagged: C14
+  dropped as a repeat of C04, and two groups of letter clusters merged into their strongest
+  (`EXPLORATORY` in `weights.py`).
+- **16 December 2026.** Sensitivity checks: the mean and median of the runs' posterior
+  probabilities, over all runs and over the neutral runs; the pooled estimate without each model;
+  and the pooled weights applied to starting probabilities of 5%, 25%, 50%, and 75%
+  (`sensitivity` and `SENSITIVITY_PRIORS` in `weights.py`).
