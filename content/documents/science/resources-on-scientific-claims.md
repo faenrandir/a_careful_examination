@@ -27,6 +27,7 @@ importance = 5
 * [Adam and Eve the first couple](/adam-and-eve-the-first-couple/)
 * [Bruce R. McConkie taught 'No Death Before the Fall'](/brm-taught-ndbf/)
 * [George McCready Price inspired the 'No death before the Fall' teachings of Joseph Fielding Smith](/george-mccready-price-inspired-ndbf/)
+* [Evolution and 'no death before the Fall' in the 1980 Old Testament Student Manual](/1980-old-testament-manual-evolution-and-death-before-the-fall/)
 * [Carbon-14 dating is generally reliable](/carbon-14-dating-generally-reliable/)
 * [Earth's fossils did not come from chunks of other planets](/fossils-not-from-chunks-of-other-planets/)
 * [The Missouri Garden of Eden Problem](/missouri-garden-of-eden-problem/)
