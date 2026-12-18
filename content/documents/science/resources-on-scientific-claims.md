@@ -1,7 +1,7 @@
 +++
 title = "Resources related to science claims"
 path = "/resources-related-to-science-claims/"
-updated = "2024-12-16"
+updated = "2026-12-18"
 [taxonomies]
 categories = [
     "other",

@@ -1,7 +1,7 @@
 +++
 title = "Evolution and 'no death before the Fall' in the 1980 Old Testament Student Manual"
 path = "/1980-old-testament-manual-evolution-and-death-before-the-fall/"
-updated = "2026-12-17"
+updated = "2026-12-18"
 [extra]
 type = "resource"
 featured = false
