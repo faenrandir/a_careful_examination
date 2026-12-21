@@ -70,3 +70,19 @@ fails. Run it after every registry edit; the build does not run it (§V.21).
 `published-asc`, `said-desc`, or `said-asc`, plus `?type=<source_type>` and `?status=<status>`.
 The page script reads them on load and rewrites them as the reader changes the view, so a view can
 be shared (§V.23). Date orders list statements without their group headings; undated ones go last.
+
+### I.11 — Exchange-history commands
+
+Run from the repository root, in order: `analysis/new_bom_challenge/fetch_reddit.py` and
+`fetch_youtube.py` fill the gitignored cache (§C8); `exchanges.py --urls | python3
+scripts/archive_links.py add -` archives every permalink; `exchanges.py` writes the §D.9 files and
+exits 1, naming each problem, if a Huston reply is uncoded, a quote is not verbatim or too long,
+or a permalink has no archived copy. The build does not run them.
+
+### I.12 — Link archive command
+
+`python3 scripts/archive_links.py add URL ...` (or `add -` for lines on stdin) records a Wayback
+snapshot of each URL in `static/documents/new_bom_challenge/links.csv`, reusing a verified
+existing capture or requesting one from Save Page Now. Reddit refuses the Internet Archive, so a
+Reddit post or comment is archived through its Arctic Shift record. `--check` lists rows with no
+snapshot and exits 1 if any exist.

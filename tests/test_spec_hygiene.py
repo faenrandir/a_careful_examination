@@ -49,7 +49,7 @@ INDEX_MAX_BYTES = 6_000
 #: AGENTS.md loads into every session.
 AGENTS_MAX_LINES = 240
 #: The whole of spec/, as a ratchet. Set it a little above the current size when the spec is written.
-SPEC_BYTE_BUDGET = 35_000  # 2026-11-18: spec written at 15.7 KB; 2026-12-11: raised for the eternity-alone analysis (§T.11), 21.5 KB; 2026-12-14: raised for the statement registry (§T.12); 2026-12-15: raised for the blinded review (§T.13); 2026-12-16: raised for the pooled review results (§T.13); 2026-12-17: raised for the second review round and the corrected first round (§T.14)
+SPEC_BYTE_BUDGET = 45_000  # 2026-11-18: spec written at 15.7 KB; 2026-12-11: raised for the eternity-alone analysis (§T.11), 21.5 KB; 2026-12-14: raised for the statement registry (§T.12); 2026-12-15: raised for the blinded review (§T.13); 2026-12-16: raised for the pooled review results (§T.13); 2026-12-17: raised for the second review round and the corrected first round (§T.14); 2026-12-21: raised for the New Book of Mormon Challenge response (§T.15–§T.25), 40.7 KB
 
 #: Full form: the contract (data model, interfaces, invariants) must stay above this share of spec/.
 #: The tasks, open questions, and bug log grow every session, and a spec where they bury the contract

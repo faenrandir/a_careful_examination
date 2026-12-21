@@ -25,3 +25,14 @@ field, or drop the special title?
 
 `templates/maintopic.html`, `templates/doctype.html`, and `templates/post.html` are not used by
 any page. Delete them, or keep them for later use?
+
+### O5 — Submit the finished response to Huston?
+
+The challenge pays only when Huston is satisfied, and he has declined a neutral judge. Submitting a
+dated, printable edition would put his evaluation on record; not submitting keeps the response
+addressed to readers. Decide after §T.24.
+
+### O6 — Ask r/mormon authors for permission to quote at length?
+
+§C8 limits quotations to 60 words from live comments. A few comments may deserve fuller
+reproduction with their authors' permission.

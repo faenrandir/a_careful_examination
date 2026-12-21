@@ -1,0 +1,27 @@
+{#- The counts on /new-bom-challenge/exchange-history/, read at build time from
+    exchange_summary.csv (§D.9), so the page reads without JavaScript (§C.4) and can never
+    disagree with the log (§V.30). Content invokes it as {{ <exchange_summary /> }}. -#}
+{% component exchange_summary(path="static/documents/new_bom_challenge/exchange_summary.csv") %}
+{%- set data = load_data(path=path, format="csv") -%}
+{%- set labels = {
+  "events_total": "Events in the log",
+  "events_direct-reply": "I replied to Huston directly (his post, comment, or video)",
+  "events_tag": "I tagged u/hustonx in another comment",
+  "events_pointer": "Others pointed Huston to my work (replying to him or tagging him)",
+  "events_cited-unaddressed": "Others cited my work in threads Huston took part in, without addressing him",
+  "events_posted-elsewhere": "I responded to his material in posts of my own",
+  "responses_engaged": "Huston engaged with the point",
+  "responses_acknowledged-dismissed": "Huston acknowledged the point and set it aside",
+  "responses_none-in-archive": "No reply from Huston in the archive",
+  "huston_reddit_comments": "Huston's Reddit comments, all subreddits",
+  "huston_reddit_posts": "Huston's Reddit posts, all subreddits",
+  "huston_replies_to_user": "Huston's replies to any of my Reddit comments or posts",
+  "users_huston_replied_to": "Distinct Reddit users Huston replied to",
+  "youtube_videos_read": "Videos on Huston's YouTube channel whose comments were read"
+} -%}
+<table class="csv-table exchange-summary"><tbody>
+{%- for rec in data.records %}
+<tr><th scope="row">{{ labels[rec[0]] | default(value=rec[0]) }}</th><td data-metric="{{ rec[0] }}">{{ rec[1] }}</td></tr>
+{%- endfor %}
+</tbody></table>
+{% endcomponent exchange_summary %}

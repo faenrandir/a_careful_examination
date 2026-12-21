@@ -21,6 +21,9 @@ claims of The Church of Jesus Christ of Latter-day Saints, published as a static
   packages pinned in their PEP 723 header and run with `uv run`; the tests never import them.
 - C7: Code is under the MIT license. Content written by faenrandir is CC0. Copies of others'
   content remain theirs.
+- C8: Others' Reddit and YouTube comments are quoted only briefly (60 words or fewer) and only
+  from comments still live when checked. Raw downloads stay in the gitignored
+  `analysis/new_bom_challenge/cache/` and are never committed.
 
 ## The spec
 
@@ -40,6 +43,7 @@ Read what the task touches:
 | `sass/`, other `templates/` | `spec/invariants/presentation.md` |
 | `analysis/`, `static/documents/mormonism_classification/`, `static/documents/hmk_eternity_alone/` | `spec/invariants/survey.md`, `spec/invariants/hmk.md`, `spec/data-model.md` |
 | `static/documents/about_apostates/leaving_statements/`, `templates/components/statement*.html` | `spec/invariants/statements.md`, `spec/data-model.md` |
+| `analysis/new_bom_challenge/`, `static/documents/new_bom_challenge/`, `content/bom_challenge_questions/`, `scripts/archive_links.py` | `spec/invariants/challenge.md`, `spec/data-model.md`, `spec/interfaces.md` |
 | choosing what to work on | `spec/tasks.md` (open first), `spec/open-questions.md` |
 
 Rules:

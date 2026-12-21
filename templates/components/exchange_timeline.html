@@ -1,0 +1,37 @@
+{#- The dated event list on /new-bom-challenge/exchange-history/, read at build time from
+    exchanges.csv (§D.9). Each row's id is its event id, so an event can be linked (§V.30).
+    Content invokes it as {{ <exchange_timeline /> }}. -#}
+{% component exchange_timeline(path="static/documents/new_bom_challenge/exchanges.csv") %}
+{%- set data = load_data(path=path, format="csv") -%}
+{%- set h = data.headers -%}
+{%- set i_event_id = [i for i in range(end=h | length) if h[i] == "event_id"][0] -%}
+{%- set i_date = [i for i in range(end=h | length) if h[i] == "date"][0] -%}
+{%- set i_date_approx = [i for i in range(end=h | length) if h[i] == "date_approx"][0] -%}
+{%- set i_venue = [i for i in range(end=h | length) if h[i] == "venue"][0] -%}
+{%- set i_thread_title = [i for i in range(end=h | length) if h[i] == "thread_title"][0] -%}
+{%- set i_event_type = [i for i in range(end=h | length) if h[i] == "event_type"][0] -%}
+{%- set i_actor = [i for i in range(end=h | length) if h[i] == "actor"][0] -%}
+{%- set i_permalink = [i for i in range(end=h | length) if h[i] == "permalink"][0] -%}
+{%- set i_archive_url = [i for i in range(end=h | length) if h[i] == "archive_url"][0] -%}
+{%- set i_huston_response = [i for i in range(end=h | length) if h[i] == "huston_response"][0] -%}
+{%- set i_response_date = [i for i in range(end=h | length) if h[i] == "response_date"][0] -%}
+{%- set i_response_permalink = [i for i in range(end=h | length) if h[i] == "response_permalink"][0] -%}
+{%- set i_response_archive_url = [i for i in range(end=h | length) if h[i] == "response_archive_url"][0] -%}
+{%- set i_response_quote = [i for i in range(end=h | length) if h[i] == "response_quote"][0] -%}
+{%- set i_note = [i for i in range(end=h | length) if h[i] == "note"][0] -%}
+{%- set kinds = {"direct-reply": "I replied to him", "tag": "I tagged him", "pointer": "Another user pointed him to my work", "cited-unaddressed": "Another user cited my work (not addressed to him)", "posted-elsewhere": "I responded in my own post"} -%}
+{%- set answers = {"engaged": "Engaged", "acknowledged-dismissed": "Acknowledged and set aside", "none-in-archive": "No reply in the archive"} -%}
+<table class="csv-table exchange-timeline">
+<thead><tr><th>Date</th><th>Where</th><th>Event</th><th>By</th><th>Huston's response</th></tr></thead>
+<tbody>
+{%- for rec in data.records %}
+<tr id="{{ rec[i_event_id] }}">
+<td>{{ rec[i_date] }}{% if rec[i_date_approx] == "yes" %} (approx.){% endif %}</td>
+<td>{{ rec[i_venue] }}{% if rec[i_thread_title] %}: “{{ rec[i_thread_title] }}”{% endif %}</td>
+<td><a href="{{ rec[i_permalink] }}">{{ kinds[rec[i_event_type]] }}</a> <a class="archived" href="{{ rec[i_archive_url] }}">(archived)</a>{% if rec[i_note] %}<br><small>{{ rec[i_note] }}</small>{% endif %}</td>
+<td>{{ rec[i_actor] }}</td>
+<td>{% if rec[i_huston_response] == "none-in-archive" %}{{ answers[rec[i_huston_response]] }}{% else %}<a href="{{ rec[i_response_permalink] }}">{{ answers[rec[i_huston_response]] }}</a> <a class="archived" href="{{ rec[i_response_archive_url] }}">(archived)</a>, {{ rec[i_response_date] }}: “{{ rec[i_response_quote] }}”{% endif %}</td>
+</tr>
+{%- endfor %}
+</tbody></table>
+{% endcomponent exchange_timeline %}

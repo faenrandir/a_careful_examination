@@ -6,3 +6,6 @@ documents/about_apostates/quote-setup.tex
 .ruby-version
 vendor
 .vendor
+
+# Raw Reddit and YouTube downloads for the challenge response (§C8): others' comments stay out of git
+analysis/new_bom_challenge/cache/
