@@ -135,16 +135,16 @@ n = 13
 section = "II"
 label = "The manuscript shows dictation"
 text = "All evidence from the existing portions of the original manuscript for the Book of Mormon (such as chapter divisions, phonetic spellings, lack of corrections) suggests that it was a transcript of a spontaneous oral dictation, not a rehearsed product that went through multiple drafts. How do you account for the physical manuscript reflecting his story of the text’s origin, rather than the theory of any critic who claims otherwise?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The manuscript shows dictation, which is the production method the oral composition model proposes. It cannot show where the words came from, but the dictated text can: it contains a speaker's mid-sentence corrections and King James wording, including the King James translators' errors."
 
 [[question]]
 n = 14
 section = "II"
 label = "Why he used scribes"
 text = "Why did he use a scribe at all? Why bring in partners to collude when he could have just written the text himself? Indeed, he teamed up with multiple scribes, including his wife, before producing the full manuscript with OIiver Cowdery. There’s no evidence that these scribes contributed to the content of the text itself in any way, so why bring in partners who would become loose ends in a hoax, or whom he would have to fool for a long time and close up?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Smith dictated nearly everything he produced, from revelations to letters, and wrote little in his own hand. Composing about 270,000 words aloud in some 65 working days requires a scribe. His scribes were believers who saw him dictate without notes, as oral composition predicts, not partners in a hoax."
 
 [[question]]
 n = 15
@@ -183,8 +183,8 @@ n = 19
 section = "II"
 label = "No witness to research or notes"
 text = "How do you explain the lack of any witness ever testifying that Smith did any research or used any notes or existing manuscripts during the production of the Book of Mormon? Wouldn’t someone have seen him at the library, or digging through the shelves at some learned minister’s house? Despite the insistence of critics that Smith must have done research and had access to various maps and books, nobody has ever claimed to have actually seen him with any such materials, or even to have seen him in places that might have had the materials he allegedly used in the composition."
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The model needs no library research or notes: Smith composed aloud from the Bible, sermons, and popular ideas he already knew, and witnesses saw no notes. Contemporaries did describe his reading. Pomeroy Tucker said he \"frequently perused the bible,\" and neighbors recalled novels and Captain Kidd stories."
 
 [[question]]
 n = 20
