@@ -151,24 +151,24 @@ n = 15
 section = "II"
 label = "The face in the hat"
 text = "Why did he put his face in a hat as he dictated? How did that help or aid the production of that manuscript in any way? After all, he couldn’t have hidden notes, previous drafts, or other books in the hat, nor could he have read them in the dark. There’s no precedent for producing ancient texts this way, so it couldn’t have been to bolster credibility, not that this means of producing the text was advertised, anyway. So why do it at all, if it wasn’t part of an authentically divine process?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The stone in the hat was his established practice as a seer before the Book of Mormon. The Church's essay describes him using a seer stone for treasure seeking, and Isaac Hale said he translated \"the same as when he looked for the money-diggers, with the stone in his hat.\""
 
 [[question]]
 n = 16
 section = "II"
 label = "No extensive revisions"
 text = "Why weren’t there extensive revisions? Again, the existing manuscripts clearly show a single draft with no substantial revisions. This is unheard of for such a complex, original work. How do you account for Smith’s production of a coherent, consistent work in a single draft?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "A single dictated draft is what oral composition produces, and the text keeps spoken self-corrections (\"weapons of peace, or they buried the weapons of war\"). The opening was dictated twice after the 116 pages were lost, and Smith revised the text in 1837, changing \"mother of God\" (1 Nephi 11:18)."
 
 [[question]]
 n = 17
 section = "II"
 label = "The speed of dictation"
 text = "All relevant historical evidence--concurrent events inspired by the text (such as the presentation of the plates to witnesses or the institution of baptism), the presence of scribes whose handwriting is on the manuscript--suggests that the entire manuscript was produced in less than three months. That’s a miraculously, blindingly quick speed for the creation of an original, complex text. How do you account for such a miraculously fast process of production? If your response is to claim that he worked on it in secret ahead of that time, please produce documentary evidence that such was the case, if possible."
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "About 4,200 words a day is half an hour of speech and several hours of a scribe's handwriting, so the scribe set the pace. Andrew Jackson Davis dictated a longer book at twenty. The story was told for years and its opening dictated in 1828 (the lost 116 pages)."
 
 [[question]]
 n = 18
