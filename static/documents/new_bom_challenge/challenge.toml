@@ -47,8 +47,8 @@ n = 2
 section = "I"
 label = "Why such a long book"
 text = "A. Why did he write such a long book? One would think that, in general, the longer the book, the more work would be involved. Also, isn’t the point of being a con man to avoid hard work, such as would be involved in the writing of a book? B. A long book just creates more opportunities for mistakes that would give away the con, right? C. Wouldn’t a much shorter book have worked just as well (assuming that a book was needed at all)?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Length was cheap for an oral composer: about 65 working days at the scribe's pace. Smith believed he was restoring a thousand-year history to stand beside the Bible, which is long. And the long book does contain the mistakes the question expects, such as King James errors and anachronisms."
 
 [[question]]
 n = 3
@@ -71,8 +71,8 @@ n = 5
 section = "I"
 label = "Why the book does not flatter its readers"
 text = "Why doesn’t the text flatter the intended audience, as one would expect from a hoax? The Book of Mormon says that the converted reader will be spiritually saved, but nowhere does it say that they are inherently special or better than others. On the contrary, the book is famous for having warnings against pride as one of its cardinal themes. How do you account for this?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "It does flatter its first readers: America is \"choice above all other lands,\" Columbus and the American Revolution are divinely guided (1 Nephi 13), and repentant Gentiles join Israel. Its warnings against pride were standard revival preaching. The model is not a hoax and predicts neither flattery nor its absence."
 
 [[question]]
 n = 6
@@ -199,8 +199,8 @@ n = 21
 section = "II"
 label = "No participant confessed"
 text = "How do you account for the fact that out of all the people who must have known that the text was a fraud, if it were such, none of them ever claimed to have been a part of the conspiracy to produce it? There was financial incentive to do so, but if there was a conspiracy, each of the many people who must have been in on it kept the secret faithfully forever. How do you explain that?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "There was no conspiracy to confess. Smith composed the book, and the scribes, family, and witnesses reported what they experienced: dictation from a hat, a vision received by faith, an object shown by a man they trusted. On every position on props, no one besides Smith needed to know anything."
 
 [[question]]
 n = 22
@@ -239,24 +239,24 @@ n = 26
 section = "IV"
 label = "The eleven witnesses"
 text = "Eleven men have testimonies of the Book of Mormon printed inside the book–eleven who said they saw and handled the golden plates and three who had the same experience in the presence of an angel. A. If they were lying co-conspirators with Smith, what was their motive for the deception? In what way did each of them benefit? B. Can you document that such deception was consistent with what is known of their characters?\n\nOR B. If Smith deceived them, how did he do so? Can you provide any evidence for that claim?"
-rating = "pending"
-short_answer = ""
+rating = "adequate"
+short_answer = "They were sincere believers from Smith's circle. The Three were promised a view \"by your faith\" and had a vision in prayer; Harris spoke of a \"spiritual eye.\" The Eight, Smith and Whitmer family members, handled an object Smith showed them. Strang's witnesses testified the same way."
 
 [[question]]
 n = 27
 section = "IV"
 label = "Estranged witnesses never denied"
 text = "As critics often bring up, seven of the eleven official witnesses of the Book of Mormon later fell out with Smith and left the church. Yet, none of them ever denied their testimony. Why not? What explains their steadfastness on this issue when they had nothing to gain from it, and there were incentives from enemies to recant what they had said before? Surely at least one of them would have wanted to expose the man who had fooled them (or with whom they had collaborated to defraud followers), so why didn’t any of them do so?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "They still believed the book and blamed Smith for later errors. Whitmer wrote that some of Smith's revelations were \"of the devil\" while defending the book. Seven witnesses to James Strang's plates also left his church without denying their testimony. Steadfastness shows belief, not ancient plates."
 
 [[question]]
 n = 28
 section = "IV"
 label = "The witnesses who stayed"
 text = "A. Of the seven witnesses who rejoined the church or who were always faithful to it, what were their motives for continued activity in the church, especially during times of persecution and sacrifice? B. Of those who outlived Joseph Smith, what reason did they have to maintain the fraud (or how did they continue to be deceived) after he was gone?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Belief and family: three of the seven were Smith's father and brothers, and two Whitmers died by 1836. Only Cowdery and Harris long outlived Smith, after years in other churches (Harris followed Strang, who had his own plates), and both returned as believers. No one was maintaining a fraud."
 
 [[question]]
 n = 29
