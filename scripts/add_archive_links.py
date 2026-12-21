@@ -43,7 +43,7 @@ def annotate(text: str, archives: dict[str, str]) -> tuple[str, int]:
         nonlocal added
         url = html.unescape(match.group(2))
         snapshot = archives.get(url)
-        if not snapshot or url.startswith("https://web.archive.org/"):
+        if not snapshot or "//web.archive.org/" in url:
             return match.group(0)
         added += 1
         href = html.escape(snapshot, quote=True)

@@ -148,7 +148,7 @@ def test_archived_links_are_shown_once(site):
         text = body.group(1)
         for m in anchor.finditer(text):
             url = html.unescape(m.group(1))
-            if url.startswith("https://web.archive.org/") or url not in archives:
+            if "//web.archive.org/" in url or url not in archives:
                 continue
             following = text[m.end():m.end() + 400]
             expected = f' <span class="archived">(<a rel="external" href="{html.escape(archives[url], quote=True)}">archived</a>)</span>'

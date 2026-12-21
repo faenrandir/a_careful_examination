@@ -40,6 +40,7 @@ LINKS = REPO_ROOT / "static" / "documents" / "new_bom_challenge" / "links.csv"
 COLUMNS = ("url", "target", "archive_url", "archived", "checked")
 UA = {"User-Agent": "Mozilla/5.0 (archiving citations for a static site)"}
 PAUSE = 8.0
+WAYBACK = re.compile(r"https?://web\.archive\.org/web/(\d{14})")
 REDDIT = re.compile(r"reddit\.com/r/[^/]+/comments/([a-z0-9]+)(?:/[^/]*/([a-z0-9]+))?", re.I)
 
 
@@ -160,6 +161,15 @@ def add(items: list[str]) -> int:
         target = target or reddit_target(url)
         row = rows.get(url, {"url": url})
         if row.get("archive_url") and row.get("target") == target:
+            continue
+        wayback = WAYBACK.match(url)
+        if wayback:  # already an archived copy: it is its own snapshot
+            stamp = wayback.group(1)
+            row.update(target=url, archive_url=url.replace("http://", "https://", 1),
+                       archived=f"{stamp[:4]}-{stamp[4:6]}-{stamp[6:8]}", checked=today)
+            rows[url] = row
+            LINKS.write_text(dump(rows), encoding="utf-8")
+            print(f"ok   {url}", flush=True)
             continue
         found = snapshot(target) or save(target)
         row.update(target=target, checked=today)
