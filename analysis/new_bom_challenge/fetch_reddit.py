@@ -139,15 +139,24 @@ def main(argv: list[str]) -> int:
     print(f"{AUTHOR}: {len(comments)} comments, {len(posts)} posts", flush=True)
 
     mentions: dict[str, dict] = {}
+    failed: list[dict] = []
     activity = comments + posts
     for sub in sorted({r["subreddit"] for r in activity} & set(MENTION_SUBS)):
         spans = active_months([r for r in activity if r["subreddit"] == sub])
         for after, before in spans:
-            for row in get_all("comments/search", subreddit=sub, body="hustonx",
-                               after=after, before=before):
+            try:
+                found = get_all("comments/search", subreddit=sub, body="hustonx",
+                                after=after, before=before)
+            except RuntimeError as exc:
+                # Large subreddits can be too slow to search; record the gap and go on.
+                failed.append({"subreddit": sub, "after": after, "before": before})
+                print(f"  search failed, recorded as a gap: {exc}", file=sys.stderr, flush=True)
+                continue
+            for row in found:
                 mentions[row["id"]] = row
         print(f"  r/{sub}: searched {len(spans)} months, {len(mentions)} mentions so far", flush=True)
     save(CACHE / "mentions.json", sorted(mentions.values(), key=lambda r: r["created_utc"]))
+    save(CACHE / "mentions_failed.json", failed)
     print(f"mentions of hustonx: {len(mentions)}", flush=True)
 
     links = {c["link_id"].removeprefix("t3_") for c in comments}

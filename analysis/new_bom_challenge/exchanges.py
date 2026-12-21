@@ -167,7 +167,9 @@ def reddit_events() -> tuple[list[dict], dict]:
                 "thread_title": p.get("title", ""), "event_type": "posted-elsewhere",
                 "actor": p["author"], "permalink": reddit_url(p["subreddit"], pid), "_reply": None,
             })
+    gaps = CACHE / "reddit" / "mentions_failed.json"
     context = {
+        "reddit_search_gaps": len(json.loads(gaps.read_text(encoding="utf-8"))) if gaps.exists() else 0,
         "huston_reddit_comments": len(huston_c),
         "huston_reddit_posts": len(huston_p),
         "huston_replies_to_user": sum(
@@ -180,14 +182,19 @@ def reddit_events() -> tuple[list[dict], dict]:
 
 
 def youtube_events() -> tuple[list[dict], dict]:
-    events, videos = [], 0
+    events, videos, uploader_replies = [], 0, 0
     users = {norm(h) for h in USER_YOUTUBE}
     for path in sorted((CACHE / "youtube").glob("*.info.json")):
         info = json.loads(path.read_text(encoding="utf-8"))
         videos += 1
         vid, title = info["id"], info.get("title", "")
         rows = info.get("comments") or []
-        uploader = [r for r in rows if r.get("author_is_uploader")]
+        # A reply's id is "<thread root id>.<reply id>", and its `parent` may name another
+        # reply, so threads are grouped by the root part of the id. YouTube gives only relative
+        # dates ("8 years ago"), so order within a thread is the order yt-dlp lists them in,
+        # which is oldest first for replies.
+        position = {r["id"]: i for i, r in enumerate(rows)}
+        uploader_replies += sum(1 for r in rows if r.get("author_is_uploader"))
         for r in rows:
             if r.get("author_is_uploader"):
                 continue
@@ -199,12 +206,10 @@ def youtube_events() -> tuple[list[dict], dict]:
                 kind = "pointer"
             else:
                 continue
-            root = r["id"] if r.get("parent") == "root" else r.get("parent")
-            later = sorted(
-                (u for u in uploader
-                 if (u.get("parent") == root or u["id"] == root)
-                 and (u.get("timestamp") or 0) >= (r.get("timestamp") or 0)),
-                key=lambda u: u.get("timestamp") or 0)
+            root = r["id"].split(".")[0]
+            later = [u for u in rows
+                     if u.get("author_is_uploader") and u["id"].split(".")[0] == root
+                     and position[u["id"]] > position[r["id"]]]
             events.append({
                 "event_id": f"y-{r['id']}", "date": day(r.get("timestamp") or 0),
                 "date_approx": "yes", "platform": "youtube", "venue": "YouTube",
@@ -212,7 +217,7 @@ def youtube_events() -> tuple[list[dict], dict]:
                 "permalink": youtube_url(vid, r["id"]), "_reply": later[0] if later else None,
                 "_reply_video": vid,
             })
-    return events, {"youtube_videos_read": videos}
+    return events, {"youtube_videos_read": videos, "huston_youtube_comments": uploader_replies}
 
 
 def load_codes() -> dict:

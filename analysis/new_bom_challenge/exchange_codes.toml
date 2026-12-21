@@ -1,0 +1,30 @@
+# Hand-made codes for the exchange log (§D.9). exchanges.py refuses to write the log while any
+# reply by Huston to an event is uncoded.
+#
+# [[response]]   one of Huston's replies to an event, by its comment id
+#   class        "engaged" (he addressed the substance) or "acknowledged-dismissed" (he replied
+#                without addressing the substance)
+#   quote        at most 60 words, verbatim from the reply
+#   note         optional, shown with the event
+# [[event_note]] a note shown with an event (event = its event_id)
+# [[exclude]]    an event the detector found that is not an exchange, with the reason
+
+[[response]]
+reply = "iwj30hl"
+class = "acknowledged-dismissed"
+quote = "At any rate, none of the material in the post to which you linked seems relevant here, but I could be wrong. Which of my 50 questions do those assertions address?"
+note = "Atheist_Bishop linked bwv549's 2017 reply to Huston's request for a debate. Huston replied that he remembered the thread and that the linked material did not seem relevant to the challenge."
+
+[[response]]
+reply = "UgzPqpdIxS-ELtW5XE54AaABAg.8g6sOMWxrmV8gD5V_UYM6N"
+class = "engaged"
+quote = "You seem to think your best point against my presentation here is the Septuagint phrase in 2 Nephi, even finding it to be evidence of modern fraud. But what exactly is your theory there?"
+note = "Huston answered on the substance: he cited Hugh Nibley on parallels with other times and places, and asked what theory explains the Septuagint reading in 2 Nephi."
+
+[[event_note]]
+event = "y-UgzPqpdIxS-ELtW5XE54AaABAg.8g6sOMWxrmV8gEbJBFeTRU"
+note = "A reply to Huston's answer, pointing him to the r/mormonscholar response to his video (2018-05-11). YouTube's date is approximate; the comment was written after that post."
+
+[[event_note]]
+event = "y-UgzPqpdIxS-ELtW5XE54AaABAg"
+note = "Posted as @faenrandirturion8623. YouTube's date is approximate; the comment names the r/mormonscholar post of 2018-05-11, so it was written on or after that date."

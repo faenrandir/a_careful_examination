@@ -66,5 +66,5 @@ def test_exchange_log_is_complete_and_shown(site):
         shown = re.search(rf'data-metric="{re.escape(metric)}"[^>]*>\s*([^<]*)<', page)
         assert shown, f"the page does not show {metric}"
         assert html.unescape(shown.group(1)).strip() == value, f"the page shows a stale {metric}"
-    listed = re.findall(r'<tr id="(?:event-)?([ry]-[\w-]+)"', page)
+    listed = re.findall(r'<tr id="([ry]-[\w.-]+)"', page)
     assert sorted(listed) == sorted(ids), "the page's timeline does not list every event once"
