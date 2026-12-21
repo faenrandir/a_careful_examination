@@ -64,7 +64,7 @@ reviewed = ""
 [[page]]
 slug = "witnesses"
 file = "bom_challenge_questions/witnesses.md"
-body_sha256 = "c81c7f0b300bab4bceb210a2d7cdeaaa01ab40131161a7fd1dc406bd5f190e6c"
+body_sha256 = "ad02376ebafc0280e4163e1e036e13d1d8542ba5a147679ea105ff8340c06272"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -442,7 +442,7 @@ evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc
 
 [[answer]]
 q = 8
-body_sha256 = "f025aab54edcf75dc6fc9cdc9c493692666178178ee38f15f31924e37056cac9"
+body_sha256 = "bc48c38a4f8d16adf7bd3c70fbe4a6a2672f6e21e871a49a609fdd292d8418bd"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -495,6 +495,11 @@ evidence = "/excerpt-on-isaiah-from-hardys-readers-guide/"
 summary = "The absence of Isaiah 56–66 is not improbable enough to show purposeful selection."
 origin = "site"
 evidence = "/how-likely-trito-isaiah-avoided-in-bom/"
+
+[[answer.point]]
+summary = "Phrases from Isaiah 56–66 appear in the book's own sermons, and some quoted verses were written by the author of Third Isaiah."
+origin = "direction"
+evidence = "/townsend-third-isaiah-in-bom-2022/"
 
 [[answer]]
 q = 9
@@ -912,7 +917,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 18
-body_sha256 = "9197d23177667bf82c8886bfe6f7bf4cb6d5275a5fba4894f955b5e30bac870c"
+body_sha256 = "043c768c5580a0a2001376cc2b99a47f7796914cdc9fa580cfbc7329baaaad79"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -955,6 +960,11 @@ evidence = "/how-could-joseph-smith-created-plates/"
 summary = "Later finds do not supply ideas Smith lacked; those were in his Bible and newspapers."
 origin = "site"
 evidence = "/short-critique-metal-tablets-as-evidence-for-bom/"
+
+[[answer.point]]
+summary = "No one but Smith is reported to have seen the engravings before June 1829, which fits plates engraved after they were first handled."
+origin = "direction"
+evidence = "/new-bom-challenge/witnesses/#when-anyone-saw-the-engravings"
 
 [[answer]]
 q = 19
