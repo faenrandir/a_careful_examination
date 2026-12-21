@@ -48,7 +48,7 @@ The ratings are my own judgments, and each names the evidence that would change 
 
 ## Credit and quotation
 
-Answers are written in my own words. An idea taken from another person is credited where it is used, with a link to its source. Comments by other Reddit users are quoted only briefly (at most sixty words) and only while the comment is still live, and an idea that this site or my own comments already contain is credited to its original source rather than to a later commenter.
+Answers are written in my own words. An idea taken from another person is credited where it is used, with a link to its source. Comments by other Reddit users are quoted only briefly (at most sixty words) and only while the comment is still live, and an idea that this site or my own comments already contain is credited to its original source rather than to a later commenter. Every contributor credited in the answers is listed on [the credits page](/new-bom-challenge/credits/).
 
 ## Links and archives
 

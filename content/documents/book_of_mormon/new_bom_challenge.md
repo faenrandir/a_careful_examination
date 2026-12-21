@@ -27,6 +27,8 @@ These pages answer every question from a single explanation, described on [the m
 
 Evidence that several answers share is collected on resource pages: [the Book of Mormon witnesses in their world](/new-bom-challenge/witnesses/).
 
+The r/mormon contributors whose ideas are used are listed on [the credits page](/new-bom-challenge/credits/).
+
 ## Scorecard
 
 The table counts the answers at each rating. Each question below links to its answer, and *pending* marks a question whose answer is not yet written.
