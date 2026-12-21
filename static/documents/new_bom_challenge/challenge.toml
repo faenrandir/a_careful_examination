@@ -175,8 +175,8 @@ n = 18
 section = "II"
 label = "Plates in a stone box"
 text = "Smith said the record was engraved on metal plates that had been buried in a stone box for safe keeping. This was a novel detail of the text’s discovery and production, but one that has been amply attested to since. A. How could Smith have known of this precise aspect of ancient record keeping and transmission, and why would he have included it in his testimony if it wasn’t widely known at the time (and, therefore, unable to lend credence to his claims)? B. How and when could Smith have produced the golden plates, if they were fake? And where did they go?"
-rating = "pending"
-short_answer = ""
+rating = "adequate"
+short_answer = "Neither detail was novel: the Bible, an 1818 book, and Palmyra's newspaper spoke of inscribed metal plates, and Spaulding's pre-1816 manuscript puts an ancient record under a stone raised with a lever. The object was most probably made, perhaps of tin; how and when is undocumented."
 
 [[question]]
 n = 19
@@ -311,8 +311,8 @@ n = 35
 section = "V"
 label = "Nahom"
 text = "Nahom. The Book of Mormon says that a previously unknown site named “Nahom” existed in a certain time and place on the Arabian peninsula (1 Nephi 16:34). The site turns out to be real: https://evidencecentral.org/recency/evidence/nahom"
-rating = "pending"
-short_answer = ""
+rating = "adequate"
+short_answer = "The name was not unknown: Niebuhr's Travels through Arabia (English, 1792) describes \"the Principalities of Nehhm,\" and his map was in American libraries. The inscribed name NHM uses a different h from the Hebrew root for mourning that fits the story, and three-consonant matches are common."
 
 [[question]]
 n = 36
@@ -351,8 +351,8 @@ n = 40
 section = "V"
 label = "A legal procedure found in the Talmud"
 text = "3 Nephi 4:28-29 uses an obscure Hebrew legal procedure found in the Talmud, but not in the Bible. https://archive.bookofmormoncentral.org/node/220"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "It does not. The rabbinic rule hangs a body after death, forbids using a tree, and buries the gibbet. Zemnarihah is hanged alive on a tree, which is then felled as a curse. Hanging on a tree, felled trees as judgment, and simile curses are all biblical."
 
 [[question]]
 n = 41
