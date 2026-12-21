@@ -95,8 +95,8 @@ n = 8
 section = "I"
 label = "The long Bible quotations"
 text = "A. Why did Joseph Smith include so many long quotations from the Bible? B. If he was creative enough to produce the rest of the Book of Mormon, why would those sections need to be there? C. Wouldn’t they be an apparently obvious flaw that detracts from the initial interest of potential readers and followers? So what’s his incentive to pad out his manuscript with such fluff? D. And if he was merely copying from the Bible, why do more than half of the quoted Isaiah verses in the Book of Mormon have significant, apparently purposeful variations from the King James Bible?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The quotations carry the book's central theme, Israel's scattering and gathering, which comes from Isaiah. The variants were made in English: about a third involve the King James italics, King James errors are kept, the 1769 wording is followed, and the Dead Sea Scrolls do not support them."
 
 [[question]]
 n = 9
@@ -191,8 +191,8 @@ n = 20
 section = "II"
 label = "No one saw him compose it beforehand"
 text = "How do you account for the fact that nobody ever claimed to see Smith writing the Book of Mormon, or portions of it, during the time before he says he produced it? Critics have pointed to his mother’s assertion that he told stories about Native Americans, but nobody has ever even claimed to have seen him telling specific Book of Mormon stories before the short period when he claims to have dictated the manuscript."
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Oral composition leaves no drafts to see. His mother heard years of evening stories about the ancient inhabitants of America (their dress, cities, warfare, and worship), the book's subject matter, but as a believer she took them as revealed. He also dictated the opening in 1828, a year earlier."
 
 [[question]]
 n = 21
@@ -223,16 +223,16 @@ n = 24
 section = "III"
 label = "Exact quotations across the text"
 text = "Parts of the Book of Mormon quote other parts of the Book of Mormon, separated by dozens or even hundreds of pages, with perfect accuracy, though all evidence suggests that Smith (and any potential co-conspirators) didn’t refer to notes or review existing manuscript portions. That makes sense if ancient speakers and editors had access to previous text, but are you ascribing this to memory, or luck, or what? A. How and B. why?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The best-known example (God \"surrounded with numberless concourses of angels\" in Alma 36:22 and 1 Nephi 1:8) was dictated in reverse order: Alma first, 1 Nephi weeks later. Evidence also shows that Smith and Cowdery reread the manuscript, and the repeated passages are formulas."
 
 [[question]]
 n = 25
 section = "III"
 label = "Tangents tied up without loose ends"
 text = "Both major and minor editorial tangents are later tied up with flawless consistency; even though the narrative voice often shifts between episodes, including for long flashbacks, there are no loose ends. A. How do you account for this intricacy, and yet again, B. why would Smith go to the great trouble of creating such a complex yet seamless work? Nothing about this aspect of the text could have reasonably advanced his alleged hoax, so why bother?"
-rating = "pending"
-short_answer = ""
+rating = "adequate"
+short_answer = "There are loose ends: the 1830 text has Ammon name \"king Benjamin\" years after Benjamin died, corrected to Mosiah in later editions. The narrator's promises to return to a subject are a composer's device, mostly short-range, and the manuscript was reread. No systematic count exists yet."
 
 [[question]]
 n = 26
