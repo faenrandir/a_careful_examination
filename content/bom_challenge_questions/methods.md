@@ -52,7 +52,7 @@ Answers are written in my own words. An idea taken from another person is credit
 
 ## Links and archives
 
-Every external link on these pages is checked, and an archived copy is kept at the Internet Archive. Reddit refuses the Internet Archive, so Reddit comments are archived through their record in the [Arctic Shift](https://arctic-shift.photon-reddit.com/) archive of Reddit.
+Every external link on these pages is checked, and an archived copy is kept at the Internet Archive. Reddit refuses the Internet Archive, so Reddit comments are archived through their record in the [Arctic Shift](https://arctic-shift.photon-reddit.com/) archive of Reddit. Three kinds of link are not archived: books and documents already held by the Internet Archive (archive.org and openlibrary.org), DOI links, which are persistent identifiers, and Facebook posts, which require a login.
 
 ## Use of an AI model
 

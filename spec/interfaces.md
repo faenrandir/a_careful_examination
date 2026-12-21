@@ -84,5 +84,7 @@ or a permalink has no archived copy. The build does not run them.
 `python3 scripts/archive_links.py add URL ...` (or `add -` for lines on stdin) records a Wayback
 snapshot of each URL in `static/documents/new_bom_challenge/links.csv`, reusing a verified
 existing capture or requesting one from Save Page Now. Reddit refuses the Internet Archive, so a
-Reddit post or comment is archived through its Arctic Shift record. `--check` lists rows with no
-snapshot and exits 1 if any exist.
+Reddit post or comment is archived through its Arctic Shift record. Links on Internet Archive
+hosts (archive.org, openlibrary.org), DOI links, and Facebook are exempt: they are not archived,
+and `--check` lists them separately. `--check` lists other rows with no snapshot and exits 1 if
+any exist.

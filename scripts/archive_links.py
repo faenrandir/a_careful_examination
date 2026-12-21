@@ -40,6 +40,21 @@ LINKS = REPO_ROOT / "static" / "documents" / "new_bom_challenge" / "links.csv"
 COLUMNS = ("url", "target", "archive_url", "archived", "checked")
 UA = {"User-Agent": "Mozilla/5.0 (archiving citations for a static site)"}
 PAUSE = 8.0
+# Hosts that are not archived. The Internet Archive refuses to snapshot its own pages, a DOI is
+# a persistent identifier that resolves to the publisher, and Facebook serves archivers a login
+# wall. --check lists these separately and does not count them as missing.
+EXEMPT = {
+    "archive.org": "an Internet Archive item",
+    "openlibrary.org": "an Internet Archive item",
+    "doi.org": "a persistent identifier",
+    "www.facebook.com": "behind a login wall",
+}
+
+
+def exempt(url: str) -> str:
+    """The reason a URL is not archived, or an empty string."""
+    return EXEMPT.get(urllib.parse.urlsplit(url).hostname or "", "")
+
 WAYBACK = re.compile(r"https?://web\.archive\.org/web/(\d{14})")
 REDDIT = re.compile(r"reddit\.com/r/[^/]+/comments/([a-z0-9]+)(?:/[^/]*/([a-z0-9]+))?", re.I)
 
@@ -158,6 +173,9 @@ def add(items: list[str]) -> int:
         url, _, target = item.strip().partition("\t")
         if not url:
             continue
+        if exempt(url):
+            print(f"skip {url} ({exempt(url)})", flush=True)
+            continue
         target = target or reddit_target(url)
         row = rows.get(url, {"url": url})
         if row.get("archive_url") and row.get("target") == target:
@@ -187,7 +205,11 @@ def add(items: list[str]) -> int:
 
 
 def check() -> int:
-    missing = [url for url, row in load().items() if not row.get("archive_url")]
+    rows = load()
+    for url in rows:
+        if exempt(url):
+            print(f"exempt ({exempt(url)}): {url}")
+    missing = [url for url, row in rows.items() if not row.get("archive_url") and not exempt(url)]
     for url in missing:
         print(f"no snapshot: {url}")
     return 1 if missing else 0
