@@ -258,7 +258,7 @@ evidence = "/bushman-on-19th-century-phrasing-and-theology-in-the-book-of-mormon
 
 [[answer]]
 q = 4
-body_sha256 = "e460519ef8cc18425ae7efcf8fba25daa77f703eb95a4b6faa99e4f32c729c1e"
+body_sha256 = "4a46f2b2764915b8baa6ee952ee00e490d9c85d5588e4ebfca8355944aa38085"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -301,6 +301,11 @@ evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc
 summary = "Other revealed texts (Nemelka, Urantia, White, Lorber) do not deify their authors either."
 origin = "reddit"
 evidence = "https://www.reddit.com/r/mormon/comments/yyzo67/_/ix1pvaz/"
+
+[[answer.point]]
+summary = "Two such texts do demand obedience (the Quran, Strang's Book of the Law of the Lord), both produced while their prophets led communities, the setting of D&C 21."
+origin = "ai-analysis"
+evidence = "/other-books-presented-as-revelation/#what-these-books-claim-for-the-people-who-produced-them"
 
 [[answer.point]]
 summary = "The restraint is real but expected of a sincere believer who saw himself as God's instrument, so it does not favor an ancient origin."
