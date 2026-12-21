@@ -1,0 +1,16 @@
+{#- The head of an answer page under /new-bom-challenge/: section, rating, the question verbatim, and
+    the short answer, all read from the registry (§D.10) so the page and the scorecard cannot
+    disagree (§V.32). Content invokes it as {{ <challenge_header q="9" /> }}. -#}
+{% component challenge_header(q, path="static/documents/new_bom_challenge/challenge.toml") %}
+{%- set d = load_data(path=path, format="toml") -%}
+{%- for x in d.question %}{% if x.n ~ "" == q ~ "" %}{% set_global item = x %}{% endif %}{% endfor -%}
+{%- for s in d.section %}{% if s.id == item.section %}{% set_global sec = s %}{% endif %}{% endfor -%}
+<p class="challenge-meta">Section {{ sec.id }}: {{ sec.title }}. Rating: <a href="#rating" class="rating rating-{{ item.rating }}" data-rating="{{ item.rating }}">{{ item.rating }}</a></p>
+<blockquote class="challenge-question" data-question="{{ item.n }}">
+<p><strong>Question {{ item.n }}.</strong></p>
+{{ item.text | replace(from="--", to="-\\-") | markdown | safe }}
+{%- if sec.intro | default(value="") %}<p><em>Huston's instruction for Section {{ sec.id }}:</em> {{ sec.intro }}</p>{% endif %}
+</blockquote>
+<h2 id="short-answer">Short answer</h2>
+{{ item.short_answer | markdown | safe }}
+{% endcomponent challenge_header %}

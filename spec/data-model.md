@@ -103,3 +103,12 @@ permalink, archive URL, and a quote of at most 60 words. A reply's class and quo
 hand-edited `analysis/new_bom_challenge/exchange_codes.toml` (`[[response]]` by reply id,
 `[[event_note]]`, `[[exclude]]` with a reason). `exchange_summary.csv` (`metric`, `value`) holds
 the counts the page shows. `links.csv` (§I.12) maps each cited URL to its Wayback copy.
+
+### D.10 — The challenge registry
+
+`static/documents/new_bom_challenge/challenge.toml`, hand-edited, is the single source for the
+challenge's questions and their ratings. `[challenge] frozen` names the frozen text file.
+`[[section]]` has `id` (I to VII), `title`, and optional `intro` (Huston's instruction for the
+section). `[[question]]` has `n`, `section`, `label` (a short name), `text` (verbatim; paragraphs
+joined by a blank line), `rating` (strong, adequate, partial, weak, or pending), and
+`short_answer` (at most 50 words). Ratings are defined on /new-bom-challenge/methods/.

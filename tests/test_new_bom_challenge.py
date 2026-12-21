@@ -68,3 +68,69 @@ def test_exchange_log_is_complete_and_shown(site):
         assert html.unescape(shown.group(1)).strip() == value, f"the page shows a stale {metric}"
     listed = re.findall(r'<tr id="([ry]-[\w.-]+)"', page)
     assert sorted(listed) == sorted(ids), "the page's timeline does not list every event once"
+
+
+RATINGS = ("strong", "adequate", "partial", "weak", "pending")
+QUESTIONS = REPO_ROOT / "content" / "bom_challenge_questions"
+
+
+def registry() -> dict:
+    import tomllib
+    with (DATA / "challenge.toml").open("rb") as f:
+        return tomllib.load(f)
+
+
+def slug(n: int) -> str:
+    return f"q{n:02d}"
+
+
+def test_registry_is_complete_and_verbatim():
+    """§V.31: the registry has questions 1–50, verbatim and rated, with pages for drafted ones."""
+    reg = registry()
+    frozen = (DATA / reg["challenge"]["frozen"]).read_text(encoding="utf-8-sig").replace("\r", "")
+    sections = {s["id"] for s in reg["section"]}
+    problems = []
+    assert [q["n"] for q in reg["question"]] == list(range(1, 51))
+    for q in reg["question"]:
+        n = q["n"]
+        if q["section"] not in sections:
+            problems.append(f"Q{n}: unknown section {q['section']}")
+        if q["rating"] not in RATINGS:
+            problems.append(f"Q{n}: rating {q['rating']!r} not in {RATINGS}")
+        for para in q["text"].split("\n\n"):
+            if para.strip() not in frozen:
+                problems.append(f"Q{n}: text not verbatim: {para[:60]!r}")
+        words = len(q["short_answer"].split())
+        page = QUESTIONS / f"{slug(n)}.md"
+        if q["rating"] == "pending":
+            if words or page.exists():
+                problems.append(f"Q{n}: pending but has a short answer or a page")
+        else:
+            if not 1 <= words <= 50:
+                problems.append(f"Q{n}: short answer has {words} words")
+            if not page.exists():
+                problems.append(f"Q{n}: rated {q['rating']} but {page.name} is missing")
+    assert not problems, "\n".join(problems)
+
+
+def test_scorecard_and_pages_match_registry(site):
+    """§V.32: the scorecard and answer pages show the registry's ratings and counts."""
+    reg = registry()
+    card = (site / "new-bom-challenge" / "index.html").read_text(encoding="utf-8")
+    rows = re.findall(r'<tr id="q(\d\d)" data-question="(\d+)">.*?data-rating="(\w+)"', card, re.S)
+    assert [int(r[1]) for r in rows] == list(range(1, 51)), "each question listed once, in order"
+    by_n = {q["n"]: q for q in reg["question"]}
+    problems = [f"Q{n}: scorecard shows {r}, registry {by_n[int(n)]['rating']}"
+                for _, n, r in rows if by_n[int(n)]["rating"] != r]
+    for r in RATINGS:
+        shown = re.search(rf'data-count="{r}">(\d+)<', card)
+        want = sum(q["rating"] == r for q in reg["question"])
+        if not shown or int(shown.group(1)) != want:
+            problems.append(f"count for {r}: shown {shown and shown.group(1)}, registry {want}")
+    for q in reg["question"]:
+        if q["rating"] == "pending":
+            continue
+        page = (site / "new-bom-challenge" / slug(q["n"]) / "index.html").read_text(encoding="utf-8")
+        if f'data-rating="{q["rating"]}"' not in page or 'id="rating"' not in page:
+            problems.append(f"Q{q['n']}: page lacks its rating or the #rating heading")
+    assert not problems, "\n".join(problems)

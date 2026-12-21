@@ -97,9 +97,10 @@ def _luminance(hex_color: str) -> float:
 
 
 def test_text_colors_meet_contrast_minimum():
-    """§V.12: $ink-muted and $accent reach 4.5:1 on $paper."""
+    """§V.12: $ink-muted, $accent, and the challenge rating colors reach 4.5:1 on $paper."""
     paper = _luminance(_token("paper"))
-    for name in ("ink-muted", "accent"):
+    ratings = tuple(f"rating-{r}" for r in ("strong", "adequate", "partial", "weak", "pending"))
+    for name in ("ink-muted", "accent") + ratings:
         color = _luminance(_token(name))
         ratio = (max(paper, color) + 0.05) / (min(paper, color) + 0.05)
         assert ratio >= 4.5, f"${name} on $paper is {ratio:.2f}:1"

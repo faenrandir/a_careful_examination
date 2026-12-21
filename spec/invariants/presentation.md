@@ -28,9 +28,9 @@ An article page that has an `updated` date shows it exactly once, in the metadat
 
 Test: tests/test_presentation.py::test_article_shows_one_updated_date
 
-### V12 — Muted text and the accent are readable on the page background
+### V12 — Muted text, the accent, and rating colors are readable on the page background
 
-`$ink-muted` and `$accent` each have a contrast ratio of at least 4.5:1 against `$paper`, the
+`$ink-muted`, `$accent`, and the five `$rating-*` colors each have a contrast ratio of at least 4.5:1 against `$paper`, the
 WCAG AA minimum for body text.
 
 Test: tests/test_presentation.py::test_text_colors_meet_contrast_minimum

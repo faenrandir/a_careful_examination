@@ -1,0 +1,435 @@
+# The challenge registry (§D.10): one record per question of Jamie Huston's New Book of Mormon
+# Challenge. `text` is verbatim from challenge_2026-12-21.txt (§V.31); paragraphs are joined by
+# a blank line. rating is one of strong, adequate, partial, weak, or pending (not yet drafted).
+
+[challenge]
+frozen = "challenge_2026-12-21.txt"
+
+[[section]]
+id = "I"
+title = "Motive"
+
+[[section]]
+id = "II"
+title = "Production method"
+
+[[section]]
+id = "III"
+title = "Nature of the text"
+
+[[section]]
+id = "IV"
+title = "Witnesses"
+
+[[section]]
+id = "V"
+title = "Evidences"
+intro = "For each question, 30-43, answer the following: A) WHEN could Joseph Smith have learned that, B) HOW could he have learned that, C) WHERE could he have gotten the necessary resources, and D) WHY would he have bothered to include this in the text, since none of these things were necessary to advance his alleged hoax and were never advertised, anyway (indeed, there are no known records of anybody noticing any of these things at all in Joseph Smith’s lifetime)?"
+
+[[section]]
+id = "VI"
+title = "Character of Joseph Smith"
+
+[[section]]
+id = "VII"
+title = "Conclusion"
+
+[[question]]
+n = 1
+section = "I"
+label = "Why write a book at all"
+text = "If you think the Book of Mormon is a hoax, why did Joseph Smith do it? If Smith’s motives were those usually attributed to him--profit, power, women--there was no need to produce a book, right? Plenty of others could (and, indeed, have) tricked people with religious hoaxes, without producing big, complex books. Indeed, Smith gained plenty of devoted followers just from his reported revelations and stories of visions. Why, then, did he write the Book of Mormon?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 2
+section = "I"
+label = "Why such a long book"
+text = "A. Why did he write such a long book? One would think that, in general, the longer the book, the more work would be involved. Also, isn’t the point of being a con man to avoid hard work, such as would be involved in the writing of a book? B. A long book just creates more opportunities for mistakes that would give away the con, right? C. Wouldn’t a much shorter book have worked just as well (assuming that a book was needed at all)?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 3
+section = "I"
+label = "Why such original theology"
+text = "Why did he write a book with such original theology? The novel nature and content of the Book of Mormon just earned him a lot of persecution, right? If he was going to write a religious text for personal gain, why not write one that was more in line with existing mainstream beliefs, with nothing heretical (like having new episodes featuring Jesus speaking, for example)?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 4
+section = "I"
+label = "Why the book does not exalt Smith"
+text = "Why doesn’t the text deify Smith, demanding obedience and sacrifice to him, for example, as one would expect a hoax to do? (Please note that the only part of the Book of Mormon which even obliquely mentions Joseph Smith himself, 2 Nephi 3, says that he will be “great” and “bless[ed],” not that he should be “obeyed” or any such thing, and that his “greatness” is only based on the “work” he will do, namely, “to bring forth [God’s] word.”)"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 5
+section = "I"
+label = "Why the book does not flatter its readers"
+text = "Why doesn’t the text flatter the intended audience, as one would expect from a hoax? The Book of Mormon says that the converted reader will be spiritually saved, but nowhere does it say that they are inherently special or better than others. On the contrary, the book is famous for having warnings against pride as one of its cardinal themes. How do you account for this?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 6
+section = "I"
+label = "No period vocabulary for American Indians"
+text = "Why doesn’t the text use any of the most common vocabulary from Joseph Smith’s time and place related to Native Americans (e.g. feathers, beads, maize, teepee, wigwam, redskin, wampum, etc.), if the book was intended to depict them and their origin, as most hoax theories suppose?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 7
+section = "I"
+label = "Why the book is often dull"
+text = "Why is the Book of Mormon often so boring? If it were a hoax, we would expect it to be crafted for popularity, which involves exciting readers, right? So why are there so many sections consisting of abstruse minutiae (like the monetary system in Alma 11), slow narratives that hardly advance the plot (like the many inconsequential troop movements in the latter half of Alma), and extensive biblical quotations (like the Isaiah chapters of 2 Nephi), etc.? Why isn’t there more drama and conflict (such as when the long foreshadowed showdown between Nephi and his older brothers seems imminent in 2 Nephi 5, only to be glossed over in favor of dozens of subsequent chapters of quotation and prophecy, never to be revisited)?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 8
+section = "I"
+label = "The long Bible quotations"
+text = "A. Why did Joseph Smith include so many long quotations from the Bible? B. If he was creative enough to produce the rest of the Book of Mormon, why would those sections need to be there? C. Wouldn’t they be an apparently obvious flaw that detracts from the initial interest of potential readers and followers? So what’s his incentive to pad out his manuscript with such fluff? D. And if he was merely copying from the Bible, why do more than half of the quoted Isaiah verses in the Book of Mormon have significant, apparently purposeful variations from the King James Bible?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 9
+section = "I"
+label = "Jacob 5, the allegory of the olive tree"
+text = "Why did Joseph Smith write Jacob 5, the allegory of the olive tree? How does that long, dense section promote his alleged hoax? After all, that text exists as someone’s conscious creation, so there must be a reason for its composition. If it’s authentic, its stated purpose of helping illustrate the destiny of the faithful (thus encouraging faithfulness) is obvious, but what possible function does that story serve if it’s a hoax?\n\nNote that this question could essentially be repeated for many dozens of chapters in the Book of Mormon (like the vision of the tree of life in 1 Nephi 8, the explication of the ten commandments in Mosiah 13, or the sermon on faith, hope, and charity in Moroni 7, for example--how do any of those advance Joseph Smith’s alleged motives in a hoax?), but this one question will stand as a representative for all of them."
+rating = "strong"
+short_answer = "The book states the allegory's purpose: Jacob 4:15–18 introduces it to explain how Israel, having rejected the \"sure foundation,\" could still build on it. How scattered Israel would be gathered, and where American Indians fit, was a live 1820s question. The allegory answers it from Isaiah 5 and Romans 11."
+
+[[question]]
+n = 10
+section = "I"
+label = "Why he kept on when it did not pay"
+text = "Why didn’t Joseph Smith abandon his alleged hoax when it did not make him rich and give him a life of ease? Indeed, he was often in debt due to his role as a leader (such as after the Kirtland banking disaster). What was his motive for sticking with the project after years of failing to profit from it?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 11
+section = "I"
+label = "Why he kept on through persecution"
+text = "Why did Joseph Smith consistently defend and support this alleged hoax in spite of fierce persecution for it? For example, why didn’t he abandon the hoax after several months of suffering in the cold, cramped dungeon of Liberty Jail?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 12
+section = "I"
+label = "Why he never expressed doubt"
+text = "Why did Joseph Smith never express doubt or regret about the Book of Mormon? He stood by his story of its origin for the rest of his life, despite suffering and sacrifice. If it were a hoax, wouldn’t it be reasonable to expect at least some waffling or hesitancy at some point? If his resolute, staunch defense of the Book of Mormon is to be seen as evidence of a mentally or emotionally flawed personality, how else do you support that conclusion about Joseph Smith, without resorting to circular logic?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 13
+section = "II"
+label = "The manuscript shows dictation"
+text = "All evidence from the existing portions of the original manuscript for the Book of Mormon (such as chapter divisions, phonetic spellings, lack of corrections) suggests that it was a transcript of a spontaneous oral dictation, not a rehearsed product that went through multiple drafts. How do you account for the physical manuscript reflecting his story of the text’s origin, rather than the theory of any critic who claims otherwise?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 14
+section = "II"
+label = "Why he used scribes"
+text = "Why did he use a scribe at all? Why bring in partners to collude when he could have just written the text himself? Indeed, he teamed up with multiple scribes, including his wife, before producing the full manuscript with OIiver Cowdery. There’s no evidence that these scribes contributed to the content of the text itself in any way, so why bring in partners who would become loose ends in a hoax, or whom he would have to fool for a long time and close up?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 15
+section = "II"
+label = "The face in the hat"
+text = "Why did he put his face in a hat as he dictated? How did that help or aid the production of that manuscript in any way? After all, he couldn’t have hidden notes, previous drafts, or other books in the hat, nor could he have read them in the dark. There’s no precedent for producing ancient texts this way, so it couldn’t have been to bolster credibility, not that this means of producing the text was advertised, anyway. So why do it at all, if it wasn’t part of an authentically divine process?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 16
+section = "II"
+label = "No extensive revisions"
+text = "Why weren’t there extensive revisions? Again, the existing manuscripts clearly show a single draft with no substantial revisions. This is unheard of for such a complex, original work. How do you account for Smith’s production of a coherent, consistent work in a single draft?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 17
+section = "II"
+label = "The speed of dictation"
+text = "All relevant historical evidence--concurrent events inspired by the text (such as the presentation of the plates to witnesses or the institution of baptism), the presence of scribes whose handwriting is on the manuscript--suggests that the entire manuscript was produced in less than three months. That’s a miraculously, blindingly quick speed for the creation of an original, complex text. How do you account for such a miraculously fast process of production? If your response is to claim that he worked on it in secret ahead of that time, please produce documentary evidence that such was the case, if possible."
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 18
+section = "II"
+label = "Plates in a stone box"
+text = "Smith said the record was engraved on metal plates that had been buried in a stone box for safe keeping. This was a novel detail of the text’s discovery and production, but one that has been amply attested to since. A. How could Smith have known of this precise aspect of ancient record keeping and transmission, and why would he have included it in his testimony if it wasn’t widely known at the time (and, therefore, unable to lend credence to his claims)? B. How and when could Smith have produced the golden plates, if they were fake? And where did they go?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 19
+section = "II"
+label = "No witness to research or notes"
+text = "How do you explain the lack of any witness ever testifying that Smith did any research or used any notes or existing manuscripts during the production of the Book of Mormon? Wouldn’t someone have seen him at the library, or digging through the shelves at some learned minister’s house? Despite the insistence of critics that Smith must have done research and had access to various maps and books, nobody has ever claimed to have actually seen him with any such materials, or even to have seen him in places that might have had the materials he allegedly used in the composition."
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 20
+section = "II"
+label = "No one saw him compose it beforehand"
+text = "How do you account for the fact that nobody ever claimed to see Smith writing the Book of Mormon, or portions of it, during the time before he says he produced it? Critics have pointed to his mother’s assertion that he told stories about Native Americans, but nobody has ever even claimed to have seen him telling specific Book of Mormon stories before the short period when he claims to have dictated the manuscript."
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 21
+section = "II"
+label = "No participant confessed"
+text = "How do you account for the fact that out of all the people who must have known that the text was a fraud, if it were such, none of them ever claimed to have been a part of the conspiracy to produce it? There was financial incentive to do so, but if there was a conspiracy, each of the many people who must have been in on it kept the secret faithfully forever. How do you explain that?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 22
+section = "III"
+label = "A consistent internal map"
+text = "A. How do you account for the fact that the text creates a consistent, coherent physical map? If it were the work of a young man trying to fool the locals, how would he create such a complex, detailed physical setting? How would he keep all those details straight? (B. And, again, why would he bother to do that? It was unnecessary labor.)"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 23
+section = "III"
+label = "The map fits real places"
+text = "How do you account for the fact that this map can reasonably be correlated to real world sites, even including climate, elevation, and distances between sites? Wherever the events may have actually taken place or not is irrelevant; the fact that this complex, detailed map can be perfectly matched onto any real world settings at all is astonishing. A. How and B. why did Smith accomplish this?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 24
+section = "III"
+label = "Exact quotations across the text"
+text = "Parts of the Book of Mormon quote other parts of the Book of Mormon, separated by dozens or even hundreds of pages, with perfect accuracy, though all evidence suggests that Smith (and any potential co-conspirators) didn’t refer to notes or review existing manuscript portions. That makes sense if ancient speakers and editors had access to previous text, but are you ascribing this to memory, or luck, or what? A. How and B. why?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 25
+section = "III"
+label = "Tangents tied up without loose ends"
+text = "Both major and minor editorial tangents are later tied up with flawless consistency; even though the narrative voice often shifts between episodes, including for long flashbacks, there are no loose ends. A. How do you account for this intricacy, and yet again, B. why would Smith go to the great trouble of creating such a complex yet seamless work? Nothing about this aspect of the text could have reasonably advanced his alleged hoax, so why bother?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 26
+section = "IV"
+label = "The eleven witnesses"
+text = "Eleven men have testimonies of the Book of Mormon printed inside the book–eleven who said they saw and handled the golden plates and three who had the same experience in the presence of an angel. A. If they were lying co-conspirators with Smith, what was their motive for the deception? In what way did each of them benefit? B. Can you document that such deception was consistent with what is known of their characters?\n\nOR B. If Smith deceived them, how did he do so? Can you provide any evidence for that claim?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 27
+section = "IV"
+label = "Estranged witnesses never denied"
+text = "As critics often bring up, seven of the eleven official witnesses of the Book of Mormon later fell out with Smith and left the church. Yet, none of them ever denied their testimony. Why not? What explains their steadfastness on this issue when they had nothing to gain from it, and there were incentives from enemies to recant what they had said before? Surely at least one of them would have wanted to expose the man who had fooled them (or with whom they had collaborated to defraud followers), so why didn’t any of them do so?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 28
+section = "IV"
+label = "The witnesses who stayed"
+text = "A. Of the seven witnesses who rejoined the church or who were always faithful to it, what were their motives for continued activity in the church, especially during times of persecution and sacrifice? B. Of those who outlived Joseph Smith, what reason did they have to maintain the fraud (or how did they continue to be deceived) after he was gone?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 29
+section = "IV"
+label = "Emma Smith"
+text = "A. Was Joseph Smith’s wife Emma in on the fraud? She observed him translating the manuscript and even briefly helped as a scribe, so it’s reasonable to suppose that she would have known if it were authentic or not. B. If she was part of a fraud, what was her motive, and can you correlate that with what’s known of her character? C. Why not expose Joseph when her feelings were hurt after he was sealed to additional women? D. Also, if she was part of a hoax, what was her motive for sticking with the story after Joseph died, and she declined to migrate across the country with Brigham Young and the main body of Latter-day Saints? Why not admit it then?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 30
+section = "V"
+label = "The route through Arabia"
+text = "The Arabian travel path described in 1 Nephi matches trade routes from that time and place that are known of today, but would not have been available to Joseph Smith. https://evidencecentral.org/recency/evidence/the-frankincense-trail"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 31
+section = "V"
+label = "Bountiful"
+text = "Bountiful. 1 Nephi describes a hidden oasis area in a specific area on the eastern coast of the Arabian subcontinent, which recent exploration has found to be authentic, in the place where the Book of Mormon says it should be, and having the features (such as wood, fruit, and fresh water) which the Book of Mormon says it had. https://evidencecentral.org/recency/evidence/bountiful"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 32
+section = "V"
+label = "Samabaj"
+text = "Samabaj. The Book of Mormon describes a city named after the old world Jerusalem (Alma 21:1-2); the city apparently sunk into a lake around the time of Christ (3 Nephi 9:7). In 1985, LDS anthropologist John Sorenson suggested that the city should be in Guatemala’s Lake Atitlan. In 1996, a non-LDS explorer found a city sunken in that lake, from that same time period. (Note: whether or not these two sites are the same place doesn’t matter; the point is that the reasonable correlation is astronomically unlikely if the book is a hoax.) https://knowhy.bookofmormoncentral.org/knowhy/is-there-evidence-of-sunken-cities-in-ancient-america"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 33
+section = "V"
+label = "Jaredites and Olmecs"
+text = "Jaredites and Olmecs. There are many specific correlations between the Book of Mormon’s Jaredites and ancient Mexico’s Olmecs (ie, the similar timelines, populations, and degrees of civilization)? (Note: whether or not the Olmecs actually were the Jaredites is irrelevant–the point is that a purely fictional story shouldn’t be able to line up this well with any aspects of real world history [that were unknown and unknowable to Joseph Smith] at all, much less this well.) https://archive.bookofmormoncentral.org/content/who-were-jaredites-part-1-could-they-be-olmecs"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 34
+section = "V"
+label = "Egyptian names"
+text = "Egyptian names. The Book of Mormon claims to have been influenced by Egyptian language and culture and, indeed, there are several authentic, original Egyptian names in the text, such as Korihor, Pahoran, Paanchi, and Pacumeni. https://www.youtube.com/watch?v=aDluejNS4_0"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 35
+section = "V"
+label = "Nahom"
+text = "Nahom. The Book of Mormon says that a previously unknown site named “Nahom” existed in a certain time and place on the Arabian peninsula (1 Nephi 16:34). The site turns out to be real: https://evidencecentral.org/recency/evidence/nahom"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 36
+section = "V"
+label = "Jershon"
+text = "Jershon. Alma correlates the unique word “Jershon” with “inheritance,” which is an accurate reading of that word in Hebrew: https://knowhy.bookofmormoncentral.org/knowhy/why-was-jershon-called-a-land-of-inheritance"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 37
+section = "V"
+label = "Chiasmus"
+text = "Chiasmus. The Book of Mormon uses this ancient style of writing extensively, meaningfully, and beautifully, far more so than the King James Bible does. Note: It’s not reasonable to suggest that something as balanced, extensive, and beautiful as Alma 36 could be anything other than a conscious artistic creation. https://archive.bookofmormoncentral.org/content/chiasmus-alma-36-0"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 38
+section = "V"
+label = "Hebrew-like syntax"
+text = "Hebrew writing style. The first printed edition had extensive uses of oddly ungrammatical phrasing, not present in the King James translation of the Bible, which were largely revised in future editions of the book, and which turn out to reflect a thorough use of literal Hebrew syntax (such as the first edition’s pervasive use of “if-and” statements instead of our typical “if-then.”) https://www.fairlatterdaysaints.org/answers/Question:_What_do_%22if-and_conditionals%22_tell_us_about_the_Book_of_Mormon_translation%3F"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 39
+section = "V"
+label = "Mulek"
+text = "The Book of Mormon has a man named Mulek–a son of the Bible’s King Zedekiah–who is not mentioned in the Bible, yet an artifact has been found from the right time and place which suggests that this was a real person. https://evidencecentral.org/recency/evidence/mulek"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 40
+section = "V"
+label = "A legal procedure found in the Talmud"
+text = "3 Nephi 4:28-29 uses an obscure Hebrew legal procedure found in the Talmud, but not in the Bible. https://archive.bookofmormoncentral.org/node/220"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 41
+section = "V"
+label = "Olive cultivation"
+text = "Jacob 5 reflects an accurate and detailed understanding of Old World olive cultivation, something outside of Smith’s experience in New England. https://www.patheos.com/blogs/danpeterson/2020/05/some-notes-on-olive-cultivation-and-the-book-of-mormon.html"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 42
+section = "V"
+label = "Warfare and fortifications"
+text = "Warfare. The war segments of the Book of Mormon reflect an accurate and detailed account of ancient warfare–such as fortifications based on ditches and earthen barriers–not the kind practiced in Smith’s time and place. https://evidencecentral.org/recency/evidence/fortifications"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 43
+section = "V"
+label = "3 Nephi 8 and volcanism"
+text = "3 Nephi 8’s catastrophe is consistent with volcanic eruptions, which were plentiful in the time and place where that narrative may have occurred, but which were (of course) alien to the time and place Joseph Smith knew. (Indeed, people today are still often surprised to learn that lightning storms tend to accompany volcanic eruptions.) https://www.youtube.com/watch?v=Cw6U-ZpGHi4"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 44
+section = "VI"
+label = "Smith's Christlike teachings"
+text = "Joseph Smith spent years teaching people to live strictly Christlike lives. His letters and sermons span multiple volumes, but here’s an accessible collection as an example: https://www.churchofjesuschrist.org/study/manual/teachings-joseph-smith?lang=eng. If Smith were a con man or crazy (or both), how do you account for his many hundreds of pages’ worth of original, insightful, and inspiring spiritual teachings? It would be odd for a con man to expend all that time and effort in such saintly devotion, wouldn’t it?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 45
+section = "VI"
+label = "The 1832 tarring and feathering"
+text = "In 1832, a mob broke into the home of Joseph Smith during the night, where he was staying up with a sick baby that he and his wife had adopted after their own infant twins had died. The mob dragged him outside, then tarred and feathered him. The badly beaten and bruised man spent the rest of the night with friends who slowly peeled the tar off with knives–a process that also often meant removing some of his skin with it.\n\nThe next day, after that brutal surprise attack, Joseph Smith preached a sermon and then baptized three people. The baby he’d been sitting with later died of exposure to the cold.\n\nHow are these facts consistent with the claim that Smith was an immoral con man?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 46
+section = "VI"
+label = "Forgiving W. W. Phelps"
+text = "W.W. Phelps betrayed Joseph Smith and said false things to a court that helped strand Smith in the dungeon of Liberty Jail throughout a long winter. Two years later, Phelps felt deeply regretful and wrote a letter to Smith asking to be forgiven. Joseph Smith forgave Phelps and they became friends again. How can this action be consistent with the claim that Smith was an immoral fraud?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 47
+section = "VII"
+label = "No alternative in two hundred years"
+text = "Despite many thousands of smart, motivated people digging into this text over the last 200 years, nobody has yet provided what this challenge calls for: a comprehensive, plausible alternative explanation of its origin. Considering how public and well documented the events surrounding its production were, and how fairly recent in world history this was, isn’t it odd that nobody has been able to produce even a solid theory about the Book of Mormon, other than the one believed by The Church of Jesus Christ of Latter-day Saints? How do you account for the failure of doubters to adequately explain the Book of Mormon’s origin, even after all this time and effort?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 48
+section = "VII"
+label = "Why include Moroni's promise"
+text = "Moroni 10:3-5 promises that readers who approach God in prayer will be told directly through the Spirit that the book is true. Why would Smith circumvent himself like that, trusting that those he was ostensibly seeking to fool would, in effect, fool themselves? Isn’t that incredibly risky? What sense would it make to include that promise, if it were a fraud?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 49
+section = "VII"
+label = "Millions report confirmation"
+text = "Indeed, millions of people have put that promise to the test and have described similar feelings in response, feelings strong enough to inspire them to mold their lives around the book’s teachings. These people tend to be intelligent, hard working, and emotionally stable. How do you account for all of these rational and mentally healthy converts independently having the same spiritual experience and then changing their lives based on this book?"
+rating = "pending"
+short_answer = ""
+
+[[question]]
+n = 50
+section = "VII"
+label = "Test Moroni's promise yourself"
+text = "Put Moroni 10:3-5 to the test yourself, whether or not you ever have before, and regardless of your previous experiences with Latter-day Saints or anything else. Sincerely seek to find an answer to your prayers, even if you don’t believe that such answers are possible (see Alma 22:18). Consider your thoughts and feelings after these prayers. How do you account for any positive thoughts or feelings that come into your heart and mind as a result of this experiment?"
+rating = "pending"
+short_answer = ""

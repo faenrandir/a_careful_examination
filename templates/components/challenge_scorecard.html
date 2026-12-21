@@ -1,0 +1,32 @@
+{#- The scorecard on /new-bom-challenge/: rating counts and one row per question, read at build time
+    from the registry (§D.10), so it reads without JavaScript (§C.4) and matches the answer pages
+    (§V.32). Content invokes it as {{ <challenge_scorecard /> }}. -#}
+{% component challenge_scorecard(path="static/documents/new_bom_challenge/challenge.toml") %}
+{%- set d = load_data(path=path, format="toml") -%}
+{%- set ratings = ["strong", "adequate", "partial", "weak", "pending"] -%}
+<table class="challenge-counts">
+<thead><tr><th scope="col">Rating</th><th scope="col">Questions</th></tr></thead>
+<tbody>
+{%- for r in ratings %}
+<tr><th scope="row"><span class="rating rating-{{ r }}">{{ r }}</span></th><td data-count="{{ r }}">{{ [x for x in d.question if x.rating == r] | length }}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+{%- for s in d.section %}
+<h3 id="section-{{ s.id | lower }}">Section {{ s.id }}: {{ s.title }}</h3>
+<table class="challenge-scorecard">
+<thead><tr><th scope="col">No.</th><th scope="col">Question</th><th scope="col">Rating</th><th scope="col">Short answer</th></tr></thead>
+<tbody>
+{%- for x in d.question %}{% if x.section == s.id %}
+{%- if x.n < 10 %}{% set_global slug = "q0" ~ x.n %}{% else %}{% set_global slug = "q" ~ x.n %}{% endif -%}
+<tr id="{{ slug }}" data-question="{{ x.n }}">
+<td>{{ x.n }}</td>
+<td>{% if x.rating != "pending" %}<a href="{{ get_url(path='/new-bom-challenge/' ~ slug ~ '/') }}">{{ x.label }}</a>{% else %}{{ x.label }}{% endif %}</td>
+<td><span class="rating rating-{{ x.rating }}" data-rating="{{ x.rating }}">{{ x.rating }}</span></td>
+<td>{{ x.short_answer | markdown(inline=true) | safe }}</td>
+</tr>
+{%- endif %}{% endfor %}
+</tbody>
+</table>
+{%- endfor %}
+{% endcomponent challenge_scorecard %}

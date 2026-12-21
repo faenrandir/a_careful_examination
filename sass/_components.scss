@@ -173,3 +173,27 @@
     overflow-y: auto;
   }
 }
+
+// New Book of Mormon Challenge: rating labels show the rating as a word as well as a color.
+.rating {
+  display: inline-block;
+  padding: 0 6px;
+  font-size: $text-xs;
+  font-weight: $weight-bold;
+  line-height: $lh-ui;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border: 1px solid currentColor;
+  border-radius: $radius;
+  white-space: nowrap;
+}
+a.rating:hover { text-decoration: none; }
+.rating-strong { color: $rating-strong; }
+.rating-adequate { color: $rating-adequate; }
+.rating-partial { color: $rating-partial; }
+.rating-weak { color: $rating-weak; }
+.rating-pending { color: $rating-pending; }
+
+.challenge-meta { color: $ink-muted; font-size: $text-sm; }
+.challenge-scorecard td:first-child { text-align: right; white-space: nowrap; }
+.challenge-scorecard td:nth-child(3) { white-space: nowrap; }
