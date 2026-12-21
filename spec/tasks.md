@@ -76,7 +76,7 @@ The maintainer reviews the page before anything links to it.
 **Status:** in progress
 **Refs:** T17
 
-2026-12-21: the answer pages' links are being archived into `links.csv`. The post-build "(archived)" step is not built.
+2026-12-21: the post-build "(archived)" step is built (§V.33). The answer pages' links are being archived into `links.csv`; `scripts/archive_links.py --check` lists any still missing.
 
 Scan the challenge pages into `links.csv` (§I.12) and add a post-build step that prints
 "(archived)" beside each external link.
@@ -86,7 +86,7 @@ Scan the challenge pages into `links.csv` (§I.12) and add a post-build step tha
 **Status:** in progress
 **Refs:** T17
 
-2026-12-21: the model and methods pages are written; the style guide is not.
+2026-12-21: the model and methods pages and `notes/new_bom_challenge/style.md` are written. The AI-assistance disclosure on the methods page should be checked against the finished work.
 
 The theory's numbered components with their exclusions, the rating rubric and source and credit
 policies, the AI-assistance disclosure, and `notes/new_bom_challenge/style.md`.
