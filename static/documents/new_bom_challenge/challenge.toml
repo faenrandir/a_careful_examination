@@ -407,24 +407,24 @@ n = 47
 section = "VII"
 label = "No alternative in two hundred years"
 text = "Despite many thousands of smart, motivated people digging into this text over the last 200 years, nobody has yet provided what this challenge calls for: a comprehensive, plausible alternative explanation of its origin. Considering how public and well documented the events surrounding its production were, and how fairly recent in world history this was, isn’t it odd that nobody has been able to produce even a solid theory about the Book of Mormon, other than the one believed by The Church of Jesus Christ of Latter-day Saints? How do you account for the failure of doubters to adequately explain the Book of Mormon’s origin, even after all this time and effort?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Comprehensive alternatives exist and have converged: since Brodie (1945), historians outside the Church hold that Smith wrote the book, developed by Vogel, Taves, and Davis. Believers reject them, as believers reject naturalistic accounts of other scriptures. \"Plausible\" is judged by the reader, not the challenger."
 
 [[question]]
 n = 48
 section = "VII"
 label = "Why include Moroni's promise"
 text = "Moroni 10:3-5 promises that readers who approach God in prayer will be told directly through the Spirit that the book is true. Why would Smith circumvent himself like that, trusting that those he was ostensibly seeking to fool would, in effect, fool themselves? Isn’t that incredibly risky? What sense would it make to include that promise, if it were a fraud?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "A sincere believer includes the method by which he found his own faith: Smith began by acting on James 1:5. The promise is not risky, because its conditions (sincere heart, real intent, faith in Christ) explain any failure, while any good feeling counts as the answer."
 
 [[question]]
 n = 49
 section = "VII"
 label = "Millions report confirmation"
 text = "Indeed, millions of people have put that promise to the test and have described similar feelings in response, feelings strong enough to inspire them to mold their lives around the book’s teachings. These people tend to be intelligent, hard working, and emotionally stable. How do you account for all of these rational and mentally healthy converts independently having the same spiritual experience and then changing their lives based on this book?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The experiences are real but not independent: converts are taught beforehand what the Spirit feels like. And they are not distinctive: Catholics, Muslims, Jews, and others report the same peace, inner voice, and certainty about their own faiths, with the same effects on their lives."
 
 [[question]]
 n = 50
