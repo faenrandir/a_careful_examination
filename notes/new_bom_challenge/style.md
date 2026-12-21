@@ -36,6 +36,10 @@ Use sources in this order of preference:
 3. Scholarship, believing scholars first where they concede a point.
 4. Other r/mormon comments, only where they add something substantial.
 
+Link a claim to its source inline, where the claim is made, not only in the Sources list. This
+applies especially to a point credited to a person ("u/name noted", "my comment", "those I listed
+in 2022"). One comprehensive link is enough; choose it in the order above.
+
 Verify every quotation against its source before publishing: scripture from
 churchofjesuschrist.org, documents from the Joseph Smith Papers, books from archive.org. A claim
 that cannot be checked is attributed to the source that makes it ("as quoted by ...").

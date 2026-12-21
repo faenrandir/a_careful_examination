@@ -10,7 +10,7 @@ featured = false
 importance = 3
 +++
 
-In November 2022 u/Closetedcousin began a series on r/mormon that took one question of the New Book of Mormon Challenge a day for fifty days. The answers on this site were written by an AI model, drawing on my earlier writing and on the sources each page cites (see [how this response was made](/new-bom-challenge/#how-made)), and several of them use ideas that other contributors to that series stated first. They are credited on the answer pages and listed here. The [methods page](/new-bom-challenge/methods/) describes the credit policy: ideas are credited with a link to the comment and an archived copy, and comments are paraphrased rather than quoted unless they could be confirmed to be still live.
+In November 2022 u/Closetedcousin began a series on r/mormon that took one question of the New Book of Mormon Challenge a day for fifty days. The answers on this site were written by an AI model, drawing on earlier writing on this site and on r/mormon and on the sources each page cites (see [how this response was made](/new-bom-challenge/#how-made)), and several of them use ideas that other contributors to that series stated first. They are credited on the answer pages and listed here. The [methods page](/new-bom-challenge/methods/) describes the credit policy: ideas are credited with a link to the comment and an archived copy, and comments are paraphrased rather than quoted unless they could be confirmed to be still live.
 
 * **u/389Tman389**
   * [question 23](/new-bom-challenge/q23/): noted that the map has been fitted to the Great Lakes, Mesoamerica, South America, and elsewhere ([comment](https://www.reddit.com/r/mormon/comments/zn5uco/_/j0f73kz/)).
@@ -44,6 +44,6 @@ In November 2022 u/Closetedcousin began a series on r/mormon that took one quest
 * **u/Rabannah**
   * [question 3](/new-bom-challenge/q03/): pointed out that a distinctive combination of existing doctrines can fairly be called original theology, which is the sense of "original" this answer accepts ([comment](https://www.reddit.com/r/mormon/comments/yy93xe/_/iwupzuy/)).
 
-My own comments in the series are cited on the answer pages under "My comments."
+Comments by bwv549 in the series are cited on the answer pages under "bwv549's comments on r/mormon."
 
 {{ <challenge_provenance_page slug="credits" /> }}

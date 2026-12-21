@@ -21,7 +21,7 @@ description = "a comment by bwv549 on r/mormon"
 [[class]]
 id = "direction"
 label = "bwv549's direction"
-description = "framing or a point bwv549 gave while directing the drafting, set out on the model page"
+description = "framing or a point bwv549 gave while directing the drafting"
 
 [[class]]
 id = "others"
@@ -78,14 +78,14 @@ reviewed = ""
 [[page]]
 slug = "coincidences"
 file = "bom_challenge_questions/coincidences.md"
-body_sha256 = "b3d7b304303884ba615b7a839982137bbcfb8c7ced5e1d6761c49e81519a157b"
+body_sha256 = "656625e5cfec42d781ab045f6e37bcc381e12f0ddaa8cc27697762b000e90ab4"
 estimated = "2026-12-21"
 reviewed = ""
 
 [[page]]
 slug = "credits"
 file = "bom_challenge_questions/credits.md"
-body_sha256 = "098bff310a96272544e8037653dad0b5c1cbc6ab9b0c6a6160e3c1e0a3a7865b"
+body_sha256 = "eeddaa1645c1cfeccae2d8fc2c263c99d5e18534bf22be892cd6ee58e3dbcaaf"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -102,7 +102,7 @@ reviewed = ""
 q = 1
 body_sha256 = "c928492a6704662a74d73b82f6d3eb8371899174029021beae84ea7e9f5e746c"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The alternative is not a hoax: Smith composed the book orally, the view of most historians who reject an ancient origin."
@@ -148,7 +148,7 @@ evidence = "https://en.wikipedia.org/wiki/Voree_plates"
 q = 2
 body_sha256 = "ab7ef27b2eafcf2ed4deee6453c4eb0b175f0aa861b798b6794ef0de58d3f8e6"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The alternative is not a hoax: Smith sincerely composed the book as the record he believed in."
@@ -187,9 +187,9 @@ evidence = "/how-could-joseph-smith-composed-bom/"
 
 [[answer]]
 q = 3
-body_sha256 = "89182c730868786a7e942dd432b8bfd58ad8d4117ec827f3716c04d722a45780"
+body_sha256 = "524e228bfeef92c1a69f0fa32c495d2e4c1abe7383038686011e1b1ffb45297f"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The question's premise of personal gain does not apply: Smith was a sincere believer."
@@ -258,7 +258,7 @@ evidence = "/bushman-on-19th-century-phrasing-and-theology-in-the-book-of-mormon
 
 [[answer]]
 q = 4
-body_sha256 = "e6575f3a4eeadb3db83919be80ef9d9176e203adcce8289164b948fbeca0e0b0"
+body_sha256 = "d4d4eabf1fdc191d597c956189c72dc020207399c7a7d0ea505be8ae62388513"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -278,12 +278,17 @@ origin = "ai-source"
 evidence = "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng&id=p63-p65#p63"
 
 [[answer.point]]
-summary = "An ancient-record frame cannot have Nephite prophets command obedience to a New York farmer."
-origin = "ai-analysis"
+summary = "The book takes a middle position: the seer is to be esteemed and the words he brings forth believed (3 Nephi 21:11), but it does not command obedience to him."
+origin = "direction"
 evidence = "#the-question-s-parts"
 
 [[answer.point]]
-summary = "The demand for obedience came in the revelations that followed the book (D&C 21, D&C 28)."
+summary = "The sanction in 3 Nephi 21 attaches to the words he brings forth, presented as Christ's, not to commands of his own."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/21?lang=eng&id=p11#p11"
+
+[[answer.point]]
+summary = "The book's seer like Moses sets up the revelations that followed, which demand obedience (D&C 21) and repeat the comparison with Moses (D&C 28)."
 origin = "ai-source"
 evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/21?lang=eng&id=p4-p5#p4"
 
@@ -293,7 +298,7 @@ origin = "reddit"
 evidence = "https://www.reddit.com/r/mormon/comments/yyzo67/_/ix1pvaz/"
 
 [[answer.point]]
-summary = "The restraint is a feature of the ancient-record form, and the book still gives Smith considerable prominence."
+summary = "The restraint is a middle position that vouches for Smith and leaves the demand for obedience to the revelations it prepared."
 origin = "ai-analysis"
 evidence = "#the-strongest-believing-reply"
 
@@ -335,7 +340,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 6
-body_sha256 = "44f66dd45beb9c80a76eff24915483321b1ca0e03583bb6c3aeeb2a747f08a8a"
+body_sha256 = "9285cfc9973c7849c88917cf45babb76c012e349f3ab7470b370f78a23dc673e"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -381,7 +386,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 7
-body_sha256 = "efd4064753df9cd2c059aff1e79dfdd9bb08733417d97e588fbe6ef3f6815f4d"
+body_sha256 = "f8174a7117ea6462e01a07b8bd5f4795c703f35201cf35b048da1aad42531f30"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -657,7 +662,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 13
-body_sha256 = "d6f42df3cb199487d9d456d8e05a14252363c8c386efb0eed39937de85fafbb6"
+body_sha256 = "90e3c028090e23bca685f1d1349a4e498014bf1ccef9ca34c2d8e4d7b3e40319"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -703,7 +708,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 14
-body_sha256 = "86a0950e453ed7c9155ab3031f270fcc244ac487c1024f5161a9d7a1fac037a8"
+body_sha256 = "ce90f81380f8817d0b8fa501fa7d72606b434e8854daaeac9b26bd6490097b77"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -754,7 +759,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 15
-body_sha256 = "a1278f2533b220feb89e9311008356cfab226c4917a1d8ae963c16e3b0713c44"
+body_sha256 = "a768a59806adf7055c3c7617cbb648c950d5f3cdaa2523fde959535675dee9a8"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -938,7 +943,7 @@ evidence = "/short-critique-metal-tablets-as-evidence-for-bom/"
 
 [[answer]]
 q = 19
-body_sha256 = "9aed46efe940f19928f2c04715f039f95076f29512b693063d06dc647e0218aa"
+body_sha256 = "0bcabd8e55b303b0ed02f062f9923a3e1e259925f0c7f086f0c9c8ac9829ad6f"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1051,7 +1056,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 22
-body_sha256 = "96a2c45a859e20248d8ef7fc20431ea5db873ccf1b12181bed60454e89590333"
+body_sha256 = "0ae5b80cb9d45a993c28a68d93b5642d74366d2f8dc298c3d9a99250e55ca3a0"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1102,7 +1107,7 @@ evidence = "https://www.reddit.com/r/mormon/comments/zmdr0n/_/j0ho94x/"
 
 [[answer]]
 q = 23
-body_sha256 = "ad0652808cd0797400f3d733eb35cf8977cd65e8fb1645e009fe03554ecb6658"
+body_sha256 = "347d31b0d01281407f2eab0e771bab50a07a65c01972977c5e98beaaf00566c3"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1308,7 +1313,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 29
-body_sha256 = "fe02c692714885da6866a654b03aca62ef039b81ea149eb82ee8e1de915d41f5"
+body_sha256 = "ed01211beec669545a0297bb2a57e608b91cea7f4ca8f2e8218101278314a584"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1379,7 +1384,7 @@ evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j1d6ctp/"
 
 [[answer]]
 q = 30
-body_sha256 = "2c7952011307863bb2e26e587d4ee9376c3bc2f74e1a923e309af24340d6ea67"
+body_sha256 = "58ad82912b619104ca4b7b6a726a416432d5c848a524c90c4d768297b2231772"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1415,7 +1420,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 31
-body_sha256 = "4d2a2f74f13a8aa5954ca0140c893263cd9b09cfac22e95c531f7d4d5db4a107"
+body_sha256 = "e1e8a9973f68cda303693a1fd1c6e0ab35c1426d531e6991e366041d61421f1d"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1451,7 +1456,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 32
-body_sha256 = "8679358dcd7fd646d8f36e0bfa1c30f787143df8132cdef4069cec20c5366fec"
+body_sha256 = "ae01582c189ea6cbbfdac29c2f5c22f37f80050f62086e887770749453ccacf4"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1487,7 +1492,7 @@ evidence = "/new-bom-challenge/coincidences/"
 
 [[answer]]
 q = 33
-body_sha256 = "665023e3f64e2cbbb52dd976edf42965f7c977c3bc4d2d49e1c13d44bb6ef844"
+body_sha256 = "6347a06d2957ff53acadc1c51dfead923c6e3a6b7cec57022225f7eee9d6ea13"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1610,7 +1615,7 @@ evidence = "/nhm-nahom-resources/"
 
 [[answer]]
 q = 36
-body_sha256 = "8a61197c814ab095ca455f3662a54b02a7c6c8c04649487f59f172c99812af8d"
+body_sha256 = "87ef1073774dca8440e278ab4d8caa3e0400871ca9c9c5780f6be70ee85914c4"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1646,7 +1651,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 37
-body_sha256 = "d24fdbb0e6ec5a08869bd8c827db037f1f8f12c9e4a2cc71d209dc76850ea41b"
+body_sha256 = "b8d22c4e811c4b622bba7c138e5a8969e20225b039e2fd95de2757eabe0fd4f5"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1682,7 +1687,7 @@ evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
 
 [[answer]]
 q = 38
-body_sha256 = "e66a590ce74d13e07e19e2a1716193ebe18c384d690ea2b7f91106e8ca17c70a"
+body_sha256 = "64ec97aaa4851b1106b32a9123fa245b4a14d441054ba3176a1d1a42b8e1dc96"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1800,7 +1805,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 41
-body_sha256 = "ef71a6c9831fe009bdf7423bd6d04b8458f3b4788580939cbdb7c3434dda3429"
+body_sha256 = "c201b488116c341052efcc4154ac42b9802c9b69794ab47bcd511568b3848f3f"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1841,7 +1846,7 @@ evidence = "https://www.patheos.com/blogs/danpeterson/2020/05/some-notes-on-oliv
 
 [[answer]]
 q = 42
-body_sha256 = "5d18e560ce9db45fede75fbbf9890b8074b073bd82559356e2c2a2b3f434236a"
+body_sha256 = "2cc052ae2edadcd8e4d421d5116743d6226f4c2245ec91a30f545bf8d750563b"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1882,7 +1887,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 43
-body_sha256 = "90ecab937fd1ca6d129ec9321fd726dbcab5fdba5b8ee29fa29e775127f7ab30"
+body_sha256 = "63025980de573a65f5cd0cca1dd3d091a84207bf160c150dc30ef159b5440fd5"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -2109,7 +2114,7 @@ evidence = "/testimony-spiritual-experiences-truth/#witnesses-of-divergent-belie
 
 [[answer]]
 q = 50
-body_sha256 = "e08e67657803dbbc3ecb4053bc2c1d37560d232a76d4c800eaa4f4800f1e2d59"
+body_sha256 = "5821018e4551418e7ba3dfb50ec6f5533ab5380a63a92b46ddff490c09671f07"
 estimated = "2026-12-21"
 reviewed = ""
 
