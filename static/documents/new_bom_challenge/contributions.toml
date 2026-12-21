@@ -258,17 +258,22 @@ evidence = "/bushman-on-19th-century-phrasing-and-theology-in-the-book-of-mormon
 
 [[answer]]
 q = 4
-body_sha256 = "d4d4eabf1fdc191d597c956189c72dc020207399c7a7d0ea505be8ae62388513"
+body_sha256 = "b3844ed8192696992c72eba77b7192d43f1012cbf8f3067f465c4aba5add0eb2"
 estimated = "2026-12-21"
 reviewed = ""
 
 [[answer.point]]
-summary = "No demand for obedience is expected of a sincere believer composing scripture."
+summary = "The question's observation is correct: honor is not deification, and the book neither deifies Smith nor demands obedience or sacrifice to him."
+origin = "direction"
+evidence = "#the-premise"
+
+[[answer.point]]
+summary = "A sincere believer is not expected to deify himself, so the restraint is predicted on both accounts and does not discriminate between them."
 origin = "reddit"
 evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
 
 [[answer.point]]
-summary = "2 Nephi 3 is not the only mention of Smith, and it names him a choice seer like Moses."
+summary = "2 Nephi 3 is the most explicit reference to Smith, naming a choice seer like Moses, but other passages also refer to him or his work."
 origin = "reddit"
 evidence = "https://www.reddit.com/r/mormon/comments/yyzo67/_/ix1pvaz/"
 
@@ -298,7 +303,7 @@ origin = "reddit"
 evidence = "https://www.reddit.com/r/mormon/comments/yyzo67/_/ix1pvaz/"
 
 [[answer.point]]
-summary = "The restraint is a middle position that vouches for Smith and leaves the demand for obedience to the revelations it prepared."
+summary = "The restraint is real but expected of a sincere believer who saw himself as God's instrument, so it does not favor an ancient origin."
 origin = "ai-analysis"
 evidence = "#the-strongest-believing-reply"
 
