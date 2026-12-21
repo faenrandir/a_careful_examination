@@ -1,0 +1,19 @@
+{#- The landing page's contribution table: for each drafted answer, the share of its points from
+    each origin, with the totals pooled over all points, read from contributions.toml (§D.11).
+    Content invokes it as {{ <challenge_contributions /> }}. -#}
+{% component challenge_contributions(path="static/documents/new_bom_challenge/contributions.toml") %}
+{%- set d = load_data(path=path, format="toml") -%}
+{%- set_global total = 0 -%}
+{%- for a in d.answer %}{% set_global total = total + (a.point | length) %}{% endfor -%}
+<table class="contributions" id="contributions">
+<thead><tr><th scope="col">Question</th>{% for c in d.class %}<th scope="col">{{ c.label }}</th>{% endfor %}<th scope="col">Points</th><th scope="col">Reviewed by bwv549</th></tr></thead>
+<tbody>
+{%- for a in d.answer | sort(attribute="q") %}
+{%- set n = a.point | length %}
+{%- if a.q < 10 %}{% set_global slug = "q0" ~ a.q %}{% else %}{% set_global slug = "q" ~ a.q %}{% endif %}
+<tr data-question="{{ a.q }}"><th scope="row"><a href="{{ get_url(path='/new-bom-challenge/' ~ slug ~ '/') }}#how-made">{{ a.q }}</a></th>{% for c in d.class %}{% set k = [x for x in a.point if x.origin == c.id] | length %}<td data-origin="{{ c.id }}" data-count="{{ k }}">{% set pct = k * 100 / n %}{{ pct | round | int }}%</td>{% endfor %}<td>{{ n }}</td><td>{% if a.reviewed %}{{ a.reviewed }}{% else %}not yet{% endif %}</td></tr>
+{%- endfor %}
+</tbody>
+<tfoot><tr data-question="all"><th scope="row">All answers</th>{% for c in d.class %}{% set_global k = 0 %}{% for a in d.answer %}{% set_global k = k + ([x for x in a.point if x.origin == c.id] | length) %}{% endfor %}<td data-origin="{{ c.id }}" data-count="{{ k }}">{% if total %}{% set pct = k * 100 / total %}{{ pct | round | int }}{% else %}0{% endif %}%</td>{% endfor %}<td>{{ total }}</td><td></td></tr></tfoot>
+</table>
+{% endcomponent challenge_contributions %}

@@ -88,3 +88,11 @@ Reddit post or comment is archived through its Arctic Shift record. Links on Int
 hosts (archive.org, openlibrary.org), DOI links, and Facebook are exempt: they are not archived,
 and `--check` lists them separately. `--check` lists other rows with no snapshot and exits 1 if
 any exist.
+
+### I.13 — Contributions command
+
+`python3 scripts/contributions.py hash NAME` prints the body hash of an answer (`q01` … `q50`) or
+resource page (its `slug`); `confirm NAME ...` records the current hash and today's date in
+`contributions.toml`, after the page's points have been rechecked; `check` lists entries whose
+page has changed since and exits 1 if any exist.
+

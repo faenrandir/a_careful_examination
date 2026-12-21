@@ -1,0 +1,26 @@
+{#- How an answer page under /new-bom-challenge/ was made: the AI-drafting statement, the review
+    state, and the share of the answer's points from each origin, all read from
+    contributions.toml (§D.11) so the page and the landing table cannot disagree (§V.35).
+    Content invokes it as {{ <challenge_provenance q="13" /> }}, just above ## Sources. -#}
+{% component challenge_provenance(q, path="static/documents/new_bom_challenge/contributions.toml") %}
+{%- set d = load_data(path=path, format="toml") -%}
+{%- for x in d.answer %}{% if x.q ~ "" == q ~ "" %}{% set_global item = x %}{% endif %}{% endfor -%}
+{%- set n = item.point | length -%}
+<h2 id="how-made">How this answer was made</h2>
+<div class="provenance" data-question="{{ item.q }}">
+<p>This answer was drafted by an AI model (Claude, Anthropic) and {% if item.reviewed %}reviewed by bwv549 on {{ item.reviewed }}{% else %}has not yet been reviewed by bwv549{% endif %}. Its {{ n }} points are counted below by where each first appears. The AI made this estimate on {{ item.estimated }}; the <a href="{{ get_url(path='/new-bom-challenge/methods/') }}#use-of-an-ai-model">methods page</a> explains it, and the <a href="{{ get_url(path='/new-bom-challenge/') }}#how-made">landing page</a> gives it for every answer.</p>
+<table class="contributions">
+<thead><tr>{% for c in d.class %}<th scope="col">{{ c.label }}</th>{% endfor %}</tr></thead>
+<tbody><tr>{% for c in d.class %}{% set k = [x for x in item.point if x.origin == c.id] | length %}<td data-origin="{{ c.id }}" data-count="{{ k }}">{% set pct = k * 100 / n %}{{ pct | round | int }}%</td>{% endfor %}</tr></tbody>
+</table>
+<details>
+<summary>The {{ n }} points and their origins</summary>
+<ol>
+{%- for p in item.point %}
+{%- for c in d.class %}{% if c.id == p.origin %}{% set_global lab = c.label %}{% endif %}{% endfor %}
+<li data-origin="{{ p.origin }}">{{ p.summary }} <span class="origin">({{ lab }}: {% if "://" in p.evidence %}<a rel="external" href="{{ p.evidence }}">source</a>{% elif "/" in p.evidence %}<a href="{{ get_url(path=p.evidence) }}">source</a>{% else %}<a href="{{ p.evidence }}">this page</a>{% endif %})</span></li>
+{%- endfor %}
+</ol>
+</details>
+</div>
+{% endcomponent challenge_provenance %}

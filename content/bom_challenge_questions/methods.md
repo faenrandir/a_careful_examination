@@ -56,4 +56,17 @@ Every external link on these pages is checked, and an archived copy is kept at t
 
 ## Use of an AI model
 
-The answers were drafted with the help of an AI model (Anthropic's Claude), working from the sources listed on each page. I review each answer, and I am responsible for its content.
+The answers and the resource pages were drafted by an AI model (Claude, Anthropic). It worked from my earlier answers to these questions, the essays on this site, my comments on r/mormon, and the r/mormon series, and it located further sources and made some new measurements. Each page states whether I have reviewed it, and once I have, I am responsible for its content.
+
+Each answer page ends with an estimate of where its substance came from. The AI lists the answer's substantive points: its reading of the premise, its answer to each part, and its reply to the believing case. Each point is credited to the first of these, in order, that makes it:
+
+1. an essay on this site;
+2. one of my comments on r/mormon;
+3. direction I gave while the answers were drafted, such as the range of positions on the plates set out on [the model page](/new-bom-challenge/model/);
+4. a comment by another r/mormon contributor;
+5. a published or primary source the AI located, not already cited on this site;
+6. a count, comparison, or argument the AI made while drafting.
+
+Each point links to the page, comment, or source that shows its origin, so a reader can check the credit. The percentages are each origin's share of the points, and every point counts equally whatever its weight. The prose of every page is the AI's, whatever the origin of its points. The estimates are recorded in [contributions.toml](/documents/new_bom_challenge/contributions.toml) with a fingerprint of each page, and when a page changes, its estimate must be checked again before the site is rebuilt. The [landing page](/new-bom-challenge/#how-made) shows the estimates for every answer.
+
+{{ <challenge_provenance_page slug="methods" /> }}

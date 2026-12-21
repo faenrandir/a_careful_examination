@@ -30,3 +30,5 @@ Many of the challenge's questions argue from a feature of the Book of Mormon's p
 * **Spiritual confirmation.** A text that invites readers to ask God for confirmation will receive confirmations, whatever its origin. The Book of Hagoth makes the same promise as Moroni 10:4 ([question 50](/new-bom-challenge/q50/)), and believers in many faiths report the same peace and certainty about their own scriptures ([question 49](/new-bom-challenge/q49/)).
 
 The comparisons do not show that these texts were produced in the same way as the Book of Mormon, or that they are equal in quality. They show only that the features listed occur in texts that Latter-day Saints themselves regard as not revealed, so that the features cannot by themselves decide the question.
+
+{{ <challenge_provenance_page slug="comparisons" /> }}

@@ -112,3 +112,18 @@ challenge's questions and their ratings. `[challenge] frozen` names the frozen t
 section). `[[question]]` has `n`, `section`, `label` (a short name), `text` (verbatim; paragraphs
 joined by a blank line), `rating` (strong, adequate, partial, weak, or pending), and
 `short_answer` (at most 50 words). Ratings are defined on /new-bom-challenge/methods/.
+
+### D.11 — The contributions registry
+
+`static/documents/new_bom_challenge/contributions.toml`, hand-edited, records how each page of the
+challenge response was made. `[[class]]` lists the origin classes in priority order, each with
+`id`, `label`, and `description`: site, reddit, direction, others, ai-source, ai-analysis.
+`[[page]]` (a resource page) has `slug`, `file` (relative to `content/`), `body_sha256`,
+`estimated`, and `reviewed`. `[[answer]]` has `q`, `body_sha256`, `estimated`, `reviewed`, and
+`[[answer.point]]` entries, each with `summary`, `origin` (the first class, in order, that makes
+the point), and `evidence` (a link that shows the origin: an internal path, an anchor on the
+answer page, or an external URL). `body_sha256` is the hash of the page's body when its points
+were last checked; `reviewed` is the date bwv549 reviewed the page, or empty. The share of an
+answer's points from each origin is computed at build time and shown on the answer page and the
+landing page.
+

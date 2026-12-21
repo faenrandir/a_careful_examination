@@ -70,3 +70,5 @@ An explanation earns credit by predicting what is found. The base predicts the f
 
 * **This site:** [Models for the creation of the Book of Mormon](/two-models-for-bom-origins/), [How could Joseph Smith have composed the Book of Mormon?](/how-could-joseph-smith-composed-bom/), [How could Joseph Smith have created the Golden Plates?](/how-could-joseph-smith-created-plates/), [Was Joseph Smith capable of authoring the Book of Mormon?](/joseph-smith-capable-of-authoring-the-book-of-mormon/), and [Bushman on magic and treasure digging](/bushman-on-magic-and-treasure-digging-friendly-sources/).
 * **Scholarship:** Richard Bushman, *Joseph Smith: Rough Stone Rolling* (2005); William Davis, *Visions in a Seer Stone* (2020); Ann Taves, "History and the Claims of Revelation" (2014) and *Revelatory Events* (2016); Dan Vogel, *Joseph Smith: The Making of a Prophet* (2004); D. Michael Quinn, *Early Mormonism and the Magic World View* (1987, revised 1998).
+
+{{ <challenge_provenance_page slug="model" /> }}

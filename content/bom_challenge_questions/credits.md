@@ -45,3 +45,5 @@ In November 2022 u/Closetedcousin began a series on r/mormon that took one quest
   * [question 3](/new-bom-challenge/q03/): pointed out that a distinctive combination of existing doctrines can fairly be called original theology, which is the sense of "original" this answer accepts ([comment](https://www.reddit.com/r/mormon/comments/yy93xe/_/iwupzuy/)).
 
 My own comments in the series are cited on the answer pages under "My comments."
+
+{{ <challenge_provenance_page slug="credits" /> }}

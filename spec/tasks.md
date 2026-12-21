@@ -127,6 +127,19 @@ maintainer's approval.
 Follow the eternity-alone protocol (§T.13): frozen prompts, neutral and advocate stances, pooled
 results, with disagreements shown on the scorecard.
 
+### T26 — Provenance statement and contribution estimates
+
+**Status:** in progress
+**Refs:** T22, §V.34, §V.35
+
+Every page of the response states that it was drafted by an AI model and whether the maintainer
+has reviewed it. Each answer's points are tagged by origin in `contributions.toml` (§D.11), and
+the landing page shows each answer's shares.
+
+2026-12-21: all 50 answers tagged (352 points) and the components built. Open: one evidence link
+(Reddit comment j222h74, Q32) has no snapshot because Save Page Now returns HTTP 520 for its
+Arctic Shift record; the maintainer reviews the tagging and marks pages reviewed.
+
 ## Done
 
 ### T1 — Fix the taxonomy index pages

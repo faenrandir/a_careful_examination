@@ -59,3 +59,5 @@ On every position the witnesses were sincere. None requires a conspiracy among t
 
 * **This site:** [Excerpt from Smith's letter to the church in Caldwell County](/excerpt-from-letter-to-caldwell-county-re-three-witnesses/), [the 1838 Danite manifesto](/1838-danite-manifesto/), [the Millennial Star on Martin Harris, 1846](/1846-millenial-star-notorious-characters-harris/), and [Lucy Harris's statement](/lucy-harris-testimony-mormonism-unvailed/).
 * **Scholarship:** Richard Lloyd Anderson, *Investigating the Book of Mormon Witnesses* (1981); Dan Vogel, "The Validity of the Witnesses' Testimonies," in *American Apocrypha* (2002); Grant Palmer, *An Insider's View of Mormon Origins* (2002); Ann Taves, *Revelatory Events* (2016).
+
+{{ <challenge_provenance_page slug="witnesses" /> }}

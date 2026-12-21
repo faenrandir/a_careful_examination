@@ -27,3 +27,5 @@ Jamie Huston has criticized earlier responses to his challenge for leaning on co
 ## What the ledger shows
 
 Five of the nine entries (questions 23, 32, 36, 38, and 39) have a measured base rate, and in each the measured rate makes the correspondence unremarkable. Three (questions 34, 35, and 43) rest on a comparison that has not been made, and one (question 37) does not rest on chance. For the three, the answers argue that a match of the kind claimed is not improbable, and the ledger records that the argument is qualitative. The comparisons named in the last column would test it. None of the nine answers depends on chance alone: each also gives a source Smith could have used or a reason the correspondence was expected.
+
+{{ <challenge_provenance_page slug="coincidences" /> }}

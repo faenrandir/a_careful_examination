@@ -157,3 +157,104 @@ def test_archived_links_are_shown_once(site):
             elif following[len(expected):].lstrip().startswith('<span class="archived">'):
                 problems.append(f"{page.parent.name}: {url} has its archived link twice")
     assert not problems, "\n".join(problems[:20])
+
+
+def contributions_module():
+    sys.path.insert(0, str(REPO_ROOT / "scripts"))
+    import archive_links
+    import contributions
+    return contributions, archive_links
+
+
+def built_ids(page: Path) -> set[str]:
+    return set(re.findall(r'\bid="([^"]+)"', page.read_text(encoding="utf-8")))
+
+
+def test_contributions_are_complete(site):
+    """§V.34: every drafted answer and resource page has a contributions entry whose points are
+    complete and whose evidence links resolve or are archived."""
+    contributions, archive_links = contributions_module()
+    data = contributions.load()
+    classes = [c["id"] for c in data["class"]]
+    archived = {r["url"] for r in read("links.csv") if r.get("archive_url")}
+    drafted = {q["n"] for q in registry()["question"] if q["rating"] != "pending"}
+    answers = {a["q"]: a for a in data.get("answer", [])}
+    problems = [f"Q{n}: no contributions entry" for n in sorted(drafted - set(answers))]
+    resources = {p.stem for p in QUESTIONS.glob("*.md") if p.stem != "_index" and not re.fullmatch(r"q\d\d", p.stem)}
+    listed = {Path(p["file"]).stem for p in data.get("page", [])}
+    problems += [f"{name}.md: no contributions entry" for name in sorted(resources - listed)]
+    for p in data.get("page", []):
+        text = (REPO_ROOT / "content" / p["file"]).read_text(encoding="utf-8")
+        if f'<challenge_provenance_page slug="{p["slug"]}"' not in text:
+            problems.append(f"{p['file']}: lacks its provenance statement")
+    for n, a in sorted(answers.items()):
+        page = site / "new-bom-challenge" / slug(n) / "index.html"
+        if f'<challenge_provenance q="{n}"' not in (QUESTIONS / f"{slug(n)}.md").read_text(encoding="utf-8"):
+            problems.append(f"Q{n}: page lacks its provenance block")
+        points = a.get("point", [])
+        if len(points) < 3:
+            problems.append(f"Q{n}: {len(points)} points, fewer than 3")
+        for i, pt in enumerate(points, 1):
+            where = f"Q{n} point {i}"
+            if not pt.get("summary", "").strip():
+                problems.append(f"{where}: no summary")
+            if pt.get("origin") not in classes:
+                problems.append(f"{where}: origin {pt.get('origin')!r} is not one of {classes}")
+            ev = pt.get("evidence", "")
+            if "://" in ev:
+                if ev not in archived and not archive_links.exempt(ev):
+                    problems.append(f"{where}: {ev} has no snapshot in links.csv")
+            elif ev.startswith("#"):
+                if ev[1:] not in built_ids(page):
+                    problems.append(f"{where}: no {ev} on the answer page")
+            elif ev.startswith("/"):
+                path, _, frag = ev.partition("#")
+                target = site / path.strip("/") / "index.html"
+                if not target.is_file():
+                    problems.append(f"{where}: {path} is not a built page")
+                elif frag and frag not in built_ids(target):
+                    problems.append(f"{where}: no #{frag} on {path}")
+            else:
+                problems.append(f"{where}: evidence {ev!r} is not a link")
+    assert not problems, "\n".join(problems)
+
+
+def percent(k: int, n: int) -> int:
+    """Round k/n to a whole percent, halves away from zero, as the template's round filter does."""
+    return (200 * k + n) // (2 * n) if n else 0
+
+
+def shown_counts(row: str) -> dict[str, tuple[int, int]]:
+    return {o: (int(c), int(p)) for o, c, p in
+            re.findall(r'<td data-origin="([\w-]+)" data-count="(\d+)">(\d+)%</td>', row)}
+
+
+def test_contribution_estimates_are_current(site):
+    """§V.35: each entry's fingerprint matches its page, and the built pages and landing table
+    show the shares computed from contributions.toml."""
+    contributions, _ = contributions_module()
+    data = contributions.load()
+    changed = contributions.stale(data)
+    assert not changed, (f"{changed} changed since their contribution estimates. Recheck their points, "
+                         f"then run: python3 scripts/contributions.py confirm {' '.join(changed)}")
+    classes = [c["id"] for c in data["class"]]
+    landing = (site / "new-bom-challenge" / "index.html").read_text(encoding="utf-8")
+    problems, pooled, total = [], dict.fromkeys(classes, 0), 0
+    for a in data.get("answer", []):
+        n = len(a["point"])
+        want = {c: (k, percent(k, n)) for c in classes
+                for k in [sum(p["origin"] == c for p in a["point"])]}
+        total += n
+        for c in classes:
+            pooled[c] += want[c][0]
+        page = (site / "new-bom-challenge" / slug(a["q"]) / "index.html").read_text(encoding="utf-8")
+        block = re.search(rf'<div class="provenance" data-question="{a["q"]}">(.*?)</table>', page, re.S)
+        if not block or shown_counts(block.group(1)) != want:
+            problems.append(f"Q{a['q']}: answer page shows {block and shown_counts(block.group(1))}, expected {want}")
+        row = re.search(rf'<tr data-question="{a["q"]}">(.*?)</tr>', landing, re.S)
+        if not row or shown_counts(row.group(1)) != want:
+            problems.append(f"Q{a['q']}: landing table row differs from contributions.toml")
+    row = re.search(r'<tr data-question="all">(.*?)</tr>', landing, re.S)
+    if not row or shown_counts(row.group(1)) != {c: (pooled[c], percent(pooled[c], total)) for c in classes}:
+        problems.append("the landing table's totals row differs from contributions.toml")
+    assert not problems, "\n".join(problems)

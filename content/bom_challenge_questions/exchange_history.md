@@ -64,3 +64,5 @@ These statements explain why many comments received no reply. Readers can weigh 
 ## Method and data
 
 The log is generated, not written by hand. `analysis/new_bom_challenge/fetch_reddit.py` and `fetch_youtube.py` download the public record; `exchanges.py` finds the events and Huston's replies, which I then classed and quoted by hand in `exchange_codes.toml`; and `scripts/archive_links.py` keeps an archived copy of every permalink. Reddit refuses the Internet Archive, so each Reddit comment is archived through its Arctic Shift record. Download the [events]({{ get_url(path="/documents/new_bom_challenge/exchanges.csv") }}) and the [counts]({{ get_url(path="/documents/new_bom_challenge/exchange_summary.csv") }}) as CSV files.
+
+{{ <challenge_provenance_page slug="exchange-history" /> }}

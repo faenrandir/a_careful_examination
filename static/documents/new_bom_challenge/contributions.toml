@@ -1,0 +1,2164 @@
+# Contributions to the challenge response (§D.11). Hand-edited; the single source of truth for
+# the provenance blocks on the answer pages and the contribution table on the landing page.
+#
+# Each [[answer]] lists the substantive points its page makes (each part's answer, the premise
+# call, the believing reply). A point's origin is the first of the [[class]] entries, in order,
+# that makes it, and `evidence` links to the page or comment that shows it. body_sha256 is the
+# hash of the page's body when the points were last checked; after rechecking an edited page,
+# run `python3 scripts/contributions.py confirm qNN` (§V.35). `reviewed` is the date bwv549
+# reviewed the page, or "" if not yet.
+
+[[class]]
+id = "site"
+label = "bwv549's site"
+description = "an essay on this site by bwv549"
+
+[[class]]
+id = "reddit"
+label = "bwv549 on Reddit"
+description = "a comment by bwv549 on r/mormon"
+
+[[class]]
+id = "direction"
+label = "bwv549's direction"
+description = "framing or a point bwv549 gave while directing the drafting, set out on the model page"
+
+[[class]]
+id = "others"
+label = "Other redditors"
+description = "a comment by another r/mormon contributor"
+
+[[class]]
+id = "ai-source"
+label = "AI: sources found"
+description = "a published or primary source the AI located, not already cited on this site"
+
+[[class]]
+id = "ai-analysis"
+label = "AI: new analysis"
+description = "a count, comparison, or argument the AI made while drafting"
+
+# Resource pages: a review state only, no points.
+
+[[page]]
+slug = "model"
+file = "bom_challenge_questions/model.md"
+body_sha256 = "f8cf277e911daab7e0788da3e3d209b177165c3172a28250e55e2135c1856e15"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[page]]
+slug = "methods"
+file = "bom_challenge_questions/methods.md"
+body_sha256 = "a9b36b3e38397c3122d7785a0b3f8218c7577de6a300e6115f9f0b4e3affc593"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[page]]
+slug = "challenge-text"
+file = "bom_challenge_questions/challenge_text.md"
+body_sha256 = "114066a196610109ac0666004dfc25a00356bb775880e35c734540ecd3af800a"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[page]]
+slug = "witnesses"
+file = "bom_challenge_questions/witnesses.md"
+body_sha256 = "c81c7f0b300bab4bceb210a2d7cdeaaa01ab40131161a7fd1dc406bd5f190e6c"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[page]]
+slug = "comparisons"
+file = "bom_challenge_questions/comparisons.md"
+body_sha256 = "0a1b7ccef1f85f8dffd86dd72be2ae709828c12a05475bbc0192769a80260875"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[page]]
+slug = "coincidences"
+file = "bom_challenge_questions/coincidences.md"
+body_sha256 = "b3d7b304303884ba615b7a839982137bbcfb8c7ced5e1d6761c49e81519a157b"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[page]]
+slug = "credits"
+file = "bom_challenge_questions/credits.md"
+body_sha256 = "c9ed99fb001491a19b2eb3b8ae394df0c1106da83f0d4e6625edb11a069566b7"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[page]]
+slug = "exchange-history"
+file = "bom_challenge_questions/exchange_history.md"
+body_sha256 = "ee9ac5c9bf36e788bc2faa130908c387b3cca7354ee002ad7907b609c36ec5ff"
+estimated = "2026-12-21"
+reviewed = ""
+
+# Answers.
+
+[[answer]]
+q = 1
+body_sha256 = "c928492a6704662a74d73b82f6d3eb8371899174029021beae84ea7e9f5e746c"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The alternative is not a hoax: Smith composed the book orally, the view of most historians who reject an ancient origin."
+origin = "site"
+evidence = "/two-models-for-bom-origins/"
+
+[[answer.point]]
+summary = "The book was the calling itself, not a route to a following he lacked in 1827–1829."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Smith's 1832 history shows the religious anxieties the book answers."
+origin = "site"
+evidence = "/religious-interest-and-capability-from-1832-statement/"
+
+[[answer.point]]
+summary = "The book takes positions on the religious controversies of his day."
+origin = "site"
+evidence = "/bom-parallels-to-1800s-thought/"
+
+[[answer.point]]
+summary = "The book answers the regional question of the American Indians' origin."
+origin = "site"
+evidence = "/bom-as-mound-builder-mythology/"
+
+[[answer.point]]
+summary = "Hope of profit (the Canadian copyright revelation) is compatible with belief."
+origin = "ai-source"
+evidence = "https://www.josephsmithpapers.org/paper-summary/revelation-circa-early-1830/1"
+
+[[answer.point]]
+summary = "Sincere belief in self-composed revelation is common: A. J. Davis's dictated Principles of Nature."
+origin = "site"
+evidence = "/the-principles-of-nature-challenge/"
+
+[[answer.point]]
+summary = "James Strang produced and translated the Voree plates and kept his claims until death."
+origin = "ai-source"
+evidence = "https://en.wikipedia.org/wiki/Voree_plates"
+
+[[answer]]
+q = 2
+body_sha256 = "ab7ef27b2eafcf2ed4deee6453c4eb0b175f0aa861b798b6794ef0de58d3f8e6"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The alternative is not a hoax: Smith sincerely composed the book as the record he believed in."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "For an oral composer length is not the main cost: about 65 working days of dictation at the scribe's pace."
+origin = "site"
+evidence = "/how-could-joseph-smith-composed-bom/"
+
+[[answer.point]]
+summary = "A sincere author does not shorten the history he believes he is restoring."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Others of the era dictated similar long volumes, such as A. J. Davis."
+origin = "site"
+evidence = "/the-principles-of-nature-challenge/"
+
+[[answer.point]]
+summary = "The long book does contain the mistakes the question expects: King James errors, late Isaiah, horses and steel."
+origin = "site"
+evidence = "/short-critique-horses-bom/"
+
+[[answer.point]]
+summary = "A short pamphlet would not have been the Bible-like scripture he believed in."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Oral composition, rehearsal, and the dictation pace account for both length and complexity."
+origin = "site"
+evidence = "/how-could-joseph-smith-composed-bom/"
+
+[[answer]]
+q = 3
+body_sha256 = "89182c730868786a7e942dd432b8bfd58ad8d4117ec827f3716c04d722a45780"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The question's premise of personal gain does not apply: Smith was a sincere believer."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "Taken one at a time, the doctrines claimed as unique have earlier analogues."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/yy93xe/_/iwtef9k/"
+
+[[answer.point]]
+summary = "A distinctive combination of existing doctrines can fairly be called original theology."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/yy93xe/_/iwupzuy/"
+
+[[answer.point]]
+summary = "Campbell in 1831 saw that the book decides the great controversies of its day."
+origin = "ai-source"
+evidence = "https://archive.org/details/delusionsanalysi01camp/page/12/mode/2up?q=%22all+the+great+controversies%22"
+
+[[answer.point]]
+summary = "The book rules on nearly every disputed matter in an 1824 Quaker list."
+origin = "site"
+evidence = "/common-religious-issues-1824-the-christian-quaker-and-bom/"
+
+[[answer.point]]
+summary = "The rulings form a pattern against Calvinism and Universalism."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/yy93xe/_/iwv9mp0/"
+
+[[answer.point]]
+summary = "Its answers to the Pelagian questions match standard early-1800s Protestant replies."
+origin = "site"
+evidence = "/bom-and-twelve-points-of-pelagianism-in-early-1800s/"
+
+[[answer.point]]
+summary = "A believer troubled by which church was right would write a book that decides the controversies."
+origin = "site"
+evidence = "/religious-interest-and-capability-from-1832-statement/"
+
+[[answer.point]]
+summary = "Campbell treated the doctrines as evidence of 1820s New York, not as offensive novelties; the claim of new scripture drew the ridicule."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The new episodes with Jesus follow the King James Bible closely."
+origin = "site"
+evidence = "/nt-in-bom-lhales-interview-frederick/"
+
+[[answer.point]]
+summary = "The doctrines Callister presents as new each have close earlier analogues."
+origin = "site"
+evidence = "/response-to-callister-bom-manmade-or-godgiven/"
+
+[[answer.point]]
+summary = "Skousen finds the book's concerns are those of Protestant England."
+origin = "site"
+evidence = "/skousen-protestant-concerns-in-bom/"
+
+[[answer.point]]
+summary = "Bushman: the book's theology is nineteenth-century theology."
+origin = "site"
+evidence = "/bushman-on-19th-century-phrasing-and-theology-in-the-book-of-mormon/"
+
+[[answer]]
+q = 4
+body_sha256 = "e6575f3a4eeadb3db83919be80ef9d9176e203adcce8289164b948fbeca0e0b0"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "No demand for obedience is expected of a sincere believer composing scripture."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "2 Nephi 3 is not the only mention of Smith, and it names him a choice seer like Moses."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/yyzo67/_/ix1pvaz/"
+
+[[answer.point]]
+summary = "2 Nephi 27 matches the 1828 Anthon episode, which preceded its dictation."
+origin = "ai-source"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng&id=p63-p65#p63"
+
+[[answer.point]]
+summary = "An ancient-record frame cannot have Nephite prophets command obedience to a New York farmer."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The demand for obedience came in the revelations that followed the book (D&C 21, D&C 28)."
+origin = "ai-source"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/21?lang=eng&id=p4-p5#p4"
+
+[[answer.point]]
+summary = "Other revealed texts (Nemelka, Urantia, White, Lorber) do not deify their authors either."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/yyzo67/_/ix1pvaz/"
+
+[[answer.point]]
+summary = "The restraint is a feature of the ancient-record form, and the book still gives Smith considerable prominence."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 5
+body_sha256 = "2ae82fc00cced2759b4ada70441dafeb8af57e392133cb591a5c757503ecd63b"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The book is not a hoax, so flattery as a sales technique is not predicted; it reflects its author's culture."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "The book gives its first readers, white Protestant Americans, a privileged place: a chosen land, Columbus and the Revolution guided by God, adoption into Israel."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Warnings against pride, riches, and fine apparel were the stock of revival and Methodist preaching."
+origin = "site"
+evidence = "/bom-parallels-to-1800s-thought/"
+
+[[answer.point]]
+summary = "King Benjamin's speech fits the preaching of the 1800s milieu."
+origin = "site"
+evidence = "/similarities-between-benjamins-speech-and-1800s-milieu/"
+
+[[answer.point]]
+summary = "Revival preaching did not flatter its hearers and drew enormous crowds."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Moral seriousness in the idiom of nineteenth-century preaching is evidence of an author formed by it."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 6
+body_sha256 = "44f66dd45beb9c80a76eff24915483321b1ca0e03583bb6c3aeeb2a747f08a8a"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The book's King James register explains the missing frontier vocabulary."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The book uses \"corn,\" the American word for maize."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/z0npe4/_/ix768kv/"
+
+[[answer.point]]
+summary = "The Lamanites have the features white Americans attributed to Indians: loincloths, shaven heads, war paint, scalping."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/z0npe4/_/ix768kv/"
+
+[[answer.point]]
+summary = "The larger story is the period's Mound Builder myth."
+origin = "site"
+evidence = "/bom-as-mound-builder-mythology/"
+
+[[answer.point]]
+summary = "The Mound Builder premise predicts two peoples, one civilized and one primitive, as the book has."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/z0npe4/_/ix9kc5t/"
+
+[[answer.point]]
+summary = "Reversed: an ancient record would name jaguars, turkeys, and the like, and this one does not."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/z0npe4/_/ix768kv/"
+
+[[answer.point]]
+summary = "It names Old World things such as horses instead."
+origin = "site"
+evidence = "/short-critique-horses-bom/"
+
+[[answer.point]]
+summary = "A limited geography does not explain why the details match the 1820s New York image of Indians."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 7
+body_sha256 = "efd4064753df9cd2c059aff1e79dfdd9bb08733417d97e588fbe6ef3f6815f4d"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "Scripture by a sincere believer is not written to entertain."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "An untrained author is expected to produce an uneven, often undramatic narrative."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/z1jl8o/_/ixbm9a5/"
+
+[[answer.point]]
+summary = "Spalding's manuscript is no more compelling, as a comparison shows."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/z1jl8o/_/ixbm9a5/"
+
+[[answer.point]]
+summary = "Oral composition depends on formulas and repetition."
+origin = "site"
+evidence = "/bill-davis-collection-of-evidences-of-oral-revision/"
+
+[[answer.point]]
+summary = "Twain's \"chloroform in print\" shows readers noticed the effect from the start."
+origin = "ai-source"
+evidence = "https://www.gutenberg.org/ebooks/3177"
+
+[[answer.point]]
+summary = "The monetary system serves the narrative (Zeezrom's bribe) and is the detail a Bible reader would supply."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "2 Nephi 5 says the fuller history is on Nephi's other plates."
+origin = "ai-source"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/5?lang=eng&id=p29-p34#p29"
+
+[[answer.point]]
+summary = "The silence fits a replacement account written after the loss of the 116 pages."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/10?lang=eng&id=p38-p45#p38"
+
+[[answer]]
+q = 8
+body_sha256 = "874a55eae7ca55a5031d834407e7d0c121a983db3544b7713f13ab5885aea469"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "Smith composed aloud and quoted the King James Bible, adapting it as he went."
+origin = "site"
+evidence = "/how-could-joseph-smith-composed-bom/"
+
+[[answer.point]]
+summary = "Isaiah supplies the book's central theme, the scattering and gathering of Israel, as it did for other writers of the time."
+origin = "site"
+evidence = "/excerpt-on-isaiah-from-hardys-readers-guide/"
+
+[[answer.point]]
+summary = "The quotations are the scripture the characters expound, not filler for a writer short of ideas."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "For a Bible-reading public of 1830, King James passages marked the book as scripture."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The variants follow the King James italics and English polysemy."
+origin = "site"
+evidence = "/excerpt-on-isaiah-from-hardys-readers-guide/"
+
+[[answer.point]]
+summary = "The book keeps the King James translation errors, as Latter-day Saint scholars acknowledge."
+origin = "site"
+evidence = "/scholar-survey-kjv-translation-errors-in-bom-isaiah/"
+
+[[answer.point]]
+summary = "The errors are those of the 1769 edition Smith had."
+origin = "site"
+evidence = "/errors-represented-across-both-1611-and-1769-kjv/"
+
+[[answer.point]]
+summary = "The quotations include exilic chapters of Isaiah written after Lehi left Jerusalem."
+origin = "site"
+evidence = "/excerpt-on-isaiah-from-hardys-readers-guide/"
+
+[[answer.point]]
+summary = "The absence of Isaiah 56–66 is not improbable enough to show purposeful selection."
+origin = "site"
+evidence = "/how-likely-trito-isaiah-avoided-in-bom/"
+
+[[answer]]
+q = 9
+body_sha256 = "1fe9c03e8cc53e7d6f03784332c36a94e4f6c77d1a2264106c06bcf597de303a"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "A sincere author of scripture writes doctrinal chapters to teach, not to serve a deception."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "The positions on props do not differ here: on each, Smith wanted readers to accept the religious message."
+origin = "direction"
+evidence = "/new-bom-challenge/model/"
+
+[[answer.point]]
+summary = "Jacob 4 states the allegory's purpose: the scattering and gathering of Israel."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/4?lang=eng&id=p15-p18#p15"
+
+[[answer.point]]
+summary = "The gathering of Israel and Israelite Indians were current topics in print (Ngram; Simon 1829)."
+origin = "ai-source"
+evidence = "https://archive.org/details/hopeofisraelpres00simo"
+
+[[answer.point]]
+summary = "The allegory serves the function the question assigns an authentic text, which does not depend on antiquity."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Mosiah 13 and Moroni 7 reproduce King James wording of Exodus 20 and 1 Corinthians 13."
+origin = "site"
+evidence = "/comparison-table-book-of-mormon-and-bible-verses-origins-project/"
+
+[[answer.point]]
+summary = "The allegory combines Paul's olive tree (Romans 11) with Isaiah's vineyard (Isaiah 5)."
+origin = "site"
+evidence = "/potential-sources-allegory-olive-tree/"
+
+[[answer.point]]
+summary = "A prophet placed before 600 BC uses the wording of Matthew and Luke."
+origin = "site"
+evidence = "/potential-sources-allegory-olive-tree/"
+
+[[answer.point]]
+summary = "New Testament wording runs through the whole book."
+origin = "site"
+evidence = "/nt-in-bom-lhales-interview-frederick/"
+
+[[answer.point]]
+summary = "Believing scholars list the Old Testament passages on which its imagery draws."
+origin = "site"
+evidence = "/potential-sources-allegory-olive-tree/#possible-old-testament-influences"
+
+[[answer.point]]
+summary = "Olive cultivation was described in English before 1829 (Hillhouse 1820), and the First Book of Napoleon has a parallel."
+origin = "site"
+evidence = "/potential-sources-allegory-olive-tree/"
+
+[[answer.point]]
+summary = "The allegory leaves room for British Israelism and similar beliefs."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/z32o41/_/ixmdz1b/"
+
+[[answer.point]]
+summary = "The believing botanical study itself finds the horticulture is common orchard practice."
+origin = "ai-source"
+evidence = "https://rsc.byu.edu/book-mormon-jacob-through-words-mormon-learn-joy/botanical-comparisons-allegory-olive-tree"
+
+[[answer]]
+q = 10
+body_sha256 = "1533430e72fe541ee886dcc7d542b5cd5ae4e2c7264ef938f66b67e652e29883"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "A hoax for money does not explain his persistence; sincere belief does."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "The question's own evidence of debt and failure counts against the hoax it attributes to him."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Persistence was common among founders of the era: James Strang led his followers until his death."
+origin = "ai-source"
+evidence = "https://en.wikipedia.org/wiki/Voree_plates"
+
+[[answer.point]]
+summary = "Ellen White maintained her visions for seventy years; persistence shows conviction, not truth."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "His calling did bring standing: a church, a city, a militia, a presidential candidacy."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Sincere belief explains persistence as well as truth does."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 11
+body_sha256 = "9ff054d59bbd52614e9703ade031245075548113cdc70e2734f9331064e23626"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "A hoax does not explain his defense of the book; sincere belief does."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "His long commitment at high cost is a reason to take his sincerity as the starting point."
+origin = "direction"
+evidence = "/new-bom-challenge/model/#why-sincerity-is-the-starting-point"
+
+[[answer.point]]
+summary = "For a believer persecution confirms: the Liberty Jail letters read his suffering through Job and Christ."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Steadfastness is found in movements whose claims contradict one another, such as Strang's."
+origin = "ai-source"
+evidence = "https://en.wikipedia.org/wiki/Voree_plates"
+
+[[answer.point]]
+summary = "Smith did not regard the book as his invention, because he experienced its composition as revelation."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 12
+body_sha256 = "74f02626c96a226d00a4fffbed806e24e91fa6a555e39c662a1ca0a7118a63d4"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "Smith was a believer of normal mind in a culture that accepted revelation and seer stones."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "A sincere believer is not expected to waver; a hoax would predict waffling."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Experiencing one's own thoughts as from outside is common and not illness (Taves)."
+origin = "ai-source"
+evidence = "https://doi.org/10.23943/princeton/9780691131016.001.0001"
+
+[[answer.point]]
+summary = "His culture accepted seer stones and visions."
+origin = "site"
+evidence = "/bushman-on-magic-and-treasure-digging-friendly-sources/"
+
+[[answer.point]]
+summary = "His 1832 history records his religious striving."
+origin = "site"
+evidence = "/religious-interest-and-capability-from-1832-statement/"
+
+[[answer.point]]
+summary = "Others produced revelations they believed in, such as A. J. Davis."
+origin = "site"
+evidence = "/the-principles-of-nature-challenge/"
+
+[[answer.point]]
+summary = "The same conviction at the same cost appears among founders of contradictory movements."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 13
+body_sha256 = "d6f42df3cb199487d9d456d8e05a14252363c8c386efb0eed39937de85fafbb6"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The model is single-pass oral composition, which the manuscript evidence supports."
+origin = "site"
+evidence = "/how-could-joseph-smith-composed-bom/"
+
+[[answer.point]]
+summary = "The manuscript records how the words reached paper, not where they came from, so its physical features are neutral."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Mid-sentence self-corrections (Alma 10:5) mark a speaker composing aloud."
+origin = "site"
+evidence = "/bill-davis-collection-of-evidences-of-oral-revision/"
+
+[[answer.point]]
+summary = "The dictated text reproduces King James translation errors."
+origin = "site"
+evidence = "/errors-represented-across-both-1611-and-1769-kjv/"
+
+[[answer.point]]
+summary = "Skousen concludes the English text is not a literal translation of the plates."
+origin = "site"
+evidence = "/skousen-literal-translation-of-the-plates/"
+
+[[answer.point]]
+summary = "Latter-day Saint scholars observe nineteenth-century theology and phrasing."
+origin = "site"
+evidence = "/lds-scholars-modern-origin-evidence/"
+
+[[answer.point]]
+summary = "Critics' older theories predate the critical text; since 2000 historians have converged on oral composition."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/z7hyz7/_/iy75pyp/"
+
+[[answer.point]]
+summary = "Spelling names and reading back are ordinary dictation practice, so they do not show a fixed text."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 14
+body_sha256 = "86a0950e453ed7c9155ab3031f270fcc244ac487c1024f5161a9d7a1fac037a8"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The scribes were fellow believers taking dictation, not partners in a deception."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "Only on the deliberate-deceiver position (P1) is the question's difficulty real."
+origin = "direction"
+evidence = "/new-bom-challenge/model/"
+
+[[answer.point]]
+summary = "Smith relied on dictation for nearly everything he produced."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/z8d8sz/_/iybb70u/"
+
+[[answer.point]]
+summary = "Composing about 270,000 words in 65 working days requires a scribe."
+origin = "site"
+evidence = "/how-could-joseph-smith-composed-bom/"
+
+[[answer.point]]
+summary = "The scribes changed with who was available: Emma and Harris, then Cowdery."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The scribes saw him dictate with his face in a hat, without book or manuscript."
+origin = "site"
+evidence = "/chart-of-bom-translation-witness-statements/"
+
+[[answer.point]]
+summary = "Whether he could have consulted a Bible during dictation."
+origin = "site"
+evidence = "/could-js-used-bible-during-dictation/"
+
+[[answer.point]]
+summary = "Cowdery's role and the consulting of the manuscript."
+origin = "site"
+evidence = "/metcalfe-joseph-and-oliver-consulted-manuscript/"
+
+[[answer.point]]
+summary = "The scribes' testimony is evidence against a hidden source, not about where the words came from."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 15
+body_sha256 = "a1278f2533b220feb89e9311008356cfab226c4917a1d8ae963c16e3b0713c44"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The hat was not a device for reading hidden notes."
+origin = "site"
+evidence = "/hidden-material-in-hat-hypothesis/"
+
+[[answer.point]]
+summary = "The positions on props read the hat differently, but on each it was Smith's habit, not an invention for the book."
+origin = "direction"
+evidence = "/new-bom-challenge/model/"
+
+[[answer.point]]
+summary = "He had used the stone in a hat for treasure seeking since before 1826."
+origin = "site"
+evidence = "/eyewitnesses-claiming-the-seer-stone-was-used/"
+
+[[answer.point]]
+summary = "Shutting out the room aids a speaker composing from inner imagery."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The precedent that mattered was his own folk practice of seeing hidden things in a stone."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The method was not advertised because the stone was tied to treasure seeking, a reproach against him."
+origin = "site"
+evidence = "/the-significance-of-the-seer-stone/"
+
+[[answer.point]]
+summary = "The stone had not found treasure when used the same way, which weakens the appeal to sacred instruments."
+origin = "site"
+evidence = "/the-significance-of-the-seer-stone/"
+
+[[answer]]
+q = 16
+body_sha256 = "9bfb346c22da71532aa647a83f4467260869ef77c43b742ee931fd9b5948c911"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "A single dictated draft is what oral composition produces."
+origin = "site"
+evidence = "/how-could-joseph-smith-composed-bom/"
+
+[[answer.point]]
+summary = "The text contains spoken revisions, such as Alma 10:5 and Alma 24:19."
+origin = "site"
+evidence = "/bill-davis-collection-of-evidences-of-oral-revision/"
+
+[[answer.point]]
+summary = "The opening was dictated twice, after the loss of the 116 pages."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Smith revised the printed text in 1837, including \"mother of God\" to \"mother of the Son of God.\""
+origin = "ai-source"
+evidence = "https://www.josephsmithpapers.org/paper-summary/book-of-mormon-1830/31"
+
+[[answer.point]]
+summary = "The text is generally but not remarkably consistent, and the manuscript was reread during dictation."
+origin = "site"
+evidence = "/metcalfe-joseph-and-oliver-consulted-manuscript/"
+
+[[answer.point]]
+summary = "A single draft is the normal form of dictated religious texts, such as Davis's."
+origin = "site"
+evidence = "/the-principles-of-nature-challenge/"
+
+[[answer.point]]
+summary = "Smith's later revelations were also dictated once and revised in print."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Scribal corrections of hearing and spelling are what fluent oral composition leaves."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 17
+body_sha256 = "cee5f0557ceb52d6eec857e9ee25765fc2fb62bb0f7de3c42f855e526d3c4f42"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The timeline is accepted; the book was composed aloud after years of telling its stories."
+origin = "site"
+evidence = "/how-could-joseph-smith-composed-bom/"
+
+[[answer.point]]
+summary = "The rate was set by the scribe: about 4,200 words a day is half an hour of speech and hours of handwriting."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Others have dictated long texts quickly, such as A. J. Davis."
+origin = "site"
+evidence = "/the-principles-of-nature-challenge/"
+
+[[answer.point]]
+summary = "Lucy Mack Smith recalled his evening recitals about the ancient inhabitants of America."
+origin = "site"
+evidence = "/reasons-to-discount-emmas-bom-testimony/"
+
+[[answer.point]]
+summary = "The surviving text was his second dictation of the story's beginning."
+origin = "site"
+evidence = "/first-part-bom-upstairs-peter-whitmer-home/"
+
+[[answer.point]]
+summary = "Lucy's list of dress, travel, animals, cities, warfare, and worship is the book's subject matter."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The book is largely modular, and the manuscript was reread where sections depend on each other."
+origin = "site"
+evidence = "/metcalfe-joseph-and-oliver-consulted-manuscript/"
+
+[[answer.point]]
+summary = "Long King James passages take no composition."
+origin = "site"
+evidence = "/comparison-table-book-of-mormon-and-bible-verses-origins-project/"
+
+[[answer.point]]
+summary = "The planning Welch finds no time for need not have happened during the three months."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 18
+body_sha256 = "f74d45822fffc389ebbbc1e88b69f5fef76236c600b2a5ac2f91af9ccda48909"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The plates were a physical object treated as the record; the book was composed by Smith whatever they were."
+origin = "direction"
+evidence = "/new-bom-challenge/model/"
+
+[[answer.point]]
+summary = "The positions on props read his making of the plates differently."
+origin = "direction"
+evidence = "/new-bom-challenge/model/"
+
+[[answer.point]]
+summary = "Records on metal were current in his world: Job 19:24, an 1818 shorthand manual, the local newspaper."
+origin = "site"
+evidence = "/short-critique-metal-tablets-as-evidence-for-bom/#joseph-smith-s-cultural-milieu"
+
+[[answer.point]]
+summary = "A record under a stone in a stone chamber opens Spaulding's Manuscript Found."
+origin = "site"
+evidence = "/solomon-spaulding-manuscript-found-box-excerpt/"
+
+[[answer.point]]
+summary = "Ancient metal documents are short, and no metal book has been found in the Americas."
+origin = "site"
+evidence = "/short-critique-metal-tablets-as-evidence-for-bom/#current-parallels-with-the-ancient-world-are-lacking"
+
+[[answer.point]]
+summary = "A history meant to survive a thousand years needs durable material and a protected place."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Plates of the described size can be made with 1820s tools, as Trent Told did."
+origin = "site"
+evidence = "/how-could-joseph-smith-created-plates/"
+
+[[answer.point]]
+summary = "Later finds do not supply ideas Smith lacked; those were in his Bible and newspapers."
+origin = "site"
+evidence = "/short-critique-metal-tablets-as-evidence-for-bom/"
+
+[[answer]]
+q = 19
+body_sha256 = "9aed46efe940f19928f2c04715f039f95076f29512b693063d06dc647e0218aa"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The model does not say he researched; he composed from what he already knew."
+origin = "site"
+evidence = "/how-could-joseph-smith-composed-bom/"
+
+[[answer.point]]
+summary = "Witnesses saw no notes because oral composition uses none."
+origin = "site"
+evidence = "/chart-of-bom-translation-witness-statements/"
+
+[[answer.point]]
+summary = "Contemporaries such as Pomeroy Tucker described his reading of the Bible."
+origin = "site"
+evidence = "/joseph-smith-capable-of-authoring-the-book-of-mormon/"
+
+[[answer.point]]
+summary = "Books were within reach: Palmyra's bookstore and the canal's floating bookstores."
+origin = "site"
+evidence = "/palmyra-was-rich-in-books/"
+
+[[answer.point]]
+summary = "His brother Hyrum attended Moor's Charity School."
+origin = "site"
+evidence = "/hyrum-attended-moor-school/"
+
+[[answer.point]]
+summary = "The Bible at home was the main source; he was \"searching the scriptures\" from about age twelve."
+origin = "site"
+evidence = "/religious-interest-and-capability-from-1832-statement/"
+
+[[answer.point]]
+summary = "Lucy's and Emma's statements about his reading and ability are answered by their context."
+origin = "site"
+evidence = "/reasons-to-discount-emmas-bom-testimony/"
+
+[[answer]]
+q = 20
+body_sha256 = "c3f5c764a87748a5f3e65b88dbcd762806b1ab1ef50a4629232ed44ed3c5c538"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "He composed aloud after years of telling the stories."
+origin = "site"
+evidence = "/how-could-joseph-smith-composed-bom/"
+
+[[answer.point]]
+summary = "On the model there was no manuscript to see, so no one is expected to have seen one."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "His family heard the stories: Lucy Mack Smith's account of his recitals."
+origin = "site"
+evidence = "/reasons-to-discount-emmas-bom-testimony/"
+
+[[answer.point]]
+summary = "A believing family would not later describe the recitals as rehearsals of fiction."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The 1828 dictation of the 116 pages is a documented earlier version."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Lucy's account is general, and the model needs no more than that."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 21
+body_sha256 = "a14ff8b502bf2ce687b7c8ecb0d28a0651d2cda957bec3dc69f6f9f1e0f2ce15"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "No conspiracy is required: the scribes, family, and witnesses were believers."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "On every position about props, at most Smith knew how the object was made, so no group of conspirators is needed."
+origin = "direction"
+evidence = "/new-bom-challenge/model/"
+
+[[answer.point]]
+summary = "The scribes saw dictation from a hat without book or manuscript, which is what oral composition looks like."
+origin = "site"
+evidence = "/chart-of-bom-translation-witness-statements/"
+
+[[answer.point]]
+summary = "A financial incentive to confess applies only to someone who knew of a fraud; those who left still defended the book."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Burnett's 1838 report describes doubt about what was seen, not a confession."
+origin = "ai-source"
+evidence = "/new-bom-challenge/witnesses/#how-they-described-the-experience-later"
+
+[[answer.point]]
+summary = "The silence counts against a theory of collusion, which historians rarely hold, not against a sincere author."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 22
+body_sha256 = "96a2c45a859e20248d8ef7fc20431ea5db873ccf1b12181bed60454e89590333"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The setting is part of a story a sincere believer had imagined for years, not labor to fool the locals."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "The book is generally but not remarkably consistent, with documented discontinuities."
+origin = "site"
+evidence = "/metcalfe-joseph-and-oliver-consulted-manuscript/"
+
+[[answer.point]]
+summary = "The map is simple and set out in one passage, Alma 22."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=eng&id=p27-p34#p27"
+
+[[answer.point]]
+summary = "The story was not invented on the spot: Lucy's account of his recitals."
+origin = "site"
+evidence = "/reasons-to-discount-emmas-bom-testimony/"
+
+[[answer.point]]
+summary = "Cowdery's June 1829 Articles show the manuscript was being read during dictation."
+origin = "site"
+evidence = "/metcalfe-joseph-and-oliver-consulted-manuscript/"
+
+[[answer.point]]
+summary = "Oral composers keep consistent worlds."
+origin = "site"
+evidence = "/how-could-joseph-smith-composed-bom/"
+
+[[answer.point]]
+summary = "Characters appear briefly and vanish, which fits a storyteller reviewing only recent pages."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/zmdr0n/_/j0hndkt/"
+
+[[answer.point]]
+summary = "A history of migrations and wars cannot be told without places."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The claimed consistency has not been measured against a standard for an oral composer who rereads."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zmdr0n/_/j0ho94x/"
+
+[[answer]]
+q = 23
+body_sha256 = "ad0652808cd0797400f3d733eb35cf8977cd65e8fb1645e009fe03554ecb6658"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The map can be matched to real settings because it is general: few distances, mostly relative directions."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The map has been fitted to the Great Lakes, Mesoamerica, South America, and elsewhere."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/zn5uco/_/j0f73kz/"
+
+[[answer.point]]
+summary = "Early Saints placed the narrative across both continents, and the Church takes no position."
+origin = "ai-source"
+evidence = "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=eng"
+
+[[answer.point]]
+summary = "The one specific distance, a day and a half across the narrow neck, does not fit the 200 km Isthmus of Tehuantepec."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=eng&id=p32#p32"
+
+[[answer.point]]
+summary = "The fits require adjustments, such as a second Cumorah."
+origin = "site"
+evidence = "/archaeology-of-cumorah/"
+
+[[answer.point]]
+summary = "A map that fits many places loosely is evidence only that it is general."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer]]
+q = 24
+body_sha256 = "1e0f93b8cde700f10bda332819324afa2d232eb6396f390105ad08d7d0846402"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "Smith composed aloud, and he and his scribe could and did reread the manuscript."
+origin = "site"
+evidence = "/metcalfe-joseph-and-oliver-consulted-manuscript/"
+
+[[answer.point]]
+summary = "1 Nephi through Words of Mormon were dictated last, at the Whitmer home in June 1829."
+origin = "site"
+evidence = "/first-part-bom-upstairs-peter-whitmer-home/"
+
+[[answer.point]]
+summary = "So the best-known repetition (Alma 36:22 and 1 Nephi 1:8) ran backward in the dictation, weeks apart."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Cowdery's June 1829 Articles borrow from the dictated text, so the manuscript was read."
+origin = "site"
+evidence = "/metcalfe-joseph-and-oliver-consulted-manuscript/"
+
+[[answer.point]]
+summary = "The repeated passages are formulas, the material of oral composition."
+origin = "site"
+evidence = "/how-could-joseph-smith-composed-bom/"
+
+[[answer.point]]
+summary = "Later prophets echoing earlier ones is what a sacred history modeled on the Bible would do."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer]]
+q = 25
+body_sha256 = "b5aa82b4304205d48f7415cd0a20dadd7fbb9eb4cc1a563d4b78e3df8fe49d1e"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The premise is overstated: the book is generally but not remarkably consistent, with discontinuities."
+origin = "site"
+evidence = "/metcalfe-joseph-and-oliver-consulted-manuscript/"
+
+[[answer.point]]
+summary = "A loose end, king Benjamin named after his death, was corrected in the 1837 edition."
+origin = "ai-source"
+evidence = "https://www.josephsmithpapers.org/paper-summary/book-of-mormon-1837/217"
+
+[[answer.point]]
+summary = "The \"written hereafter\" tie-ups are a narrator's device that organizes the story for the speaker."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The structure was rehearsed in years of storytelling and the 1828 dictation."
+origin = "site"
+evidence = "/reasons-to-discount-emmas-bom-testimony/"
+
+[[answer.point]]
+summary = "The editorial frame is what made the book, to its author, a record rather than a sermon."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Hardy's literary design is achievable by a gifted composer and does not show an ancient source."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 26
+body_sha256 = "18595e189c3073735fccb01dc13ceb088c05e3087052032d4a5b3f612a33cb43"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "A third option: the witnesses were sincere believers whose experience was shaped by faith and by Smith's guidance."
+origin = "ai-analysis"
+evidence = "/new-bom-challenge/witnesses/"
+
+[[answer.point]]
+summary = "The positions on props differ on what Smith showed, but on each the witnesses were sincere."
+origin = "direction"
+evidence = "/new-bom-challenge/model/"
+
+[[answer.point]]
+summary = "The witnesses had a visionary temperament: Cowdery's rod, Page's stone, Harris's \"spiritual eye.\""
+origin = "ai-source"
+evidence = "/new-bom-challenge/witnesses/#a-visionary-culture"
+
+[[answer.point]]
+summary = "The Three had a vision obtained by faith (D&C 17:2), and Harris saw only after praying apart."
+origin = "ai-source"
+evidence = "/new-bom-challenge/witnesses/#how-they-described-the-experience-later"
+
+[[answer.point]]
+summary = "The Eight handled an object that could have been made."
+origin = "site"
+evidence = "/how-could-joseph-smith-created-plates/"
+
+[[answer.point]]
+summary = "Strang's witnesses also testified to handling plates and never recanted."
+origin = "ai-source"
+evidence = "/new-bom-challenge/witnesses/#witnesses-to-other-plates"
+
+[[answer]]
+q = 27
+body_sha256 = "3e64f077ba7ae07000edd0c44fa706828be126ecb3305529b26d7479b3811d1a"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The witnesses sincerely believed what they had experienced, so leaving did not mean recanting."
+origin = "ai-analysis"
+evidence = "/new-bom-challenge/witnesses/"
+
+[[answer.point]]
+summary = "Those who left concluded Smith had fallen, not that the book was false (Whitmer, 1887)."
+origin = "ai-source"
+evidence = "/new-bom-challenge/witnesses/#they-did-not-separate-the-book-from-their-faith"
+
+[[answer.point]]
+summary = "Exposure would follow only if they believed they had been fooled, and their experiences were their own."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Strang's witnesses also never denied their testimony after leaving."
+origin = "ai-source"
+evidence = "/new-bom-challenge/witnesses/#witnesses-to-other-plates"
+
+[[answer.point]]
+summary = "Burnett's 1838 report qualifies Harris's testimony as vision or imagination."
+origin = "ai-source"
+evidence = "/new-bom-challenge/witnesses/#how-they-described-the-experience-later"
+
+[[answer.point]]
+summary = "Their steadfastness shows belief survived their disputes with Smith, not that the plates were ancient."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 28
+body_sha256 = "b707ed63937b915cf8a65daf60c342c7ee76e000bf044d6ca731bf1181e4e51d"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The witnesses who stayed or returned sincerely believed; there was no fraud to maintain."
+origin = "ai-analysis"
+evidence = "/new-bom-challenge/witnesses/"
+
+[[answer.point]]
+summary = "Their motives were belief and, for most, family: five of the seven were Smiths or Whitmers."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Only Cowdery and Harris outlived Smith by much, after years outside the church, Harris among several factions."
+origin = "ai-source"
+evidence = "/new-bom-challenge/witnesses/#they-did-not-separate-the-book-from-their-faith"
+
+[[answer.point]]
+summary = "Harris's path through Strang's movement shows his conviction attached to other plates as well."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 29
+body_sha256 = "fe02c692714885da6866a654b03aca62ef039b81ea149eb82ee8e1de915d41f5"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "Emma was probably not in on a fraud: Joseph sincerely believed, and she believed him."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j1d6ctp/"
+
+[[answer.point]]
+summary = "On every position about props, Joseph may have made the object he showed while sincerely believing in the record."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "Emma observed dictation, not translation, and could not check the words against an ancient text."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j1d6ctp/"
+
+[[answer.point]]
+summary = "The Book of Abraham shows that watching a translation performed is not evidence of translation."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j1d6ctp/"
+
+[[answer.point]]
+summary = "Emma could not observe long stretches of the dictation, such as the upstairs room at the Whitmers'."
+origin = "site"
+evidence = "/reasons-to-discount-emmas-bom-testimony/"
+
+[[answer.point]]
+summary = "Emma handled the plates only through a cloth."
+origin = "site"
+evidence = "/last-testimony-of-sister-emma/"
+
+[[answer.point]]
+summary = "Exposing Joseph would have ruined Emma too, since a married woman's livelihood was bound to her husband's."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j1d6ctp/"
+
+[[answer.point]]
+summary = "After Joseph's death her son led the RLDS Church, which held the book as scripture."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j1d6ctp/"
+
+[[answer.point]]
+summary = "Her testimony about the book directly follows her denial of polygamy in the same interview."
+origin = "site"
+evidence = "/context-of-emma-smiths-bom-witness/"
+
+[[answer.point]]
+summary = "Contemporary evidence shows Joseph practiced plural marriage."
+origin = "site"
+evidence = "/contemporary-evidence-that-joseph-smith-practiced-polygamy/"
+
+[[answer.point]]
+summary = "Surviving letters and his mother's account of his recitals contradict Emma's claim about his ability."
+origin = "site"
+evidence = "/reasons-to-discount-emmas-bom-testimony/"
+
+[[answer.point]]
+summary = "Accounts of the period played down a prophet's ability to heighten the miracle."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j1d6ctp/"
+
+[[answer.point]]
+summary = "Emma's testimony establishes dictation without a book, which oral composition also predicts."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j1d6ctp/"
+
+[[answer]]
+q = 30
+body_sha256 = "2c7952011307863bb2e26e587d4ee9376c3bc2f74e1a923e309af24340d6ea67"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The text describes the route only in general directions."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/zvtg7z/_/j1reic9/"
+
+[[answer.point]]
+summary = "The King James Bible describes the incense trade from Sheba (Jeremiah 6:20, Isaiah 60:6)."
+origin = "ai-source"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/60?lang=eng&id=p6#p6"
+
+[[answer.point]]
+summary = "The course of the incense trade was described in print before 1830 (Thomas)."
+origin = "site"
+evidence = "/nhm-nahom-resources/"
+
+[[answer.point]]
+summary = "A family on a busy caravan road would meet towns, wells, and traders; the narrative mentions none."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/zvtg7z/_/j1rums5/"
+
+[[answer.point]]
+summary = "The narrative never mentions camels, the animal of the trade."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The eastward turn follows from the geography of the peninsula."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 31
+body_sha256 = "4d2a2f74f13a8aa5954ca0140c893263cd9b09cfac22e95c531f7d4d5db4a107"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The text is less specific than the question: a fruitful coast reached nearly eastward from Nahom."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=eng&id=p1,p5-p9#p1"
+
+[[answer.point]]
+summary = "The fertility of southern Arabia was proverbial in books available in Smith's America (Thomas, quoting Morse and Conder)."
+origin = "site"
+evidence = "/nhm-nahom-resources/"
+
+[[answer.point]]
+summary = "A coast was needed for the voyage, and Arabia's shape puts it east and south of a southward route."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "\"Nearly eastward\" allows about 1,800 miles of coast, from eastern Yemen to Qatar."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/zwvtfv/_/j1zlcj7/"
+
+[[answer.point]]
+summary = "Dhofar was inhabited and central to the frankincense trade, yet the party meets no people."
+origin = "site"
+evidence = "/nhm-nahom-resources/"
+
+[[answer.point]]
+summary = "The requirements are general, and the candidate was chosen from a long coast because it fits them."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 32
+body_sha256 = "8679358dcd7fd646d8f36e0bfa1c30f787143df8132cdef4069cec20c5366fec"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The text is not specific: waters came up in place of Jerusalem, one of several cities destroyed in different ways, with no lake named."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=eng&id=p3-p10#p3"
+
+[[answer.point]]
+summary = "Submerged settlements in Lake Atitlán are not unusual: the challenge's own source reports others along the shore."
+origin = "ai-source"
+evidence = "https://knowhy.bookofmormoncentral.org/knowhy/is-there-evidence-of-sunken-cities-in-ancient-america"
+
+[[answer.point]]
+summary = "The date is not established: Medrano dates the destruction to no later than A.D. 300."
+origin = "ai-source"
+evidence = "https://knowhy.bookofmormoncentral.org/knowhy/is-there-evidence-of-sunken-cities-in-ancient-america"
+
+[[answer.point]]
+summary = "The correlation is a lucky or educated guess."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/zxqnmb/_/j2215m6/"
+
+[[answer.point]]
+summary = "Sunken cities are an ancient literary tradition."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/zxqnmb/_/j222h74/"
+
+[[answer.point]]
+summary = "Sorenson's prediction was general, so its success is not improbable."
+origin = "ai-analysis"
+evidence = "/new-bom-challenge/coincidences/"
+
+[[answer]]
+q = 33
+body_sha256 = "665023e3f64e2cbbb52dd976edf42965f7c977c3bc4d2d49e1c13d44bb6ef844"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The article the question cites concludes the only correlation is the date of annihilation."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zypwhf/_/j27iyvm/"
+
+[[answer.point]]
+summary = "On timeline, population, and civilization, the cited article finds differences, not matches."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zypwhf/_/j27iyvm/"
+
+[[answer.point]]
+summary = "A shared end date in the first millennium BC is not a correlation that needs explaining."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "A great people destroyed in war is the period's Mound Builder story."
+origin = "site"
+evidence = "/bom-as-mound-builder-mythology/"
+
+[[answer.point]]
+summary = "Ether's horses, cattle, steel, and millions of dead do not match Olmec archaeology."
+origin = "site"
+evidence = "/short-critique-horses-bom/"
+
+[[answer.point]]
+summary = "Sorenson's correspondence fails when Ether's own details are set against the Olmecs."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 34
+body_sha256 = "3f900ab33602da701abacab6d614b70eb1dc230fdcb140653c607379375171fa"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The names are not identical to Egyptian names; they resemble names Nibley compared them with."
+origin = "site"
+evidence = "/response-to-light-and-truth-letter-linguistic-evidence/#names-in-the-book-of-mormon"
+
+[[answer.point]]
+summary = "Korihor resembles Korah, the biblical rebel whose role he shares."
+origin = "site"
+evidence = "/response-to-light-and-truth-letter-linguistic-evidence/#names-in-the-book-of-mormon"
+
+[[answer.point]]
+summary = "Pahoran resembles Paran, and Anthon's Classical Dictionary lists Pavorane."
+origin = "site"
+evidence = "/charles-anthon-proper-names-and-the-bom/"
+
+[[answer.point]]
+summary = "Pacumeni combines two Book of Mormon names, Pachus and Cumeni."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Paanchi is not the Egyptian spelling and sits in a cluster of new \"Pa-\" names in one passage."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Many names, many Egyptian names, and loose criteria make resemblances expected by chance."
+origin = "site"
+evidence = "/charles-anthon-proper-names-and-the-bom/"
+
+[[answer.point]]
+summary = "Many Book of Mormon names come from obscure parts of the Bible and Apocrypha."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/10044zx/_/j2fzioa/"
+
+[[answer.point]]
+summary = "A cluster of \"pa-\" names is what an author forming several names from one sound produces, as with \"anti-\"."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 35
+body_sha256 = "47025402082eb7593db883e66f84b0a6d296807b0794d7b51aa20d4ad711c785"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The place was in English print: Niebuhr's Travels (1792) describes the principality of Nehhm."
+origin = "ai-source"
+evidence = "https://archive.org/details/b28773263_0002"
+
+[[answer.point]]
+summary = "Maps with NHM names were in some US libraries, as Lindsay acknowledges."
+origin = "ai-source"
+evidence = "https://interpreterfoundation.org/journal/joseph-and-the-amazing-technicolor-dream-map-part-1-of-2"
+
+[[answer.point]]
+summary = "The name was ready to hand from the Bible: the root nḥm means to comfort or mourn."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The altar's NHM is spelled with a plain h, not the ḥ of mourning (Maraqten)."
+origin = "site"
+evidence = "/nhm-nahom-resources/"
+
+[[answer.point]]
+summary = "Matching a three-consonant name somewhere along the route is likely by chance."
+origin = "ai-analysis"
+evidence = "/new-bom-challenge/coincidences/"
+
+[[answer.point]]
+summary = "Naming a burial place for what happened there follows biblical practice (Allon-bachuth)."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The believing case (Lindsay, Brown, Aston) rests on the eastward turn and the altars' date."
+origin = "site"
+evidence = "/nhm-nahom-resources/"
+
+[[answer]]
+q = 36
+body_sha256 = "8a61197c814ab095ca455f3662a54b02a7c6c8c04649487f59f172c99812af8d"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The text does not define the name; it gives Jershon \"for an inheritance.\""
+origin = "ai-source"
+evidence = "https://knowhy.bookofmormoncentral.org/knowhy/why-was-jershon-called-a-land-of-inheritance"
+
+[[answer.point]]
+summary = "Jershon is one letter from Gershon, a son of Levi named in Genesis 46."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng&id=p4,p11#p4"
+
+[[answer.point]]
+summary = "Every land in the book is somebody's land of inheritance."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/102pm06/_/j2va0ca/"
+
+[[answer.point]]
+summary = "\"Inheritance\" occurs 59 times, and 8 of 40 named lands appear in a verse with it."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "With 188 non-biblical names and many roots to test, some wordplay matches are bound to appear."
+origin = "site"
+evidence = "/response-to-light-and-truth-letter-linguistic-evidence/#names-in-the-book-of-mormon"
+
+[[answer.point]]
+summary = "The pun is proposed, not demonstrated: the derivation has no independent attestation."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 37
+body_sha256 = "d24fdbb0e6ec5a08869bd8c827db037f1f8f12c9e4a2cc71d209dc76850ea41b"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "Alma 36 is a composed structure, and chiasmus is not uniquely ancient or Hebrew."
+origin = "site"
+evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
+
+[[answer.point]]
+summary = "Chiasmus appears in Smith's own later writing, such as his 1833 letter."
+origin = "site"
+evidence = "/js-1833-01-04-letter-to-saxton-formatted-parallelistic/"
+
+[[answer.point]]
+summary = "Ring structures arise in oral composition (Davis), including in The Principles of Nature."
+origin = "site"
+evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
+
+[[answer.point]]
+summary = "Horne's Introduction, which diagrams inverted parallelism, was advertised in Palmyra in 1825."
+origin = "site"
+evidence = "/early-mormonism-quinn-footnote-108-chiasmus/"
+
+[[answer.point]]
+summary = "Smith never drew attention to chiasmus, which fits a byproduct of oral composition, not a planted proof."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The statistical case for Alma 36 depends on the analyst's choices of phrases."
+origin = "site"
+evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
+
+[[answer]]
+q = 38
+body_sha256 = "e66a590ce74d13e07e19e2a1716193ebe18c384d690ea2b7f91106e8ca17c70a"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "Skousen identified about fifteen if-and conditionals, most removed in 1837."
+origin = "site"
+evidence = "/response-to-light-and-truth-letter-linguistic-evidence/#if-and-conditionals"
+
+[[answer.point]]
+summary = "Fifteen against about 650 uses of \"if\" is about two percent, so the construction is not pervasive."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "If-and conditionals are the exception among the book's hundreds of \"if\" clauses."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/10a8k8c/_/j45bcpl/"
+
+[[answer.point]]
+summary = "Most of the 1830 nonstandard grammar is English: \"had ought\" sixteen times, \"they was.\""
+origin = "ai-analysis"
+evidence = "https://archive.org/details/McGillLibrary-rbsc_book-mormon_OCTAVO-6525-22415"
+
+[[answer.point]]
+summary = "The nonstandard English has been explained as dialect or Early Modern English, not Hebrew."
+origin = "site"
+evidence = "/william-davis-on-early-modern-english-in-the-bom/"
+
+[[answer.point]]
+summary = "Several if-and conditionals follow a King James pattern; Helaman 10:9 nearly reproduces Matthew 21:21."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The book says it was written in reformed Egyptian, not Hebrew, which undercuts the Hebrew-syntax argument."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/9?lang=eng&id=p32-p33#p32"
+
+[[answer.point]]
+summary = "A construction need not be standard English to come from an English speaker dictating aloud."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 39
+body_sha256 = "74ee9b75ca881abb3c9f6dea6f0ce50a8203afb997c5762cb725bd5f8bc77378"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The identification rests on the unproven premise that Mulek is a short form of Malchiah."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/10bhd6b/_/j4b7nat/"
+
+[[answer.point]]
+summary = "Malkiyahu was a common name, given to at least eight men in the Hebrew Bible."
+origin = "ai-source"
+evidence = "https://biblehub.com/hebrew/4441.htm"
+
+[[answer.point]]
+summary = "\"Son of the king\" is also a title for an official, and Zedekiah's age makes an adult son unlikely."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/36?lang=eng&id=p26#p26"
+
+[[answer.point]]
+summary = "The Mulek story fills a gap in the Bible's account of Zedekiah's sons."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng&id=p7#p7"
+
+[[answer.point]]
+summary = "Even a son of Zedekiah named on a seal says nothing about an escape to America."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Each step of the convergence takes a reading that is not the likeliest one."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 40
+body_sha256 = "04fd03fc4891fb13c40476b59d2beb0e66ca78022de9b90adae1421f2052f2e0"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "In the rabbinic procedure the body was hanged only after death, so the passage does not follow it."
+origin = "site"
+evidence = "/zemnarihah-execution-cut-down-the-tree/"
+
+[[answer.point]]
+summary = "The rabbinic gibbet must not be a tree and must be buried; 3 Nephi has a tree, felled, and no burial."
+origin = "ai-source"
+evidence = "https://www.jewishencyclopedia.com/articles/4005-capital-punishment"
+
+[[answer.point]]
+summary = "Welch concedes the practice cannot be documented as early as Lehi."
+origin = "site"
+evidence = "/zemnarihah-execution-cut-down-the-tree/"
+
+[[answer.point]]
+summary = "What the passage draws on is the King James Bible: Deuteronomy 21:22–23, Joshua, and felled trees as judgment."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The scene is a dramatic close to the war with the Gadianton robbers, and the text states its meaning."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Simile curses are in the King James Bible, so their presence is no evidence of an ancient source."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 41
+body_sha256 = "ef71a6c9831fe009bdf7423bd6d04b8458f3b4788580939cbdb7c3434dda3429"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The allegory's sources are the Bible and the fruit-tree husbandry of a farming community."
+origin = "site"
+evidence = "/potential-sources-allegory-olive-tree/"
+
+[[answer.point]]
+summary = "Each horticultural act is in the Bible: Romans 11, Luke 13:8, Matthew 3:10, Isaiah 5."
+origin = "site"
+evidence = "/potential-sources-allegory-olive-tree/#possible-new-testament-influence"
+
+[[answer.point]]
+summary = "Pruning, manuring, and grafting were ordinary care of New York fruit trees, as Hess's apple comparison shows."
+origin = "site"
+evidence = "/potential-sources-allegory-olive-tree/"
+
+[[answer.point]]
+summary = "Olive culture was described in English before 1829 (Hillhouse)."
+origin = "site"
+evidence = "/potential-sources-allegory-olive-tree/"
+
+[[answer.point]]
+summary = "The allegory expands Paul's olive tree into the book's theme of scattering and gathering."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Wild branches grafted into a tame tree do not bear tame fruit, so the central event shows no specialist knowledge."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The botanists' strongest claim is general correspondence, which ordinary orchard practice supplies."
+origin = "ai-source"
+evidence = "https://www.patheos.com/blogs/danpeterson/2020/05/some-notes-on-olive-cultivation-and-the-book-of-mormon.html"
+
+[[answer]]
+q = 42
+body_sha256 = "5d18e560ce9db45fede75fbbf9890b8074b073bd82559356e2c2a2b3f434236a"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The book's fortifications are heaps of earth topped with timbers, pickets, and towers (Alma 50)."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=eng&id=p1-p4#p1"
+
+[[answer.point]]
+summary = "Earthwork forts of this kind were known in Smith's region."
+origin = "site"
+evidence = "/response-to-lds-living-article-supporting-the-bom/#fortifications"
+
+[[answer.point]]
+summary = "Governor Clinton's memoir described the ditches, walls, and pickets of western New York's ancient forts, three near Canandaigua."
+origin = "ai-source"
+evidence = "https://archive.org/details/westernpartsstate00clinrich"
+
+[[answer.point]]
+summary = "The fortifications belong to the period's Mound Builder story."
+origin = "site"
+evidence = "/bom-as-mound-builder-mythology/"
+
+[[answer.point]]
+summary = "The book's casualty figures would have left an archaeological record."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/10ky00z/_/j5typvz/"
+
+[[answer.point]]
+summary = "Steel swords and similar details do not fit ancient America."
+origin = "site"
+evidence = "/short-critique-horses-bom/"
+
+[[answer.point]]
+summary = "Ditch-and-wall forts are found in many parts of the world, including Smith's county, so Becan is no special match."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 43
+body_sha256 = "90ecab937fd1ca6d129ec9321fd726dbcab5fdba5b8ee29fa29e775127f7ab30"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "Each element of 3 Nephi 8 has a King James source: Matthew 27, Exodus 10:21, Isaiah 29:6."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The book prophesied the event earlier in the same biblical terms (1 Nephi 19:11)."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/19?lang=eng&id=p11#p11"
+
+[[answer.point]]
+summary = "Volcanoes were known in print in Smith's day."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/10m8dmk/_/j620ncc/"
+
+[[answer.point]]
+summary = "Major eruptions of 1810–1820 and the geological debate of the 1820s were in the news."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/10m8dmk/_/j61yepc/"
+
+[[answer.point]]
+summary = "An author narrating Christ's death in another hemisphere would give it the New Testament's signs, amplified."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Eruptions were frequent in Mesoamerica, so no particular eruption confirms the chapter."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/10m8dmk/_/j620ncc/"
+
+[[answer.point]]
+summary = "The details Kowallis cites as volcanic are the biblical ones, such as darkness that may be felt."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 44
+body_sha256 = "71a653b96353ba0c252b4b90393232e1120a78850a0915d057c2ed1b354a627c"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "Smith was neither a con man nor mentally ill but a sincere believer."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "His capacity for sustained religious composition is the same capacity that produced the book."
+origin = "site"
+evidence = "/joseph-smith-capable-of-authoring-the-book-of-mormon/"
+
+[[answer.point]]
+summary = "Devotion shows sincerity, not that the book is an ancient record."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The manual is a selection for present use that omits plural marriage and consecration."
+origin = "ai-source"
+evidence = "https://www.churchofjesuschrist.org/study/manual/teachings-joseph-smith/introduction?lang=eng"
+
+[[answer.point]]
+summary = "The omitted teachings include his public denials of plural marriage."
+origin = "site"
+evidence = "/joseph-smith-polygamy-denials/"
+
+[[answer.point]]
+summary = "His teachings developed, borrowed from the debates around him, and changed earlier positions."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 45
+body_sha256 = "1679d30a3db347493f86df4ec0ad93a83745edf9d871c02a180bbd4e4de42f2c"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The model does not hold that Smith was an immoral con man."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "His history confirms the tarring and that he preached the next morning."
+origin = "ai-source"
+evidence = "https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-a-1-23-december-1805-30-august-1834/214"
+
+[[answer.point]]
+summary = "A man who preaches after being beaten for his religion believes what he preaches."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "A sincere believer can be mistaken about his revelations, as Smith acknowledged some were \"of man.\""
+origin = "ai-analysis"
+evidence = "/new-bom-challenge/witnesses/#they-did-not-separate-the-book-from-their-faith"
+
+[[answer]]
+q = 46
+body_sha256 = "cdd8a36a4e0caa32795b18a0c3cc89b15c9965989a137e0ab3aed699d2293410"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The model does not claim Smith was an immoral fraud."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j4yg8yv/"
+
+[[answer.point]]
+summary = "The facts are accurate: Smith's 1840 letter received Phelps back, with a couplet paraphrasing Wesley."
+origin = "ai-source"
+evidence = "https://www.josephsmithpapers.org/paper-summary/letter-to-william-w-phelps-22-july-1840/2"
+
+[[answer.point]]
+summary = "Generosity to one dissenter does not settle character; Smith treated others more harshly."
+origin = "site"
+evidence = "/excerpt-from-letter-to-caldwell-county-re-three-witnesses/"
+
+[[answer.point]]
+summary = "Forgiveness is evidence of sincerity, which the model already grants."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 47
+body_sha256 = "09eb309a4ac0a93cdf14a97871d61b4b1b49e9600513d1655c68835686113c78"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "Comprehensive alternatives exist, and historians have converged on composition by Smith."
+origin = "site"
+evidence = "/two-models-for-bom-origins/"
+
+[[answer.point]]
+summary = "The early Spaulding theory was undermined by the manuscript's discovery in 1884."
+origin = "site"
+evidence = "/bom-parallels-with-spalding-oberlin-manuscript/"
+
+[[answer.point]]
+summary = "\"Plausible\" is judged by the reader, so the disagreement is about the weight of a believer's experience."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "Every founding scripture has naturalistic explanations its believers reject."
+origin = "site"
+evidence = "/the-principles-of-nature-challenge/"
+
+[[answer.point]]
+summary = "The theories converged as evidence accumulated, notably the critical text."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/z7hyz7/_/iy75pyp/"
+
+[[answer]]
+q = 48
+body_sha256 = "98dc848d13a6e505c9b462d8a1b30207a25f3ca845ac1811734642da8c32cc78"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "Smith included the promise because he believed in it: his own religious life began with James 1:5."
+origin = "ai-analysis"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng&id=p11-p14#p11"
+
+[[answer.point]]
+summary = "The promise's conditions explain any failure, so it cannot expose a fraud."
+origin = "site"
+evidence = "/list-of-issues-regarding-moronis-promise/"
+
+[[answer.point]]
+summary = "The range of experiences accepted as an answer is too wide to fail."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#too-wide-a-net"
+
+[[answer.point]]
+summary = "Contemplating God's mercy before praying tends to produce elevation, which is read as the answer."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#the-emotion-of-elevation"
+
+[[answer.point]]
+summary = "A sincere believer who felt his own prayers answered would expect God to honor the promise."
+origin = "ai-analysis"
+evidence = "#the-strongest-believing-reply"
+
+[[answer]]
+q = 49
+body_sha256 = "a517ddc4d829b98d20c5a4dbb3821d5a184f15469d490f021930c9a6e8017a58"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The experiences are real and the converts sincere and sound; the question is what the experiences show."
+origin = "ai-analysis"
+evidence = "#the-premise"
+
+[[answer.point]]
+summary = "The experiences are not independent: converts are taught what to expect before they pray."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#the-power-of-suggestion"
+
+[[answer.point]]
+summary = "Peace, warmth, or a quiet assurance, sudden or gradual, all count as the answer."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#too-wide-a-net"
+
+[[answer.point]]
+summary = "Stable people in many traditions report the same experience about their own faith."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#not-unique-to-the-church"
+
+[[answer.point]]
+summary = "The experience is the emotion of elevation, whose effects on behavior are documented."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#the-emotion-of-elevation"
+
+[[answer.point]]
+summary = "Reports from other traditions are also of specific claims, so the Light of Christ reply does not separate them."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#witnesses-of-divergent-belief-systems"
+
+[[answer]]
+q = 50
+body_sha256 = "e08e67657803dbbc3ecb4053bc2c1d37560d232a76d4c800eaa4f4800f1e2d59"
+estimated = "2026-12-21"
+reviewed = ""
+
+[[answer.point]]
+summary = "The feelings occur and those who report them are sincere."
+origin = "ai-analysis"
+evidence = "#the-premise"
+
+[[answer.point]]
+summary = "The feeling matches the emotion psychologists call elevation."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#the-emotion-of-elevation"
+
+[[answer.point]]
+summary = "Members of many faiths report the same experience about their own faith."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#witnesses-of-divergent-belief-systems"
+
+[[answer.point]]
+summary = "Members felt the Spirit confirm Paul H. Dunn's stories, many of them false."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#confirmation-of-falsehoods"
+
+[[answer.point]]
+summary = "Duane Johnson felt the same confirmation of a text later shown to be false."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/"
+
+[[answer.point]]
+summary = "The Johnson case is a natural control experiment."
+origin = "ai-analysis"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The test cannot test itself: praying about the feeling returns another feeling."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#circularity-in-pray-feel"
+
+[[answer.point]]
+summary = "The experiment should be run with controls: other scriptures, read blind with the same sincerity."
+origin = "reddit"
+evidence = "https://www.reddit.com/r/mormon/comments/10t0yb3/_/j7a0yyc/"
+
+[[answer.point]]
+summary = "A reader can pray sincerely that God send nothing if the Church is true."
+origin = "others"
+evidence = "https://www.reddit.com/r/mormon/comments/10t0yb3/_/j752tuc/"
+
+[[answer.point]]
+summary = "The Light of Christ reply does not explain why the same method confirms contradictory claims."
+origin = "site"
+evidence = "/testimony-spiritual-experiences-truth/#witnesses-of-divergent-belief-systems"

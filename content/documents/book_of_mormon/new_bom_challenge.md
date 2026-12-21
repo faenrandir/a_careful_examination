@@ -35,6 +35,14 @@ The table counts the answers at each rating. Each question below links to its an
 
 {{ <challenge_scorecard /> }}
 
+## How this response was made {#how-made}
+
+This response was drafted by an AI model (Claude, Anthropic). It draws on my earlier answers to these questions, the essays on this site, my comments on r/mormon, and arguments made by other r/mormon contributors, who are credited on each page and on [the credits page](/new-bom-challenge/credits/). The AI also located further sources and made some new measurements.
+
+The table estimates, for each answer, where its points came from. Each answer's substantive points (its answer to each part, its reading of the premise, and its reply to the believing case) are listed on its page, and each point is credited to the first of these that makes it: an essay on this site, one of my Reddit comments, direction I gave while the answers were drafted, another contributor's Reddit comment, a source the AI located, or the AI's own analysis. Each point links to the page or comment that shows its origin. The AI made the estimates, the points count equally whatever their weight, and the last column shows whether I have reviewed the answer. The [methods page](/new-bom-challenge/methods/#use-of-an-ai-model) gives the details.
+
+{{ <challenge_contributions /> }}
+
 ## Background
 
 Huston announced the challenge on r/mormon in November 2022, and members of that forum answered one question a day for fifty days. Several of those answers, including some of mine, are developed further here, and the people whose ideas are used are credited on the answer pages. My own exchanges with Huston, beginning in 2017, are recorded in [a dated log](/new-bom-challenge/exchange-history/).

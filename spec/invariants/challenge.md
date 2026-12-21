@@ -40,3 +40,23 @@ added by `scripts/add_archive_links.py` after `zola build`. Links without a snap
 unchanged, and running the step twice changes nothing.
 
 Test: tests/test_new_bom_challenge.py::test_archived_links_are_shown_once
+
+### V34 — Every page of the response has a complete contributions entry
+
+Every drafted answer and every resource page in `content/bom_challenge_questions/` has an entry in
+`contributions.toml` and invokes its provenance component. Each answer has at least 3 points, and
+every point has a summary, an origin from the listed classes, and evidence: an internal link that
+resolves in the build (with its anchor, if any), or an external URL that has a snapshot in
+`links.csv` or is exempt from archiving (§I.12).
+
+Test: tests/test_new_bom_challenge.py::test_contributions_are_complete
+
+### V35 — Contribution estimates match the pages and are shown as computed
+
+Each entry's `body_sha256` equals the hash of its page's body now, so a page edited after its
+estimate fails until its points are rechecked and confirmed (§I.13). Each built answer page, and
+its row on the landing page's table, shows each origin's count and its percentage of the
+answer's points, rounded half up; the table's totals row pools all answers' points.
+
+Test: tests/test_new_bom_challenge.py::test_contribution_estimates_are_current
+

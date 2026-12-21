@@ -26,3 +26,5 @@ The fifty questions are the same in both versions. Compared paragraph by paragra
 ## Huston's reissue of December 2026
 
 Huston reissued the challenge in a [Facebook post](https://www.facebook.com/jamie.huston.18/posts/10246134787841938) written between 2026-12-13 and 2026-12-21. It links to the same document. The post is discussed on [the exchange history page](/new-bom-challenge/exchange-history/).
+
+{{ <challenge_provenance_page slug="challenge-text" /> }}
