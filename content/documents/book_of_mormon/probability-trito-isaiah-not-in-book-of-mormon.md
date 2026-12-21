@@ -22,6 +22,8 @@ importance = 5
 
 +++
 
+> **Note (2026).** This page assumes, with the argument it answers, that the Book of Mormon contains nothing from Third Isaiah (Isaiah 56–66). Colby Townsend's 2022 article in *Dialogue* argues that it does: phrases from Isaiah 61:10, 63:1, 65:2, and 66:1 appear in sermons attributed to Nephi, Jacob, Alma, and Amulek, several of them in the wording the New Testament gives them, and some verses within the quoted chapters were probably written by the author of Third Isaiah himself. If his readings hold, the premise fails, and the question becomes why a record said to date from 600 BC contains Third Isaiah at all. The calculation below then bears only on a narrower fact, that no chapter of Isaiah 56–66 is quoted at length, and it matters much less. See [Colby Townsend on Third Isaiah in the Book of Mormon](/townsend-third-isaiah-in-bom-2022/) for the article's arguments and the responses to it.
+
 ### Introduction
 
 It [has been claimed](https://www.reddit.com/r/mormon/comments/8nts0v/a_response_to_the_recently_posted_document_on_the/e02105x/) that the absence of Trito-Isaiah in the Book of Mormon supports a claim for the historicity of the Book of Mormon:
