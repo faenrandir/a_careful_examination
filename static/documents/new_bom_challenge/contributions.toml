@@ -78,7 +78,7 @@ reviewed = ""
 [[page]]
 slug = "coincidences"
 file = "bom_challenge_questions/coincidences.md"
-body_sha256 = "656625e5cfec42d781ab045f6e37bcc381e12f0ddaa8cc27697762b000e90ab4"
+body_sha256 = "455437ef971bce00891f14c1ccdfd9ab6bd56a87a497565c3f8ec1ca2c1abd62"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -442,7 +442,7 @@ evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc
 
 [[answer]]
 q = 8
-body_sha256 = "874a55eae7ca55a5031d834407e7d0c121a983db3544b7713f13ab5885aea469"
+body_sha256 = "f025aab54edcf75dc6fc9cdc9c493692666178178ee38f15f31924e37056cac9"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -472,6 +472,11 @@ origin = "site"
 evidence = "/excerpt-on-isaiah-from-hardys-readers-guide/"
 
 [[answer.point]]
+summary = "Italicized words are omitted about forty times as often as other words, though Skousen finds most differences are not tied to italics."
+origin = "ai-source"
+evidence = "https://journal.interpreterfoundation.org/missing-words-king-james-bible-italics-the-translation-of-the-book-of-mormon-and-joseph-smith-as-an-unlearned-reader/"
+
+[[answer.point]]
 summary = "The book keeps the King James translation errors, as Latter-day Saint scholars acknowledge."
 origin = "site"
 evidence = "/scholar-survey-kjv-translation-errors-in-bom-isaiah/"
@@ -493,7 +498,7 @@ evidence = "/how-likely-trito-isaiah-avoided-in-bom/"
 
 [[answer]]
 q = 9
-body_sha256 = "1fe9c03e8cc53e7d6f03784332c36a94e4f6c77d1a2264106c06bcf597de303a"
+body_sha256 = "83815c65613facb2d87ece65befbff81c8585f59ec6c93076388d0c50c5baeb2"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -672,7 +677,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 13
-body_sha256 = "90e3c028090e23bca685f1d1349a4e498014bf1ccef9ca34c2d8e4d7b3e40319"
+body_sha256 = "0fa222665f76b9a34ffb4f654694243be7811d09aee54f55902ea43cf1b42a64"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -718,7 +723,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 14
-body_sha256 = "ce90f81380f8817d0b8fa501fa7d72606b434e8854daaeac9b26bd6490097b77"
+body_sha256 = "bba7440911ca4e02ad0969409e4fa7a8a7396ece4f4a812a2c137cbca0b1b1fd"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -810,7 +815,7 @@ evidence = "/the-significance-of-the-seer-stone/"
 
 [[answer]]
 q = 16
-body_sha256 = "9bfb346c22da71532aa647a83f4467260869ef77c43b742ee931fd9b5948c911"
+body_sha256 = "d6d197b576446b76dbeb05106f8ccc024340b03f43e82ccfc57e40eccc788425"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -856,7 +861,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 17
-body_sha256 = "cee5f0557ceb52d6eec857e9ee25765fc2fb62bb0f7de3c42f855e526d3c4f42"
+body_sha256 = "fb1f9b8976a227583109208a8b151ce8fcfdb2ebfd47115920f85afdffd27d41"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -907,7 +912,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 18
-body_sha256 = "f74d45822fffc389ebbbc1e88b69f5fef76236c600b2a5ac2f91af9ccda48909"
+body_sha256 = "9197d23177667bf82c8886bfe6f7bf4cb6d5275a5fba4894f955b5e30bac870c"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -953,7 +958,7 @@ evidence = "/short-critique-metal-tablets-as-evidence-for-bom/"
 
 [[answer]]
 q = 19
-body_sha256 = "0bcabd8e55b303b0ed02f062f9923a3e1e259925f0c7f086f0c9c8ac9829ad6f"
+body_sha256 = "61493928ea578d201ce7653d27bb4f877b193309538dc5d7da554950f12042e5"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -994,7 +999,7 @@ evidence = "/reasons-to-discount-emmas-bom-testimony/"
 
 [[answer]]
 q = 20
-body_sha256 = "c3f5c764a87748a5f3e65b88dbcd762806b1ab1ef50a4629232ed44ed3c5c538"
+body_sha256 = "581ac0d1c30bf9809bd8957128232eab936015a091d94188949b8c0f96db3d27"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1066,7 +1071,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 22
-body_sha256 = "0ae5b80cb9d45a993c28a68d93b5642d74366d2f8dc298c3d9a99250e55ca3a0"
+body_sha256 = "bbf213e8a267cad88945b1ea97869bf8d011c0b66727cc73605c9d4316255ef0"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1189,7 +1194,7 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 25
-body_sha256 = "b5aa82b4304205d48f7415cd0a20dadd7fbb9eb4cc1a563d4b78e3df8fe49d1e"
+body_sha256 = "5b22a301a278e7f794f091bb92502424f653f4e1bc292f0a7e2d0c26b0a82a4c"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1225,7 +1230,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 26
-body_sha256 = "18595e189c3073735fccb01dc13ceb088c05e3087052032d4a5b3f612a33cb43"
+body_sha256 = "9d46e44e865269b7216e0bcca952f512084e264479c4022f75cb1d8027e4ec17"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1297,7 +1302,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 28
-body_sha256 = "b707ed63937b915cf8a65daf60c342c7ee76e000bf044d6ca731bf1181e4e51d"
+body_sha256 = "e16c0fec07042bba5c5d40b4c3ba0602404a02762ed1c856cd664c5b7af54a31"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1430,7 +1435,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 31
-body_sha256 = "e1e8a9973f68cda303693a1fd1c6e0ab35c1426d531e6991e366041d61421f1d"
+body_sha256 = "4862210cfb382ba44332cf4e73732798f38546f4964758403b41e7bc20270823"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1502,7 +1507,7 @@ evidence = "/new-bom-challenge/coincidences/"
 
 [[answer]]
 q = 33
-body_sha256 = "6347a06d2957ff53acadc1c51dfead923c6e3a6b7cec57022225f7eee9d6ea13"
+body_sha256 = "ef75a24dc81f44f5f4d39b16105182adc5490e918db46d0a155dae2c354efbd0"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1584,7 +1589,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 35
-body_sha256 = "47025402082eb7593db883e66f84b0a6d296807b0794d7b51aa20d4ad711c785"
+body_sha256 = "709c63b611d8000842b70241be7cadc872af41e3cb1c02f8af60c8e739b58d1f"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1661,7 +1666,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 37
-body_sha256 = "b8d22c4e811c4b622bba7c138e5a8969e20225b039e2fd95de2757eabe0fd4f5"
+body_sha256 = "ef1f86a42637b1e797caefde84d02a8e54e448b1abc0f40447ff9e3be2ed097a"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1697,7 +1702,7 @@ evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
 
 [[answer]]
 q = 38
-body_sha256 = "64ec97aaa4851b1106b32a9123fa245b4a14d441054ba3176a1d1a42b8e1dc96"
+body_sha256 = "b3d3a77fde6df6c6eefe72888aec8311641a34969289e4cc461ff1f03af15a80"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1779,7 +1784,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 40
-body_sha256 = "04fd03fc4891fb13c40476b59d2beb0e66ca78022de9b90adae1421f2052f2e0"
+body_sha256 = "2a5aa3f51beb588d9d7a70afda9301cb33ca16023c8fd13e1683fdc2b0d16e66"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1815,7 +1820,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 41
-body_sha256 = "c201b488116c341052efcc4154ac42b9802c9b69794ab47bcd511568b3848f3f"
+body_sha256 = "f570b4be755acdeb3cf9349c3a77f2488d5fc7c57e4821b4d2b7bb60c663d155"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1856,7 +1861,7 @@ evidence = "https://www.patheos.com/blogs/danpeterson/2020/05/some-notes-on-oliv
 
 [[answer]]
 q = 42
-body_sha256 = "2cc052ae2edadcd8e4d421d5116743d6226f4c2245ec91a30f545bf8d750563b"
+body_sha256 = "f21499efa63a0de0578a1c6aa0650e79a5f6dddd0637e3a0882e74705ae7a2a1"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1897,7 +1902,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 43
-body_sha256 = "63025980de573a65f5cd0cca1dd3d091a84207bf160c150dc30ef159b5440fd5"
+body_sha256 = "09d2c38f35c8940505b469d8150e50bd3515e759255adc75473141efeda1798e"
 estimated = "2026-12-21"
 reviewed = ""
 

@@ -10,7 +10,7 @@ featured = false
 importance = 4
 +++
 
-Jamie Huston has criticized earlier responses to his challenge for leaning on coincidence. An appeal to chance is only as good as the base rate behind it: how often a correspondence of the same kind would appear if the text had no ancient source. This ledger lists every answer that attributes a correspondence to chance, and states the base rate where it could be measured. Where it could not, the ledger says so and names the comparison that would settle it. Counts from the Book of Mormon use the current text unless the first edition is named.
+Jamie Huston has criticized earlier responses to his challenge for "claiming that things are a simple coincidence" ([Huston on r/mormon, 2023-01-08](https://www.reddit.com/r/mormon/comments/103kfph/_/j3happm/)). An appeal to chance is only as good as the base rate behind it: how often a correspondence of the same kind would appear if the text had no ancient source. This ledger lists every answer that attributes a correspondence to chance, and states the base rate where it could be measured. Where it could not, the ledger says so and names the comparison that would settle it. Counts from the Book of Mormon use the current text unless the first edition is named.
 
 | Question | Claimed correspondence | Base rate or comparison | Status |
 |---|---|---|---|
