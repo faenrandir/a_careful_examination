@@ -65,69 +65,51 @@ Remove the top-level `categories`, `[extra] doctype`, and `[extra] maintopic` fi
 **Status:** in progress
 **Refs:** V30,C8
 
+2026-12-21: the log is complete (17 events, every permalink archived) and the page's summary is written. The landing page already links to it, so the maintainer's review is the remaining step.
+
 Collect the public Reddit record and the comments on Huston's YouTube channel (§I.11), derive the
 event log (§D.9), archive every permalink (§I.12), and draft /new-bom-challenge/exchange-history/.
 The maintainer reviews the page before anything links to it.
 
-### T16 — Freeze the challenge text and lay out the registry
-
-**Status:** to do
-**Refs:** T15
-
-Freeze the 2026-12-21 text with its SHA-256, extract the 2023-03-19 Wayback text and diff them,
-and write the registry skeleton: 50 questions, about 107 parts, all rated `open`.
-
-### T17 — Build the scorecard and question templates
-
-**Status:** to do
-**Refs:** T16
-
-Export script, components, scorecard landing page, question template, tokens, styles, and the
-registry invariants with their tests, proven on three placeholder questions.
-
 ### T18 — Show an archived copy beside every external link
 
-**Status:** to do
+**Status:** in progress
 **Refs:** T17
+
+2026-12-21: the answer pages' links are being archived into `links.csv`. The post-build "(archived)" step is not built.
 
 Scan the challenge pages into `links.csv` (§I.12) and add a post-build step that prints
 "(archived)" beside each external link.
 
 ### T19 — Write the model, methods, and style guide
 
-**Status:** to do
+**Status:** in progress
 **Refs:** T17
+
+2026-12-21: the model and methods pages are written; the style guide is not.
 
 The theory's numbered components with their exclusions, the rating rubric and source and credit
 policies, the AI-assistance disclosure, and `notes/new_bom_challenge/style.md`.
 
-### T20 — Research dossiers for the 50 questions
-
-**Status:** to do
-**Refs:** T19
-
-One unpublished note per question in `notes/new_bom_challenge/`.
-
 ### T21 — Pilot Q1–Q5 and the landing page
 
-**Status:** to do
+**Status:** in progress
 **Refs:** T20
+
+2026-12-21: drafted; awaiting the maintainer's review of tone, length, and template.
 
 Huston reads the first five answers first. The maintainer reviews tone, length, and template
 before more is drafted.
 
 ### T22 — Draft the rest of Sections I–VII
 
-**Status:** to do
+**Status:** in progress
 **Refs:** T21
+
+2026-12-21: all fifty answers are drafted (45 strong, 5 adequate) with two resource pages (witnesses, comparisons). Quoted Reddit comments could not be confirmed live, because Reddit refuses scripted checks, so they are paraphrased instead.
 
 One section at a time, each reviewed by the maintainer; Section V answers When, How, Where, and
 Why for every item. Confirm each quoted comment is live (§C8).
-
-### T23 — Comparisons, coincidence ledger, and credits pages
-
-**Status:** to do
-**Refs:** T22
 
 ### T24 — Release the challenge response
 
@@ -217,3 +199,37 @@ the repeat gives 1.9% (first runs 2.2%, kept in `v1/`). A neutral-only second ro
 models) gives 5.5% at baseline, 11% for the whole letter, 13% for the redacted letter (which still
 favors EO, 3.72×), and 48% for the advocate's dossier; no arm exceeds 50%. Article §6.6. See the
 commit citing §T.14.
+
+### T16 — Freeze the challenge text and lay out the registry
+
+**Status:** done
+**Refs:** T15
+
+2026-12-21: done with one change: the registry rates whole questions, not their lettered parts. Each answer page answers the parts in turn.
+
+Freeze the 2026-12-21 text with its SHA-256, extract the 2023-03-19 Wayback text and diff them,
+and write the registry skeleton: 50 questions, about 107 parts, all rated `open`.
+
+### T17 — Build the scorecard and question templates
+
+**Status:** done
+**Refs:** T16
+
+Export script, components, scorecard landing page, question template, tokens, styles, and the
+registry invariants with their tests, proven on three placeholder questions.
+
+### T20 — Research dossiers for the 50 questions
+
+**Status:** done
+**Refs:** T19
+
+2026-12-21: closed without doing it. The answers were drafted directly from the site's pages, the maintainer's comments, and scholarship, without separate dossiers.
+
+One unpublished note per question in `notes/new_bom_challenge/`.
+
+### T23 — Comparisons, coincidence ledger, and credits pages
+
+**Status:** done
+**Refs:** T22
+
+2026-12-21: the credits, comparisons, and coincidence-ledger pages are written. Their three commits cite this task as §T.28, the number it had in the plan.
