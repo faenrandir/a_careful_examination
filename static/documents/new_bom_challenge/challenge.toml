@@ -391,16 +391,16 @@ n = 45
 section = "VI"
 label = "The 1832 tarring and feathering"
 text = "In 1832, a mob broke into the home of Joseph Smith during the night, where he was staying up with a sick baby that he and his wife had adopted after their own infant twins had died. The mob dragged him outside, then tarred and feathered him. The badly beaten and bruised man spent the rest of the night with friends who slowly peeled the tar off with knives–a process that also often meant removing some of his skin with it.\n\nThe next day, after that brutal surprise attack, Joseph Smith preached a sermon and then baptized three people. The baby he’d been sitting with later died of exposure to the cold.\n\nHow are these facts consistent with the claim that Smith was an immoral con man?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "They are consistent with what the model holds: Smith was a sincere believer, not a con man. Preaching and baptizing the morning after a mob tarred him shows conviction. Sincerity under persecution, shared by Strang and Ellen White, does not show that the book is ancient."
 
 [[question]]
 n = 46
 section = "VI"
 label = "Forgiving W. W. Phelps"
 text = "W.W. Phelps betrayed Joseph Smith and said false things to a court that helped strand Smith in the dungeon of Liberty Jail throughout a long winter. Two years later, Phelps felt deeply regretful and wrote a letter to Smith asking to be forgiven. Joseph Smith forgave Phelps and they became friends again. How can this action be consistent with the claim that Smith was an immoral fraud?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Forgiving Phelps (\"friends at first are friends again at last\") fits the sincere believer the model describes, not a fraud. Smith could also be harsh, calling the Three Witnesses \"too mean to mention.\" Neither his kindness nor his harshness bears on the book's origin."
 
 [[question]]
 n = 47
