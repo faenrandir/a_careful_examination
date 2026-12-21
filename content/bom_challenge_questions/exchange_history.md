@@ -10,7 +10,15 @@ featured = false
 importance = 5
 +++
 
-SUMMARY_PLACEHOLDER
+Between December 2017 and November 2022 the public record holds 17 occasions on which I addressed Jamie Huston, answered his material, or was cited to him. Thirteen were mine: seven direct replies, four comments that tagged him, and two posts of my own answering his video. Four were by other users: three pointed him to my work, and one cited it in a thread in which he took part.
+
+The archive holds three replies from him to these events:
+
+* On YouTube, in 2018 or soon after (YouTube shows only approximate dates), he answered my comment on his "Top 10 Book of Mormon Evidences" video on the substance, asking what theory explains the Septuagint reading in 2 Nephi. I answered with a link to my written response to the video. The archive holds no further reply.
+* On Reddit on 2022-11-21 he answered my reply on question 3 of the challenge: "Thanks for this, though as with other responses, it begs its own set of obvious follow ups." I answered his follow-up questions about five hours later. The archive holds no further reply.
+* On 2022-11-15 he answered another user who had linked my 2017 reply to him: "none of the material in the post to which you linked seems relevant here."
+
+The other fourteen events, including my first reply to him in 2017, have no reply in the archive. For comparison, the archive holds 120 Reddit comments by him, replying to 65 different users. The counts and every event are listed below.
 
 ## What this page records
 

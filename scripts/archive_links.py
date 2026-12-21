@@ -24,6 +24,7 @@ Usage:
 
 import csv
 import datetime as dt
+import gzip
 import io
 import json
 import re
@@ -73,7 +74,12 @@ def fetch(url: str, timeout: int = 120) -> tuple[int, str]:
     req = urllib.request.Request(url, headers=UA)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return resp.status, resp.read().decode("utf-8", "replace")
+            data = resp.read()
+            # Raw (id_) Wayback captures keep the original encoding, so a capture of a
+            # gzip-encoded API response arrives compressed.
+            if data[:2] == b"\x1f\x8b":
+                data = gzip.decompress(data)
+            return resp.status, data.decode("utf-8", "replace")
     except urllib.error.HTTPError as exc:
         return exc.code, ""
     except (urllib.error.URLError, TimeoutError) as exc:
@@ -90,6 +96,23 @@ def captured(stamp: str, target: str) -> bool:
     return True
 
 
+def from_index(target: str) -> tuple[str, str] | None:
+    """Return the newest capture of target in the CDX index whose content is really there."""
+    q = urllib.parse.quote(target, safe="")
+    code, body = fetch(
+        f"https://web.archive.org/cdx/search/cdx?url={q}&output=json&filter=statuscode:200",
+        timeout=60,
+    )
+    if code != 200 or not body.startswith("["):
+        return None
+    for row in reversed(json.loads(body)[1:]):
+        stamp = row[1]
+        if captured(stamp, target):
+            url = f"https://web.archive.org/web/{stamp}/{target}"
+            return url, f"{stamp[:4]}-{stamp[4:6]}-{stamp[6:8]}"
+    return None
+
+
 def snapshot(target: str) -> tuple[str, str] | None:
     """Return (archive_url, YYYY-MM-DD) for the closest good snapshot of target, if any."""
     q = urllib.parse.quote(target, safe="")
@@ -104,7 +127,9 @@ def snapshot(target: str) -> tuple[str, str] | None:
                 if captured(stamp, target):
                     url = closest["url"].replace("http://", "https://", 1)
                     return url, f"{stamp[:4]}-{stamp[4:6]}-{stamp[6:8]}"
-            return None
+            # The closest capture may be an empty one (for example, an Arctic Shift
+            # response saved before the record was indexed), so try every good capture.
+            return from_index(target)
         time.sleep(10 * (attempt + 1))
     return None
 
