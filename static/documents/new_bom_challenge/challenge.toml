@@ -207,8 +207,8 @@ n = 22
 section = "III"
 label = "A consistent internal map"
 text = "A. How do you account for the fact that the text creates a consistent, coherent physical map? If it were the work of a young man trying to fool the locals, how would he create such a complex, detailed physical setting? How would he keep all those details straight? (B. And, again, why would he bother to do that? It was unnecessary labor.)"
-rating = "pending"
-short_answer = ""
+rating = "adequate"
+short_answer = "The map is simple (lands north and south joined by a narrow neck, seas east and west) and is laid out in one passage, Alma 22. Smith had told stories of these peoples for years, and evidence shows the manuscript was reread during dictation. No quantitative test exists yet."
 
 [[question]]
 n = 23
@@ -263,8 +263,8 @@ n = 29
 section = "IV"
 label = "Emma Smith"
 text = "A. Was Joseph Smith’s wife Emma in on the fraud? She observed him translating the manuscript and even briefly helped as a scribe, so it’s reasonable to suppose that she would have known if it were authentic or not. B. If she was part of a fraud, what was her motive, and can you correlate that with what’s known of her character? C. Why not expose Joseph when her feelings were hurt after he was sealed to additional women? D. Also, if she was part of a hoax, what was her motive for sticking with the story after Joseph died, and she declined to migrate across the country with Brigham Young and the main body of Latter-day Saints? Why not admit it then?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Most probably not: she believed him. What she observed was dictation from a hat, not translation, and she had no way to check the words against an ancient text. She felt the plates only through cloth. Her 1879 testimony came in the same interview in which she denied Joseph's polygamy."
 
 [[question]]
 n = 30
@@ -295,8 +295,8 @@ n = 33
 section = "V"
 label = "Jaredites and Olmecs"
 text = "Jaredites and Olmecs. There are many specific correlations between the Book of Mormon’s Jaredites and ancient Mexico’s Olmecs (ie, the similar timelines, populations, and degrees of civilization)? (Note: whether or not the Olmecs actually were the Jaredites is irrelevant–the point is that a purely fictional story shouldn’t be able to line up this well with any aspects of real world history [that were unknown and unknowable to Joseph Smith] at all, much less this well.) https://archive.bookofmormoncentral.org/content/who-were-jaredites-part-1-could-they-be-olmecs"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The article the challenge cites finds the Olmecs mismatched with the Jaredites in timeline, population, and religion, and concludes: \"The only correlation ... is the fact that they were annihilated at the same time.\" Any story of an ancient people destroyed before the Nephite era would share that date range."
 
 [[question]]
 n = 34
