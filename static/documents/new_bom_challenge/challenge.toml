@@ -303,8 +303,8 @@ n = 34
 section = "V"
 label = "Egyptian names"
 text = "Egyptian names. The Book of Mormon claims to have been influenced by Egyptian language and culture and, indeed, there are several authentic, original Egyptian names in the text, such as Korihor, Pahoran, Paanchi, and Pacumeni. https://www.youtube.com/watch?v=aDluejNS4_0"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "They resemble Egyptian names (Korihor/Herihor, Paanchi/Piankhi) without matching them. Each has a likely source: Korah, Paran, Anthon's Pavorane, other Book of Mormon names. The book forms name clusters (anti-, gid-, pa-), and Egyptian pa- (\"the\") is common, so resemblances are expected."
 
 [[question]]
 n = 35
@@ -319,8 +319,8 @@ n = 36
 section = "V"
 label = "Jershon"
 text = "Jershon. Alma correlates the unique word “Jershon” with “inheritance,” which is an accurate reading of that word in Hebrew: https://knowhy.bookofmormoncentral.org/knowhy/why-was-jershon-called-a-land-of-inheritance"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The text never translates the name; it calls Jershon a land given \"for an inheritance,\" as it calls many lands (the word occurs 59 times). Jershon is one letter from the biblical Gershon (Genesis 46:11). The Hebrew derivation is a scholars' proposal, not an attested word."
 
 [[question]]
 n = 37
@@ -335,8 +335,8 @@ n = 38
 section = "V"
 label = "Hebrew-like syntax"
 text = "Hebrew writing style. The first printed edition had extensive uses of oddly ungrammatical phrasing, not present in the King James translation of the Bible, which were largely revised in future editions of the book, and which turn out to reflect a thorough use of literal Hebrew syntax (such as the first edition’s pervasive use of “if-and” statements instead of our typical “if-then.”) https://www.fairlatterdaysaints.org/answers/Question:_What_do_%22if-and_conditionals%22_tell_us_about_the_Book_of_Mormon_translation%3F"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The if-and conditional is rare: about fifteen cases against roughly 650 uses of \"if.\" Several follow the KJV's \"say unto this mountain … it shall be done\" (Helaman 10:9 nearly reproduces Matthew 21:21). Most first-edition grammar is nonstandard English, and the book says it wasn't written in Hebrew."
 
 [[question]]
 n = 39
@@ -383,8 +383,8 @@ n = 44
 section = "VI"
 label = "Smith's Christlike teachings"
 text = "Joseph Smith spent years teaching people to live strictly Christlike lives. His letters and sermons span multiple volumes, but here’s an accessible collection as an example: https://www.churchofjesuschrist.org/study/manual/teachings-joseph-smith?lang=eng. If Smith were a con man or crazy (or both), how do you account for his many hundreds of pages’ worth of original, insightful, and inspiring spiritual teachings? It would be odd for a con man to expend all that time and effort in such saintly devotion, wouldn’t it?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "A sincere, gifted religious leader produces inspiring teachings, which is what the model holds; Smith was neither con man nor madman. Other founders wrote as much or more. The manual is a selection: it says it omits plural marriage, which Smith practised while publicly denying it."
 
 [[question]]
 n = 45
