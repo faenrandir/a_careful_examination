@@ -327,8 +327,8 @@ n = 37
 section = "V"
 label = "Chiasmus"
 text = "Chiasmus. The Book of Mormon uses this ancient style of writing extensively, meaningfully, and beautifully, far more so than the King James Bible does. Note: It’s not reasonable to suggest that something as balanced, extensive, and beautiful as Alma 36 could be anything other than a conscious artistic creation. https://archive.bookofmormoncentral.org/content/chiasmus-alma-36-0"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Ring structures arise naturally in oral composition and appear in Smith's later dictation (an 1833 letter, D&C 76) and in other dictated books. The form was also diagrammed in Horne's Introduction, advertised in Palmyra in 1825. Smith never mentioned chiasmus, as expected if it was unintended."
 
 [[question]]
 n = 38
@@ -359,8 +359,8 @@ n = 41
 section = "V"
 label = "Olive cultivation"
 text = "Jacob 5 reflects an accurate and detailed understanding of Old World olive cultivation, something outside of Smith’s experience in New England. https://www.patheos.com/blogs/danpeterson/2020/05/some-notes-on-olive-cultivation-and-the-book-of-mormon.html"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Pruning, digging, dunging, grafting, and burning are all in the King James Bible (Romans 11, Luke 13, Matthew 3) and in ordinary orchard work. The allegory's central event, wild branches grafted in yielding tame fruit, follows Paul's image \"contrary to nature\" and contradicts how grafting works."
 
 [[question]]
 n = 42
@@ -375,8 +375,8 @@ n = 43
 section = "V"
 label = "3 Nephi 8 and volcanism"
 text = "3 Nephi 8’s catastrophe is consistent with volcanic eruptions, which were plentiful in the time and place where that narrative may have occurred, but which were (of course) alien to the time and place Joseph Smith knew. (Indeed, people today are still often surprised to learn that lightning storms tend to accompany volcanic eruptions.) https://www.youtube.com/watch?v=Cw6U-ZpGHi4"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Every element of 3 Nephi 8 has a biblical source tied to Christ's death or to prophetic judgment: darkness over the land and rent rocks (Matthew 27), darkness \"which may be felt\" (Exodus 10), thunder, tempest, and fire (Isaiah 29). Volcanoes were also widely described in Smith's day."
 
 [[question]]
 n = 44
@@ -431,5 +431,5 @@ n = 50
 section = "VII"
 label = "Test Moroni's promise yourself"
 text = "Put Moroni 10:3-5 to the test yourself, whether or not you ever have before, and regardless of your previous experiences with Latter-day Saints or anything else. Sincerely seek to find an answer to your prayers, even if you don’t believe that such answers are possible (see Alma 22:18). Consider your thoughts and feelings after these prayers. How do you account for any positive thoughts or feelings that come into your heart and mind as a result of this experiment?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The feelings are real, and they match the emotion psychologists call elevation, which Moroni 10:3's call to ponder God's mercy sets up. The same test confirms contradictory faiths and known frauds: one Latter-day Saint received \"a confirmatory feeling just like\" the Book of Mormon's for a fraudulent Nephite record."
