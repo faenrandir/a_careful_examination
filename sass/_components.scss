@@ -198,6 +198,7 @@ a.rating:hover { text-decoration: none; }
 .archived { color: $ink-muted; font-size: $text-sm; white-space: nowrap; }
 .challenge-scorecard td:first-child { text-align: right; white-space: nowrap; }
 .challenge-scorecard td:nth-child(3) { white-space: nowrap; }
+.collection-link { font-size: $text-sm; margin: 0 0 $space-2; }
 .provenance { font-size: $text-sm; }
 .provenance .origin { color: $ink-muted; }
 .contributions td { text-align: right; white-space: nowrap; }

@@ -6,6 +6,10 @@
   {% set toc_has_items = toc_items | length > 4 %}
 
   <header class="post-header">
+    {#- Pages of the challenge response link back to its landing page (§V.36). -#}
+    {% if "/new-bom-challenge/" in page.path and page.path != "/new-bom-challenge/" %}
+    <p class="collection-link"><a href="{{ get_url(path='/new-bom-challenge/') }}">&larr; A response to the New Book of Mormon Challenge</a></p>
+    {% endif %}
     {% if page.taxonomies.categories is defined and "resource" in page.taxonomies.categories %}
       <h1 class="resource-post-title">{{ page.title }}</h1>
     {% else %}

@@ -60,3 +60,10 @@ answer's points, rounded half up; the table's totals row pools all answers' poin
 
 Test: tests/test_new_bom_challenge.py::test_contribution_estimates_are_current
 
+
+### V36 — Every page of the response links back to its landing page
+
+Each built page under /new-bom-challenge/, other than the landing page itself, has a link to
+/new-bom-challenge/ in its header.
+
+Test: tests/test_new_bom_challenge.py::test_pages_link_back_to_the_landing_page

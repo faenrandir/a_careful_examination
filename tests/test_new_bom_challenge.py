@@ -258,3 +258,13 @@ def test_contribution_estimates_are_current(site):
     if not row or shown_counts(row.group(1)) != {c: (pooled[c], percent(pooled[c], total)) for c in classes}:
         problems.append("the landing table's totals row differs from contributions.toml")
     assert not problems, "\n".join(problems)
+
+
+def test_pages_link_back_to_the_landing_page(site):
+    """§V.36: every page of the response other than the landing page links back to it."""
+    pages = [p for p in (site / "new-bom-challenge").rglob("index.html") if p.parent.name != "new-bom-challenge"]
+    assert pages, "no pages built under /new-bom-challenge/"
+    missing = [p.parent.name for p in pages
+               if not re.search(r'<p class="collection-link"><a href="[^"]*/new-bom-challenge/?"',
+                                p.read_text(encoding="utf-8"))]
+    assert not missing, f"pages without a link back to the landing page: {missing}"
