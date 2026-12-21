@@ -215,8 +215,8 @@ n = 23
 section = "III"
 label = "The map fits real places"
 text = "How do you account for the fact that this map can reasonably be correlated to real world sites, even including climate, elevation, and distances between sites? Wherever the events may have actually taken place or not is irrelevant; the fact that this complex, detailed map can be perfectly matched onto any real world settings at all is astonishing. A. How and B. why did Smith accomplish this?"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The map is general: two seas, a narrow neck, a river, up and down, few distances. Believers have fitted it to Panama, Chile, the Great Lakes, the Heartland, and Mesoamerica, and the Church takes no position. Fitting many places shows vagueness, not history."
 
 [[question]]
 n = 24
@@ -271,24 +271,24 @@ n = 30
 section = "V"
 label = "The route through Arabia"
 text = "The Arabian travel path described in 1 Nephi matches trade routes from that time and place that are known of today, but would not have been available to Joseph Smith. https://evidencecentral.org/recency/evidence/the-frankincense-trail"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The route is general (down the Red Sea side, then east), which the shape of Arabia dictates. The incense trade was in the Bible (\"camels … from Sheba … incense,\" Isaiah 60:6) and in Pliny. The narrative mentions no towns, traders, or camels, which a real caravan road would have."
 
 [[question]]
 n = 31
 section = "V"
 label = "Bountiful"
 text = "Bountiful. 1 Nephi describes a hidden oasis area in a specific area on the eastern coast of the Arabian subcontinent, which recent exploration has found to be authentic, in the place where the Book of Mormon says it should be, and having the features (such as wood, fruit, and fresh water) which the Book of Mormon says it had. https://evidencecentral.org/recency/evidence/bountiful"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Southern Arabia's fertility was proverbial: Morse's 1806 Geography describes coastal fruit and \"honey and wax in plenty.\" \"Nearly eastward\" allows a long coast, believing scholars disagree on the site, and the narrative ignores Dhofar's inhabitants while building a ship from local timber."
 
 [[question]]
 n = 32
 section = "V"
 label = "Samabaj"
 text = "Samabaj. The Book of Mormon describes a city named after the old world Jerusalem (Alma 21:1-2); the city apparently sunk into a lake around the time of Christ (3 Nephi 9:7). In 1985, LDS anthropologist John Sorenson suggested that the city should be in Guatemala’s Lake Atitlan. In 1996, a non-LDS explorer found a city sunken in that lake, from that same time period. (Note: whether or not these two sites are the same place doesn’t matter; the point is that the reasonable correlation is astronomically unlikely if the book is a hoax.) https://knowhy.bookofmormoncentral.org/knowhy/is-there-evidence-of-sunken-cities-in-ancient-america"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "3 Nephi 9 floods four cities and sinks or buries six more, with no fixed geography, so a submerged site is easy to match. Lake Atitlán, a volcanic caldera, has several submerged shoreline sites. Samabaj's destruction is dated only to no later than AD 300."
 
 [[question]]
 n = 33
@@ -343,8 +343,8 @@ n = 39
 section = "V"
 label = "Mulek"
 text = "The Book of Mormon has a man named Mulek–a son of the Bible’s King Zedekiah–who is not mentioned in the Bible, yet an artifact has been found from the right time and place which suggests that this was a real person. https://evidencecentral.org/recency/evidence/mulek"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "The seal reads \"Malkiyahu, son of the king,\" not Mulek. Linking them needs three unproven steps: Mulek as a short form, the seal's man as Jeremiah's Malchiah (a common name), and \"son of the king\" meaning Zedekiah's son. Zedekiah's sons were too young for Malchiah's dungeon."
 
 [[question]]
 n = 40
@@ -367,8 +367,8 @@ n = 42
 section = "V"
 label = "Warfare and fortifications"
 text = "Warfare. The war segments of the Book of Mormon reflect an accurate and detailed account of ancient warfare–such as fortifications based on ditches and earthen barriers–not the kind practiced in Smith’s time and place. https://evidencecentral.org/recency/evidence/fortifications"
-rating = "pending"
-short_answer = ""
+rating = "strong"
+short_answer = "Earthwork forts were Smith's landscape: DeWitt Clinton described ditches, ten-foot walls, works \"probably … picketed in,\" and three forts near Canandaigua, ten miles from the Smith farm; Adair (1775) described the same. The book's steel swords and two million dead don't fit ancient America."
 
 [[question]]
 n = 43
