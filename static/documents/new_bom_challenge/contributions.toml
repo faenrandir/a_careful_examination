@@ -50,7 +50,7 @@ reviewed = ""
 [[page]]
 slug = "methods"
 file = "bom_challenge_questions/methods.md"
-body_sha256 = "a9b36b3e38397c3122d7785a0b3f8218c7577de6a300e6115f9f0b4e3affc593"
+body_sha256 = "c933006c90a701cdba39c14035f61ae404eca5533800414961614a860ee67a40"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -85,7 +85,7 @@ reviewed = ""
 [[page]]
 slug = "credits"
 file = "bom_challenge_questions/credits.md"
-body_sha256 = "c9ed99fb001491a19b2eb3b8ae394df0c1106da83f0d4e6625edb11a069566b7"
+body_sha256 = "098bff310a96272544e8037653dad0b5c1cbc6ab9b0c6a6160e3c1e0a3a7865b"
 estimated = "2026-12-21"
 reviewed = ""
 

@@ -48,7 +48,7 @@ The ratings are my own judgments, and each names the evidence that would change 
 
 ## Credit and quotation
 
-Answers are written in my own words. An idea taken from another person is credited where it is used, with a link to its source. Comments by other Reddit users are quoted only briefly (at most sixty words) and only while the comment is still live, and an idea that this site or my own comments already contain is credited to its original source rather than to a later commenter. Every contributor credited in the answers is listed on [the credits page](/new-bom-challenge/credits/).
+The prose of the answers was written by an AI model (Claude, Anthropic), not by me. It draws heavily on what I had already written, on this site and on r/mormon, and on the work of others cited on each page (see [Use of an AI model](#use-of-an-ai-model)). It paraphrases its sources rather than copying them, and an idea taken from another person is credited where it is used, with a link to its source. Comments by other Reddit users are quoted only briefly (at most sixty words) and only while the comment is still live, and an idea that this site or my own comments already contain is credited to its original source rather than to a later commenter. Every contributor credited in the answers is listed on [the credits page](/new-bom-challenge/credits/).
 
 ## Links and archives
 
