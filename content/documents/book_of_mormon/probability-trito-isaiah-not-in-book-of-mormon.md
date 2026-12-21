@@ -1,7 +1,7 @@
 +++
 title = "How likely was trito-Isaiah to have been avoided at random in the Book of Mormon translation?"
 path = "/how-likely-trito-isaiah-avoided-in-bom/"
-updated = "2018-09-04"
+updated = "2026-12-21"
 [taxonomies]
 categories = [
     "doctrine-teachings",
