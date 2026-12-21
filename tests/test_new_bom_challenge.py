@@ -134,3 +134,26 @@ def test_scorecard_and_pages_match_registry(site):
         if f'data-rating="{q["rating"]}"' not in page or 'id="rating"' not in page:
             problems.append(f"Q{q['n']}: page lacks its rating or the #rating heading")
     assert not problems, "\n".join(problems)
+
+
+def test_archived_links_are_shown_once(site):
+    """§V.33: each external link with a snapshot is followed by exactly one archived link."""
+    archives = {r["url"]: r["archive_url"] for r in read("links.csv") if r.get("archive_url")}
+    anchor = re.compile(r'<a rel="external" href="(https?://[^"]+)">(?:(?!</a>).)*</a>', re.S)
+    problems = []
+    for page in sorted((site / "new-bom-challenge").rglob("index.html")):
+        body = re.search(r'<article class="post">(.*?)</article>', page.read_text(encoding="utf-8"), re.S)
+        if not body:
+            continue
+        text = body.group(1)
+        for m in anchor.finditer(text):
+            url = html.unescape(m.group(1))
+            if url.startswith("https://web.archive.org/") or url not in archives:
+                continue
+            following = text[m.end():m.end() + 400]
+            expected = f' <span class="archived">(<a rel="external" href="{html.escape(archives[url], quote=True)}">archived</a>)</span>'
+            if not following.startswith(expected):
+                problems.append(f"{page.parent.name}: {url} lacks its archived link")
+            elif following[len(expected):].lstrip().startswith('<span class="archived">'):
+                problems.append(f"{page.parent.name}: {url} has its archived link twice")
+    assert not problems, "\n".join(problems[:20])

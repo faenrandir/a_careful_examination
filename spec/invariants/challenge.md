@@ -31,3 +31,12 @@ rating counts equal to the registry's. Each built answer page shows its question
 a heading with id `rating`.
 
 Test: tests/test_new_bom_challenge.py::test_scorecard_and_pages_match_registry
+
+### V33 — Every archived external link shows its archived copy once
+
+On each built page under /new-bom-challenge/, every external link in the article whose URL has
+an `archive_url` in `links.csv` is followed by exactly one "(archived)" link to that snapshot,
+added by `scripts/add_archive_links.py` after `zola build`. Links without a snapshot are left
+unchanged, and running the step twice changes nothing.
+
+Test: tests/test_new_bom_challenge.py::test_archived_links_are_shown_once

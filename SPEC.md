@@ -18,4 +18,4 @@ The contract for this site, in plain English. The goal and constraints (C1–C8)
 | `spec/open-questions.md` | decisions awaiting the maintainer | O1–O6 |
 | `spec/bugs.md` | bug log | B1–B13 |
 
-Next free ids: V33, D.11, I.13, T26, O7, B14, C9.
+Next free ids: V34, D.11, I.13, T26, O7, B14, C9.

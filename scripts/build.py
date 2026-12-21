@@ -20,6 +20,7 @@ DOCS = REPO_ROOT / "docs"
 # Post-processing scripts, run in this order after `zola build`.
 POST_BUILD_SCRIPTS = (
     "scripts/fix_links.py",
+    "scripts/add_archive_links.py",
     "scripts/generate_search_index.py",
     "scripts/generate_taxonomy_index.py",
 )

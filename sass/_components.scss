@@ -195,5 +195,6 @@ a.rating:hover { text-decoration: none; }
 .rating-pending { color: $rating-pending; }
 
 .challenge-meta { color: $ink-muted; font-size: $text-sm; }
+.archived { color: $ink-muted; font-size: $text-sm; white-space: nowrap; }
 .challenge-scorecard td:first-child { text-align: right; white-space: nowrap; }
 .challenge-scorecard td:nth-child(3) { white-space: nowrap; }
