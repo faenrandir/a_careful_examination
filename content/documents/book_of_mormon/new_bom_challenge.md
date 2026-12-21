@@ -25,7 +25,7 @@ In 2020 Jamie Huston published [The New Book of Mormon Challenge](https://docs.g
 
 These pages answer every question from a single explanation, described on [the model page](/new-bom-challenge/model/): Joseph Smith was a sincere believer who composed the book orally as scripture, drawing on the religious world he knew. Each answer is rated for strength, and the ratings, defined on [the methods page](/new-bom-challenge/methods/), include the answers that are weaker as well as those that are strong. The text answered is [the challenge as it stood on 2026-12-21](/new-bom-challenge/challenge-text/).
 
-Evidence that several answers share is collected on resource pages: [the Book of Mormon witnesses in their world](/new-bom-challenge/witnesses/) and [other revealed texts and their believers](/new-bom-challenge/comparisons/).
+Evidence that several answers share is collected on resource pages: [the Book of Mormon witnesses in their world](/new-bom-challenge/witnesses/) and [other revealed texts and their believers](/new-bom-challenge/comparisons/). Every appeal to chance in the answers is listed, with its base rate where one could be measured, in [the coincidence ledger](/new-bom-challenge/coincidences/).
 
 The r/mormon contributors whose ideas are used are listed on [the credits page](/new-bom-challenge/credits/).
 
