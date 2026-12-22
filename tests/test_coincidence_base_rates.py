@@ -10,7 +10,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "static" / "documents" / "coincidence_base_rates"
 INPUTS = ["bom_names.csv", "bom_stem_verses.csv", "bom_windows.csv", "egyptian_names.csv",
-          "geonames_tokens.tsv", "oahspe_names.csv", "strongs_roots.csv"]
+          "geonames_tokens.tsv", "oahspe_names.csv", "strongs_roots.csv", "bom_verse_stems.csv",
+          "bom_lands.csv", "kjv_names.csv"]
 
 
 def sha(path: Path) -> str:

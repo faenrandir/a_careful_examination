@@ -45,3 +45,17 @@ Verified corrections are listed in `triage.csv` with the date they were applied.
 applied only after the drafting model checked it against the source; one finding (the Clark
 "eye of faith" report) was found only partly right and was corrected differently from the
 checker's suggestion.
+
+## Measurement results
+
+Q36 (2026-12-22). Four tests were added to the base-rate analysis
+(`analysis/coincidence_base_rates/analyze.py`, `stats.json` key `jershon_followup`, and the page
+section "Further tests of Jershon"). With "possess" counted, 22 of 148 names have a pun against
+12.8% with shuffled verses (20% of shuffles as high). Jershon's land verses contain "inherit" more
+than the other 25 non-biblical lands' verses (3 of 17 against 9 of 276; binomial 0.017), from the
+two land-grant scenes (Alma 27:22–24, 35:13–14); with "possess" counted it is not unusual (7 of
+17 against 28%, 0.18). Jershon's pun is the second strongest in the book, and in 56% of 2,000
+shuffles the strongest pun is at least as strong. Five of the book's 77 names of seven or more
+letters are one letter from a biblical name, against none of Oahspe's 102. The land result runs
+against the answer's earlier statement that the link to "inheritance" was "not much"; the
+answer was corrected. The rating goes to the maintainer as a decision.

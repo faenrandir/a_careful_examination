@@ -83,3 +83,15 @@ sha256 = "df86269d363a7dfa31081db0ea17f90a40a2c52e628c82593c312fb0a15b58c2"
 [[file]]
 name = "egyptian_names.csv"
 sha256 = "db39e2c35f5c38d5d5e8f4d07ae651b256643ea6aa34d4d493b6862dc3f23fb2"
+
+[[file]]
+name = "bom_verse_stems.csv"
+sha256 = "f44b330d526b3b10507d8af96cb579ff521520bf534ac7e0724621098d5c67b4"
+
+[[file]]
+name = "bom_lands.csv"
+sha256 = "83e418fbd2ba0ca9c852be08e4981b2e3dc7814c7abde71f01cec4318367efd3"
+
+[[file]]
+name = "kjv_names.csv"
+sha256 = "c4e6965f5ba1a225b3774dfe38ad664284680b172c4fc13dc8609de37cd76107"

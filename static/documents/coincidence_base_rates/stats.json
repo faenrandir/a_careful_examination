@@ -963,5 +963,714 @@
     "match": "Penamon"
    }
   }
+ },
+ "jershon_followup": {
+  "possess_threshold": {
+   "inherit_stem_verses": 143,
+   "names_with_pun": 22,
+   "share_with_pun": 14.9,
+   "shuffled_mean_share": 12.8,
+   "shuffled_95": [
+    8.8,
+    16.9
+   ],
+   "shuffled_share_at_least_real": 0.201,
+   "jershon": [
+    "H1644:drive/posse",
+    "H3423:consu/drive/inher/poor/posse"
+   ]
+  },
+  "lands": {
+   "lands": 26,
+   "land_verses": 293,
+   "inherit_same_verse": {
+    "jershon": [
+     3,
+     17
+    ],
+    "other_lands": [
+     9,
+     276
+    ],
+    "other_share": 3.3,
+    "binomial_p": 0.0167,
+    "jershon_rank_among_lands_with_5_verses": [
+     1,
+     12
+    ],
+    "per_land": {
+     "Ammonihah": [
+      0,
+      10
+     ],
+     "Amulon": [
+      0,
+      3
+     ],
+     "Antionum": [
+      0,
+      3
+     ],
+     "Antum": [
+      0,
+      1
+     ],
+     "Bountiful": [
+      1,
+      20
+     ],
+     "Corihor": [
+      0,
+      1
+     ],
+     "Cumorah": [
+      0,
+      4
+     ],
+     "Desolation": [
+      0,
+      9
+     ],
+     "Jashon": [
+      0,
+      1
+     ],
+     "Jershon": [
+      3,
+      17
+     ],
+     "Manti": [
+      0,
+      10
+     ],
+     "Melek": [
+      0,
+      5
+     ],
+     "Middoni": [
+      1,
+      13
+     ],
+     "Minon": [
+      0,
+      1
+     ],
+     "Morianton": [
+      0,
+      3
+     ],
+     "Mormon": [
+      0,
+      2
+     ],
+     "Moron": [
+      0,
+      4
+     ],
+     "Moroni": [
+      0,
+      5
+     ],
+     "Nehor": [
+      0,
+      1
+     ],
+     "Nephi": [
+      3,
+      54
+     ],
+     "Nephihah": [
+      0,
+      3
+     ],
+     "Shemlon": [
+      0,
+      5
+     ],
+     "Shilom": [
+      0,
+      11
+     ],
+     "Sidom": [
+      0,
+      4
+     ],
+     "Siron": [
+      0,
+      1
+     ],
+     "Zarahemla": [
+      4,
+      102
+     ]
+    }
+   },
+   "inherit_with_neighbours": {
+    "jershon": [
+     5,
+     17
+    ],
+    "other_lands": [
+     15,
+     276
+    ],
+    "other_share": 5.4,
+    "binomial_p": 0.0017,
+    "jershon_rank_among_lands_with_5_verses": [
+     1,
+     12
+    ],
+    "per_land": {
+     "Ammonihah": [
+      0,
+      10
+     ],
+     "Amulon": [
+      0,
+      3
+     ],
+     "Antionum": [
+      0,
+      3
+     ],
+     "Antum": [
+      0,
+      1
+     ],
+     "Bountiful": [
+      1,
+      20
+     ],
+     "Corihor": [
+      0,
+      1
+     ],
+     "Cumorah": [
+      0,
+      4
+     ],
+     "Desolation": [
+      0,
+      9
+     ],
+     "Jashon": [
+      0,
+      1
+     ],
+     "Jershon": [
+      5,
+      17
+     ],
+     "Manti": [
+      0,
+      10
+     ],
+     "Melek": [
+      1,
+      5
+     ],
+     "Middoni": [
+      1,
+      13
+     ],
+     "Minon": [
+      0,
+      1
+     ],
+     "Morianton": [
+      0,
+      3
+     ],
+     "Mormon": [
+      0,
+      2
+     ],
+     "Moron": [
+      0,
+      4
+     ],
+     "Moroni": [
+      0,
+      5
+     ],
+     "Nehor": [
+      0,
+      1
+     ],
+     "Nephi": [
+      5,
+      54
+     ],
+     "Nephihah": [
+      0,
+      3
+     ],
+     "Shemlon": [
+      0,
+      5
+     ],
+     "Shilom": [
+      0,
+      11
+     ],
+     "Sidom": [
+      0,
+      4
+     ],
+     "Siron": [
+      0,
+      1
+     ],
+     "Zarahemla": [
+      7,
+      102
+     ]
+    }
+   },
+   "inherit_or_possess_same_verse": {
+    "jershon": [
+     5,
+     17
+    ],
+    "other_lands": [
+     42,
+     276
+    ],
+    "other_share": 15.2,
+    "binomial_p": 0.1036,
+    "jershon_rank_among_lands_with_5_verses": [
+     2,
+     12
+    ],
+    "per_land": {
+     "Ammonihah": [
+      2,
+      10
+     ],
+     "Amulon": [
+      1,
+      3
+     ],
+     "Antionum": [
+      1,
+      3
+     ],
+     "Antum": [
+      0,
+      1
+     ],
+     "Bountiful": [
+      6,
+      20
+     ],
+     "Corihor": [
+      0,
+      1
+     ],
+     "Cumorah": [
+      0,
+      4
+     ],
+     "Desolation": [
+      1,
+      9
+     ],
+     "Jashon": [
+      0,
+      1
+     ],
+     "Jershon": [
+      5,
+      17
+     ],
+     "Manti": [
+      2,
+      10
+     ],
+     "Melek": [
+      0,
+      5
+     ],
+     "Middoni": [
+      1,
+      13
+     ],
+     "Minon": [
+      0,
+      1
+     ],
+     "Morianton": [
+      1,
+      3
+     ],
+     "Mormon": [
+      0,
+      2
+     ],
+     "Moron": [
+      0,
+      4
+     ],
+     "Moroni": [
+      0,
+      5
+     ],
+     "Nehor": [
+      0,
+      1
+     ],
+     "Nephi": [
+      11,
+      54
+     ],
+     "Nephihah": [
+      1,
+      3
+     ],
+     "Shemlon": [
+      1,
+      5
+     ],
+     "Shilom": [
+      2,
+      11
+     ],
+     "Sidom": [
+      0,
+      4
+     ],
+     "Siron": [
+      0,
+      1
+     ],
+     "Zarahemla": [
+      12,
+      102
+     ]
+    }
+   },
+   "inherit_or_possess_with_neighbours": {
+    "jershon": [
+     7,
+     17
+    ],
+    "other_lands": [
+     78,
+     276
+    ],
+    "other_share": 28.3,
+    "binomial_p": 0.1786,
+    "jershon_rank_among_lands_with_5_verses": [
+     2,
+     12
+    ],
+    "per_land": {
+     "Ammonihah": [
+      2,
+      10
+     ],
+     "Amulon": [
+      2,
+      3
+     ],
+     "Antionum": [
+      1,
+      3
+     ],
+     "Antum": [
+      0,
+      1
+     ],
+     "Bountiful": [
+      8,
+      20
+     ],
+     "Corihor": [
+      0,
+      1
+     ],
+     "Cumorah": [
+      0,
+      4
+     ],
+     "Desolation": [
+      4,
+      9
+     ],
+     "Jashon": [
+      0,
+      1
+     ],
+     "Jershon": [
+      7,
+      17
+     ],
+     "Manti": [
+      4,
+      10
+     ],
+     "Melek": [
+      2,
+      5
+     ],
+     "Middoni": [
+      1,
+      13
+     ],
+     "Minon": [
+      1,
+      1
+     ],
+     "Morianton": [
+      2,
+      3
+     ],
+     "Mormon": [
+      0,
+      2
+     ],
+     "Moron": [
+      0,
+      4
+     ],
+     "Moroni": [
+      2,
+      5
+     ],
+     "Nehor": [
+      0,
+      1
+     ],
+     "Nephi": [
+      19,
+      54
+     ],
+     "Nephihah": [
+      1,
+      3
+     ],
+     "Shemlon": [
+      2,
+      5
+     ],
+     "Shilom": [
+      4,
+      11
+     ],
+     "Sidom": [
+      0,
+      4
+     ],
+     "Siron": [
+      0,
+      1
+     ],
+     "Zarahemla": [
+      23,
+      102
+     ]
+    }
+   },
+   "jershon_inherit_verses": [
+    "Alma 27:22",
+    "Alma 27:23",
+    "Alma 27:24",
+    "Alma 35:13",
+    "Alma 35:14"
+   ]
+  },
+  "best_pun": {
+   "threshold_stem": "inher",
+   "jershon": {
+    "p": 4.87e-05,
+    "word": "H3423:inher",
+    "verses_with_word": 6,
+    "verses": 20
+   },
+   "jershon_rank": 2,
+   "strongest_six": [
+    [
+     "Korihor",
+     2.84e-05,
+     "H7136:speed",
+     4,
+     12
+    ],
+    [
+     "Jershon",
+     4.87e-05,
+     "H3423:inher",
+     6,
+     20
+    ],
+    [
+     "Teomner",
+     0.000131,
+     "H2934:secre",
+     3,
+     4
+    ],
+    [
+     "Amalickiah",
+     0.000529,
+     "H4427:queen",
+     4,
+     55
+    ],
+    [
+     "Amlici",
+     0.00573,
+     "H4454:separ",
+     2,
+     13
+    ],
+    [
+     "Antionum",
+     0.00596,
+     "H5414:appoi",
+     2,
+     5
+    ]
+   ],
+   "shuffles_whose_strongest_pun_is_at_least_as_strong": 0.558
+  },
+  "best_pun_possess_threshold": {
+   "threshold_stem": "posse",
+   "jershon": {
+    "p": 4.87e-05,
+    "word": "H3423:inher",
+    "verses_with_word": 6,
+    "verses": 20
+   },
+   "jershon_rank": 3,
+   "strongest_six": [
+    [
+     "Korihor",
+     1.21e-06,
+     "H7136:chief",
+     6,
+     12
+    ],
+    [
+     "Antipus",
+     4.61e-05,
+     "H5197:fall",
+     6,
+     16
+    ],
+    [
+     "Jershon",
+     4.87e-05,
+     "H3423:inher",
+     6,
+     20
+    ],
+    [
+     "Teomner",
+     0.000131,
+     "H2934:secre",
+     3,
+     4
+    ],
+    [
+     "Amalickiah",
+     0.000529,
+     "H4427:queen",
+     4,
+     55
+    ],
+    [
+     "Amlici",
+     0.00573,
+     "H4454:separ",
+     2,
+     13
+    ]
+   ],
+   "shuffles_whose_strongest_pun_is_at_least_as_strong": 0.66
+  },
+  "biblical_neighbours": {
+   "kjv_names": 3510,
+   "book_of_mormon": {
+    "names": 173,
+    "one_edit_from_biblical": 57,
+    "by_length": {
+     "3-4": {
+      "names": 17,
+      "one_edit_from_biblical": 15,
+      "share": 88.2,
+      "first_letter_changed": 3
+     },
+     "5-5": {
+      "names": 42,
+      "one_edit_from_biblical": 27,
+      "share": 64.3,
+      "first_letter_changed": 10
+     },
+     "6-6": {
+      "names": 37,
+      "one_edit_from_biblical": 10,
+      "share": 27.0,
+      "first_letter_changed": 3
+     },
+     "7+": {
+      "names": 77,
+      "one_edit_from_biblical": 5,
+      "share": 6.5,
+      "first_letter_changed": 1
+     }
+    },
+    "long_names_one_edit": {
+     "Amaleki": [
+      "amalek"
+     ],
+     "Antipus": [
+      "antipas"
+     ],
+     "Chemish": [
+      "chemosh"
+     ],
+     "Heshlon": [
+      "heshbon",
+      "heshmon",
+      "hethlon"
+     ],
+     "Jershon": [
+      "gershon"
+     ]
+    }
+   },
+   "oahspe": {
+    "names": 372,
+    "one_edit_from_biblical": 103,
+    "by_length": {
+     "3-4": {
+      "names": 143,
+      "one_edit_from_biblical": 79,
+      "share": 55.2,
+      "first_letter_changed": 29
+     },
+     "5-5": {
+      "names": 65,
+      "one_edit_from_biblical": 12,
+      "share": 18.5,
+      "first_letter_changed": 2
+     },
+     "6-6": {
+      "names": 50,
+      "one_edit_from_biblical": 3,
+      "share": 6.0,
+      "first_letter_changed": 0
+     },
+     "7+": {
+      "names": 102,
+      "one_edit_from_biblical": 0,
+      "share": 0.0,
+      "first_letter_changed": 0
+     }
+    },
+    "long_names_one_edit": {}
+   }
+  }
  }
 }

@@ -155,7 +155,9 @@ and the claim pairs that conflict, with any reconciliation proposed). The mainta
 `static/documents/coincidence_base_rates/` holds the extracts `fetch.py` (§I.16) writes from
 public sources: the Book of Mormon's names not in the King James Bible with their verses and
 verse windows, Oahspe's invented names, GeoNames place-name words for Yemen, Oman, and Saudi Arabia
-with counts near Nihm, Strong's primitive roots, and ancient Egyptian persons from Wikidata. Full
+with counts near Nihm, Strong's primitive roots, ancient Egyptian persons from Wikidata, and
+(added 2026-12-22 for the further Jershon tests) each verse's stems and reference, the book's
+non-biblical lands with their verses, and the King James Bible's proper names. Full
 downloads stay in a git-ignored cache; `sources.toml` records each download's URL, date, and
 SHA-256 and each extract's SHA-256.
 

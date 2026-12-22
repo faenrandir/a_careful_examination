@@ -31,6 +31,17 @@ the verses where the name occurs or the verse on either side, counting only defi
 more common in the Book of Mormon than "inherit", the word in the Jershon claim. Compare with the
 same count after the names' verses are shuffled among the names.
 
+Further Jershon tests (added 22 December 2026, after the blind review of the challenge answers
+asked for them). (a) The pun test again, with the frequency threshold set by "possess" instead
+of "inherit". (b) For every land the book names whose name is not a biblical word, the share of
+the verses naming it as a land that contain "inherit" (or "inherit" or "possess"), in the verse
+or with the verse on either side; Jershon against the other lands pooled, by the binomial tail.
+(c) The strength of each name's best pun (the binomial tail of the number of its verses, with the
+verse on either side, containing one definition word, against that word's share of all such
+windows), and how often the strongest pun among all names, after the names' verses are shuffled,
+is at least as strong as Jershon's. (d) How many names are one letter (one substitution,
+insertion, or deletion) from a biblical name, by length, against Oahspe's names.
+
 Egyptian names (question 34). A name resembles an Egyptian name when its skeleton (at least
 three consonants) equals, or differs by one consonant from, the skeleton of a word in the name
 of an ancient Egyptian person in Wikidata. Compare the Book of Mormon's names with the invented
@@ -61,7 +72,8 @@ import matplotlib.pyplot as plt  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "static" / "documents" / "coincidence_base_rates"
 INPUTS = ["bom_names.csv", "bom_stem_verses.csv", "bom_windows.csv", "egyptian_names.csv",
-          "geonames_tokens.tsv", "oahspe_names.csv", "strongs_roots.csv"]
+          "geonames_tokens.tsv", "oahspe_names.csv", "strongs_roots.csv", "bom_verse_stems.csv",
+          "bom_lands.csv", "kjv_names.csv"]
 SEED = 549
 PERMUTATIONS = 2000
 PSEUDO_NAMES = 2000
@@ -260,11 +272,17 @@ def puns(cands, windows) -> dict[str, list[str]]:
             for n, cs in cands.items()}
 
 
-def jershon(names: list[dict]) -> dict:
+def allowed_stems(threshold_stem: str) -> tuple[int, set[str]]:
+    verses = {r["stem"]: int(r["verses"]) for r in read_csv("bom_stem_verses.csv")}
+    threshold = verses[threshold_stem]
+    return threshold, {s for s, v in verses.items() if v <= threshold and s != "__total__"}
+
+
+def jershon(names: list[dict], threshold_stem: str = "inher") -> dict:
     roots = read_csv("strongs_roots.csv")
     windows = {r["name"]: set(r["stems"].split()) for r in read_csv("bom_windows.csv")}
     verses = {r["stem"]: int(r["verses"]) for r in read_csv("bom_stem_verses.csv")}
-    threshold = verses["inher"]
+    threshold = verses[threshold_stem]
     allowed = {s for s, v in verses.items() if v <= threshold and s != "__total__"}
     eligible = [r["name"] for r in names if len(hebrew_slots(r["name"])) >= 3]
     cands = candidate_glosses(eligible, roots, allowed)
@@ -316,6 +334,142 @@ def fig_jershon(st: dict, digest: str) -> None:
         ax.spines[s].set_visible(False)
     fig.tight_layout()
     save_svg(fig, "fig2_jershon.svg", digest)
+
+
+def binom_tail(k: int, n: int, p: float) -> float:
+    """P(X >= k) for X ~ Binomial(n, p)."""
+    if k <= 0:
+        return 1.0
+    return min(1.0, sum(math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(k, n + 1)))
+
+
+def verse_windows() -> tuple[list[str], list[set[str]]]:
+    rows = read_csv("bom_verse_stems.csv")
+    stems = [set(r["stems"].split()) for r in rows]
+    wins = [set().union(*(stems[j] for j in (i - 1, i, i + 1) if 0 <= j < len(stems)))
+            for i in range(len(stems))]
+    return [r["ref"] for r in rows], wins
+
+
+def land_rates(refs: list[str], wins: list[set[str]]) -> dict:
+    lands = {r["land"]: [int(x) for x in r["verses"].split()] for r in read_csv("bom_lands.csv")}
+    stems_of = {"inherit": {"inher"}, "inherit_or_possess": {"inher", "posse"}}
+    vstems = [set(r["stems"].split()) for r in read_csv("bom_verse_stems.csv")]
+    out = {"lands": len(lands), "land_verses": sum(len(v) for v in lands.values())}
+    for label, want in stems_of.items():
+        for scope in ("same_verse", "with_neighbours"):
+            src = vstems if scope == "same_verse" else wins
+            hits = {n: sum(bool(src[i] & want) for i in vs) for n, vs in lands.items()}
+            k, n = hits["Jershon"], len(lands["Jershon"])
+            ko = sum(h for m, h in hits.items() if m != "Jershon")
+            no = sum(len(v) for m, v in lands.items() if m != "Jershon")
+            ranked = sorted((n2 for n2 in lands if len(lands[n2]) >= 5),
+                            key=lambda m: -hits[m] / len(lands[m]))
+            out[f"{label}_{scope}"] = {
+                "jershon": [k, n], "other_lands": [ko, no], "other_share": pct(ko / no),
+                "binomial_p": round(binom_tail(k, n, ko / no), 4),
+                "jershon_rank_among_lands_with_5_verses": [ranked.index("Jershon") + 1,
+                                                           len(ranked)],
+                "per_land": {m: [hits[m], len(lands[m])] for m in sorted(lands)}}
+    out["jershon_inherit_verses"] = [refs[i] for i in lands["Jershon"]
+                                     if wins[i] & {"inher"}]
+    return out
+
+
+def best_puns(names: list[dict], wins: list[set[str]], threshold_stem: str) -> dict:
+    roots = read_csv("strongs_roots.csv")
+    _, allowed = allowed_stems(threshold_stem)
+    where = {r["name"]: [int(x) for x in r["verses"].split()] for r in names}
+    eligible = [r["name"] for r in names if len(hebrew_slots(r["name"])) >= 3]
+    cands = candidate_glosses(eligible, roots, allowed)
+    words = {}
+    for n, cs in cands.items():
+        words[n] = []
+        for strongs, glosses in cs:
+            for g in sorted(glosses):
+                hit = [g in w for w in wins]
+                words[n].append((f"{strongs}:{g}", hit, sum(hit) / len(hit)))
+
+    def strongest(assign: dict[str, list[int]]) -> dict[str, tuple[float, str, int, int]]:
+        out = {}
+        for n, lst in words.items():
+            vs = assign[n]
+            best = (1.0, "", 0, len(vs))
+            for label, hit, p0 in lst:
+                k = sum(hit[i] for i in vs)
+                p = binom_tail(k, len(vs), p0)
+                if p < best[0]:
+                    best = (p, label, k, len(vs))
+            out[n] = best
+        return out
+
+    real = strongest(where)
+    top = sorted(real.items(), key=lambda kv: kv[1][0])[:6]
+    jp = real["Jershon"][0]
+    rng = random.Random(SEED)
+    at_least = 0
+    for _ in range(PERMUTATIONS):
+        shuffled = eligible[:]
+        rng.shuffle(shuffled)
+        res = strongest({a: where[b] for a, b in zip(eligible, shuffled)})
+        at_least += min(v[0] for v in res.values()) <= jp
+    return {
+        "threshold_stem": threshold_stem,
+        "jershon": {"p": float(f"{jp:.3g}"), "word": real["Jershon"][1],
+                    "verses_with_word": real["Jershon"][2], "verses": real["Jershon"][3]},
+        "jershon_rank": 1 + sorted(v[0] for v in real.values()).index(jp),
+        "strongest_six": [[n, float(f"{v[0]:.3g}"), v[1], v[2], v[3]] for n, v in top],
+        "shuffles_whose_strongest_pun_is_at_least_as_strong": round(at_least / PERMUTATIONS, 3),
+    }
+
+
+def one_edit(a: str, b: str) -> bool:
+    if a == b or abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    if len(a) > len(b):
+        a, b = b, a
+    return any(b[:i] + b[i + 1:] == a for i in range(len(b)))
+
+
+def biblical_neighbours(names: list[dict]) -> dict:
+    bible = [r["name"].lower() for r in read_csv("kjv_names.csv")]
+    groups = {"book_of_mormon": [r["name"] for r in names],
+              "oahspe": [r["name"] for r in read_csv("oahspe_names.csv")]}
+    bands = [(3, 4), (5, 5), (6, 6), (7, 99)]
+    out = {"kjv_names": len(bible)}
+    for g, ns in groups.items():
+        near = {n: sorted(b for b in bible if one_edit(n.lower(), b)) for n in ns}
+        first = {n for n, bs in near.items()
+                 if any(len(b) == len(n) and b[0] != n[0].lower() and b[1:] == n.lower()[1:]
+                        for b in bs)}
+        rows = {}
+        for lo, hi in bands:
+            band = [n for n in ns if lo <= len(n) <= hi]
+            k = sum(bool(near[n]) for n in band)
+            rows[f"{lo}-{hi}" if hi < 99 else f"{lo}+"] = {
+                "names": len(band), "one_edit_from_biblical": k,
+                "share": pct(k / len(band)) if band else 0.0,
+                "first_letter_changed": sum(n in first for n in band)}
+        out[g] = {"names": len(ns), "one_edit_from_biblical": sum(bool(v) for v in near.values()),
+                  "by_length": rows,
+                  "long_names_one_edit": {n: near[n] for n in ns if len(n) >= 7 and near[n]}}
+    return out
+
+
+def jershon_followup(names: list[dict]) -> dict:
+    refs, wins = verse_windows()
+    wide = jershon(names, "posse")
+    keep = ("inherit_stem_verses", "names_with_pun", "share_with_pun", "shuffled_mean_share",
+            "shuffled_95", "shuffled_share_at_least_real", "jershon")
+    return {
+        "possess_threshold": {k: wide[k] for k in keep},
+        "lands": land_rates(refs, wins),
+        "best_pun": best_puns(names, wins, "inher"),
+        "best_pun_possess_threshold": best_puns(names, wins, "posse"),
+        "biblical_neighbours": biblical_neighbours(names),
+    }
 
 
 # ---------------------------------------------------------------- Egyptian names
@@ -492,7 +646,7 @@ def main() -> int:
     digest = input_digest()
     names = bom_names()
     st = {"book_of_mormon_names": len(names), "nahom": nahom(names), "jershon": jershon(names),
-          "egyptian": egyptian(names)}
+          "egyptian": egyptian(names), "jershon_followup": jershon_followup(names)}
     (DATA / "stats.json").write_text(json.dumps(st, indent=1, ensure_ascii=False) + "\n")
     fig_nahom(st["nahom"], digest)
     fig_jershon(st["jershon"], digest)

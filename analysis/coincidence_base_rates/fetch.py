@@ -28,6 +28,14 @@ strongs_roots.csv     the entries of Strong's Hebrew dictionary that Strong call
 egyptian_names.csv    every person in Wikidata who was a citizen of ancient Egypt, held the office
                       of pharaoh, or has a name recorded in Egyptian, with English label and
                       aliases.
+bom_verse_stems.csv   for each Book of Mormon verse (numbered as in bom_names.csv), its reference
+                      and its distinct word stems; added 22 December 2026 for the further Jershon
+                      tests, with the next two files.
+bom_lands.csv         every land the Book of Mormon names ("land of X", "land X", "lands of X")
+                      whose name is not a capitalized word of the KJV, with the verses that name
+                      it as a land.
+kjv_names.csv         every capitalized word of the KJV that never appears there in lower case
+                      (the Bible's proper names).
 
 and records each download's URL, retrieval date, and SHA-256, and each extract's SHA-256, in
 sources.toml. Standard library only.
@@ -171,6 +179,58 @@ def names_in(text_words: list[str], exclude: set[str], min_count: int = 1) -> Co
                     del names[w]
                 break
     return names
+
+
+BOOKS = {"THE FIRST BOOK OF NEPHI HIS REIGN AND MINISTRY": "1 Nephi",
+         "THE SECOND BOOK OF NEPHI": "2 Nephi", "THIRD BOOK OF NEPHI": "3 Nephi",
+         "FOURTH NEPHI": "4 Nephi", "THE WORDS OF MORMON": "Words of Mormon"}
+
+
+def bom_refs(text: str) -> list[str]:
+    """The reference of each verse bom_verses returns, in the same order."""
+    refs, book = [], None
+    for line in gutenberg_body(text).splitlines():
+        s = line.strip()
+        if s in BOOKS:
+            book = BOOKS[s]
+        elif s.startswith("THE BOOK OF ") and s.upper() == s:
+            book = s[len("THE BOOK OF "):].title()
+        m = re.match(r"^(\d+:\d+) ", line)
+        if m:
+            refs.append(f"{book} {m.group(1)}")
+    return refs
+
+
+LAND = re.compile(r"\b[Ll]ands? (?:of )?([A-Z][a-z]+)")
+
+
+def extract_jershon_followup(bom: str, kjv: str) -> None:
+    verses = bom_verses(bom)
+    refs = bom_refs(bom)
+    assert len(refs) == len(verses), (len(refs), len(verses))
+    body = gutenberg_body(kjv)
+    kjv_caps = set(re.findall(r"\b[A-Z][a-z]+", body))
+    kjv_lower = set(re.findall(r"\b[a-z]+", body))
+    with open(OUT / "bom_verse_stems.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["verse", "ref", "stems"])
+        for i, v in enumerate(verses):
+            w.writerow([i, refs[i], " ".join(sorted({stem(x) for x in WORD.findall(v)}))])
+    lands: dict[str, set[int]] = {}
+    for i, v in enumerate(verses):
+        for m in LAND.finditer(v):
+            if m.group(1) not in kjv_caps:
+                lands.setdefault(m.group(1), set()).add(i)
+    with open(OUT / "bom_lands.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["land", "verses"])
+        for n in sorted(lands):
+            w.writerow([n, " ".join(map(str, sorted(lands[n])))])
+    with open(OUT / "kjv_names.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["name"])
+        w.writerows([n] for n in sorted(kjv_caps) if n.lower() not in kjv_lower)
+    print(f"{len(lands)} lands", file=sys.stderr)
 
 
 def stem(w: str) -> str:
@@ -319,6 +379,7 @@ def main() -> int:
     bom = cached("bom.txt").decode("utf-8")
     kjv = cached("kjv.txt").decode("utf-8")
     extract_bom(bom, kjv)
+    extract_jershon_followup(bom, kjv)
     bom_names = {r["name"] for r in csv.DictReader(open(OUT / "bom_names.csv", encoding="utf-8"))}
     extract_oahspe(cached("oahspe.txt").decode("utf-8", "replace"), kjv, bom_names)
     extract_geonames()
@@ -332,7 +393,8 @@ def main() -> int:
               f'retrieved = "{today}"', 'licence = "CC0 (Wikidata)"', f'sha256 = "{sha(wikidata)}"',
               ""]
     for name in ("bom_names.csv", "bom_windows.csv", "bom_stem_verses.csv", "oahspe_names.csv",
-                 "geonames_tokens.tsv", "strongs_roots.csv", "egyptian_names.csv"):
+                 "geonames_tokens.tsv", "strongs_roots.csv", "egyptian_names.csv",
+                 "bom_verse_stems.csv", "bom_lands.csv", "kjv_names.csv"):
         lines += ["[[file]]", f'name = "{name}"', f'sha256 = "{sha((OUT / name).read_bytes())}"', ""]
     (OUT / "sources.toml").write_text("\n".join(lines), encoding="utf-8")
     return 0

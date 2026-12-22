@@ -12,7 +12,7 @@ Test: tests/test_coincidence_base_rates.py::test_extracts_match_sources
 
 ### V42 — Every base-rate figure was drawn from the current extracts
 
-The `input` line of `figures.sha256` equals the hash of the seven inputs (name, NUL, bytes, NUL, in
+The `input` line of `figures.sha256` equals the hash of the ten inputs (name, NUL, bytes, NUL, in
 the order `analyze.py` lists them), every other line equals the hash of the output it names, and
 each SVG figure's stamp carries the same input hash.
 
