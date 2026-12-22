@@ -114,16 +114,32 @@ def gutenberg_body(text: str) -> str:
     return text[text.index("\n", a) + 1:b]
 
 
+# A verse number in the Gutenberg text usually starts a line ("2:13 Neither ..."), but a few
+# stand mid-line, end a line, or carry the book's name ("... them. 2:13 Neither", "4 Nephi 1:1").
+MIDLINE_VERSE = re.compile(r" (?:(?:[1-4] )?[A-Z][a-z]+(?: of Mormon)? )?(\d+:\d+(?= [A-Z]|$))")
+BOOK_PREFIX = re.compile(r"^(?:[1-4] )?[A-Z][a-z]+(?: of Mormon)? (?=\d+:\d+(?: [A-Z]|$))")
+
+
+def bom_lines(text: str) -> list[str]:
+    """The body's lines, with every verse number at the start of a line and no book prefix
+    (corrected 22 December 2026: the first extracts missed 4 Nephi and six other verses)."""
+    out = []
+    for line in gutenberg_body(text).splitlines():
+        for part in MIDLINE_VERSE.sub(lambda m: "\n" + m.group(1), line).split("\n"):
+            out.append(BOOK_PREFIX.sub("", part))
+    return out
+
+
 def bom_verses(text: str) -> list[str]:
     verses, cur = [], None
-    for line in gutenberg_body(text).splitlines():
-        m = re.match(r"^\d+:\d+ (.*)", line)
+    for line in bom_lines(text):
+        m = re.match(r"^\d+:\d+(?: (.*)|$)", line)
         if m:
             if cur is not None:
                 verses.append(cur)
-            cur = m.group(1)
+            cur = m.group(1) or ""
         elif cur is not None and line.strip():
-            cur += " " + line.strip()
+            cur = (cur + " " + line.strip()).lstrip()
         elif cur is not None:
             verses.append(cur)
             cur = None
@@ -189,13 +205,13 @@ BOOKS = {"THE FIRST BOOK OF NEPHI HIS REIGN AND MINISTRY": "1 Nephi",
 def bom_refs(text: str) -> list[str]:
     """The reference of each verse bom_verses returns, in the same order."""
     refs, book = [], None
-    for line in gutenberg_body(text).splitlines():
-        s = line.strip()
+    for line in bom_lines(text):
+        s = re.sub(r" \(1 Nephi\)$", "", line.strip())
         if s in BOOKS:
             book = BOOKS[s]
         elif s.startswith("THE BOOK OF ") and s.upper() == s:
             book = s[len("THE BOOK OF "):].title()
-        m = re.match(r"^(\d+:\d+) ", line)
+        m = re.match(r"^(\d+:\d+)(?: |$)", line)
         if m:
             refs.append(f"{book} {m.group(1)}")
     return refs

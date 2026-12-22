@@ -536,16 +536,16 @@
  "jershon": {
   "names_tested": 148,
   "inherit_stem_verses": 82,
-  "verses": 6549,
+  "verses": 6604,
   "names_with_a_fitting_root": 72,
-  "names_with_pun": 20,
-  "share_with_pun": 13.5,
-  "shuffled_mean_share": 10.6,
+  "names_with_pun": 18,
+  "share_with_pun": 12.2,
+  "shuffled_mean_share": 10.4,
   "shuffled_95": [
    6.8,
-   14.9
+   14.2
   ],
-  "shuffled_share_at_least_real": 0.113,
+  "shuffled_share_at_least_real": 0.225,
   "jershon": [
    "H3423:consu/inher/poor"
   ],
@@ -563,7 +563,7 @@
     "H4487:appoi"
    ],
    "Amulek": [
-    "H4427:begin/consu/surel",
+    "H4427:consu/surel",
     "H4454:witho"
    ],
    "Antionum": [
@@ -576,7 +576,7 @@
     "H5567:desig"
    ],
    "Helaman": [
-    "H1986:beat/break/smite",
+    "H1986:beat/break",
     "H2492:firml/recov"
    ],
    "Jershon": [
@@ -593,9 +593,6 @@
     "H4529:consu",
     "H4886:conse"
    ],
-   "Mulek": [
-    "H4427:begin"
-   ],
    "Nahom": [
     "H5098:mourn"
    ],
@@ -604,9 +601,6 @@
    ],
    "Shilom": [
     "H7999:able/prosp"
-   ],
-   "Teomner": [
-    "H2934:secre"
    ],
    "Zarahemla": [
     "H2219:compa/scatt/sprea",
@@ -974,7 +968,7 @@
     8.8,
     16.9
    ],
-   "shuffled_share_at_least_real": 0.201,
+   "shuffled_share_at_least_real": 0.208,
    "jershon": [
     "H1644:drive/posse",
     "H3423:consu/drive/inher/poor/posse"
@@ -1482,7 +1476,7 @@
   "best_pun": {
    "threshold_stem": "inher",
    "jershon": {
-    "p": 4.87e-05,
+    "p": 4.64e-05,
     "word": "H3423:inher",
     "verses_with_word": 6,
     "verses": 20
@@ -1491,53 +1485,53 @@
    "strongest_six": [
     [
      "Korihor",
-     2.84e-05,
+     2.75e-05,
      "H7136:speed",
      4,
      12
     ],
     [
      "Jershon",
-     4.87e-05,
+     4.64e-05,
      "H3423:inher",
      6,
      20
     ],
     [
-     "Teomner",
-     0.000131,
-     "H2934:secre",
-     3,
-     4
-    ],
-    [
      "Amalickiah",
-     0.000529,
+     0.000513,
      "H4427:queen",
      4,
      55
     ],
     [
      "Amlici",
-     0.00573,
+     0.00564,
      "H4454:separ",
      2,
      13
     ],
     [
      "Antionum",
-     0.00596,
+     0.00587,
      "H5414:appoi",
      2,
      5
+    ],
+    [
+     "Nahom",
+     0.0179,
+     "H5098:mourn",
+     1,
+     1
     ]
    ],
-   "shuffles_whose_strongest_pun_is_at_least_as_strong": 0.558
+   "shuffles_whose_strongest_pun_is_at_least_as_strong": 0.557
   },
   "best_pun_possess_threshold": {
    "threshold_stem": "posse",
    "jershon": {
-    "p": 4.87e-05,
+    "p": 4.64e-05,
     "word": "H3423:inher",
     "verses_with_word": 6,
     "verses": 20
@@ -1546,48 +1540,48 @@
    "strongest_six": [
     [
      "Korihor",
-     1.21e-06,
+     1.15e-06,
      "H7136:chief",
      6,
      12
     ],
     [
      "Antipus",
-     4.61e-05,
+     4.39e-05,
      "H5197:fall",
      6,
      16
     ],
     [
      "Jershon",
-     4.87e-05,
+     4.64e-05,
      "H3423:inher",
      6,
      20
     ],
     [
      "Teomner",
-     0.000131,
+     0.000133,
      "H2934:secre",
      3,
      4
     ],
     [
      "Amalickiah",
-     0.000529,
+     0.000513,
      "H4427:queen",
      4,
      55
     ],
     [
      "Amlici",
-     0.00573,
+     0.00564,
      "H4454:separ",
      2,
      13
     ]
    ],
-   "shuffles_whose_strongest_pun_is_at_least_as_strong": 0.66
+   "shuffles_whose_strongest_pun_is_at_least_as_strong": 0.663
   },
   "biblical_neighbours": {
    "kjv_names": 3510,

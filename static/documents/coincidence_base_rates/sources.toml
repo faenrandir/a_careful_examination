@@ -58,15 +58,15 @@ sha256 = "1333f6877997738b91e55c56b9c420a4bd3a25c1c7e5aceb44ee9cd232d37c01"
 
 [[file]]
 name = "bom_names.csv"
-sha256 = "b7f7bdcf97a7adafd6cfee591038625cf9a61befceaa5b020e79c0d0816955d8"
+sha256 = "9ef5230a1b34c74ffd4002044f91bc157f7c10b38f224e18e23d67170cec696b"
 
 [[file]]
 name = "bom_windows.csv"
-sha256 = "7d58a523cc1475b0374f5f76a2bfd5abb0dedb819db903e4e422f43aa653c40e"
+sha256 = "754ab09f3949f571888a9a9b91eb979071c35a88f2e90011e3bfdf482ab8917f"
 
 [[file]]
 name = "bom_stem_verses.csv"
-sha256 = "78ec85b623ab51e7032673b5ce842f8ffae3764136b35a9001d8fa1c3ea76f4b"
+sha256 = "3cb94e46223214f25543b683e2acb5c2be7aac61b376db3fb71af8393e722db1"
 
 [[file]]
 name = "oahspe_names.csv"
@@ -86,11 +86,11 @@ sha256 = "db39e2c35f5c38d5d5e8f4d07ae651b256643ea6aa34d4d493b6862dc3f23fb2"
 
 [[file]]
 name = "bom_verse_stems.csv"
-sha256 = "f44b330d526b3b10507d8af96cb579ff521520bf534ac7e0724621098d5c67b4"
+sha256 = "8e5766c5e413e288a0089906d97e21797407018ae00e0dc42cf2899ff7499d89"
 
 [[file]]
 name = "bom_lands.csv"
-sha256 = "83e418fbd2ba0ca9c852be08e4981b2e3dc7814c7abde71f01cec4318367efd3"
+sha256 = "30679f98b2182b528cbca4d9de4b54c1ca770fb5f74f639708ecf9b24f8b57ba"
 
 [[file]]
 name = "kjv_names.csv"

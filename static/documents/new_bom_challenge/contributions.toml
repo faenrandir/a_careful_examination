@@ -78,8 +78,8 @@ reviewed = "2026-12-21"
 [[page]]
 slug = "coincidences"
 file = "bom_challenge_questions/coincidences.md"
-body_sha256 = "d7e1ccdf881996ec2b09d607b2fcd4685955eec0551af210bc99f2f04f0e1ec0"
-estimated = "2026-12-21"
+body_sha256 = "9b8cbc9a85949d33e655638dc31be50bfac7956caf8c73e0753b63949d60c6b0"
+estimated = "2026-12-22"
 reviewed = ""
 
 [[page]]
@@ -1702,7 +1702,7 @@ evidence = "/nhm-nahom-resources/"
 
 [[answer]]
 q = 36
-body_sha256 = "d23fad191b2bef7e11d5fccd73c2d1827bb1fc95df649f2e19291c7fb70f5a8a"
+body_sha256 = "cde901296422605f630416c9d3c162384efa7258ad9e089b731e3f60052b99a6"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 

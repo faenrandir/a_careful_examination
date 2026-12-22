@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<!-- input-sha256: d158fa35ee54045e031bc1ab45cae2230b53145bfe5f05a7b69c67bf75568c98 -->
+<!-- input-sha256: c1edebb32c9cd0dd42f441e480b5617b668191b9388204d439c9683db8aff1c5 -->
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" width="403.2pt" height="187.2pt" viewBox="0 0 403.2 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -208,23 +208,23 @@ L -3.5 0
    </g>
    <g id="patch_3">
     <path d="M 106.72 60.390309 
-L 201.5575 60.390309 
-L 201.5575 15.978086 
+L 192.425 60.390309 
+L 192.425 15.978086 
 L 106.72 15.978086 
 z
 " clip-path="url(#pe2fe9e2f56)" style="fill: #257de0; stroke: #fdfcfa; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 106.72 141.139805 
-L 181.185 141.139805 
-L 181.185 96.727582 
+L 179.78 141.139805 
+L 179.78 96.727582 
 L 106.72 96.727582 
 z
 " clip-path="url(#pe2fe9e2f56)" style="fill: #f47230; stroke: #fdfcfa; stroke-linejoin: miter"/>
    </g>
    <g id="LineCollection_1">
     <path d="M 154.49 118.933693 
-L 211.3925 118.933693 
+L 206.475 118.933693 
 " clip-path="url(#pe2fe9e2f56)" style="fill: none; stroke: #191919"/>
    </g>
    <g id="line2d_21">
@@ -239,11 +239,11 @@ L 0 -4
    </g>
    <g id="line2d_22">
     <g clip-path="url(#pe2fe9e2f56)">
-     <use xlink:href="#m66cec676b2" x="211.3925" y="118.933693" style="fill: #191919; stroke: #191919"/>
+     <use xlink:href="#m66cec676b2" x="206.475" y="118.933693" style="fill: #191919; stroke: #191919"/>
     </g>
    </g>
    <g id="line2d_23">
-    <path d="M 181.185 118.933693 
+    <path d="M 179.78 118.933693 
 " clip-path="url(#pe2fe9e2f56)" style="fill: none; stroke: #191919; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
@@ -257,10 +257,10 @@ L 387.72 147.397891
 " style="fill: none; stroke: #c9c3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_13">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="207.1775" y="40.392205" transform="rotate(-0 207.1775 40.392205)">13.5%</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="198.045" y="40.392205" transform="rotate(-0 198.045 40.392205)">12.2%</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="217.0125" y="121.142033" transform="rotate(-0 217.0125 121.142033)">10.6% (95% of shuffles: 6.8–14.9%)</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="212.095" y="121.142033" transform="rotate(-0 212.095 121.142033)">10.4% (95% of shuffles: 6.8–14.2%)</text>
    </g>
   </g>
  </g>
