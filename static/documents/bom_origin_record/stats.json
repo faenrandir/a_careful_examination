@@ -1,0 +1,1232 @@
+{
+ "emd": {
+  "documents": 448,
+  "records": 57,
+  "accounts": 391,
+  "undated": 4,
+  "accounts_by_decade": {
+   "1820": 8,
+   "1830": 99,
+   "1840": 41,
+   "1850": 21,
+   "1860": 17,
+   "1870": 59,
+   "1880": 98,
+   "1890": 20,
+   "1900": 15,
+   "1910": 1,
+   "1920": 1,
+   "1930": 5,
+   "1940": 2,
+   "1950": 1
+  },
+  "accounts_written_by_1830": 16,
+  "accounts_written_1831_1839": 91,
+  "accounts_written_1870_or_later": 202,
+  "median_account_year": 1870.0,
+  "accounts_1831_1839_by_collection": {
+   "Miscellaneous Non-Resident Sources": 17,
+   "Philastus Hurlbut Collection": 15,
+   "Joseph Smith, Jr., Collection": 14,
+   "Oliver Cowdery Collection": 12
+  },
+  "accounts_1870_or_later_by_collection": {
+   "Miscellaneous Late Sources": 60,
+   "David Whitmer Collection": 34,
+   "Miscellaneous Non-Resident Sources": 23,
+   "Martin Harris Collection": 16,
+   "William H. And Edmund L. Kelley Collection": 15,
+   "John H. Gilbert Collection": 11
+  }
+ },
+ "early": {
+  "documents": 93,
+  "describe_events": 32,
+  "describe_events_text_by_1830": 18,
+  "events_by_kind": {
+   "artifact": 1,
+   "diary": 1,
+   "interview": 5,
+   "letter": 3,
+   "newspaper": 9,
+   "record": 1,
+   "revelation": 8,
+   "scripture": 1,
+   "statement": 3
+  },
+  "events_by_stance": {
+   "believer": 14,
+   "critic": 13,
+   "outsider": 5
+  },
+  "events_text_by_1830_by_kind": {
+   "artifact": 1,
+   "letter": 2,
+   "newspaper": 9,
+   "record": 1,
+   "revelation": 1,
+   "scripture": 1,
+   "statement": 3
+  },
+  "events_believer_narrative_by_1830": 0
+ },
+ "topics": {
+  "messenger": {
+   "title": "The first visit of the messenger",
+   "event_year": 1823,
+   "accounts": 14,
+   "sources": 10,
+   "claims": 8,
+   "first_recorded": 1829,
+   "median_years_after": 12.5,
+   "first_hand": 7,
+   "conflicting_pairs": 14,
+   "conflict_types": 4,
+   "conflict_types_without_proposal": 0,
+   "pairs_with_proposal": 14,
+   "pairs_without_proposal": 0,
+   "same_speaker_pairs": 2,
+   "conflicts": [
+    {
+     "a": "Smith's followers (1829)",
+     "b": "Joseph Smith (1832)",
+     "claims": [
+      "dream",
+      "not_dream"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Smith's followers (1829)",
+     "b": "Joseph Smith (1839)",
+     "claims": [
+      "dream",
+      "not_dream"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1829)",
+     "b": "Joseph Smith (1832)",
+     "claims": [
+      "dream",
+      "not_dream"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1829)",
+     "b": "Joseph Smith (1839)",
+     "claims": [
+      "dream",
+      "not_dream"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1840)",
+     "b": "Joseph Smith (1832)",
+     "claims": [
+      "dream",
+      "not_dream"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1840)",
+     "b": "Joseph Smith (1839)",
+     "claims": [
+      "dream",
+      "not_dream"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith, Sr. (1870)",
+     "b": "Joseph Smith (1832)",
+     "claims": [
+      "dream",
+      "not_dream"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith, Sr. (1870)",
+     "b": "Joseph Smith (1839)",
+     "claims": [
+      "dream",
+      "not_dream"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith, Sr. (1870)",
+     "b": "Joseph Smith (per Willers) (1830)",
+     "claims": [
+      "guardian",
+      "angel"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith, Sr. (1870)",
+     "b": "Joseph Smith (1831)",
+     "claims": [
+      "guardian",
+      "angel"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith, Sr. (per Chase) (1833)",
+     "b": "Joseph Smith (per Willers) (1830)",
+     "claims": [
+      "guardian",
+      "angel"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith, Sr. (per Chase) (1833)",
+     "b": "Joseph Smith (1831)",
+     "claims": [
+      "guardian",
+      "angel"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (1832)",
+     "b": "Joseph Smith (1839)",
+     "claims": [
+      "year_1822",
+      "year_1823"
+     ],
+     "proposed": true,
+     "same_speaker": true
+    },
+    {
+     "a": "Joseph Smith (1839)",
+     "b": "Joseph Smith (1838)",
+     "claims": [
+      "name_nephi",
+      "name_moroni"
+     ],
+     "proposed": true,
+     "same_speaker": true
+    }
+   ]
+  },
+  "conditions": {
+   "title": "What was required before he could take the plates",
+   "event_year": 1823,
+   "accounts": 6,
+   "sources": 6,
+   "claims": 4,
+   "first_recorded": 1833,
+   "median_years_after": 14.0,
+   "first_hand": 1,
+   "conflicting_pairs": 4,
+   "conflict_types": 2,
+   "conflict_types_without_proposal": 1,
+   "pairs_with_proposal": 3,
+   "pairs_without_proposal": 1,
+   "same_speaker_pairs": 0,
+   "conflicts": [
+    {
+     "a": "Joseph Smith, Sr. (1870)",
+     "b": "Joseph Smith (per Henry Harris) (1833)",
+     "claims": [
+      "bring_brother",
+      "marry_first"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith, Sr. (per Chase) (1833)",
+     "b": "Joseph Smith (per Henry Harris) (1833)",
+     "claims": [
+      "bring_brother",
+      "marry_first"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Knight (1835)",
+     "b": "Joseph Smith (per Henry Harris) (1833)",
+     "claims": [
+      "bring_brother",
+      "marry_first"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1840)",
+     "b": "Joseph Smith (1839)",
+     "claims": [
+      "wait_child",
+      "sept_1827"
+     ],
+     "proposed": false,
+     "same_speaker": false
+    }
+   ]
+  },
+  "instrument": {
+   "title": "The instrument used to dictate the text",
+   "event_year": 1828,
+   "accounts": 16,
+   "sources": 16,
+   "claims": 7,
+   "first_recorded": 1829,
+   "median_years_after": 6.5,
+   "first_hand": 10,
+   "conflicting_pairs": 47,
+   "conflict_types": 5,
+   "conflict_types_without_proposal": 0,
+   "pairs_with_proposal": 47,
+   "pairs_without_proposal": 0,
+   "same_speaker_pairs": 2,
+   "conflicts": [
+    {
+     "a": "Joseph Smith (per Willers) (1830)",
+     "b": "local report (1830)",
+     "claims": [
+      "spectacles",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (per Willers) (1830)",
+     "b": "Isaac Hale (1834)",
+     "claims": [
+      "spectacles",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (per Willers) (1830)",
+     "b": "Martin Harris (1852)",
+     "claims": [
+      "spectacles",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (per Willers) (1830)",
+     "b": "Emma Smith (1879)",
+     "claims": [
+      "spectacles",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (per Willers) (1830)",
+     "b": "David Whitmer (1887)",
+     "claims": [
+      "spectacles",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (1832)",
+     "b": "local report (1830)",
+     "claims": [
+      "spectacles",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (1832)",
+     "b": "Isaac Hale (1834)",
+     "claims": [
+      "spectacles",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (1832)",
+     "b": "Martin Harris (1852)",
+     "claims": [
+      "spectacles",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (1832)",
+     "b": "Emma Smith (1879)",
+     "claims": [
+      "spectacles",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (1832)",
+     "b": "David Whitmer (1887)",
+     "claims": [
+      "spectacles",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Smith's followers (1829)",
+     "b": "local report (1830)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Smith's followers (1829)",
+     "b": "Isaac Hale (1834)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Smith's followers (1829)",
+     "b": "Martin Harris (1852)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Smith's followers (1829)",
+     "b": "Emma Smith (1879)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Smith's followers (1829)",
+     "b": "David Whitmer (1887)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1829)",
+     "b": "local report (1830)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1829)",
+     "b": "Isaac Hale (1834)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1829)",
+     "b": "Martin Harris (1852)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": true
+    },
+    {
+     "a": "Martin Harris (1829)",
+     "b": "Emma Smith (1879)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1829)",
+     "b": "David Whitmer (1887)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Smith's followers (1830)",
+     "b": "local report (1830)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Smith's followers (1830)",
+     "b": "Isaac Hale (1834)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Smith's followers (1830)",
+     "b": "Martin Harris (1852)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Smith's followers (1830)",
+     "b": "Emma Smith (1879)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Smith's followers (1830)",
+     "b": "David Whitmer (1887)",
+     "claims": [
+      "spectacles_hat",
+      "stone_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "local report (1830)",
+     "b": "Oliver Cowdery (1834)",
+     "claims": [
+      "stone_hat",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "local report (1830)",
+     "b": "Joseph Smith (1838)",
+     "claims": [
+      "stone_hat",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "local report (1830)",
+     "b": "Joseph Knight (1835)",
+     "claims": [
+      "stone_hat",
+      "ut_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "local report (1830)",
+     "b": "David Whitmer (1875)",
+     "claims": [
+      "stone_hat",
+      "ut_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Isaac Hale (1834)",
+     "b": "Oliver Cowdery (1834)",
+     "claims": [
+      "stone_hat",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Isaac Hale (1834)",
+     "b": "Joseph Smith (1838)",
+     "claims": [
+      "stone_hat",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Isaac Hale (1834)",
+     "b": "Joseph Knight (1835)",
+     "claims": [
+      "stone_hat",
+      "ut_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Isaac Hale (1834)",
+     "b": "David Whitmer (1875)",
+     "claims": [
+      "stone_hat",
+      "ut_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1852)",
+     "b": "Oliver Cowdery (1834)",
+     "claims": [
+      "stone_hat",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1852)",
+     "b": "Joseph Smith (1838)",
+     "claims": [
+      "stone_hat",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1852)",
+     "b": "Joseph Knight (1835)",
+     "claims": [
+      "stone_hat",
+      "ut_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1852)",
+     "b": "David Whitmer (1875)",
+     "claims": [
+      "stone_hat",
+      "ut_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Emma Smith (1879)",
+     "b": "Oliver Cowdery (1834)",
+     "claims": [
+      "stone_hat",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Emma Smith (1879)",
+     "b": "Joseph Smith (1838)",
+     "claims": [
+      "stone_hat",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Emma Smith (1879)",
+     "b": "Joseph Knight (1835)",
+     "claims": [
+      "stone_hat",
+      "ut_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Emma Smith (1879)",
+     "b": "David Whitmer (1875)",
+     "claims": [
+      "stone_hat",
+      "ut_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "David Whitmer (1887)",
+     "b": "Oliver Cowdery (1834)",
+     "claims": [
+      "stone_hat",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "David Whitmer (1887)",
+     "b": "Joseph Smith (1838)",
+     "claims": [
+      "stone_hat",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "David Whitmer (1887)",
+     "b": "Joseph Knight (1835)",
+     "claims": [
+      "stone_hat",
+      "ut_hat"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "David Whitmer (1887)",
+     "b": "David Whitmer (1875)",
+     "claims": [
+      "stone_hat",
+      "ut_hat"
+     ],
+     "proposed": true,
+     "same_speaker": true
+    },
+    {
+     "a": "Emma Smith (1870)",
+     "b": "Oliver Cowdery (1834)",
+     "claims": [
+      "stone_after_116",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Emma Smith (1870)",
+     "b": "Joseph Smith (1838)",
+     "claims": [
+      "stone_after_116",
+      "ut_plates"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    }
+   ]
+  },
+  "plates_use": {
+   "title": "Whether he looked at the plates while dictating",
+   "event_year": 1828,
+   "accounts": 9,
+   "sources": 7,
+   "claims": 4,
+   "first_recorded": 1832,
+   "median_years_after": 13,
+   "first_hand": 6,
+   "conflicting_pairs": 10,
+   "conflict_types": 2,
+   "conflict_types_without_proposal": 0,
+   "pairs_with_proposal": 10,
+   "pairs_without_proposal": 0,
+   "same_speaker_pairs": 0,
+   "conflicts": [
+    {
+     "a": "Joseph Smith (1832)",
+     "b": "Isaac Hale (1834)",
+     "claims": [
+      "read_plates",
+      "plates_away"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (1832)",
+     "b": "Emma Smith (1879)",
+     "claims": [
+      "read_plates",
+      "plates_away"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (1832)",
+     "b": "David Whitmer (1887)",
+     "claims": [
+      "read_plates",
+      "plates_away"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (per Anthon) (1841)",
+     "b": "Isaac Hale (1834)",
+     "claims": [
+      "read_plates",
+      "plates_away"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (per Anthon) (1841)",
+     "b": "Emma Smith (1879)",
+     "claims": [
+      "read_plates",
+      "plates_away"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (per Anthon) (1841)",
+     "b": "David Whitmer (1887)",
+     "claims": [
+      "read_plates",
+      "plates_away"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (per Anthon) (1834)",
+     "b": "Elizabeth Ann Whitmer Cowdery (1870)",
+     "claims": [
+      "curtain",
+      "no_curtain"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (per Anthon) (1834)",
+     "b": "Emma Smith (1879)",
+     "claims": [
+      "curtain",
+      "no_curtain"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (per Anthon) (1841)",
+     "b": "Elizabeth Ann Whitmer Cowdery (1870)",
+     "claims": [
+      "curtain",
+      "no_curtain"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (per Anthon) (1841)",
+     "b": "Emma Smith (1879)",
+     "claims": [
+      "curtain",
+      "no_curtain"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    }
+   ]
+  },
+  "anthon": {
+   "title": "What Charles Anthon said about the characters",
+   "event_year": 1828,
+   "accounts": 7,
+   "sources": 7,
+   "claims": 4,
+   "first_recorded": 1834,
+   "median_years_after": 13,
+   "first_hand": 5,
+   "conflicting_pairs": 13,
+   "conflict_types": 4,
+   "conflict_types_without_proposal": 2,
+   "pairs_with_proposal": 8,
+   "pairs_without_proposal": 5,
+   "same_speaker_pairs": 1,
+   "conflicts": [
+    {
+     "a": "Joseph Smith (1839)",
+     "b": "Joseph Knight (1835)",
+     "claims": [
+      "certified",
+      "tore_refused"
+     ],
+     "proposed": false,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (1839)",
+     "b": "Charles Anthon (1834)",
+     "claims": [
+      "certified",
+      "hoax_declined"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Joseph Smith (1839)",
+     "b": "Charles Anthon (1841)",
+     "claims": [
+      "certified",
+      "hoax_wrote"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1853)",
+     "b": "Joseph Knight (1835)",
+     "claims": [
+      "certified",
+      "tore_refused"
+     ],
+     "proposed": false,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1853)",
+     "b": "Charles Anthon (1834)",
+     "claims": [
+      "certified",
+      "hoax_declined"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1853)",
+     "b": "Charles Anthon (1841)",
+     "claims": [
+      "certified",
+      "hoax_wrote"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1870)",
+     "b": "Joseph Knight (1835)",
+     "claims": [
+      "certified",
+      "tore_refused"
+     ],
+     "proposed": false,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1870)",
+     "b": "Charles Anthon (1834)",
+     "claims": [
+      "certified",
+      "hoax_declined"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1870)",
+     "b": "Charles Anthon (1841)",
+     "claims": [
+      "certified",
+      "hoax_wrote"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1874)",
+     "b": "Joseph Knight (1835)",
+     "claims": [
+      "certified",
+      "tore_refused"
+     ],
+     "proposed": false,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1874)",
+     "b": "Charles Anthon (1834)",
+     "claims": [
+      "certified",
+      "hoax_declined"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1874)",
+     "b": "Charles Anthon (1841)",
+     "claims": [
+      "certified",
+      "hoax_wrote"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Charles Anthon (1834)",
+     "b": "Charles Anthon (1841)",
+     "claims": [
+      "hoax_declined",
+      "hoax_wrote"
+     ],
+     "proposed": false,
+     "same_speaker": true
+    }
+   ]
+  },
+  "witnesses": {
+   "title": "How the witnesses saw the plates",
+   "event_year": 1829,
+   "accounts": 7,
+   "sources": 6,
+   "claims": 3,
+   "first_recorded": 1829,
+   "median_years_after": 11,
+   "first_hand": 4,
+   "conflicting_pairs": 10,
+   "conflict_types": 2,
+   "conflict_types_without_proposal": 0,
+   "pairs_with_proposal": 10,
+   "pairs_without_proposal": 0,
+   "same_speaker_pairs": 5,
+   "conflicts": [
+    {
+     "a": "the eight witnesses (1829)",
+     "b": "Martin Harris (1840)",
+     "claims": [
+      "natural",
+      "spiritual"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "the eight witnesses (1829)",
+     "b": "Martin Harris (1840)",
+     "claims": [
+      "natural",
+      "covered"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "the eight witnesses (1829)",
+     "b": "Martin Harris (per Townsend) (1833)",
+     "claims": [
+      "natural",
+      "spiritual"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "the eight witnesses (1829)",
+     "b": "Martin Harris (per Burnett) (1838)",
+     "claims": [
+      "natural",
+      "spiritual"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "the eight witnesses (1829)",
+     "b": "Martin Harris (per Gilbert) (1892)",
+     "claims": [
+      "natural",
+      "spiritual"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1875)",
+     "b": "Martin Harris (1840)",
+     "claims": [
+      "natural",
+      "spiritual"
+     ],
+     "proposed": true,
+     "same_speaker": true
+    },
+    {
+     "a": "Martin Harris (1875)",
+     "b": "Martin Harris (1840)",
+     "claims": [
+      "natural",
+      "covered"
+     ],
+     "proposed": true,
+     "same_speaker": true
+    },
+    {
+     "a": "Martin Harris (1875)",
+     "b": "Martin Harris (per Townsend) (1833)",
+     "claims": [
+      "natural",
+      "spiritual"
+     ],
+     "proposed": true,
+     "same_speaker": true
+    },
+    {
+     "a": "Martin Harris (1875)",
+     "b": "Martin Harris (per Burnett) (1838)",
+     "claims": [
+      "natural",
+      "spiritual"
+     ],
+     "proposed": true,
+     "same_speaker": true
+    },
+    {
+     "a": "Martin Harris (1875)",
+     "b": "Martin Harris (per Gilbert) (1892)",
+     "claims": [
+      "natural",
+      "spiritual"
+     ],
+     "proposed": true,
+     "same_speaker": true
+    }
+   ]
+  },
+  "process": {
+   "title": "How the words came",
+   "event_year": 1829,
+   "accounts": 5,
+   "sources": 5,
+   "claims": 2,
+   "first_recorded": 1833,
+   "median_years_after": 41,
+   "first_hand": 4,
+   "conflicting_pairs": 4,
+   "conflict_types": 1,
+   "conflict_types_without_proposal": 0,
+   "pairs_with_proposal": 4,
+   "pairs_without_proposal": 0,
+   "same_speaker_pairs": 0,
+   "conflicts": [
+    {
+     "a": "Joseph Knight (1835)",
+     "b": "Joseph Smith (1833)",
+     "claims": [
+      "words_appeared",
+      "study_mind"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Martin Harris (1870)",
+     "b": "Joseph Smith (1833)",
+     "claims": [
+      "words_appeared",
+      "study_mind"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "David Whitmer (1887)",
+     "b": "Joseph Smith (1833)",
+     "claims": [
+      "words_appeared",
+      "study_mind"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    },
+    {
+     "a": "Emma Smith (1916)",
+     "b": "Joseph Smith (1833)",
+     "claims": [
+      "words_appeared",
+      "study_mind"
+     ],
+     "proposed": true,
+     "same_speaker": false
+    }
+   ]
+  }
+ },
+ "totals": {
+  "accounts": 64,
+  "sources": 34,
+  "conflicting_pairs": 102,
+  "conflict_types": 20,
+  "conflict_types_without_proposal": 3,
+  "pairs_with_proposal": 96,
+  "pairs_without_proposal": 6,
+  "same_speaker_pairs": 10,
+  "median_years_after": 11.5
+ }
+}

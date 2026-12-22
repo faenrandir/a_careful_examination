@@ -140,6 +140,18 @@ the landing page shows each answer's shares.
 (Reddit comment j222h74, Q32) has no snapshot because Save Page Now returns HTTP 520 for its
 Arctic Shift record; the maintainer reviews the tagging and marks pages reviewed.
 
+### T27 — The documentary record, the sidecar stance, and name base rates
+
+**Status:** in progress
+**Refs:** T26, §V.39, §V.40, §V.41, §V.42
+
+Publish the documentary record page (§D.13) and the name base-rate page (§D.14), link them from
+the statement, the model page, the ledger, and the answers they bear on, and replace the model
+page's promise to choose a prop-use position with the reasons it does not choose one.
+
+2026-12-21: both pages and their scripts are written; the maintainer has not yet reviewed them or
+the model page's new section.
+
 ## Done
 
 ### T1 — Fix the taxonomy index pages

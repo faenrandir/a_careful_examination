@@ -43,23 +43,23 @@ description = "a count, comparison, or argument the AI made while drafting"
 [[page]]
 slug = "model"
 file = "bom_challenge_questions/model.md"
-body_sha256 = "f8cf277e911daab7e0788da3e3d209b177165c3172a28250e55e2135c1856e15"
+body_sha256 = "7254fb9105faa7e0fd6f164092f7a36b1730f4d3a7f2291db48277d8de078f39"
 estimated = "2026-12-21"
 reviewed = ""
 
 [[page]]
 slug = "methods"
 file = "bom_challenge_questions/methods.md"
-body_sha256 = "c933006c90a701cdba39c14035f61ae404eca5533800414961614a860ee67a40"
+body_sha256 = "88c5b39e1b6a9478eb8ad281246ef5f87e53d640f649178233d4ccc30848606c"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[page]]
 slug = "challenge-text"
 file = "bom_challenge_questions/challenge_text.md"
 body_sha256 = "114066a196610109ac0666004dfc25a00356bb775880e35c734540ecd3af800a"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[page]]
 slug = "witnesses"
@@ -73,12 +73,12 @@ slug = "comparisons"
 file = "bom_challenge_questions/comparisons.md"
 body_sha256 = "458c0944fa30e87ea6765792b9fcde7ee023c9efb7dc0c5f9c7967039ec90461"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[page]]
 slug = "coincidences"
 file = "bom_challenge_questions/coincidences.md"
-body_sha256 = "455437ef971bce00891f14c1ccdfd9ab6bd56a87a497565c3f8ec1ca2c1abd62"
+body_sha256 = "d7e1ccdf881996ec2b09d607b2fcd4685955eec0551af210bc99f2f04f0e1ec0"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -87,12 +87,12 @@ slug = "credits"
 file = "bom_challenge_questions/credits.md"
 body_sha256 = "eeddaa1645c1cfeccae2d8fc2c263c99d5e18534bf22be892cd6ee58e3dbcaaf"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[page]]
 slug = "statement"
 file = "bom_challenge_questions/statement.md"
-body_sha256 = "9343567f8a6a5fd6becbffe4a67a8bf0086ee3985ffc860fcf890bcad35fce1c"
+body_sha256 = "650c7352594cc9c261d2e087a7dd7bae4b06d64ca1bb834406b61cfa01516ae5"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -101,7 +101,7 @@ slug = "exchange-history"
 file = "bom_challenge_questions/exchange_history.md"
 body_sha256 = "ee9ac5c9bf36e788bc2faa130908c387b3cca7354ee002ad7907b609c36ec5ff"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 # Answers.
 
@@ -735,7 +735,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 14
-body_sha256 = "bba7440911ca4e02ad0969409e4fa7a8a7396ece4f4a812a2c137cbca0b1b1fd"
+body_sha256 = "236d70d041989ab4aab3f7de47b3341c1e1c8432a55dc5372b650261b9095780"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -784,9 +784,14 @@ summary = "The scribes' testimony is evidence against a hidden source, not about
 origin = "ai-analysis"
 evidence = "#the-strongest-believing-reply"
 
+[[answer.point]]
+summary = "The accounts of the dictation are mostly late and disagree on its details."
+origin = "direction"
+evidence = "/documentary-record-of-book-of-mormon-origins/"
+
 [[answer]]
 q = 15
-body_sha256 = "a768a59806adf7055c3c7617cbb648c950d5f3cdaa2523fde959535675dee9a8"
+body_sha256 = "ec1ee49b8b7fa51c492858332829de4868fcb438e27c7a785bdd711b4e9b513b"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -824,6 +829,11 @@ evidence = "/the-significance-of-the-seer-stone/"
 summary = "The stone had not found treasure when used the same way, which weakens the appeal to sacred instruments."
 origin = "site"
 evidence = "/the-significance-of-the-seer-stone/"
+
+[[answer.point]]
+summary = "The accounts of the hat, stone, and spectacles are late and disagree, so they do not decide among the positions."
+origin = "direction"
+evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 16
@@ -924,7 +934,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 18
-body_sha256 = "043c768c5580a0a2001376cc2b99a47f7796914cdc9fa580cfbc7329baaaad79"
+body_sha256 = "59d73268d3c7e894bb1a6b6f6003c13935563988e569be981ad0d6d9830668a0"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -972,6 +982,11 @@ evidence = "/short-critique-metal-tablets-as-evidence-for-bom/"
 summary = "No one but Smith is reported to have seen the engravings before June 1829, which fits plates engraved after they were first handled."
 origin = "direction"
 evidence = "/new-bom-challenge/witnesses/#when-anyone-saw-the-engravings"
+
+[[answer.point]]
+summary = "No document from 1827 to 1830 records how the object was made, so the record does not decide among the positions."
+origin = "direction"
+evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 19
@@ -1247,7 +1262,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 26
-body_sha256 = "6d52fba62b96412ec161f2310bcaf88853ef9edd95c595125f0b85be0b82015e"
+body_sha256 = "1b126c6e80af4c1056da437b6f9cfda5d3f9855bf8947bf7162cbfd2b3a771e4"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -1295,6 +1310,11 @@ evidence = "/new-bom-challenge/witnesses/#what-this-resolves-and-what-it-does-no
 summary = "The Eight saw engravings; no one but Smith is reported seeing characters on the uncovered plates before June 1829."
 origin = "direction"
 evidence = "/new-bom-challenge/witnesses/#when-anyone-saw-the-engravings"
+
+[[answer.point]]
+summary = "The accounts of how the witnesses saw the plates are mostly late and disagree."
+origin = "direction"
+evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 27
@@ -1370,7 +1390,7 @@ evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
 
 [[answer]]
 q = 29
-body_sha256 = "ed01211beec669545a0297bb2a57e608b91cea7f4ca8f2e8218101278314a584"
+body_sha256 = "73d02e1a93f5bdc6be7e71851713917d4bafa44f1500d1e1f3b3c6a09001b7ea"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -1438,6 +1458,11 @@ evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j1d6ctp/"
 summary = "Emma's testimony establishes dictation without a book, which oral composition also predicts."
 origin = "reddit"
 evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j1d6ctp/"
+
+[[answer.point]]
+summary = "No account by Emma survives from the years of the dictation; hers date from 1870 and 1879."
+origin = "direction"
+evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 30
@@ -1585,7 +1610,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 34
-body_sha256 = "ffba36e92bb2586ffcb933d92234d1fded5a42b7a735018070ca50cdaae8d97c"
+body_sha256 = "52c994ace94eb64aa3dbf3b1a0027a3521d2cdd5dc8bb96bb34a65955087f2f1"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -1629,9 +1654,14 @@ summary = "A cluster of \"pa-\" names is what an author forming several names fr
 origin = "ai-analysis"
 evidence = "#the-strongest-believing-reply"
 
+[[answer.point]]
+summary = "The book's names resemble Egyptian names no more often than Oahspe's invented names or generated names."
+origin = "ai-analysis"
+evidence = "/base-rates-for-book-of-mormon-name-coincidences/#5-egyptian-names"
+
 [[answer]]
 q = 35
-body_sha256 = "c57564755c6f84b369a381c534b734bbce182d31f08673fa61f8127f81419128"
+body_sha256 = "1902fff3f804f866025b47ca95bd496f2dd0db6a6c607bff0f08831d70c6d096"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -1656,9 +1686,9 @@ origin = "site"
 evidence = "/nhm-nahom-resources/"
 
 [[answer.point]]
-summary = "Matching a three-consonant name somewhere along the route is likely by chance."
+summary = "67 of the book's 73 three-consonant names match a place name near Nihm, and NHM is ordinary among them."
 origin = "ai-analysis"
-evidence = "/new-bom-challenge/coincidences/"
+evidence = "/base-rates-for-book-of-mormon-name-coincidences/#3-nahom"
 
 [[answer.point]]
 summary = "Naming a burial place for what happened there follows biblical practice (Allon-bachuth)."
@@ -1672,7 +1702,7 @@ evidence = "/nhm-nahom-resources/"
 
 [[answer]]
 q = 36
-body_sha256 = "59c79791c65a82d9deb675a5989b298eec0d126684abef2ae9e788656f442f15"
+body_sha256 = "0e2c140ee7ee6de2ab842b099f99f186704560647ef3eb908790efa51350c286"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -1705,6 +1735,11 @@ evidence = "/response-to-light-and-truth-letter-linguistic-evidence/#names-in-th
 summary = "The pun is proposed, not demonstrated: the derivation has no independent attestation."
 origin = "ai-analysis"
 evidence = "#the-strongest-believing-reply"
+
+[[answer.point]]
+summary = "One rule finds a Hebrew-root pun for 13.5% of names, against 10.6% when the names' verses are shuffled."
+origin = "ai-analysis"
+evidence = "/base-rates-for-book-of-mormon-name-coincidences/#4-jershon"
 
 [[answer]]
 q = 37

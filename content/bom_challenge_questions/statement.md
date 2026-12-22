@@ -69,6 +69,6 @@ My $500 would honor:
 
 ## Where that leaves us
 
-There is not much hard data on the origin of the Book of Mormon, and parallels can be found to both the ancient and the modern world. Informed, reasonable people can disagree about where the book came from and about Joseph Smith's motives. I am grateful to Jamie Huston for posing the question in a form that invites a full answer, and I welcome corrections and replies.
+There is not much hard data on the origin of the Book of Mormon: few documents survive from the years of the events, and the later accounts often contradict one another ([the documentary record](/documentary-record-of-book-of-mormon-origins/)). Parallels can be found to both the ancient and the modern world. Informed, reasonable people can disagree about where the book came from and about Joseph Smith's motives. I am grateful to Jamie Huston for posing the question in a form that invites a full answer, and I welcome corrections and replies.
 
 {{ <challenge_provenance_page slug="statement" drafted_from="bwv549's notes, his faith-journey pages, and his interview with Kennet Jõgi" /> }}

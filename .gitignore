@@ -9,3 +9,9 @@ vendor
 
 # Raw Reddit and YouTube downloads for the challenge response (§C8): others' comments stay out of git
 analysis/new_bom_challenge/cache/
+
+# OCR text of Early Mormon Documents read by emd_toc.py (CC BY-NC-ND; not redistributed)
+analysis/bom_origin_record/cache/
+
+# Full downloads read by the name base-rate analysis; only its extracts are committed
+analysis/coincidence_base_rates/cache/

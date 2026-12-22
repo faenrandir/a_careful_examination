@@ -1,0 +1,31 @@
+# Early Mormon Documents OCR text, read by emd_toc.py (not redistributed).
+
+[[source]]
+volume = 1
+url = "https://archive.org/download/volume-1_202010/Volume%201_djvu.txt"
+retrieved = "2026-12-21"
+sha256 = "de7fda5d87055a53f8f9bec697d0c367065ba1d362bccbb12fa62a013aab7573"
+
+[[source]]
+volume = 2
+url = "https://archive.org/download/volume-2_202011/Volume%202_djvu.txt"
+retrieved = "2026-12-21"
+sha256 = "32cdd25173d670972dc8d1ce1454604ed61232cee5e8ebc8f85f8a8bcbfba00e"
+
+[[source]]
+volume = 3
+url = "https://archive.org/download/volume-3_202011/Volume%203_djvu.txt"
+retrieved = "2026-12-21"
+sha256 = "abe738a814d827a4e36c72effc9c4e81e0718e79a54b8629439dc7b0a74a24f4"
+
+[[source]]
+volume = 4
+url = "https://archive.org/download/volume-4_202011/Volume%204_djvu.txt"
+retrieved = "2026-12-21"
+sha256 = "f4083571be97e005e91fcd4fb77af7905a00afa7d59d06f89f5aef2ee43ab186"
+
+[[source]]
+volume = 5
+url = "https://archive.org/download/volume-5_202011/Volume%205_djvu.txt"
+retrieved = "2026-12-21"
+sha256 = "14cecdcc0f7566e7fb2b48735d34501b85a0d626d04125950a9f8bad2d48db85"

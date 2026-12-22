@@ -1,0 +1,65 @@
+topic,claim,ref,page,speaker,speaker_stance,recorder,written,access,summary
+messenger,dream,EMD 2:221,221,Smith's followers,believer,Palmyra Freeman,1829,reported,"visited ""in a dream by the spirit of the Almighty"""
+messenger,dream,EMD 2:272,272,Martin Harris,believer,Rochester Gem,1829,reported,"visited ""by the spirit of the Almighty in a dream"""
+messenger,dream,EMD 2:260,264,Martin Harris,believer,John A. Clark,1840,reported,"""a remarkable dream"" in which an angel seemed to approach him"
+messenger,dream,EMD 1:456,458,"Joseph Smith, Sr.",believer,Fayette Lapham,1870,reported,"in a dream, a large man in bloody ancient clothes told of a buried treasure"
+messenger,guardian,EMD 1:456,458,"Joseph Smith, Sr.",believer,Fayette Lapham,1870,reported,"the messenger guarded a treasure: a tall man in bloody ancient clothes"
+messenger,guardian,EMD 2:64,67,"Joseph Smith, Sr. (per Chase)",believer,Willard Chase,1833,reported,"something like a toad in the box turned into a man and struck him"
+messenger,angel,EMD 5:270,272,Joseph Smith (per Willers),believer,Diedrich Willers,1830,reported,the angel of the Lord made the plates known to him
+messenger,angel,EMD 1:9,9,Joseph Smith,believer,,1831,first-hand,"God ministered unto him ""by an holy angel"""
+messenger,not_dream,EMD 1:26,29,Joseph Smith,believer,,1832,first-hand,"an angel ""came and stood before me""; he supposed it a dream ""but when I considered I knew that it was not"""
+messenger,not_dream,EMD 1:54,63,Joseph Smith,believer,,1839,first-hand,"a light appeared in his room while he was praying"
+messenger,year_1822,EMD 1:26,29,Joseph Smith,believer,,1832,first-hand,dates the visit to 22 September 1822
+messenger,year_1823,EMD 1:54,63,Joseph Smith,believer,,1839,first-hand,dates the visit to 21 September 1823
+messenger,name_nephi,EMD 1:54,63,Joseph Smith,believer,,1839,first-hand,"the messenger said ""his name was Nephi"" (later changed to Moroni)"
+messenger,name_moroni,EMD 1:52,52,Joseph Smith,believer,,1838,first-hand,"""Moroni, the person who deposited the plates"""
+conditions,bring_brother,EMD 1:456,460,"Joseph Smith, Sr.",believer,Fayette Lapham,1870,reported,he could not have the treasure without his oldest brother
+conditions,bring_brother,EMD 2:64,67,"Joseph Smith, Sr. (per Chase)",believer,Willard Chase,1833,reported,"""come one year from this day, and bring with you your oldest brother"""
+conditions,bring_brother,EMD 4:11,13,Joseph Knight,believer,,1835,reported,"the ""right person"" was his oldest brother, who then died"
+conditions,marry_first,EMD 2:75,76,Joseph Smith (per Henry Harris),believer,Henry Harris,1833,reported,he could not get the plates until he was married
+conditions,wait_child,EMD 2:260,264,Martin Harris,believer,John A. Clark,1840,reported,he must marry and wait until his first child had completed its second year
+conditions,sept_1827,EMD 1:54,68,Joseph Smith,believer,,1839,first-hand,he obtained the plates on 22 September 1827
+instrument,spectacles,EMD 5:270,272,Joseph Smith (per Willers),believer,Diedrich Willers,1830,reported,a pair of spectacles hidden beneath the plates
+instrument,spectacles,EMD 1:26,30,Joseph Smith,believer,,1832,first-hand,"""the Lord had prepared spectacles for to read the Book"""
+instrument,spectacles_hat,EMD 2:221,221,Smith's followers,believer,Palmyra Freeman,1829,reported,"""By placing the spectacles in a hat, and looking into it"""
+instrument,spectacles_hat,EMD 2:272,273,Martin Harris,believer,Rochester Gem,1829,reported,"""By placing the spectacles in a hat and looking into it"""
+instrument,spectacles_hat,EMD 4:213,213,Smith's followers,believer,Brattleboro Messenger,1830,reported,"""a pair of stone spectacles (provided by an angel) and a dark hat before his eyes"""
+instrument,stone_hat,EMD 3:274,274,local report,critic,Wayne County (PA) Inquirer,1830,reported,he put his face into a hat in which he had a white stone
+instrument,stone_hat,EMD 4:281,287,Isaac Hale,critic,,1834,first-hand,"""with the stone in his hat, and his hat over his face"""
+instrument,stone_hat,EMD 2:294,294,Martin Harris,believer,R. W. Alderman,1852,first-hand,"Harris saw him translate ""with his peep-stone in his hat"""
+instrument,stone_hat,EMD 1:534,541,Emma Smith,believer,,1879,first-hand,"""his face buried in his hat, with the stone in it"""
+instrument,stone_hat,EMD 5:194,196,David Whitmer,believer,,1887,first-hand,"""Joseph Smith would put the seer stone into a hat"""
+instrument,stone_after_116,EMD 1:532,532,Emma Smith,believer,,1870,first-hand,"the Urim and Thummim for the lost pages; ""after that he used a small stone"""
+instrument,both,EMD 2:318,320,Martin Harris,believer,Edward Stevenson,1870,first-hand,"a seer stone as well as the Urim and Thummim; ""for convenience he then used the seer stone"""
+instrument,ut_plates,EMD 2:416,419,Oliver Cowdery,believer,,1834,first-hand,"he ""translated, with the Urim and Thummim"""
+instrument,ut_plates,EMD 1:52,52,Joseph Smith,believer,,1838,first-hand,"he obtained the plates ""and the Urim and Thummim with them; by the means of which, I translated"""
+instrument,ut_hat,EMD 4:11,17,Joseph Knight,believer,,1835,reported,"""he put the urim and thummim into his hat"""
+instrument,ut_hat,EMD 5:17,21,David Whitmer,believer,Chicago Times,1875,first-hand,"""Having placed the Urim and Thummim in his hat"""
+plates_use,read_plates,EMD 1:26,30,Joseph Smith,believer,,1832,first-hand,spectacles to read the book; he commenced translating the characters
+plates_use,read_plates,EMD 4:382,384,Martin Harris (per Anthon),believer,Charles Anthon,1841,reported,"with the spectacles on, he ""read several pages in the golden book"""
+plates_use,curtain,EMD 4:377,379,Martin Harris (per Anthon),believer,Charles Anthon,1834,reported,he translated hidden behind a curtain in a garret
+plates_use,curtain,EMD 4:382,384,Martin Harris (per Anthon),believer,Charles Anthon,1841,reported,"""with a curtain before him"""
+plates_use,no_curtain,EMD 5:260,260,Elizabeth Ann Whitmer Cowdery,believer,,1870,first-hand,"""never had a curtain drawn between him and his scribe"""
+plates_use,no_curtain,EMD 1:534,541,Emma Smith,believer,,1879,first-hand,"""dictating hour after hour with nothing between us"""
+plates_use,plates_away,EMD 4:281,287,Isaac Hale,critic,,1834,first-hand,"""the Book of Plates were at the same time hid in the woods"""
+plates_use,plates_away,EMD 1:534,541,Emma Smith,believer,,1879,first-hand,"the plates lay on the table ""wrapped in a small linen table cloth"""
+plates_use,plates_away,EMD 5:194,196,David Whitmer,believer,,1887,first-hand,the text appeared on something like parchment in the stone
+anthon,certified,EMD 1:54,70,Joseph Smith,believer,,1839,reported,Anthon certified the characters and the translation as correct and tore the certificate on hearing of the angel
+anthon,certified,EMD 2:296,298,Martin Harris,believer,David B. Dille,1853,first-hand,Anthon gave a certificate and tore it up on hearing of the angel
+anthon,certified,EMD 2:318,320,Martin Harris,believer,Edward Stevenson,1870,first-hand,Anthon certified the characters and tore the certificate saying angels did not visit
+anthon,certified,EMD 2:350,353,Martin Harris,believer,William Pilkington,1874,first-hand,"Anthon ""pronounced them genuine Egyptian Characters, and that the Translation was correct"""
+anthon,tore_refused,EMD 4:11,17,Joseph Knight,believer,,1835,reported,Anthon wrote a favorable note and tore it up when told he could not have the original
+anthon,hoax_declined,EMD 4:377,379,Charles Anthon,outsider,,1834,first-hand,"he judged it ""a trick, perhaps a hoax"" and ""declined"" to give an opinion in writing"
+anthon,hoax_wrote,EMD 4:382,384,Charles Anthon,outsider,,1841,first-hand,"""a mere hoax""; he gave his opinion in writing ""without any hesitation"""
+witnesses,natural,EMD 3:464,472,the eight witnesses,believer,,1829,first-hand,"""we did handle with our hands"" and saw the engravings"
+witnesses,natural,EMD 2:374,375,Martin Harris,believer,Ole A. Jensen,1875,first-hand,they prayed to behold the plates with their natural eyes and an angel appeared
+witnesses,spiritual,EMD 2:260,270,Martin Harris,believer,John A. Clark,1840,first-hand,"""I did not see them as I do that pencil-case, yet I saw them with the eye of faith"""
+witnesses,covered,EMD 2:260,270,Martin Harris,believer,John A. Clark,1840,first-hand,"""at the time they were covered over with a cloth"""
+witnesses,spiritual,EMD 3:20,22,Martin Harris (per Townsend),believer,Jesse Townsend,1833,reported,"he claimed to have seen the plates with ""spiritual eyes"""
+witnesses,spiritual,EMD 2:288,291,Martin Harris (per Burnett),believer,Stephen Burnett,1838,reported,"""he never saw the plates with his natural eyes only in vision or imagination"""
+witnesses,spiritual,EMD 2:542,548,Martin Harris (per Gilbert),believer,John H. Gilbert,1892,reported,"""No, I saw them with a spir[i]tual eye"""
+process,words_appeared,EMD 4:11,18,Joseph Knight,believer,,1835,reported,a sentence appeared in bright letters and would not go away until written correctly
+process,words_appeared,EMD 2:318,321,Martin Harris,believer,Edward Stevenson,1870,first-hand,a sentence remained until it was written correctly
+process,words_appeared,EMD 5:194,196,David Whitmer,believer,,1887,first-hand,"""One character at a time would appear, and under it was the interpretation in English"""
+process,words_appeared,EMD 1:530,530,Emma Smith,believer,Edmund C. Briggs,1916,first-hand,he spelled out names he could not pronounce
+process,study_mind,JSP D&C 9,,Joseph Smith,believer,,1833,first-hand,"""you must study it out in your mind"" before asking whether it is right"

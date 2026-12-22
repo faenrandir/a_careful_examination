@@ -16,7 +16,7 @@ Every answer page has the same parts, in the same order:
 
 1. **The question**, quoted verbatim from [the frozen text](/new-bom-challenge/challenge-text/), with its section and rating.
 2. **A short answer** of at most fifty words.
-3. **The premise.** Many questions assume that a naturalistic explanation must be a conscious hoax, or state a fact that the evidence does not support. This part says what the question assumes and whether [the model](/new-bom-challenge/model/) shares the assumption. Where the model's positions on props would answer differently, this part says so.
+3. **The premise.** Many questions assume that a naturalistic explanation must be a conscious hoax, or state a fact that the evidence does not support. This part says what the question assumes and whether [the model](/new-bom-challenge/model/) shares the assumption. Where the model's positions on props would answer differently, this part says so. The model does not choose among the positions, for reasons given on [the model page](/new-bom-challenge/model/#why-the-model-does-not-choose-one).
 4. **The question's parts**, answered in Huston's order and under his letters.
 5. **The evidence**, with longer material collapsed under a summary line.
 6. **The strongest believing reply**, stated as its proponents state it, and a response to it.
@@ -44,7 +44,7 @@ Each answer receives one rating. A rating judges the answer, not the question: i
 | <span class="rating rating-weak">weak</span> | The answer is possible but not well supported, and on this point the evidence leans toward the believing reading. |
 | <span class="rating rating-pending">pending</span> | The answer has not yet been written. |
 
-The ratings are my own judgments, and each names the evidence that would change it. They will be checked later by a panel of AI models that see the answers without the ratings, following the protocol used in [the analysis of Helen Mar Kimball's sealing](/helen-mar-kimball-eternity-alone/), and any disagreement will be shown on the scorecard.
+The AI model proposed each rating with its reasons and the evidence that would change it, and I reviewed and approved each one. They will be checked later by a panel of AI models that see the answers without the ratings, following the protocol used in [the analysis of Helen Mar Kimball's sealing](/helen-mar-kimball-eternity-alone/), and any disagreement will be shown on the scorecard.
 
 ## Credit and quotation
 

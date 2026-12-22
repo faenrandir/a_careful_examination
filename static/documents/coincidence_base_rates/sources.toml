@@ -1,0 +1,85 @@
+# Downloads (cached, not committed) and the extracts made from them by fetch.py.
+
+[[download]]
+name = "bom.txt"
+url = "https://www.gutenberg.org/cache/epub/17/pg17.txt"
+retrieved = "2026-12-21"
+licence = "public domain (Project Gutenberg)"
+sha256 = "ac4bbea7d6f19905cf10d21465e0f491a41e2dd3cc2a64e9ee622b1f4a7a6882"
+
+[[download]]
+name = "kjv.txt"
+url = "https://www.gutenberg.org/cache/epub/10/pg10.txt"
+retrieved = "2026-12-21"
+licence = "public domain (Project Gutenberg)"
+sha256 = "0204adaed1f25700aa854218cae63c7172228c41088f335e99167a071eed83c0"
+
+[[download]]
+name = "oahspe.txt"
+url = "https://archive.org/download/oahspe-a-new-bible-in-the-words-of-jehovih-1882-edition-john-newbrough-berserker-books/Oahspe%20-%20A%20New%20Bible%20in%20the%20Words%20of%20Jehovih%20%281882%20edition_John%20Newbrough_Berserker%20Books%29_djvu.txt"
+retrieved = "2026-12-21"
+licence = "public domain (published 1882)"
+sha256 = "a22d427cf8ecf1e9d4d7d48167bf3170881e838e39288f8cdec15af0d2b0d8c1"
+
+[[download]]
+name = "strongs.js"
+url = "https://raw.githubusercontent.com/openscriptures/strongs/master/hebrew/strongs-hebrew-dictionary.js"
+retrieved = "2026-12-21"
+licence = "CC BY-SA (Open Scriptures); strongs_roots.csv is shared under the same licence"
+sha256 = "5ce6aeed551c709f49bcfa341cadf2f34bc7599b85d9de9e6ac2ecbf60fc3739"
+
+[[download]]
+name = "YE.zip"
+url = "https://download.geonames.org/export/dump/YE.zip"
+retrieved = "2026-12-21"
+licence = "CC BY 4.0 (GeoNames)"
+sha256 = "dc6838fb65442f8db77d9f9935d20546e5bfb53694b2c07d06276aebcaf7de50"
+
+[[download]]
+name = "OM.zip"
+url = "https://download.geonames.org/export/dump/OM.zip"
+retrieved = "2026-12-21"
+licence = "CC BY 4.0 (GeoNames)"
+sha256 = "b958a4c34c767f883ef063faa576acbc89548e143ff102fc1ddc662966af65a3"
+
+[[download]]
+name = "SA.zip"
+url = "https://download.geonames.org/export/dump/SA.zip"
+retrieved = "2026-12-21"
+licence = "CC BY 4.0 (GeoNames)"
+sha256 = "3ad32f11179c1ebef474ee33b9b65a1219f3efbf107ead7b325a506da64b34c8"
+
+[[download]]
+name = "wikidata egyptian persons (SPARQL)"
+url = "https://query.wikidata.org/sparql"
+retrieved = "2026-12-21"
+licence = "CC0 (Wikidata)"
+sha256 = "1333f6877997738b91e55c56b9c420a4bd3a25c1c7e5aceb44ee9cd232d37c01"
+
+[[file]]
+name = "bom_names.csv"
+sha256 = "b7f7bdcf97a7adafd6cfee591038625cf9a61befceaa5b020e79c0d0816955d8"
+
+[[file]]
+name = "bom_windows.csv"
+sha256 = "7d58a523cc1475b0374f5f76a2bfd5abb0dedb819db903e4e422f43aa653c40e"
+
+[[file]]
+name = "bom_stem_verses.csv"
+sha256 = "78ec85b623ab51e7032673b5ce842f8ffae3764136b35a9001d8fa1c3ea76f4b"
+
+[[file]]
+name = "oahspe_names.csv"
+sha256 = "f8578746fdb8a27fef769edb356275ca71f226e4726787110d72efaa4f8568fa"
+
+[[file]]
+name = "geonames_tokens.tsv"
+sha256 = "29e29e89624725feddf8b00d33b4ed8979ef3d143524b8fe571668a1266f6f98"
+
+[[file]]
+name = "strongs_roots.csv"
+sha256 = "df86269d363a7dfa31081db0ea17f90a40a2c52e628c82593c312fb0a15b58c2"
+
+[[file]]
+name = "egyptian_names.csv"
+sha256 = "db39e2c35f5c38d5d5e8f4d07ae651b256643ea6aa34d4d493b6862dc3f23fb2"

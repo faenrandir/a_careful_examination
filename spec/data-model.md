@@ -138,3 +138,23 @@ eruptions proposed as matches for 3 Nephi 8 with `id`, `volcano`, `eruption`, `y
 `year_to` (negative for BC), `vei`, `date_source`, `date_url`, `proposed_by`, and `proposed_url`.
 The maintainer chose the region (all of Mesoamerica, with Sorenson's model area counted
 separately) and the spans (3000 BC–AD 421 compared, 400 BC–AD 500 animated) on 2026-12-21.
+
+### D.13 — The documentary record of the Book of Mormon's origin
+
+`static/documents/bom_origin_record/` holds `emd_documents.csv` (one row per document in Vogel's
+*Early Mormon Documents*, parsed from its tables of contents by `emd_toc.py`, with the OCR text's
+hash in `emd_sources.toml`; the text itself is cached, not committed), and three hand-edited files:
+`early_documents.csv` (every document dated before 1831, with the year its surviving text was
+made), `claims.csv` (one row per account of an event: topic, claim code, source, speaker, stance,
+year written, first-hand or reported), and `topics.toml` (per topic, its event year, claim codes,
+and the claim pairs that conflict, with any reconciliation proposed). The maintainer chose on
+2026-12-21 to catalogue every document to the end of 1830 and summarize later accounts by topic.
+
+### D.14 — The name base-rate extracts
+
+`static/documents/coincidence_base_rates/` holds the extracts `fetch.py` (§I.16) writes from
+public sources: the Book of Mormon's names not in the King James Bible with their verses and
+verse windows, Oahspe's invented names, GeoNames place-name words for Yemen, Oman, and Saudi Arabia
+with counts near Nihm, Strong's primitive roots, and ancient Egyptian persons from Wikidata. Full
+downloads stay in a git-ignored cache; `sources.toml` records each download's URL, date, and
+SHA-256 and each extract's SHA-256.

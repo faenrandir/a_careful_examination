@@ -1,0 +1,967 @@
+{
+ "book_of_mormon_names": 173,
+ "nahom": {
+  "names_with_three_consonants": 73,
+  "match_in_yemen": 71,
+  "match_in_arabia": 72,
+  "share_match_in_yemen": 97.3,
+  "share_match_in_arabia": 98.6,
+  "match_near_nihm": 67,
+  "share_match_near_nihm": 91.8,
+  "random_share_match_near_nihm": 75.0,
+  "nahom_places_yemen": 42,
+  "nahom_places_arabia": 42,
+  "nahom_places_near_nihm": 34,
+  "median_places_near_nihm": 38,
+  "names_with_more_places_near_nihm": 37,
+  "median_places_yemen": 115,
+  "rank_of_nahom_in_yemen": 55,
+  "random_share_match_in_yemen": 85.2,
+  "random_draws": 15724,
+  "skeleton_space_share_in_yemen": 66.7,
+  "names": [
+   {
+    "name": "Sariah",
+    "skeleton": "SRH",
+    "yemen": 930,
+    "arabia": 1349,
+    "near_nihm": 334
+   },
+   {
+    "name": "Shelem",
+    "skeleton": "SLM",
+    "yemen": 462,
+    "arabia": 778,
+    "near_nihm": 174
+   },
+   {
+    "name": "Shilom",
+    "skeleton": "SLM",
+    "yemen": 462,
+    "arabia": 778,
+    "near_nihm": 174
+   },
+   {
+    "name": "Hagoth",
+    "skeleton": "HGT",
+    "yemen": 412,
+    "arabia": 420,
+    "near_nihm": 20
+   },
+   {
+    "name": "Ammonihah",
+    "skeleton": "MNH",
+    "yemen": 338,
+    "arabia": 422,
+    "near_nihm": 137
+   },
+   {
+    "name": "Amnihu",
+    "skeleton": "MNH",
+    "yemen": 338,
+    "arabia": 422,
+    "near_nihm": 137
+   },
+   {
+    "name": "Mosiah",
+    "skeleton": "MSH",
+    "yemen": 296,
+    "arabia": 350,
+    "near_nihm": 121
+   },
+   {
+    "name": "Seezoram",
+    "skeleton": "SRM",
+    "yemen": 242,
+    "arabia": 333,
+    "near_nihm": 97
+   },
+   {
+    "name": "Sherem",
+    "skeleton": "SRM",
+    "yemen": 242,
+    "arabia": 333,
+    "near_nihm": 97
+   },
+   {
+    "name": "Zeezrom",
+    "skeleton": "SRM",
+    "yemen": 242,
+    "arabia": 333,
+    "near_nihm": 97
+   },
+   {
+    "name": "Zeram",
+    "skeleton": "SRM",
+    "yemen": 242,
+    "arabia": 333,
+    "near_nihm": 97
+   },
+   {
+    "name": "Zoram",
+    "skeleton": "SRM",
+    "yemen": 242,
+    "arabia": 333,
+    "near_nihm": 97
+   },
+   {
+    "name": "Middoni",
+    "skeleton": "MDN",
+    "yemen": 232,
+    "arabia": 372,
+    "near_nihm": 66
+   },
+   {
+    "name": "Chemish",
+    "skeleton": "KMS",
+    "yemen": 221,
+    "arabia": 307,
+    "near_nihm": 127
+   },
+   {
+    "name": "Isabel",
+    "skeleton": "SBL",
+    "yemen": 208,
+    "arabia": 257,
+    "near_nihm": 66
+   },
+   {
+    "name": "Amaron",
+    "skeleton": "MRN",
+    "yemen": 204,
+    "arabia": 271,
+    "near_nihm": 90
+   },
+   {
+    "name": "Ammaron",
+    "skeleton": "MRN",
+    "yemen": 204,
+    "arabia": 271,
+    "near_nihm": 90
+   },
+   {
+    "name": "Ammoron",
+    "skeleton": "MRN",
+    "yemen": 204,
+    "arabia": 271,
+    "near_nihm": 90
+   },
+   {
+    "name": "Amoron",
+    "skeleton": "MRN",
+    "yemen": 204,
+    "arabia": 271,
+    "near_nihm": 90
+   },
+   {
+    "name": "Emron",
+    "skeleton": "MRN",
+    "yemen": 204,
+    "arabia": 271,
+    "near_nihm": 90
+   },
+   {
+    "name": "Moron",
+    "skeleton": "MRN",
+    "yemen": 204,
+    "arabia": 271,
+    "near_nihm": 90
+   },
+   {
+    "name": "Moroni",
+    "skeleton": "MRN",
+    "yemen": 204,
+    "arabia": 271,
+    "near_nihm": 90
+   },
+   {
+    "name": "Siron",
+    "skeleton": "SRN",
+    "yemen": 186,
+    "arabia": 282,
+    "near_nihm": 59
+   },
+   {
+    "name": "Zerin",
+    "skeleton": "SRN",
+    "yemen": 186,
+    "arabia": 282,
+    "near_nihm": 59
+   },
+   {
+    "name": "Mathoni",
+    "skeleton": "MTN",
+    "yemen": 174,
+    "arabia": 221,
+    "near_nihm": 70
+   },
+   {
+    "name": "Shemnon",
+    "skeleton": "SMN",
+    "yemen": 132,
+    "arabia": 218,
+    "near_nihm": 51
+   },
+   {
+    "name": "Lehies",
+    "skeleton": "LHS",
+    "yemen": 131,
+    "arabia": 166,
+    "near_nihm": 49
+   },
+   {
+    "name": "Maher",
+    "skeleton": "MHR",
+    "yemen": 123,
+    "arabia": 186,
+    "near_nihm": 23
+   },
+   {
+    "name": "Zenephi",
+    "skeleton": "SNF",
+    "yemen": 117,
+    "arabia": 168,
+    "near_nihm": 28
+   },
+   {
+    "name": "Zeniff",
+    "skeleton": "SNF",
+    "yemen": 117,
+    "arabia": 168,
+    "near_nihm": 28
+   },
+   {
+    "name": "Mocum",
+    "skeleton": "MKM",
+    "yemen": 116,
+    "arabia": 129,
+    "near_nihm": 77
+   },
+   {
+    "name": "Amaleki",
+    "skeleton": "MLK",
+    "yemen": 115,
+    "arabia": 275,
+    "near_nihm": 52
+   },
+   {
+    "name": "Amlici",
+    "skeleton": "MLK",
+    "yemen": 115,
+    "arabia": 275,
+    "near_nihm": 52
+   },
+   {
+    "name": "Amulek",
+    "skeleton": "MLK",
+    "yemen": 115,
+    "arabia": 275,
+    "near_nihm": 52
+   },
+   {
+    "name": "Melek",
+    "skeleton": "MLK",
+    "yemen": 115,
+    "arabia": 275,
+    "near_nihm": 52
+   },
+   {
+    "name": "Mulek",
+    "skeleton": "MLK",
+    "yemen": 115,
+    "arabia": 275,
+    "near_nihm": 52
+   },
+   {
+    "name": "Muloki",
+    "skeleton": "MLK",
+    "yemen": 115,
+    "arabia": 275,
+    "near_nihm": 52
+   },
+   {
+    "name": "Laman",
+    "skeleton": "LMN",
+    "yemen": 101,
+    "arabia": 125,
+    "near_nihm": 53
+   },
+   {
+    "name": "Lamoni",
+    "skeleton": "LMN",
+    "yemen": 101,
+    "arabia": 125,
+    "near_nihm": 53
+   },
+   {
+    "name": "Lamah",
+    "skeleton": "LMH",
+    "yemen": 99,
+    "arabia": 166,
+    "near_nihm": 25
+   },
+   {
+    "name": "Limhah",
+    "skeleton": "LMH",
+    "yemen": 99,
+    "arabia": 166,
+    "near_nihm": 25
+   },
+   {
+    "name": "Limhi",
+    "skeleton": "LMH",
+    "yemen": 99,
+    "arabia": 166,
+    "near_nihm": 25
+   },
+   {
+    "name": "Jashon",
+    "skeleton": "GSN",
+    "yemen": 94,
+    "arabia": 148,
+    "near_nihm": 30
+   },
+   {
+    "name": "Cohor",
+    "skeleton": "KHR",
+    "yemen": 78,
+    "arabia": 89,
+    "near_nihm": 24
+   },
+   {
+    "name": "Corom",
+    "skeleton": "KRM",
+    "yemen": 78,
+    "arabia": 232,
+    "near_nihm": 26
+   },
+   {
+    "name": "Jeneum",
+    "skeleton": "GNM",
+    "yemen": 77,
+    "arabia": 162,
+    "near_nihm": 42
+   },
+   {
+    "name": "Liahona",
+    "skeleton": "LHN",
+    "yemen": 75,
+    "arabia": 116,
+    "near_nihm": 38
+   },
+   {
+    "name": "Omner",
+    "skeleton": "MNR",
+    "yemen": 74,
+    "arabia": 91,
+    "near_nihm": 34
+   },
+   {
+    "name": "Amgid",
+    "skeleton": "MGD",
+    "yemen": 63,
+    "arabia": 92,
+    "near_nihm": 32
+   },
+   {
+    "name": "Cumeni",
+    "skeleton": "KMN",
+    "yemen": 54,
+    "arabia": 69,
+    "near_nihm": 31
+   },
+   {
+    "name": "Kumen",
+    "skeleton": "KMN",
+    "yemen": 54,
+    "arabia": 69,
+    "near_nihm": 31
+   },
+   {
+    "name": "Luram",
+    "skeleton": "LRM",
+    "yemen": 47,
+    "arabia": 56,
+    "near_nihm": 17
+   },
+   {
+    "name": "Shared",
+    "skeleton": "SRD",
+    "yemen": 46,
+    "arabia": 72,
+    "near_nihm": 8
+   },
+   {
+    "name": "Jarom",
+    "skeleton": "GRM",
+    "yemen": 44,
+    "arabia": 76,
+    "near_nihm": 23
+   },
+   {
+    "name": "Nahom",
+    "skeleton": "NHM",
+    "yemen": 42,
+    "arabia": 42,
+    "near_nihm": 34
+   },
+   {
+    "name": "Nehor",
+    "skeleton": "NHR",
+    "yemen": 39,
+    "arabia": 70,
+    "near_nihm": 11
+   },
+   {
+    "name": "Himni",
+    "skeleton": "HMN",
+    "yemen": 34,
+    "arabia": 51,
+    "near_nihm": 9
+   },
+   {
+    "name": "Sidom",
+    "skeleton": "SDM",
+    "yemen": 34,
+    "arabia": 46,
+    "near_nihm": 7
+   },
+   {
+    "name": "Onidah",
+    "skeleton": "NDH",
+    "yemen": 28,
+    "arabia": 53,
+    "near_nihm": 4
+   },
+   {
+    "name": "Nephihah",
+    "skeleton": "NFH",
+    "yemen": 24,
+    "arabia": 38,
+    "near_nihm": 16
+   },
+   {
+    "name": "Amulon",
+    "skeleton": "MLN",
+    "yemen": 22,
+    "arabia": 24,
+    "near_nihm": 7
+   },
+   {
+    "name": "Manti",
+    "skeleton": "MNT",
+    "yemen": 22,
+    "arabia": 42,
+    "near_nihm": 10
+   },
+   {
+    "name": "Zenock",
+    "skeleton": "SNK",
+    "yemen": 15,
+    "arabia": 22,
+    "near_nihm": 7
+   },
+   {
+    "name": "Aminadi",
+    "skeleton": "MND",
+    "yemen": 12,
+    "arabia": 14,
+    "near_nihm": 4
+   },
+   {
+    "name": "Zenos",
+    "skeleton": "SNS",
+    "yemen": 9,
+    "arabia": 30,
+    "near_nihm": 1
+   },
+   {
+    "name": "Sebus",
+    "skeleton": "SBS",
+    "yemen": 8,
+    "arabia": 14,
+    "near_nihm": 0
+   },
+   {
+    "name": "Angola",
+    "skeleton": "NGL",
+    "yemen": 7,
+    "arabia": 30,
+    "near_nihm": 0
+   },
+   {
+    "name": "Antum",
+    "skeleton": "NTM",
+    "yemen": 7,
+    "arabia": 16,
+    "near_nihm": 4
+   },
+   {
+    "name": "Ablom",
+    "skeleton": "BLM",
+    "yemen": 4,
+    "arabia": 18,
+    "near_nihm": 0
+   },
+   {
+    "name": "Jacom",
+    "skeleton": "GKM",
+    "yemen": 4,
+    "arabia": 4,
+    "near_nihm": 4
+   },
+   {
+    "name": "Abinadi",
+    "skeleton": "BND",
+    "yemen": 2,
+    "arabia": 3,
+    "near_nihm": 0
+   },
+   {
+    "name": "Paanchi",
+    "skeleton": "PNK",
+    "yemen": 0,
+    "arabia": 0,
+    "near_nihm": 0
+   },
+   {
+    "name": "Pachus",
+    "skeleton": "PKS",
+    "yemen": 0,
+    "arabia": 1,
+    "near_nihm": 0
+   }
+  ]
+ },
+ "jershon": {
+  "names_tested": 148,
+  "inherit_stem_verses": 82,
+  "verses": 6549,
+  "names_with_a_fitting_root": 72,
+  "names_with_pun": 20,
+  "share_with_pun": 13.5,
+  "shuffled_mean_share": 10.6,
+  "shuffled_95": [
+   6.8,
+   14.9
+  ],
+  "shuffled_share_at_least_real": 0.113,
+  "jershon": [
+   "H3423:consu/inher/poor"
+  ],
+  "examples": {
+   "Amaleki": [
+    "H4427:hence/surel"
+   ],
+   "Amalickiah": [
+    "H4427:queen"
+   ],
+   "Amlici": [
+    "H4454:separ"
+   ],
+   "Amnihu": [
+    "H4487:appoi"
+   ],
+   "Amulek": [
+    "H4427:begin/consu/surel",
+    "H4454:witho"
+   ],
+   "Antionum": [
+    "H5414:appoi/count"
+   ],
+   "Cezoram": [
+    "H7114:trans"
+   ],
+   "Cumeni": [
+    "H5567:desig"
+   ],
+   "Helaman": [
+    "H1986:beat/break/smite",
+    "H2492:firml/recov"
+   ],
+   "Jershon": [
+    "H3423:consu/inher/poor"
+   ],
+   "Korihor": [
+    "H3738:open",
+    "H7136:happe/speed"
+   ],
+   "Melek": [
+    "H4427:hence"
+   ],
+   "Mosiah": [
+    "H4529:consu",
+    "H4886:conse"
+   ],
+   "Mulek": [
+    "H4427:begin"
+   ],
+   "Nahom": [
+    "H5098:mourn"
+   ],
+   "Sherrizah": [
+    "H8324:enemy"
+   ],
+   "Shilom": [
+    "H7999:able/prosp"
+   ],
+   "Teomner": [
+    "H2934:secre"
+   ],
+   "Zarahemla": [
+    "H2219:compa/scatt/sprea",
+    "H2224:appea/soon"
+   ],
+   "Zemnarihah": [
+    "H2163:appoi"
+   ]
+  }
+ },
+ "egyptian": {
+  "egyptian_skeletons": 499,
+  "bom": {
+   "tested": 141,
+   "exact": 10,
+   "near": 102,
+   "share_exact": 7.1,
+   "share_near": 72.3,
+   "exact_ci": [
+    3.9,
+    12.6
+   ],
+   "near_ci": [
+    64.4,
+    79.1
+   ],
+   "matches": {
+    "Abinadi": "Bebiankh",
+    "Abinadom": "Bebnum",
+    "Ablom": "Bebnum",
+    "Amaleki": "Merka",
+    "Amaron": "Merka",
+    "Amgid": "Djede",
+    "Aminadi": "Khendu",
+    "Amlici": "Merka",
+    "Ammaron": "Merka",
+    "Ammonihah": "Medineh",
+    "Ammoron": "Merka",
+    "Amnihu": "Medineh",
+    "Amoron": "Merka",
+    "Amulek": "Merka",
+    "Amulon": "Selene",
+    "Antiomno": "Nebamun",
+    "Antionum": "Inykhnum",
+    "Antiparah": "Nespereh",
+    "Antipus": "Nechepsos",
+    "Antum": "Mutemwiya",
+    "Cezoram": "Khasehemwy",
+    "Chemish": "Kamose",
+    "Cohor": "Yakubher",
+    "Comnor": "Achamonrau",
+    "Corianton": "Akhenaten",
+    "Corihor": "Herihor",
+    "Corom": "Yakbim",
+    "Cumeni": "Hemiunu",
+    "Cumenihah": "Achamonrau",
+    "Cumorah": "Khamure",
+    "Emron": "Merka",
+    "Giddianhi": "Medineh",
+    "Giddonah": "Medineh",
+    "Hagoth": "Djet",
+    "Helaman": "Hemiunu",
+    "Heshlon": "Hasan",
+    "Himni": "Hemiunu",
+    "Isabel": "Double",
+    "Jacom": "Sekhem",
+    "Jashon": "Gautseshen",
+    "Jeneum": "Bebnum",
+    "Jershon": "Gautseshen",
+    "Kimnor": "Achamonrau",
+    "Kishkumen": "Khasekhemwy",
+    "Korihor": "Herihor",
+    "Kumen": "Hemiunu",
+    "Kumenonhi": "Achamonrau",
+    "Lachoneus": "Chensu",
+    "Laman": "Hemiunu",
+    "Lamoni": "Hemiunu",
+    "Lehies": "Lagus",
+    "Lehonti": "Henuttawy",
+    "Maher": "Maaibre",
+    "Manti": "Manetho",
+    "Mathoni": "Meketaten",
+    "Mathonihah": "Medineh",
+    "Melek": "Merka",
+    "Middoni": "Medineh",
+    "Mocum": "Mutemwiya",
+    "Moriancumer": "Merankhre",
+    "Morianton": "Manethon",
+    "Moriantum": "Merneith",
+    "Mormon": "Hormeni",
+    "Moron": "Merka",
+    "Moroni": "Merka",
+    "Moronihah": "Medineh",
+    "Mosiah": "Imiseba",
+    "Mulek": "Merka",
+    "Muloki": "Merka",
+    "Nahom": "Neheb",
+    "Nehor": "Neheri",
+    "Nehors": "Horus",
+    "Nephihah": "Neferure",
+    "Omner": "Webenra",
+    "Paanchi": "Piankhi",
+    "Pachus": "Necos",
+    "Pacumeni": "Penamon",
+    "Sariah": "Qareh",
+    "Seantum": "Senebmiu",
+    "Sebus": "Khababash",
+    "Seezoram": "Sekhem",
+    "Shared": "Saurid",
+    "Shelem": "Sekhem",
+    "Shemlon": "Selene",
+    "Shemnon": "Siamun",
+    "Sherem": "Sekhem",
+    "Sherrizah": "Soris",
+    "Shilom": "Sekhem",
+    "Sidom": "Sekhem",
+    "Siron": "Caesarion",
+    "Teancum": "Tutankhamun",
+    "Teomner": "Achamonrau",
+    "Tubaloth": "Takelot",
+    "Zeezrom": "Sekhem",
+    "Zemnarihah": "Semenre",
+    "Zenephi": "Snaaib",
+    "Zeniff": "Snaaib",
+    "Zenock": "Shoshenq",
+    "Zenos": "Phanes",
+    "Zeram": "Sekhem",
+    "Zerin": "Caesarion",
+    "Zoram": "Sekhem"
+   },
+   "by_length": {
+    "3": [
+     73,
+     8,
+     65
+    ],
+    "4": [
+     43,
+     2,
+     30
+    ],
+    "5": [
+     25,
+     0,
+     7
+    ]
+   }
+  },
+  "oahspe": {
+   "tested": 169,
+   "exact": 16,
+   "near": 120,
+   "share_exact": 9.5,
+   "share_near": 71.0,
+   "exact_ci": [
+    5.9,
+    14.8
+   ],
+   "near_ci": [
+    63.8,
+    77.3
+   ],
+   "matches": {
+    "Abarom": "Bebnum",
+    "Aclon": "Achillas",
+    "Agoquim": "Sekhem",
+    "Aguaadica": "Eurydice",
+    "Ahamic": "Hemiunu",
+    "Ailkin": "Falcon",
+    "Alawatcha": "Auletes",
+    "Anakaron": "Unknown",
+    "Anuhasaj": "Nehesy",
+    "Aribania": "Nebennu",
+    "Ateiniv": "Amenneb",
+    "Autevat": "Nebet",
+    "Betatis": "Hatasou",
+    "Bing": "Bebiankh",
+    "Chesota": "Kashta",
+    "Ching": "Khendu",
+    "Craoshivi": "Yakareb",
+    "Eawahtah": "Ahhotep",
+    "Egoquim": "Sekhem",
+    "Elaban": "Nebennu",
+    "Emuts": "Muthis",
+    "Ennochissa": "Necos",
+    "Esfoma": "Suphis",
+    "Eskra": "Sakir",
+    "Etchessa": "Tachaos",
+    "Eticene": "Unknown",
+    "Evasan": "Hasan",
+    "Fiatisi": "Phanes",
+    "Fonece": "Bebiankh",
+    "Fonecean": "Falcon",
+    "Fung": "Finger",
+    "Gessica": "Physco",
+    "Ghans": "Wadjenes",
+    "Gitchee": "Agathoclea",
+    "Goomatchala": "Agathoclea",
+    "Gops": "Egypt",
+    "Haing": "Hedj",
+    "Haotsaiti": "Hatasou",
+    "Hapacha": "Hsekiu",
+    "Hapsendi": "Hapuseneb",
+    "Harivya": "Heqaib",
+    "Hatuas": "Hatasou",
+    "Haugun": "Hemiunu",
+    "Hautuon": "Hemiunu",
+    "Heng": "Hedj",
+    "Hest": "Henuttawy",
+    "Hicuest": "Kashta",
+    "Hirto": "Henuttawy",
+    "Hochedowa": "Heqaib",
+    "Honga": "Hedj",
+    "Hors": "Horus",
+    "Horub": "Heqaib",
+    "Hovin": "Wahibre",
+    "Howts": "Hatasou",
+    "Hyarh": "Herihor",
+    "Ihins": "Phanes",
+    "Ihuans": "Phanes",
+    "Ipseogee": "Paser",
+    "Izaracha": "Sharek",
+    "Jaffeth": "Gaumata",
+    "Jenovin": "Nebennu",
+    "Jerub": "Yakareb",
+    "Konas": "Chensu",
+    "Leotonas": "Lathyros",
+    "Licut": "Baqet",
+    "Lowtsin": "Gautseshen",
+    "Luthag": "Auletes",
+    "Lutz": "Auletes",
+    "Maitraias": "Lathyros",
+    "Maksabi": "Imiseba",
+    "Mazpa": "Imiseba",
+    "Misata": "Khaemwaset",
+    "Nadar": "Dendera",
+    "Nista": "Kashta",
+    "Obsod": "Bardiya",
+    "Olegalla": "Lagus",
+    "Ongwees": "Lagus",
+    "Oralites": "Auletes",
+    "Ormazp": "Ramesses",
+    "Oteson": "Gautseshen",
+    "Penoto": "Henuttawy",
+    "Petoris": "Lathyros",
+    "Rabec": "Nebka",
+    "Ranha": "Raneb",
+    "Rapon": "Arsinoe",
+    "Romsat": "Khaemwaset",
+    "Rowtsag": "Arts",
+    "Samati": "Gaumata",
+    "Sanc": "Shoshenq",
+    "Saphah": "Suphis",
+    "Sapuan": "Sekhen",
+    "Seiang": "Snaaib",
+    "Shalam": "Sekhem",
+    "Shang": "Snaaib",
+    "Sheing": "Snaaib",
+    "Sortiv": "Kheretheb",
+    "Subdga": "Senedj",
+    "Sudga": "Hedj",
+    "Syaythaha": "Satiah",
+    "Taenas": "Phanes",
+    "Takuspe": "Tachaos",
+    "Thoanactus": "Tutankhaten",
+    "Thulis": "Achillas",
+    "Tojak": "Iytjenu",
+    "Turbe": "Yakareb",
+    "Tzeyot": "Kashta",
+    "Vanaiti": "Baqet",
+    "Varsa": "Bikheris",
+    "Vazista": "Baqet",
+    "Vind": "Bebiankh",
+    "Vindyu": "Bebiankh",
+    "Vivanho": "Bebiankh",
+    "Wartz": "Arts",
+    "Wedojain": "Djede",
+    "Xaian": "Hasan",
+    "Yokovrana": "Cheophren",
+    "Yotahiza": "Nehesy",
+    "Yussamis": "Shemsu",
+    "Zeredho": "Saurid",
+    "Zerl": "Aperel"
+   },
+   "by_length": {
+    "3": [
+     100,
+     16,
+     97
+    ],
+    "4": [
+     37,
+     0,
+     20
+    ],
+    "5": [
+     32,
+     0,
+     3
+    ]
+   },
+   "standardized_exact": 8.3,
+   "standardized_near": 68.4
+  },
+  "pseudo": {
+   "tested": 1765,
+   "exact": 132,
+   "near": 949,
+   "share_exact": 7.5,
+   "share_near": 53.8,
+   "exact_ci": [
+    6.3,
+    8.8
+   ],
+   "near_ci": [
+    51.4,
+    56.1
+   ],
+   "by_length": {
+    "3": [
+     553,
+     109,
+     495
+    ],
+    "4": [
+     570,
+     21,
+     370
+    ],
+    "5": [
+     642,
+     2,
+     84
+    ]
+   },
+   "standardized_exact": 11.4,
+   "standardized_near": 68.5
+  },
+  "four": {
+   "Korihor": {
+    "skeleton": "KRHR",
+    "match": "Herihor"
+   },
+   "Paanchi": {
+    "skeleton": "PNK",
+    "match": "Piankhi"
+   },
+   "Pahoran": {
+    "skeleton": "PHRN",
+    "match": ""
+   },
+   "Pacumeni": {
+    "skeleton": "PKMN",
+    "match": "Penamon"
+   }
+  }
+ }
+}

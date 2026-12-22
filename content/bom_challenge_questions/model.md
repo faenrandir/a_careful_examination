@@ -52,7 +52,31 @@ The positions agree on the base, and for most of the fifty questions they give t
 
 Evidence that bears on the range includes the made [plate replicas](/how-could-joseph-smith-created-plates/) that match the described weight and appearance, the controlled circumstances under which the plates were shown, and the visionary character of several witnesses' accounts.
 
-**Which position is best.** After all fifty answers are complete, a closing section on this page will weigh the evidence across them and name the position that fits it best.
+### How the positions read the questions where they differ
+
+| Question | P1, deliberate deceiver | P2 and P3, utilitarian or reluctant believer | P4, believer in the props' power |
+|---|---|---|---|
+| [14](/new-bom-challenge/q14/), scribes | The scribes were deceived or complicit for months | The scribes needed only to share his belief | As P2 and P3 |
+| [15](/new-bom-challenge/q15/), the hat | A performance borrowed from treasure seeking | A familiar ritual framing an inspiration he believed real | He believed he saw the words in the stone |
+| [18](/new-bom-challenge/q18/), the plates | An object made or obtained to deceive | An object made to stand for a record he believed revealed | An object he came to regard as the plates themselves |
+| [21](/new-bom-challenge/q21/), no confession | He alone knew, and the others were deceived | Only he knew how the object was made | As P2 and P3, and he regarded it as the plates |
+| [26](/new-bom-challenge/q26/), the witnesses | They were deceived | They handled a stand-in he believed justified | They and he experienced the object as the plates |
+| [29](/new-bom-challenge/q29/), Emma Smith | He deceived her | She was mistaken only about the object | They both regarded it as the plates |
+| Character and motive ([1](/new-bom-challenge/q01/)–[3](/new-bom-challenge/q03/), [10](/new-bom-challenge/q10/)–[12](/new-bom-challenge/q12/), [44](/new-bom-challenge/q44/)–[46](/new-bom-challenge/q46/), [48](/new-bom-challenge/q48/)) | Requires a fraud sustained against his evident belief | Fits his devotion and his persistence without profit | Fits them equally |
+
+P1 strains most: it needs a sincere believer to act as an unbelieving fraud for years, and the character questions count against it. P2, P3, and P4 each fit the answers about equally. P4 asks the most of Smith's psychology, since he must come to experience a made object as an ancient record, and P2 asks the most of his ethics, since he must judge that deception served the truth. Taves documents the first kind of experience and Vogel argues for the second.
+
+### Why the model does not choose one
+
+The model does not name a best position, for three reasons.
+
+1. **The record of the events cannot decide.** The positions differ on matters such as whether Smith looked at the plates, whether the witnesses handled them uncovered or saw them in vision, and what Smith believed about the object. On each of these the surviving accounts are few, mostly written decades later, and contradictory, with first-hand accounts on both sides ([the documentary record of the Book of Mormon's origin](/documentary-record-of-book-of-mormon-origins/)). A choice among the positions would be a choice of which accounts to trust, which the documents do not settle.
+2. **Scoring the positions against these fifty questions would fit the model to the challenge.** The questions were chosen by a believer to make a natural explanation look hard. A position chosen because it answers them best would be tuned to that selection, and its fit would measure the questions as much as the evidence.
+3. **The conclusion does not depend on the choice.** The case against an ancient origin rests on the base: the text's modern composition and the absence of evidence that Smith could translate. Every position accepts the base, so the choice among them changes how Smith is understood, not whether the book is a translation.
+
+### What would decide among them
+
+Evidence that does not depend on late memory would discriminate: a document from 1827 to 1830 describing how the object was made or obtained, an account from those years by someone who saw the plates uncovered, or a contemporary statement by Smith about what he believed the object to be. None is known. Until such evidence appears, the positions remain a range, and the answers state how each reads the questions on which they differ.
 
 ## What the base predicts
 

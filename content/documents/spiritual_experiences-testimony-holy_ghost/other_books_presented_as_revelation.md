@@ -99,7 +99,7 @@ Of the 22 links, 10 work, 2 more were working in recent captures, 3 could not be
 
 ## How this page was made
 
-This page was drafted by an AI model (Claude, Anthropic) at my request, from my 2016 post and from [a 2022 comment](https://www.reddit.com/r/mormon/comments/yyzo67/_/ix1pvaz/) that listed several of these books. The model checked every link on the page on 21 December 2026, by the methods described in the previous section, and it found the books added since 2016 by searching for them. It drew on these compilations:
+This page was drafted by an AI model (Claude, Anthropic) at my request, from my 2016 post and from [a 2022 comment](https://www.reddit.com/r/mormon/comments/yyzo67/_/ix1pvaz/) that listed several of these books, and I reviewed it on 21 December 2026. The model checked every link on the page on 21 December 2026, by the methods described in the previous section, and it found the books added since 2016 by searching for them. It drew on these compilations:
 
 * my 2016 post, linked above;
 * FAIR's list of "Forgeries and folklore," which includes the [Mentinah Papers](https://www.fairlatterdaysaints.org/answers/The_Mentinah_Papers) and [Berger's *Sealed Book of Mormon*](https://www.fairlatterdaysaints.org/answers/The_Sealed_Book_of_Mormon_by_Mauricio_Berger);

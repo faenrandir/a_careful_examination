@@ -1,0 +1,112 @@
++++
+title = "How Often Do Book of Mormon Names Match by Chance? Base Rates for Nahom, Jershon, and the Egyptian Names"
+path = "/base-rates-for-book-of-mormon-name-coincidences/"
+updated = "2026-12-21"
+description = "Three arguments for the Book of Mormon's antiquity rest on a name matching something outside the text. This page measures how often the book's other names produce matches of the same kind, with reproducible scripts and public data."
+[taxonomies]
+categories = [
+    "book-of-mormon",
+    "apologetics-responses",
+]
+tags = [
+    "analysis",
+    "book-of-mormon",
+    "book-of-mormon-historicity",
+]
+
+[extra]
+type = "analysis"
+featured = false
+importance = 5
+
++++
+
+**In brief.** Three arguments for the Book of Mormon's antiquity rest on a name that matches something outside the text: Nahom matches the tribal name NHM in Yemen, Jershon matches a Hebrew root meaning "to inherit," and names such as Paanchi and Korihor resemble Egyptian names. An argument of this kind needs a base rate: how often the book's other names produce a match of the same kind. This page measures it for each argument, applying the same rule to every name. Of the 73 names with three consonants, as NHM has, 67 (92%) match a place name within 150 km of the Nihm region, and NHM has fewer matching places than half of them. Of 148 names tested against Hebrew roots, 20 (13.5%) have a "pun," a meaning of a fitting root in the surrounding verses; Jershon and Nahom are among them. When the names' verses are shuffled among the names, 10.6% have one (95% of shuffles fall between 6.8% and 14.9%). Seven percent of the book's names have the consonant skeleton of an ancient Egyptian person's name, against 8% of the invented names in Oahspe (1882), a nineteenth-century scripture, and 11% of names generated at random from the Book of Mormon's own letter patterns. Each correspondence is of a kind that chance supplies often. The tests do not measure the other evidence these arguments use, such as the date of the inscriptions that bear the name NHM.
+
+## 1. The arguments
+
+**Nahom.** The Book of Mormon names "the place which was called Nahom," where Ishmael was buried on the journey through Arabia ([1 Nephi 16:34](https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=eng&id=p34#p34)). Altars from the Barʾan temple near Marib in Yemen, dated to the seventh or sixth century BC, carry the tribal name NHM, and a district called Nihm lies northeast of Sanaa. Believing scholars regard this as the strongest archaeological evidence for the book ([Aston 2001](https://scholarsarchive.byu.edu/jbms/vol10/iss2/9); [the evidence and the replies, on this site](/nhm-nahom-resources/)).
+
+**Jershon.** The Nephites gave "the land of Jershon … unto our brethren for an inheritance" ([Alma 27:22](https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/27?lang=eng&id=p22#p22)). Stephen Ricks and Matthew Bowen derive the name from the Hebrew root *yrš*, "to take possession of" or "to inherit," and read the verse as a pun ([KnoWhy](https://knowhy.bookofmormoncentral.org/knowhy/why-was-jershon-called-a-land-of-inheritance)).
+
+**Egyptian names.** Hugh Nibley compared Korihor with Herihor, Paanchi with Piankhi, Pahoran with Pa-her-an, and Pacumeni with Pakamen, among others ([the comparisons and the alternatives, on this site](/response-to-light-and-truth-letter-linguistic-evidence/#names-in-the-book-of-mormon)).
+
+Each argument says that a correspondence would be improbable if the book were a nineteenth-century composition. The New Book of Mormon Challenge asks about all three (questions [34](/new-bom-challenge/q34/), [35](/new-bom-challenge/q35/), and [36](/new-bom-challenge/q36/)), and its author has criticized answers that call such correspondences coincidences without measuring them ([the coincidence ledger](/new-bom-challenge/coincidences/)). The way to measure a coincidence of this kind is to ask the same question of every name in the book and count how often the answer is yes.
+
+## 2. Data and method
+
+All data are public, and a script downloads each source and records its SHA-256 (Section 8).
+
+| Source | Used for |
+|---|---|
+| The Book of Mormon ([Project Gutenberg #17](https://www.gutenberg.org/ebooks/17)), 6,549 verses | The names and their verses |
+| The King James Bible ([Project Gutenberg #10](https://www.gutenberg.org/ebooks/10)) | Excluding names found in the Bible |
+| [GeoNames](https://www.geonames.org/) place names for Yemen, Oman, and Saudi Arabia (141,600 places, CC BY 4.0) | Nahom |
+| Strong's Hebrew dictionary, [Open Scriptures edition](https://github.com/openscriptures/strongs) (1,395 entries marked "a primitive root," CC BY-SA) | Jershon |
+| Wikidata: every person who was a citizen of ancient Egypt, held the office of pharaoh, or has a name recorded in Egyptian (745 people) | Egyptian names |
+| Oahspe (1882 text, Internet Archive OCR) | A control set of invented names |
+
+**The names.** A Book of Mormon name, here, is a capitalized word that never appears in lower case in the book and appears nowhere in the King James Bible. Gentilic forms (*Nephite*, *Lamanitish*) are dropped when their stem is a name, and three capitalized English words that the rule lets through (*Savior*, *Imagining*, *Deniest*) are removed. The rule gives 173 names. Earlier counts of about 188 non-biblical names include gentilic forms and names that the King James Bible spells differently.
+
+**Consonant skeletons.** Two of the tests compare names by their consonants, as Semitic writing does. A skeleton drops vowels, *w*, *y*, and the Arabic *ʿayn* and *hamza*, and treats as one consonant the sounds that transliteration or the arguments themselves treat as one: *h* with its Arabic and Hebrew counterparts, *k* with *c*, *q*, *ch*, and *kh*, *s* with *z* and *sh*, *t* with *th*, *b* with *v*, and *g* with *j*. Repeated consonants count once. *Nahom* and *Nihm* both have the skeleton NHM, and *Jershon* and *Gershon* both have GRSN.
+
+## 3. Nahom
+
+**Test.** For each Book of Mormon name whose skeleton has exactly three consonants, count the places within 150 km of the centre of the Nihm district (GeoNames, 15.75° N, 44.57° E) whose names, in any Latin-script form GeoNames records, contain a word with the same skeleton. Compare with skeletons drawn at random from the consonant frequencies of the book's names.
+
+<figure><img src="{{ get_url(path="/documents/coincidence_base_rates/fig1_nahom.svg") }}" alt="A bar chart of the 73 Book of Mormon names with three-consonant skeletons, grouped by how many places within 150 km of Nihm have a name word with the same skeleton: 6 names have none, 10 have 1 to 9, 23 have 10 to 49, 27 have 50 to 99, and 7 have 100 or more. The 10 to 49 bar is highlighted as containing Nahom, with 34 places."><figcaption><b>Figure 1.</b> The 73 Book of Mormon names whose consonant skeleton has three consonants, by the number of places within 150 km of the Nihm district whose names contain a word with the same skeleton. Nahom (NHM, 34 places) falls in the highlighted bar. Data: <code>geonames_tokens.tsv</code>, <code>bom_names.csv</code>; numbers in <code>stats.json</code>.</figcaption></figure>
+
+**Result.** Of the 73 names, 67 (92%) match at least one place within 150 km of Nihm, and 71 (97%) match a place somewhere in Yemen. NHM matches 34 places near Nihm; the median for the 73 names is 38, and 37 names have more matches than NHM. Random three-consonant skeletons match a place near Nihm 75% of the time. Sariah (SRH) matches 334 places, Shilom and Shelem (SLM, the root of *salaam*) 174, and Mosiah (MSH) 121.
+
+**What it shows.** If the Book of Mormon had named the burial place with almost any other of its three-consonant names, a place with that skeleton would exist in the same region today. The test cannot hold *h* and *ḥ* apart, because most GeoNames transliterations do not; that is the latitude the Nahom argument itself takes, since the inscribed name has *h* and the Hebrew root for "mourn" has *ḥ* (question [35](/new-bom-challenge/q35/)). What the test does not measure is the evidence beyond the consonants: that NHM is attested as a tribal name on altars from about Lehi's time, and that the text's turn "nearly eastward" from Nahom ([1 Nephi 17:1](https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=eng&id=p1#p1)) fits a route from that region to the coast of Oman. Modern place names are not ancient tribal names, and the rate at which a three-consonant name is attested in pre-Islamic inscriptions of the region is not measured here.
+
+## 4. Jershon
+
+**Test.** For each name, map its first three consonants to the Hebrew letters they could represent (for example *j* to *y* or *g*, and *s* to *s*, *š*, *ṣ*, or *z*) and find the primitive roots in Strong's dictionary that fit. A name has a "pun" when a word from one of those roots' English definitions occurs in a verse where the name occurs or in the verse on either side. To count only distinctive words, as "inherit" is, a definition word counts only if it occurs in no more verses than "inherit" (82 of the 6,549 verses, counting words by their first five letters). The comparison shuffles the names' verses among the names 2,000 times, keeping each name's fitting roots, and repeats the count.
+
+<figure><img src="{{ get_url(path="/documents/coincidence_base_rates/fig2_jershon.svg") }}" alt="Two horizontal bars. Names in their own verses: 13.5% have a Hebrew-root pun nearby. Names with verses shuffled at random: 10.6%, with a range bar from 6.8% to 14.9% covering 95% of shuffles; the 13.5% value lies inside that range."><figcaption><b>Figure 2.</b> The share of the 148 testable Book of Mormon names that have a Hebrew-root "pun" in their own verses or the verse on either side, and the same share when each name is given another name's verses at random (mean and the range covering 95% of 2,000 shuffles). Data: <code>strongs_roots.csv</code>, <code>bom_windows.csv</code>, <code>bom_stem_verses.csv</code>; numbers in <code>stats.json</code>.</figcaption></figure>
+
+**Result.** Of 148 names with at least three consonants, 72 fit at least one primitive root, and 20 (13.5%) have a pun by this rule. The method finds the two puns believing scholars propose: Jershon with *yārash* ("inherit") and Nahom with *nāham* (whose King James renderings include "mourn"). It also finds, among others, Amalickiah with *mālak* ("reign") near "queen," Helaman with *hālam* ("smite") near "smite," Shilom with *shālam* ("be safe," "prosper") near "prosper," and Zarahemla with *zārāh* ("scatter") near "scatter." With the verses shuffled, 10.6% of names have a pun on average, and 11% of shuffles give a share at least as high as the real one.
+
+**What it shows.** Puns of the Jershon kind turn up for about one name in nine whatever verses the name stands in, because Hebrew roots are short, many English words gloss them, and the Book of Mormon's vocabulary is repetitive. The book has about four more than the shuffles predict, which is within the range of chance. The test cannot show that no name was chosen for its meaning, and an author who knew the meanings of biblical names could produce a few such puns; it shows that the existence of puns is not evidence of Hebrew authorship.
+
+## 5. Egyptian names
+
+**Test.** A name resembles an Egyptian name when its skeleton (of at least three consonants) is the same as the skeleton of a word in the English name or alias of an ancient Egyptian person in Wikidata, or, under a looser rule, differs from it by one consonant. The same test is applied to two control sets: the 372 invented names of Oahspe, a scripture that John Ballou Newbrough published in 1882 as written under the direction of angels, after the names it borrows from real people, places, and deities (Osiris, Thoth, Zarathustra) are removed; and 2,000 names generated at random from the letter sequences of the Book of Mormon's own names. Because short skeletons match more easily, the control rates are reweighted to the Book of Mormon's mix of skeleton lengths.
+
+<figure><img src="{{ get_url(path="/documents/coincidence_base_rates/fig3_egyptian.svg") }}" alt="Grouped bars for two rules. Same consonant skeleton: Book of Mormon names 7%, Oahspe invented names 8%, names generated from Book of Mormon letter patterns 11%. Skeleton within one consonant: 72%, 68%, and 68%."><figcaption><b>Figure 3.</b> The share of names that resemble the name of an ancient Egyptian person in Wikidata, for the Book of Mormon's names (141 with at least three consonants), the invented names of Oahspe (169), and 2,000 names generated from the Book of Mormon's letter patterns (1,765), under two rules. The control shares are reweighted to the Book of Mormon's mix of skeleton lengths. Data: <code>egyptian_names.csv</code>, <code>oahspe_names.csv</code>, <code>bom_names.csv</code>; numbers in <code>stats.json</code>.</figcaption></figure>
+
+**Result.** Ten Book of Mormon names (7.1%) have the skeleton of an Egyptian name: Paanchi (Piankhi), Chemish (Kamose), Himni (Hemiunu), Manti (Manetho), Nehor (Neheri), Shemnon (Siamun), Zenock (Shoshenq), Shared (Saurid), and Comnor and Kimnor (Achamonrau). Under the looser rule, 102 (72%) resemble one, Korihor (Herihor) and Pacumeni (Penamon) among them. Oahspe's invented names match at 8.3% and 68%, and the generated names at 11.4% and 68%. Pahoran matches no name in the list; Nibley's comparison, Pa-her-an, is not among Wikidata's names.
+
+**What it shows.** Book of Mormon names resemble Egyptian names no more often than names invented by another nineteenth-century writer, or names made at random from the Book of Mormon's own sounds. Resemblances like Paanchi and Piankhi are what a large set of names produces against a large set of Egyptian names. This test does not address the argument from the cluster of *pa-* names in Helaman 1; question [34](/new-bom-challenge/q34/) discusses it.
+
+## 6. What the tests show
+
+| Argument | Book of Mormon rate | Chance or control rate |
+|---|---|---|
+| A three-consonant name matches a place within 150 km of Nihm | 92% of names (67 of 73) | 75% of random skeletons |
+| A name has a Hebrew-root pun in its surrounding verses | 13.5% of names (20 of 148) | 10.6% with verses shuffled (95% range 6.8–14.9%) |
+| A name has the skeleton of an Egyptian person's name | 7.1% (10 of 141) | 8.3% Oahspe; 11.4% generated names |
+
+In all three tests the correspondence the argument offers is a common one. NHM is an ordinary three-consonant skeleton in Yemen, Jershon's pun is one of about twenty of its kind, and the Egyptian resemblances occur as often in invented names. Where an argument also rests on other evidence (for Nahom, the date of the altars and the eastward turn), that evidence has to carry the argument, because the name match alone is expected.
+
+## 7. Limits
+
+* **The rules are one choice among many.** Another skeleton rule, radius, frequency threshold, or set of Egyptian names would give other rates. The rules are applied to every name alike, which is what a base rate needs. Two were revised after the first results, to bring the tests closer to the arguments: the Nahom test first counted places anywhere in Yemen (97% of names matched), and the Egyptian test first compared unweighted rates and treated the looser rule as the main one (7.1% for the Book of Mormon, 9.5% for Oahspe, and 7.5% for generated names under the exact rule). Neither revision changed the conclusion.
+* **Modern place names.** GeoNames records names in use now, with many spellings, and some are duplicates. The test measures how common a skeleton is in the region's names, not whether a tribe of that name existed in the sixth century BC.
+* **Strong's dictionary** is a nineteenth-century work whose "primitive roots" and glosses are dated. The shuffle comparison uses the same roots and glosses for real and shuffled verses, so their age affects both equally.
+* **Wikidata's Egyptian names** come in English forms of uneven origin, including Greek forms (Manetho, Necos) and modern scholarly spellings; Book of Mormon scholars compare names with a broader set of attested names than Wikidata holds. The Oahspe names come from OCR and may keep a few errors.
+* **The pun test counts a name once** however many puns it has, and does not judge whether a pun fits the narrative. A reader may find Jershon's fit closer than Helaman's; the test does not measure that judgment.
+
+## 8. How to reproduce
+
+The data and figures are in [`static/documents/coincidence_base_rates/`](https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/coincidence_base_rates), and the scripts in [`analysis/coincidence_base_rates/`](https://github.com/faenrandir/a_careful_examination/tree/main/analysis/coincidence_base_rates).
+
+```
+python3 analysis/coincidence_base_rates/fetch.py      # download the sources and write the extracts
+uv run analysis/coincidence_base_rates/analyze.py     # compute stats.json and draw the figures
+```
+
+`fetch.py` downloads the texts, GeoNames, Strong's dictionary, and the Wikidata query, keeps the full downloads in a cache that is not committed, and writes small extracts (the names and their verses, the place-name words, the primitive roots, and the Egyptian names), recording each download's address, date, and SHA-256 and each extract's SHA-256 in `sources.toml`. `analyze.py` reads only the extracts and uses fixed random seeds, so it reproduces the figures and numbers exactly; `figures.sha256` records the hash of the inputs and of every output. The data were retrieved on 21 December 2026.
+
+This page was drafted by an AI model (Claude, Anthropic) at my request on 21 December 2026, which also designed the tests, wrote the scripts, and drew the figures. I have not yet reviewed this page.

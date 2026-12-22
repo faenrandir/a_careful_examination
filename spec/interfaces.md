@@ -101,3 +101,16 @@ page has changed since and exits 1 if any exist.
 `python3 analysis/mesoamerican_eruptions/fetch.py` downloads the §D.12 extracts and rewrites
 `sources.toml`. `uv run analysis/mesoamerican_eruptions/figures.py` reads only the extracts and
 writes the figures, `stats.json`, and `figures.sha256` (`--no-animation`: drafts only).
+
+### I.15 — Documentary record commands
+
+`python3 analysis/bom_origin_record/emd_toc.py` downloads the OCR text of *Early Mormon
+Documents* to the cache and rewrites `emd_documents.csv` and `emd_sources.toml`.
+`uv run analysis/bom_origin_record/summarize.py` reads the §D.13 files and writes the figures,
+`stats.json`, and `figures.sha256`.
+
+### I.16 — Name base-rate commands
+
+`python3 analysis/coincidence_base_rates/fetch.py` downloads the sources and rewrites the §D.14
+extracts and `sources.toml`. `uv run analysis/coincidence_base_rates/analyze.py` reads only the
+extracts, uses fixed random seeds, and writes the figures, `stats.json`, and `figures.sha256`.
