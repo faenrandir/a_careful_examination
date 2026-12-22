@@ -81,3 +81,6 @@ the Jaredite record; one exact tie-up, 3 Nephi 18:37 to Moroni 2:3); the loose e
 1830 "king Benjamin" readings in Mosiah 21:28 and Ether 4:1, which Sharp and Bowen (2017)
 defend. The catalogue partly confirms the premise, so Q25 stays adequate. Emma Smith's 1879
 statement was added to the Q24 believing reply (D-believe).
+
+D-believe, batch 1 (2026-12-22): stronger believing replies stated and answered in Q1, 3, 5, 6,
+7, 9, 10, 11, 13, 15, and 16, from the referees' comments.

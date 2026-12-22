@@ -107,7 +107,7 @@ reviewed = "2026-12-21"
 
 [[answer]]
 q = 1
-body_sha256 = "898d82f616749915a9979cf3b81a3e3aee4366ece622313884c0a624e7805d1e"
+body_sha256 = "768cc807e09e8d6abf0fb8d2b30104ac36a67553912f9af9848cf94493997910"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -194,7 +194,7 @@ evidence = "/how-could-joseph-smith-composed-bom/"
 
 [[answer]]
 q = 3
-body_sha256 = "161d4f16f5f900ed9ac1d44dfdd6ed61f0e1501d81b169adc07be3c12ab5a8e2"
+body_sha256 = "e6bc6cad9ea3f0cc4aa03784f0ecc07bec1a29d43759461dad5d5836fb9246e3"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -321,7 +321,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 5
-body_sha256 = "79b1473a6269bd09cce333b54d9591a1287f42c86f9a035d4307e4797f0a5679"
+body_sha256 = "b5f776dce873747aa220a25babe8f51a695cfdfb0a028a0fa6e116ed4d04ecbd"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -357,7 +357,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 6
-body_sha256 = "d0d063c1af9f90434c5bfda0f4711b45bac95af01ed327d9a1b42ba7d20b1df2"
+body_sha256 = "8b9d9a3174cc9181dd4f3d3f2abfa282b14f71d18ab7f532543d82c98cda5284"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -403,8 +403,8 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 7
-body_sha256 = "8b26cb6aacd3535a91c62eab0169b8293d43dd12027e48c794cfdc34dba8505c"
-estimated = "2026-12-21"
+body_sha256 = "ba30cd72800f7db3b3eaea8106b651b7c2a01749b010ca525002f945c0e9e592"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -510,7 +510,7 @@ evidence = "/townsend-third-isaiah-in-bom-2022/"
 
 [[answer]]
 q = 9
-body_sha256 = "d0775b7e7d337c20e33b7b5a6a9ef3dbb73c611680adf26d03d9670c61eed7d3"
+body_sha256 = "77b7b2a8f3b420045f8bfd2bb951a1e4b4c16cc6fd5c0661e5064781ccc3c5f5"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -581,8 +581,8 @@ evidence = "https://rsc.byu.edu/book-mormon-jacob-through-words-mormon-learn-joy
 
 [[answer]]
 q = 10
-body_sha256 = "c71f66d4356df22a4ddfcfe43ef31a4b9c834fcb06239b3540e637d0652c2af9"
-estimated = "2026-12-21"
+body_sha256 = "891761c1fc34238ca6214e4f0ca1f84a92bf188c1e82c38e5b54be0eb900f7cc"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -617,8 +617,8 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 11
-body_sha256 = "4ca3c6f7582d7e08054d4168f1e1c47e5638f2462a539c106eb0e1c4932c6c10"
-estimated = "2026-12-21"
+body_sha256 = "d99200e76fa8a5a36adcb0466139c7ab87825a03ce132c56d35ef57bcf97d6f1"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -689,8 +689,8 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 13
-body_sha256 = "0fa222665f76b9a34ffb4f654694243be7811d09aee54f55902ea43cf1b42a64"
-estimated = "2026-12-21"
+body_sha256 = "1c370ff5235c01a02979c9fdd742193588323bb9fbef1eb182f6280bfb62b138"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -791,8 +791,8 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 15
-body_sha256 = "ec1ee49b8b7fa51c492858332829de4868fcb438e27c7a785bdd711b4e9b513b"
-estimated = "2026-12-21"
+body_sha256 = "0a4e957346397a6e5d7c7d0bb86f06b4e03a4d1838a29edbd1b48c98fd30d226"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -837,7 +837,7 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 16
-body_sha256 = "9b594e5a45d2451d47e96212d1248c49891573df59e9dd9370be04c7142cfad3"
+body_sha256 = "c67a552ee6f7bc66d9f17f63f9096a05f05bdd3a2c8ed2273fa503fd5dc3d914"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
