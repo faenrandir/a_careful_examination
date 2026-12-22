@@ -107,7 +107,7 @@ reviewed = ""
 
 [[answer]]
 q = 1
-body_sha256 = "c928492a6704662a74d73b82f6d3eb8371899174029021beae84ea7e9f5e746c"
+body_sha256 = "f8ffd7fbeef8f46aea435ac2852c53ff11098c2653ff3447e29786c0479e520c"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -153,7 +153,7 @@ evidence = "https://en.wikipedia.org/wiki/Voree_plates"
 
 [[answer]]
 q = 2
-body_sha256 = "ab7ef27b2eafcf2ed4deee6453c4eb0b175f0aa861b798b6794ef0de58d3f8e6"
+body_sha256 = "75246310a29fa210929cf916bcbb70c8f712ddbab85f2671fa466033879430ac"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -194,7 +194,7 @@ evidence = "/how-could-joseph-smith-composed-bom/"
 
 [[answer]]
 q = 3
-body_sha256 = "524e228bfeef92c1a69f0fa32c495d2e4c1abe7383038686011e1b1ffb45297f"
+body_sha256 = "53c1bd3ccef2b3de80d01b9753b9f31de9e30fa6cb0056062a19235f9b4bb5c1"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -321,7 +321,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 5
-body_sha256 = "2ae82fc00cced2759b4ada70441dafeb8af57e392133cb591a5c757503ecd63b"
+body_sha256 = "513b00ef081b8b3dcbbae84c790eb25508fd34e01271285ff16bdd799d7d9f0c"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -357,7 +357,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 6
-body_sha256 = "9285cfc9973c7849c88917cf45babb76c012e349f3ab7470b370f78a23dc673e"
+body_sha256 = "662ba21e8c544dd1a28448408a27f5dc82453062aaebbf188339723d7014d4ca"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -403,7 +403,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 7
-body_sha256 = "f8174a7117ea6462e01a07b8bd5f4795c703f35201cf35b048da1aad42531f30"
+body_sha256 = "8b26cb6aacd3535a91c62eab0169b8293d43dd12027e48c794cfdc34dba8505c"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -449,7 +449,7 @@ evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc
 
 [[answer]]
 q = 8
-body_sha256 = "bc48c38a4f8d16adf7bd3c70fbe4a6a2672f6e21e871a49a609fdd292d8418bd"
+body_sha256 = "b1177e2a71ed1163ffd0e46e54f649d497b74b9c93ada01a61784e0909fe1b18"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -581,7 +581,7 @@ evidence = "https://rsc.byu.edu/book-mormon-jacob-through-words-mormon-learn-joy
 
 [[answer]]
 q = 10
-body_sha256 = "1533430e72fe541ee886dcc7d542b5cd5ae4e2c7264ef938f66b67e652e29883"
+body_sha256 = "c71f66d4356df22a4ddfcfe43ef31a4b9c834fcb06239b3540e637d0652c2af9"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -617,7 +617,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 11
-body_sha256 = "9ff054d59bbd52614e9703ade031245075548113cdc70e2734f9331064e23626"
+body_sha256 = "4ca3c6f7582d7e08054d4168f1e1c47e5638f2462a539c106eb0e1c4932c6c10"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -648,7 +648,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 12
-body_sha256 = "74f02626c96a226d00a4fffbed806e24e91fa6a555e39c662a1ca0a7118a63d4"
+body_sha256 = "ff6c56a06e657f3cbb481c9a3c1666ff8b49cce4ba756625811da9af6e09ca2d"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -1088,7 +1088,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 22
-body_sha256 = "bbf213e8a267cad88945b1ea97869bf8d011c0b66727cc73605c9d4316255ef0"
+body_sha256 = "a1f9de3c510b723ddbc29d38be0cc1749ac42155954d9dcdf426fd52de6dd223"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -1139,7 +1139,7 @@ evidence = "https://www.reddit.com/r/mormon/comments/zmdr0n/_/j0ho94x/"
 
 [[answer]]
 q = 23
-body_sha256 = "347d31b0d01281407f2eab0e771bab50a07a65c01972977c5e98beaaf00566c3"
+body_sha256 = "7f704630ea506e92578d83f86d45ed3f83aaada2c3ee2ff9c6babdcd89afcd35"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -1175,7 +1175,7 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 24
-body_sha256 = "1e0f93b8cde700f10bda332819324afa2d232eb6396f390105ad08d7d0846402"
+body_sha256 = "5a1d6c24d147e1cfd3ce7ffc4bcef164a7fb3ec5b0282c7382d5016e0f8dba29"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -1211,7 +1211,7 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 25
-body_sha256 = "5b22a301a278e7f794f091bb92502424f653f4e1bc292f0a7e2d0c26b0a82a4c"
+body_sha256 = "c6ffc0524a9455783c44fc51b30e0a8ac42a87c0be4e672a97fcef5729306e6c"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -1249,7 +1249,7 @@ evidence = "#the-strongest-believing-reply"
 q = 26
 body_sha256 = "6d52fba62b96412ec161f2310bcaf88853ef9edd95c595125f0b85be0b82015e"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "A third option: the witnesses were sincere believers whose experience was shaped by faith and by Smith's guidance."
@@ -1300,7 +1300,7 @@ evidence = "/new-bom-challenge/witnesses/#when-anyone-saw-the-engravings"
 q = 27
 body_sha256 = "825ee00946ef8dbd18761e22a815c55395e3854a90f5bd27605ab6919b9d7f93"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The witnesses sincerely believed what they had experienced, so leaving did not mean recanting."
@@ -1341,7 +1341,7 @@ evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
 q = 28
 body_sha256 = "5236e061e1d88af7897453b16eae1eb20d47982afdfea328d217ae34e35650f4"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The witnesses who stayed or returned sincerely believed; there was no fraud to maintain."
@@ -1372,7 +1372,7 @@ evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
 q = 29
 body_sha256 = "ed01211beec669545a0297bb2a57e608b91cea7f4ca8f2e8218101278314a584"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "Emma was probably not in on a fraud: Joseph sincerely believed, and she believed him."
@@ -1441,9 +1441,9 @@ evidence = "https://www.reddit.com/r/mormon/comments/zt8db0/_/j1d6ctp/"
 
 [[answer]]
 q = 30
-body_sha256 = "58ad82912b619104ca4b7b6a726a416432d5c848a524c90c4d768297b2231772"
+body_sha256 = "5b77ba2933dfe3eb382effe42a752e3284154334c47668badd329a72e4ae92a3"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The text describes the route only in general directions."
@@ -1477,9 +1477,9 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 31
-body_sha256 = "4862210cfb382ba44332cf4e73732798f38546f4964758403b41e7bc20270823"
+body_sha256 = "7254962b300e33db59682b3cfd1a59164a39c9d505b4c5a579ea48aa8c81aba8"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The text is less specific than the question: a fruitful coast reached nearly eastward from Nahom."
@@ -1513,9 +1513,9 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 32
-body_sha256 = "ae01582c189ea6cbbfdac29c2f5c22f37f80050f62086e887770749453ccacf4"
+body_sha256 = "17dc61d22351d623c1025f60450954612836fb13863d4987d975165520fc407d"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The text is not specific: waters came up in place of Jerusalem, one of several cities destroyed in different ways, with no lake named."
@@ -1549,9 +1549,9 @@ evidence = "/new-bom-challenge/coincidences/"
 
 [[answer]]
 q = 33
-body_sha256 = "ef75a24dc81f44f5f4d39b16105182adc5490e918db46d0a155dae2c354efbd0"
+body_sha256 = "4a0432a2060d6254c9aa664b9627bef69717d276a9c6b27da50a45303c235a1f"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The article the question cites concludes the only correlation is the date of annihilation."
@@ -1585,9 +1585,9 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 34
-body_sha256 = "3f900ab33602da701abacab6d614b70eb1dc230fdcb140653c607379375171fa"
+body_sha256 = "ffba36e92bb2586ffcb933d92234d1fded5a42b7a735018070ca50cdaae8d97c"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The names are not identical to Egyptian names; they resemble names Nibley compared them with."
@@ -1631,9 +1631,9 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 35
-body_sha256 = "709c63b611d8000842b70241be7cadc872af41e3cb1c02f8af60c8e739b58d1f"
+body_sha256 = "c57564755c6f84b369a381c534b734bbce182d31f08673fa61f8127f81419128"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The place was in English print: Niebuhr's Travels (1792) describes the principality of Nehhm."
@@ -1672,9 +1672,9 @@ evidence = "/nhm-nahom-resources/"
 
 [[answer]]
 q = 36
-body_sha256 = "87ef1073774dca8440e278ab4d8caa3e0400871ca9c9c5780f6be70ee85914c4"
+body_sha256 = "59c79791c65a82d9deb675a5989b298eec0d126684abef2ae9e788656f442f15"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The text does not define the name; it gives Jershon \"for an inheritance.\""
@@ -1708,9 +1708,9 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 37
-body_sha256 = "ef1f86a42637b1e797caefde84d02a8e54e448b1abc0f40447ff9e3be2ed097a"
+body_sha256 = "c940be79ecf2bcbccdde12717c8f4db9f36ea89b995de3c2da74c75c1527d487"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "Alma 36 is a composed structure, and chiasmus is not uniquely ancient or Hebrew."
@@ -1744,9 +1744,9 @@ evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
 
 [[answer]]
 q = 38
-body_sha256 = "b3d3a77fde6df6c6eefe72888aec8311641a34969289e4cc461ff1f03af15a80"
+body_sha256 = "46f7dfd11238f04c6a2cdea72076df0849a954a9d0a3c9d534f4bc7472c8f791"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "Skousen identified about fifteen if-and conditionals, most removed in 1837."
@@ -1790,9 +1790,9 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 39
-body_sha256 = "74ee9b75ca881abb3c9f6dea6f0ce50a8203afb997c5762cb725bd5f8bc77378"
+body_sha256 = "2f93cf3fd2495f5ba008ea9674de4bfad51e6fe912adfdd0cb929e7cc96bdc6b"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The identification rests on the unproven premise that Mulek is a short form of Malchiah."
@@ -1826,9 +1826,9 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 40
-body_sha256 = "2a5aa3f51beb588d9d7a70afda9301cb33ca16023c8fd13e1683fdc2b0d16e66"
+body_sha256 = "49d32ce84224b14cac5709463d2d839def533d40e54b8ec746a9a638d926b59a"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "In the rabbinic procedure the body was hanged only after death, so the passage does not follow it."
@@ -1862,9 +1862,9 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 41
-body_sha256 = "f570b4be755acdeb3cf9349c3a77f2488d5fc7c57e4821b4d2b7bb60c663d155"
+body_sha256 = "e917a451485c1353c86917b40901ad4e3a57aa7babe68142080d3f90b5a2f05b"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The allegory's sources are the Bible and the fruit-tree husbandry of a farming community."
@@ -1903,9 +1903,9 @@ evidence = "https://www.patheos.com/blogs/danpeterson/2020/05/some-notes-on-oliv
 
 [[answer]]
 q = 42
-body_sha256 = "35e96076df045ccb7670c95f16c00c5bcfdf15cc929c9b6b995952f049e7c878"
+body_sha256 = "88983acc78fc991ebf40f084fd5636c9e61daae2062fbd05b087f7e2f22ab349"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The book's fortifications are heaps of earth topped with timbers, pickets, and towers (Alma 50)."
@@ -1944,9 +1944,9 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 43
-body_sha256 = "8865bc67bdcfb1c49669b871b0792eaf2bc4c0b12dfb569a542cc8200b160bab"
+body_sha256 = "121a78119ce6da52c7aeed81ca7d4cd772a49d4d9f37d8effa4945432e439f48"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "Each element of 3 Nephi 8 has a King James source: Matthew 27, Exodus 10:21, Isaiah 29:6."
@@ -1990,9 +1990,9 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 44
-body_sha256 = "71a653b96353ba0c252b4b90393232e1120a78850a0915d057c2ed1b354a627c"
+body_sha256 = "c0689e67085d044d16b6c3810bb3810af3276b9c4c0e6f13072923199cf1a8ce"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "Smith was neither a con man nor mentally ill but a sincere believer."
@@ -2024,11 +2024,16 @@ summary = "His teachings developed, borrowed from the debates around him, and ch
 origin = "ai-analysis"
 evidence = "#the-strongest-believing-reply"
 
+[[answer.point]]
+summary = "Concealing plural marriage while devout fits P2's reasoning, a believer who judged a higher law justified deceiving outsiders; it does not tell a believer from a con man by itself."
+origin = "direction"
+evidence = "#the-question-s-parts"
+
 [[answer]]
 q = 45
-body_sha256 = "1679d30a3db347493f86df4ec0ad93a83745edf9d871c02a180bbd4e4de42f2c"
+body_sha256 = "17cf5ef8377bad8cc966776a06262af2cfffb34e169abfe12d1e7cc1d203954b"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The model does not hold that Smith was an immoral con man."
@@ -2050,11 +2055,16 @@ summary = "A sincere believer can be mistaken about his revelations, as Smith ac
 origin = "ai-analysis"
 evidence = "/new-bom-challenge/witnesses/#they-did-not-separate-the-book-from-their-faith"
 
+[[answer.point]]
+summary = "Willingness to deceive for a higher end (P2) is compatible with his conduct after the mobbing, so it does not tell P2 to P4 apart."
+origin = "direction"
+evidence = "#the-premise"
+
 [[answer]]
 q = 46
-body_sha256 = "cdd8a36a4e0caa32795b18a0c3cc89b15c9965989a137e0ab3aed699d2293410"
+body_sha256 = "f7008ecae276e2d223ef642b03a0081f1e6d4065c949fb4097dd7fa10080fe0e"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The model does not claim Smith was an immoral fraud."
@@ -2076,11 +2086,16 @@ summary = "Forgiveness is evidence of sincerity, which the model already grants.
 origin = "ai-analysis"
 evidence = "#the-strongest-believing-reply"
 
+[[answer.point]]
+summary = "The forgiveness fits P2 to P4 alike, so it does not tell them apart."
+origin = "direction"
+evidence = "#the-premise"
+
 [[answer]]
 q = 47
 body_sha256 = "09eb309a4ac0a93cdf14a97871d61b4b1b49e9600513d1655c68835686113c78"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "Comprehensive alternatives exist, and historians have converged on composition by Smith."
@@ -2109,9 +2124,9 @@ evidence = "https://www.reddit.com/r/mormon/comments/z7hyz7/_/iy75pyp/"
 
 [[answer]]
 q = 48
-body_sha256 = "98dc848d13a6e505c9b462d8a1b30207a25f3ca845ac1811734642da8c32cc78"
+body_sha256 = "c7be76796e5a7f4a440c623eb10d5714724a6c3a78c638367e39bd1ea1f5f749"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "Smith included the promise because he believed in it: his own religious life began with James 1:5."
@@ -2140,9 +2155,9 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 49
-body_sha256 = "a517ddc4d829b98d20c5a4dbb3821d5a184f15469d490f021930c9a6e8017a58"
+body_sha256 = "e0e75db67998a7784ab4ec9a9a0f701d426b5f4ecd59946d16d50b9441bb07e0"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The experiences are real and the converts sincere and sound; the question is what the experiences show."
@@ -2176,9 +2191,9 @@ evidence = "/testimony-spiritual-experiences-truth/#witnesses-of-divergent-belie
 
 [[answer]]
 q = 50
-body_sha256 = "5821018e4551418e7ba3dfb50ec6f5533ab5380a63a92b46ddff490c09671f07"
+body_sha256 = "795210f6cf1fb02388e5aa07adc0c6e2eb9eeaf706dcd4a07d41d9fc2670f876"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The feelings occur and those who report them are sincere."
@@ -2229,3 +2244,13 @@ evidence = "https://www.reddit.com/r/mormon/comments/10t0yb3/_/j752tuc/"
 summary = "The Light of Christ reply does not explain why the same method confirms contradictory claims."
 origin = "site"
 evidence = "/testimony-spiritual-experiences-truth/#witnesses-of-divergent-belief-systems"
+
+[[answer.point]]
+summary = "Thoughts that seem to come from outside, surprise, or feel like knowledge are expected from the mind's unconscious work."
+origin = "site"
+evidence = "/surprise-as-rubric-for-deciding-holy-ghost/"
+
+[[answer.point]]
+summary = "The feeling of knowing attends false conclusions as readily as true ones (Burton)."
+origin = "ai-source"
+evidence = "https://openlibrary.org/works/OL5637063W"
