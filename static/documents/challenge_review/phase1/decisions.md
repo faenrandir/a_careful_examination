@@ -120,3 +120,21 @@ describes a fertile coast east of Yemen. Niebuhr, *Travels through Arabia* (Edin
 vol. 2, 104–9, counts Hadramaut (east of Yemen, reaching to Oman) as part of "Arabia the Happy,"
 says "the hills are extremely fertile, and are intersected by well-watered vales," and names
 Dafar as an incense port. No timber or fruit is described. Added to Q31; rating kept at strong.
+
+## D-bountiful. Q31 after the Niebuhr source
+
+Chosen (bwv549, 2026-12-22): move Q31 to adequate, for consistency with Q35, where availability
+in print alone was rated adequate, and because no evidence shows that Smith saw Niebuhr.
+
+## D-chiasm. Q37 rating
+
+Chosen (bwv549, 2026-12-22): measure first. Apply the Edwards and Edwards (2004) statistic to an
+alternative division of Alma 36 and to the chiasms proposed in Smith's letter to Noah Saxton of
+4 January 1833, which no one appears to have measured. If the data do not support strong, move
+Q37 to adequate.
+
+## D-vendor. Phase 3 referee panel
+
+Chosen (bwv549, 2026-12-22): Opus 5.5 and Nemotron 3 Ultra, with GLM 5.3 retried slowly in the
+background; completed GLM runs reported separately; the deviation recorded in the protocol.
+Probe on 2026-12-22: GLM 5.3, Gemma 4 31B, and Intellect-4 free pools returned 429 on 8 of 9 tries.
