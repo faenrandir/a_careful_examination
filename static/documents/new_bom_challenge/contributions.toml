@@ -64,14 +64,14 @@ reviewed = ""
 [[page]]
 slug = "witnesses"
 file = "bom_challenge_questions/witnesses.md"
-body_sha256 = "ad02376ebafc0280e4163e1e036e13d1d8542ba5a147679ea105ff8340c06272"
+body_sha256 = "917ad28692aa411b146cbe4e58b8bf7ae19857bd85d6576d785f04f199fffda5"
 estimated = "2026-12-21"
 reviewed = ""
 
 [[page]]
 slug = "comparisons"
 file = "bom_challenge_questions/comparisons.md"
-body_sha256 = "0a1b7ccef1f85f8dffd86dd72be2ae709828c12a05475bbc0192769a80260875"
+body_sha256 = "458c0944fa30e87ea6765792b9fcde7ee023c9efb7dc0c5f9c7967039ec90461"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1045,7 +1045,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 21
-body_sha256 = "a14ff8b502bf2ce687b7c8ecb0d28a0651d2cda957bec3dc69f6f9f1e0f2ce15"
+body_sha256 = "77c19c25871aedccd34316f33b15ece77c95e23e42c1888aad90666345f3acb2"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1240,7 +1240,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 26
-body_sha256 = "9d46e44e865269b7216e0bcca952f512084e264479c4022f75cb1d8027e4ec17"
+body_sha256 = "f90d30203f630d26fd32573df6976adaa990f34493d5bb126faaa8c9be047fc9"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1265,18 +1265,23 @@ origin = "ai-source"
 evidence = "/new-bom-challenge/witnesses/#how-they-described-the-experience-later"
 
 [[answer.point]]
+summary = "The witnesses did not set spiritual sight against sight with the eyes: Whitmer wrote they were 'in the spirit' and 'in the body also'."
+origin = "direction"
+evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
+
+[[answer.point]]
 summary = "The Eight handled an object that could have been made."
 origin = "site"
 evidence = "/how-could-joseph-smith-created-plates/"
 
 [[answer.point]]
-summary = "Strang's witnesses also testified to handling plates and never recanted."
+summary = "Strang's witnesses also testified to handling plates and never formally withdrew it; later denial reports are disputed."
 origin = "ai-source"
 evidence = "/new-bom-challenge/witnesses/#witnesses-to-other-plates"
 
 [[answer]]
 q = 27
-body_sha256 = "3e64f077ba7ae07000edd0c44fa706828be126ecb3305529b26d7479b3811d1a"
+body_sha256 = "dffef7ac3bb51bca649d368f32b14710e5a7af7de5ebd21293d335e96d6f2157"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1296,7 +1301,7 @@ origin = "ai-analysis"
 evidence = "#the-question-s-parts"
 
 [[answer.point]]
-summary = "Strang's witnesses also never denied their testimony after leaving."
+summary = "Strang's witnesses never formally withdrew their testimony after leaving; later reports that two denied it are disputed, like those about Harris."
 origin = "ai-source"
 evidence = "/new-bom-challenge/witnesses/#witnesses-to-other-plates"
 
@@ -1309,6 +1314,11 @@ evidence = "/new-bom-challenge/witnesses/#how-they-described-the-experience-late
 summary = "Their steadfastness shows belief survived their disputes with Smith, not that the plates were ancient."
 origin = "ai-analysis"
 evidence = "#the-strongest-believing-reply"
+
+[[answer.point]]
+summary = "The witnesses' own statements join 'spiritual eye' to seeing 'with my eyes', so the spiritual-eye reports describe a visionary experience taken as real seeing, not a retraction."
+origin = "direction"
+evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
 
 [[answer]]
 q = 28
