@@ -122,7 +122,7 @@ maintainer's approval.
 ### T25 — Check the strength ratings with blinded AI reviewers
 
 **Status:** in progress
-**Refs:** T24, §V.43, §V.44, §V.45
+**Refs:** T24, §V.43, §V.44, §V.45, §V.46
 
 Follow the eternity-alone protocol (§T.13): frozen prompts, three stances, pooled results, with
 disagreements shown on the scorecard; the protocol is `static/documents/challenge_review/protocol.md`.

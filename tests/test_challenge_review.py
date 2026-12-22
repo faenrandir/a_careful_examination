@@ -7,6 +7,7 @@ import hashlib
 import json
 import re
 import subprocess
+import tomllib
 import sys
 from pathlib import Path
 
@@ -86,3 +87,19 @@ def test_results_were_computed_from_current_replies(phase):
     for line in lines[1:]:
         value, name = line.split("  ", 1)
         assert hashlib.sha256((d / name).read_bytes()).hexdigest() == value, name
+
+
+def test_text_measurements_match_sources():
+    """§V.46: the Q24/Q25 measurements were computed from the recorded texts, unedited."""
+    meas = ROOT / "static" / "documents" / "challenge_measurements"
+    rates = ROOT / "static" / "documents" / "coincidence_base_rates"
+    recorded = {d["name"]: d["sha256"]
+                for d in tomllib.loads((rates / "sources.toml").read_text())["download"]}
+    lines = (meas / "outputs.sha256").read_text().splitlines()
+    assert len(lines) == 6
+    for line in lines:
+        value, name = line.split("  ", 1)
+        if name.startswith("source:"):
+            assert recorded[name[len("source:"):]] == value, name
+        else:
+            assert hashlib.sha256((meas / name).read_bytes()).hexdigest() == value, name

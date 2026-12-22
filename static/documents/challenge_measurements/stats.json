@@ -1,0 +1,195 @@
+{
+ "verses": 6604,
+ "words": 267423,
+ "q24": {
+  "rule": {
+   "min_words": 12,
+   "min_verses_apart": 100,
+   "piece": 10
+  },
+  "distinct_texts": 120,
+  "by_kind": {
+   "dating formula": 43,
+   "two places": 50,
+   "formula (three or more places)": 27
+  },
+  "two_place_repeats": 50,
+  "two_place_out_of_print_order": 8,
+  "two_place_within_2_weeks_of_dictation": 33,
+  "longest": [
+   [
+    22,
+    "Alma 8:2; Alma 62:52; Helaman 11:29",
+    "dating formula"
+   ],
+   [
+    21,
+    "1 Nephi 1:8; Alma 36:22",
+    "two places"
+   ],
+   [
+    20,
+    "Alma 53:23; Alma 55:35; Helaman 10:19",
+    "dating formula"
+   ],
+   [
+    19,
+    "Mosiah 16:10; 3 Nephi 26:4",
+    "formula (three or more places)"
+   ],
+   [
+    19,
+    "Alma 8:2; Alma 15:19; Alma 62:52; Helaman 3:22; Helaman 11:29",
+    "dating formula"
+   ]
+  ],
+  "two_place_over_2_weeks": [
+   [
+    "1 Nephi 1:8; Alma 36:22",
+    21,
+    -5.4,
+    false,
+    0.0
+   ],
+   [
+    "Jacob 6:10; Mosiah 3:27",
+    17,
+    -11.6,
+    false,
+    0.08
+   ],
+   [
+    "2 Nephi 9:16; Alma 12:17",
+    15,
+    -8.4,
+    false,
+    0.09
+   ],
+   [
+    "Omni 1:7; 3 Nephi 4:8",
+    15,
+    -5.6,
+    true,
+    0.55
+   ],
+   [
+    "1 Nephi 14:17; 3 Nephi 30:2",
+    15,
+    -2.1,
+    true,
+    0.82
+   ],
+   [
+    "Mosiah 28:17; Ether 1:33",
+    15,
+    6.6,
+    false,
+    0.0
+   ],
+   [
+    "1 Nephi 22:20; 3 Nephi 20:23",
+    14,
+    -3.0,
+    false,
+    0.6
+   ],
+   [
+    "Alma 2:12; Helaman 1:14",
+    13,
+    3.8,
+    false,
+    0.0
+   ],
+   [
+    "2 Nephi 4:4; Alma 38:1",
+    13,
+    -6.6,
+    false,
+    0.0
+   ],
+   [
+    "2 Nephi 9:16; Mosiah 3:27",
+    12,
+    -10.3,
+    false,
+    0.12
+   ],
+   [
+    "Alma 41:11; Mormon 8:31",
+    12,
+    4.0,
+    false,
+    0.5
+   ],
+   [
+    "Alma 8:27; Helaman 13:2",
+    12,
+    4.0,
+    true,
+    0.62
+   ],
+   [
+    "Mosiah 24:21; Alma 36:2",
+    12,
+    2.4,
+    false,
+    0.0
+   ],
+   [
+    "Alma 63:8; Ether 2:25",
+    12,
+    2.8,
+    true,
+    0.62
+   ],
+   [
+    "Mosiah 3:5; 4 Nephi 1:5",
+    12,
+    7.3,
+    false,
+    0.25
+   ],
+   [
+    "Alma 2:4; Alma 36:9",
+    12,
+    2.1,
+    true,
+    0.62
+   ],
+   [
+    "Mosiah 1:8; Alma 13:31",
+    12,
+    2.2,
+    true,
+    0.62
+   ]
+  ],
+  "two_place_over_2_weeks_with_connector_or_half_kjv": 8
+ },
+ "q25": {
+  "candidates": 46,
+  "promises": 12,
+  "returns": 3,
+  "outcomes": {
+   "fulfilled": 9,
+   "fulfilled at once": 1,
+   "fulfilled by a later narrator": 2
+  },
+  "deferred_promises": 11,
+  "deferred_dictation_weeks": [
+   0.0,
+   0.0,
+   0.0,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   1.1,
+   1.7,
+   2.3,
+   6.6
+  ],
+  "deferred_within_1_week": 7,
+  "unfulfilled": 0
+ }
+}

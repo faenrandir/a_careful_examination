@@ -78,7 +78,7 @@ reviewed = "2026-12-21"
 [[page]]
 slug = "coincidences"
 file = "bom_challenge_questions/coincidences.md"
-body_sha256 = "9b8cbc9a85949d33e655638dc31be50bfac7956caf8c73e0753b63949d60c6b0"
+body_sha256 = "085446cca28eb0e75b5289ad79925996f1206b3dc8a07dddc3024e78421ac3df"
 estimated = "2026-12-22"
 reviewed = ""
 
@@ -1190,8 +1190,8 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 24
-body_sha256 = "5a1d6c24d147e1cfd3ce7ffc4bcef164a7fb3ec5b0282c7382d5016e0f8dba29"
-estimated = "2026-12-21"
+body_sha256 = "abd5b26af213bb7d33d4fbdb7306e80183297b2cbb8e579617b65842861a4d47"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -1226,8 +1226,8 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 25
-body_sha256 = "c6ffc0524a9455783c44fc51b30e0a8ac42a87c0be4e672a97fcef5729306e6c"
-estimated = "2026-12-21"
+body_sha256 = "fc7a1a751a61b3de2ce403f5165f2f73ad3be6326de917ecfd4010ddc8a86b7f"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]

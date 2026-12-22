@@ -29,3 +29,11 @@ so later revisions of the site's ratings do not change what a phase's referees a
 with.
 
 Test: tests/test_challenge_review.py::test_results_were_computed_from_current_replies
+
+### V46 — The review's text measurements match their sources
+
+In `static/documents/challenge_measurements/outputs.sha256`, the `source:` lines equal the
+SHA-256 that `sources.toml` (§D.14) records for the Book of Mormon and King James downloads, and
+every other line equals the hash of the output it names.
+
+Test: tests/test_challenge_review.py::test_text_measurements_match_sources

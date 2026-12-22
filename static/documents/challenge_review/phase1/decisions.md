@@ -69,3 +69,15 @@ keeping strong on the strength of the strongest-pun test alone.
 While building the Q25 catalogue the verse parser was found to miss 4 Nephi and six verses (6,549
 of 6,604); after the fix the main pun count is 18 of 148 (12.2%, shuffled 10.4%), and the other
 results are unchanged or changed in the last digit. Q36 and the base-rate page were updated.
+
+Q24 and Q25 (2026-12-22). `analysis/challenge_measurements/measure.py`, page
+/book-of-mormon-internal-repeats-and-forward-references/. Q24: 120 distinct repeats of 12 or
+more words at least 100 verses apart (43 dating formulas, 27 formulas in three or more places,
+50 two-place repeats, 33 of them dictated within two weeks); of the 17 further apart, all but
+the throne vision (1 Nephi 1:8, Alma 36:22, dictated in reverse about 5.4 weeks apart) are
+connectors, biblical wording, or recurring phrase families. Q24 stays strong, now on the
+measured premise. Q25: all 11 deferred promises are kept (7 within a week; longest 6.6 weeks,
+the Jaredite record; one exact tie-up, 3 Nephi 18:37 to Moroni 2:3); the loose ends are the
+1830 "king Benjamin" readings in Mosiah 21:28 and Ether 4:1, which Sharp and Bowen (2017)
+defend. The catalogue partly confirms the premise, so Q25 stays adequate. Emma Smith's 1879
+statement was added to the Q24 believing reply (D-believe).

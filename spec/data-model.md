@@ -170,3 +170,9 @@ Each phase folder holds its frozen `prompts.sha256`, the replies and their full 
 `responses/`, `run_log.csv`, `triage.csv`, and the outputs of `aggregate.py`. The maintainer
 chose the referees, stances, blinding, and the measurement against Huston's criteria on
 2026-12-21 (protocol §2).
+
+### D.16 — The challenge text measurements
+
+`static/documents/challenge_measurements/` holds the internal repeats (question 24), the
+forward references and the verses searched for them (question 25), `stats.json`, and
+`outputs.sha256`, written by `measure.py` (§I.18) on 2026-12-22 at the review's request (D-measure).
