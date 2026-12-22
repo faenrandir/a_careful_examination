@@ -319,8 +319,8 @@ n = 36
 section = "V"
 label = "Jershon"
 text = "Jershon. Alma correlates the unique word “Jershon” with “inheritance,” which is an accurate reading of that word in Hebrew: https://knowhy.bookofmormoncentral.org/knowhy/why-was-jershon-called-a-land-of-inheritance"
-rating = "strong"
-short_answer = "The text never translates the name; it calls Jershon a land given \"for an inheritance,\" as it calls many lands (the word occurs 59 times). Jershon is one letter from the biblical Gershon (Genesis 46:11). The Hebrew derivation is a scholars' proposal, not an attested word."
+rating = "adequate"
+short_answer = "The text never translates the name. Jershon's verses do use \"inherit\" more than other lands' verses, in the two scenes where its land is given away, but a pun this strong is what the strongest of the book's names shows by chance, and Jershon is one letter from the biblical Gershon (Genesis 46:11)."
 
 [[question]]
 n = 37

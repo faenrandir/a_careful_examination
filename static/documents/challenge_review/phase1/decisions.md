@@ -59,3 +59,10 @@ shuffles the strongest pun is at least as strong. Five of the book's 77 names of
 letters are one letter from a biblical name, against none of Oahspe's 102. The land result runs
 against the answer's earlier statement that the link to "inheritance" was "not much"; the
 answer was corrected. The rating goes to the maintainer as a decision.
+
+## D-jershon. The Q36 rating after the measurement
+
+Chosen (2026-12-22): move Q36 to adequate. The pun is at chance level on the strongest-pun test,
+but the premise (a possible Hebrew reading) is not shown false, Jershon's verses do use
+"inherit" more than other lands' verses, and the Gershon match fits either origin. Not chosen:
+keeping strong on the strength of the strongest-pun test alone.
