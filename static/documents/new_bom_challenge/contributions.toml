@@ -1466,8 +1466,8 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 30
-body_sha256 = "5b77ba2933dfe3eb382effe42a752e3284154334c47668badd329a72e4ae92a3"
-estimated = "2026-12-21"
+body_sha256 = "9ba0d12a574e958a6b65a0f279c93ca10b8639daf6eb8ce054575721958a2fd9"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -1502,7 +1502,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 31
-body_sha256 = "32fafd9875f8cdacadf3adeab5a044499ce86ee2563f57e799711f3df81a1845"
+body_sha256 = "1531786661f5b94f2cbedf3ea50130669513f7d9daecf3fe240dcf93d1a38e53"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -1538,8 +1538,8 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 32
-body_sha256 = "17dc61d22351d623c1025f60450954612836fb13863d4987d975165520fc407d"
-estimated = "2026-12-21"
+body_sha256 = "a37bc359caa41b53c9e8f502e0b245dd3ba7d7604b07db5271c3eb9a00bdce87"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -1574,7 +1574,7 @@ evidence = "/new-bom-challenge/coincidences/"
 
 [[answer]]
 q = 33
-body_sha256 = "5d4ec2ee3dc3ba79dfbb2df7aa475cdef2debcef6b9ce34c33b488c0f6550bf1"
+body_sha256 = "844b1b360cbee47100710891248e9d06b56d3b72bd60cb7e286b8f49c2451b5b"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -1610,8 +1610,8 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 34
-body_sha256 = "52c994ace94eb64aa3dbf3b1a0027a3521d2cdd5dc8bb96bb34a65955087f2f1"
-estimated = "2026-12-21"
+body_sha256 = "25e0e7a40a7a447917c49a2f25bb072ec7f9112d8e192335ef9410afa0c5febd"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -1661,8 +1661,8 @@ evidence = "/base-rates-for-book-of-mormon-name-coincidences/#5-egyptian-names"
 
 [[answer]]
 q = 35
-body_sha256 = "1902fff3f804f866025b47ca95bd496f2dd0db6a6c607bff0f08831d70c6d096"
-estimated = "2026-12-21"
+body_sha256 = "a597a4e61ca7b9cdc41c46b841483ba9e04d70eaae7d1e9042cb20e456ee2530"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -1743,8 +1743,8 @@ evidence = "/base-rates-for-book-of-mormon-name-coincidences/#4-jershon"
 
 [[answer]]
 q = 37
-body_sha256 = "c940be79ecf2bcbccdde12717c8f4db9f36ea89b995de3c2da74c75c1527d487"
-estimated = "2026-12-21"
+body_sha256 = "ffb424bee082356945bcfe6bcdcf91b3aa3f84c78ed71705266c0cc7475b0705"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -1779,7 +1779,7 @@ evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
 
 [[answer]]
 q = 38
-body_sha256 = "5b818ed047bfd9b8f4eb3a032ae30dd71e8d327a8c9ab6fa8b1d22fa6de6a9be"
+body_sha256 = "c8eff9fd247133b47a4ef60374fa5e3a6200042e5e82d04f6e09bec7cd2edeca"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -1825,8 +1825,8 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 39
-body_sha256 = "2f93cf3fd2495f5ba008ea9674de4bfad51e6fe912adfdd0cb929e7cc96bdc6b"
-estimated = "2026-12-21"
+body_sha256 = "cbaef107f0e1e4588811183406127f77b61baa0131e745a3f31f2a3d3f693a2f"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -1861,8 +1861,8 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 40
-body_sha256 = "49d32ce84224b14cac5709463d2d839def533d40e54b8ec746a9a638d926b59a"
-estimated = "2026-12-21"
+body_sha256 = "9a635914e644fb9fb4b72a8add4f9dbfd05469fb1f1fdc6776868d2d99c70b94"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -1897,7 +1897,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 41
-body_sha256 = "a4312611ed27d605e886068f215ab09adf0332eb8213129d25c4db119752cedd"
+body_sha256 = "3898428a38636fc489daa3c3ccdecadc195da4428dc691abb9f572efba3d8392"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -1938,8 +1938,8 @@ evidence = "https://www.patheos.com/blogs/danpeterson/2020/05/some-notes-on-oliv
 
 [[answer]]
 q = 42
-body_sha256 = "88983acc78fc991ebf40f084fd5636c9e61daae2062fbd05b087f7e2f22ab349"
-estimated = "2026-12-21"
+body_sha256 = "741171a3543fbe1ba0ed50ac1182cc49641d8df77fcbac0288a0a92cedea136f"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]

@@ -88,3 +88,7 @@ D-believe, batch 1 (2026-12-22): stronger believing replies stated and answered 
 D-believe, batch 2 (2026-12-22): Q18 (Apocrypha, Adair's Tuccabatchey plates, Ingersoll, the
 Wright–Hamblin case), Q21, 22, 23, 27, 28 (Hyrum Smith 1839, Cowdery 1848), and 29 (Emma's
 details); Lucy Mack Smith's own framing of the recitals added in Q17, 20, 22, and 29.
+
+D-believe, batch 3 (2026-12-22): Q30–35 and 37–42. Q37 now reports both of the Edwards study's
+results in the body (chance for the Doctrine and Covenants and Book of Abraham, not chance for
+Alma 36 and Mosiah 5:10–12), which a referee found used selectively.
