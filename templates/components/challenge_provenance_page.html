@@ -1,8 +1,9 @@
 {#- The AI-drafting statement and review state for a resource page of the challenge response,
     read from contributions.toml (§D.11). Content invokes it as
-    {{ <challenge_provenance_page slug="model" /> }}. -#}
-{% component challenge_provenance_page(slug, path="static/documents/new_bom_challenge/contributions.toml") %}
+    {{ <challenge_provenance_page slug="model" /> }}. An optional drafted_from names
+    what the page was drafted from, in place of "the sources it cites". -#}
+{% component challenge_provenance_page(slug, drafted_from="", path="static/documents/new_bom_challenge/contributions.toml") %}
 {%- set d = load_data(path=path, format="toml") -%}
 {%- for x in d.page %}{% if x.slug == slug %}{% set_global item = x %}{% endif %}{% endfor -%}
-<p class="provenance" data-page="{{ item.slug }}">This page was drafted by an AI model (Claude, Anthropic) from the sources it cites, and {% if item.reviewed %}reviewed by bwv549 on {{ item.reviewed }}{% else %}has not yet been reviewed by bwv549{% endif %}. The <a href="{{ get_url(path='/new-bom-challenge/methods/') }}#use-of-an-ai-model">methods page</a> describes how the response was made.</p>
+<p class="provenance" data-page="{{ item.slug }}">This page was drafted by an AI model (Claude, Anthropic) from {% if drafted_from %}{{ drafted_from }}{% else %}the sources it cites{% endif %}, and {% if item.reviewed %}reviewed by bwv549 on {{ item.reviewed }}{% else %}has not yet been reviewed by bwv549{% endif %}. The <a href="{{ get_url(path='/new-bom-challenge/methods/') }}#use-of-an-ai-model">methods page</a> describes how the response was made.</p>
 {% endcomponent challenge_provenance_page %}

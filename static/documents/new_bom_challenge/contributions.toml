@@ -92,7 +92,7 @@ reviewed = ""
 [[page]]
 slug = "statement"
 file = "bom_challenge_questions/statement.md"
-body_sha256 = "eacf50a1e5772f1fb9ea4ca42a9433b524634b5389c8cb2d7c1948c595f81c0a"
+body_sha256 = "9343567f8a6a5fd6becbffe4a67a8bf0086ee3985ffc860fcf890bcad35fce1c"
 estimated = "2026-12-21"
 reviewed = "2026-12-21"
 
@@ -1903,7 +1903,7 @@ evidence = "https://www.patheos.com/blogs/danpeterson/2020/05/some-notes-on-oliv
 
 [[answer]]
 q = 42
-body_sha256 = "f21499efa63a0de0578a1c6aa0650e79a5f6dddd0637e3a0882e74705ae7a2a1"
+body_sha256 = "0abdbe4eb2e6e8dea932116bcb25d213cf97906e29fe5a68ae8f7f2e7ca6c5ed"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1933,9 +1933,9 @@ origin = "others"
 evidence = "https://www.reddit.com/r/mormon/comments/10ky00z/_/j5typvz/"
 
 [[answer.point]]
-summary = "Steel swords and similar details do not fit ancient America."
-origin = "site"
-evidence = "/short-critique-horses-bom/"
+summary = "The war chapters' weapons and armor have Mesoamerican counterparts mostly attested later, but where the book names a material it is metal, including steel, which does not fit ancient America."
+origin = "ai-source"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/7?lang=eng&id=p9#p9"
 
 [[answer.point]]
 summary = "Ditch-and-wall forts are found in many parts of the world, including Smith's county, so Becan is no special match."
