@@ -1,0 +1,44 @@
+{
+ "phase": "phase1",
+ "valid_runs": 61,
+ "ratings": 305,
+ "questions_rated": 50,
+ "agreement": 0.734,
+ "mean_diff": -0.203,
+ "mean_diff_by_model": {
+  "glm": -0.2,
+  "nemotron": -0.09,
+  "opus": -0.32
+ },
+ "mean_diff_by_stance": {
+  "believing": -0.27,
+  "neutral": -0.25,
+  "skeptical": -0.09
+ },
+ "questions_panel_median_below_ours": [
+  16,
+  17,
+  19,
+  20,
+  23,
+  24,
+  28,
+  30,
+  31,
+  34,
+  36,
+  37
+ ],
+ "questions_panel_median_above_ours": [
+  25,
+  35
+ ],
+ "meets_criteria_share": 0.829,
+ "general": {
+  "comprehensive_partly": 16,
+  "comprehensive_yes": 45,
+  "consistent_partly": 14,
+  "consistent_yes": 47
+ },
+ "flags": 1145
+}

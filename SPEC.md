@@ -15,10 +15,11 @@ The contract for this site, in plain English. The goal and constraints (C1–C8)
 | `spec/invariants/eruptions.md` | the Mesoamerican eruption analysis's extracts and figures | V37–V38 |
 | `spec/invariants/origin_record.md` | the documentary record of the Book of Mormon's origin | V39–V40 |
 | `spec/invariants/name_rates.md` | the name base-rate analysis's extracts and figures | V41–V42 |
-| `spec/data-model.md` | front matter, categories, generated and static JSON, survey, analysis, and statement data, and the challenge exchange log, registry, and contributions, the eruption extracts, the documentary record, and the name extracts | D.1–D.14 |
-| `spec/interfaces.md` | scripts, URL scheme, sort parameters, survey, analysis, export, exchange, link-archive, contributions, eruption-analysis, record, and base-rate commands | I.1–I.16 |
+| `spec/invariants/challenge_review.md` | the blind AI review of the challenge response | V43–V45 |
+| `spec/data-model.md` | front matter, categories, generated and static JSON, survey, analysis, and statement data, and the challenge exchange log, registry, and contributions, the eruption extracts, the documentary record, the name extracts, and the blind review | D.1–D.15 |
+| `spec/interfaces.md` | scripts, URL scheme, sort parameters, survey, analysis, export, exchange, link-archive, contributions, eruption-analysis, record, base-rate, and review commands | I.1–I.17 |
 | `spec/tasks.md` | build order | T1–T26 |
 | `spec/open-questions.md` | decisions awaiting the maintainer | O1–O6 |
 | `spec/bugs.md` | bug log | B1–B13 |
 
-Next free ids: V43, D.15, I.17, T28, O7, B14, C9.
+Next free ids: V46, D.16, I.18, T28, O7, B14, C9.

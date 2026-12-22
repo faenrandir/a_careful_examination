@@ -121,11 +121,15 @@ maintainer's approval.
 
 ### T25 — Check the strength ratings with blinded AI reviewers
 
-**Status:** to do
-**Refs:** T24
+**Status:** in progress
+**Refs:** T24, §V.43, §V.44, §V.45
 
-Follow the eternity-alone protocol (§T.13): frozen prompts, neutral and advocate stances, pooled
-results, with disagreements shown on the scorecard.
+Follow the eternity-alone protocol (§T.13): frozen prompts, three stances, pooled results, with
+disagreements shown on the scorecard; the protocol is `static/documents/challenge_review/protocol.md`.
+
+2026-12-22: protocol, packets, and runners built; the neutrality audit is done; phase 1 (critique,
+90 referee and 10 fact-check runs, at no cost) is running. Then triage (phase 2) and the frozen
+measurement run on the revised answers (phase 3).
 
 ### T26 — Provenance statement and contribution estimates
 

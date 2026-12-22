@@ -1,0 +1,169 @@
+# Protocol: blind AI review of the response to the New Book of Mormon Challenge
+
+This protocol governs the review of the fifty answers at /new-bom-challenge/ on *A Careful
+Examination*. It was written before any review run. Changes made after a run are listed under
+"Deviations" with their dates. Phase 3 is frozen with the SHA-256 of its prompts before its
+first run.
+
+## 1. Purpose
+
+The answers' strength ratings were proposed by the AI model that drafted the answers and
+approved by the site's author. This review asks independent AI referees, who never see those
+ratings, to rate the answers themselves, to check their facts, and to report overstatement,
+understatement, and bias. It is also a method that Jamie Huston, or anyone, can rerun at no cost
+to judge the response by his own criteria.
+
+## 2. Design
+
+* **Material.** The fifty answers in ten batches of five, in question order (batch 1 is
+  questions 1–5). Each referee prompt holds: the instructions; one stance paragraph; the
+  challenge's definitions of "alternative explanation," "plausible," and "comprehensive," and its
+  note on coincidence, verbatim from the frozen copy of 2026-12-21; the submission's rating
+  scale; the submission's model, verbatim; and the five answers.
+* **Referees.** One model per vendor, at high reasoning effort where offered, at no cost:
+  * Claude Opus 5.5 (`claude-opus-5-5`, Anthropic), through the Claude Code command line on the
+    site author's subscription;
+  * GLM 5.3 (`z-ai/glm-5.3:free`, Z.ai), through OpenRouter's free tier;
+  * Nemotron 3 Ultra (`nvidia/nemotron-3-ultra-550b-a55b:free`, NVIDIA), through OpenRouter's
+    free tier.
+* **Stances.** Neutral; a moderately believing Latter-day Saint scholar; a moderately skeptical
+  scholar. The stance paragraph is the only difference between the three referee prompts of a
+  batch (`stance_*.md`).
+* **Fact-checker.** Claude Opus 5.5 with web search and web fetch only, one run per batch, with
+  every link kept (`instructions_factcheck.md`).
+* **Phases.** Phase 1 (critique): 10 batches × 3 referees × 3 stances, one run each (90 runs),
+  plus 10 fact-check runs. Phase 2: the site's author and the drafting model triage the
+  findings (§6). Phase 3 (measurement): the revised answers, with prompts frozen, 10 × 3 × 3 × 2
+  repeats (180 runs).
+
+## 3. What a referee sees and never sees
+
+A referee sees one assembled prompt (`build_packets.py prompt <stance> <batch>` prints it) and
+nothing else. The answers in it are the published answers with these removed: each answer's
+rating section, the provenance block (which names the drafting model and the contribution
+estimates), all page components, and the scorecard; the site author's username is replaced by
+"the author"; internal link targets are dropped and their text kept. A referee never sees:
+
+* any strength rating, the scorecard, or the rating counts;
+* the statement page, the methods page beyond its rating scale, or the credits page;
+* that the answers were drafted by an AI model;
+* any other referee's reply, or the fact-checker's.
+
+## 4. Running a review
+
+`python3 analysis/challenge_review/run_review.py run <phase> <model> <role> <batch>`.
+
+* **Opus** runs `claude -p` in a new, empty temporary directory, with `--setting-sources ""`
+  (no settings, project or user instruction files, memory, hooks, or plugins),
+  `--strict-mcp-config` (no connectors), `--tools ""` (the fact-checker: `WebFetch,WebSearch`),
+  and a one-line system prompt ("Follow the instructions in the user's message."). The prompt is
+  the only message. A test on 2026-12-22 found that such a run receives, besides the prompt, the
+  Claude Code system-prompt preamble, the account's e-mail address, and a line naming the
+  temporary directory; nothing in them names the site, its author, or the challenge. The
+  fact-checker's WebFetch tool summarizes each fetched page with a smaller model (Claude Haiku
+  5.5) before Opus reads it, so a quotation the fact-checker reports may come from that summary.
+* **GLM and Nemotron** are called through OpenRouter's chat completions endpoint with the prompt
+  as the only message, no system prompt, and no tools. The script refuses any model id that does
+  not end in `:free`, caps the price of every request at zero, and stops if a reply reports any
+  cost.
+* Each reply is saved as `<phase>/responses/<model>_<role>_bNN.md`, its full record (requests,
+  raw responses, served model and provider, token use) beside it as `.json`, and a row in
+  `<phase>/run_log.csv`.
+* `check.py` validates each reply (§5). A reply that fails gets one correction message, sent
+  unchanged in the same conversation. If it still fails, the run is logged as failed, its reply
+  is kept as `.failed.md`, and the run is repeated once in a new conversation.
+
+## 5. Validation
+
+A referee reply counts if it has exactly one block for each question of its batch and a general
+block; every field is present; `rating` is one of strong, adequate, partial, or weak;
+`confidence` is a number from 0 to 1; and the yes/partly/no fields take those values. A
+fact-check reply counts if it has a block for each question with at least one verdict, and every
+verdict is supported, partly supported, contradicted, or could not check.
+
+## 6. Triage (phase 2)
+
+Every finding in a valid reply (a factual concern, an over- or understatement, a bias, a path to
+"strong," or a recommendation) is entered in `triage.csv` with the runs that raised it. The
+drafting model checks each against the sources before any change, and records what it found
+and the action proposed. A referee's opinion alone changes nothing: a change requires a verified
+error, a verified overstatement or understatement, or wording that a fair reader would call
+loaded. Any change to a rating or to a substantive claim is decided by the site's author. Phase
+1's replies and results are published unchanged.
+
+## 7. Aggregation (fixed before any run)
+
+Ratings are scored weak 1, partial 2, adequate 3, strong 4. For each question:
+
+* the distribution of the panel's ratings, its median, and its mean score;
+* the share of runs that give the site's rating;
+* the direction of disagreement: the panel's mean score minus the site's score;
+* the same by referee model and by stance.
+
+For the challenge's criteria, a run judges that a question **meets the challenge's criteria**
+when it answers yes to all four of `parts_answered`, `substance`, `plausible`, and
+`consistent_with_model`. Reported: the share of runs that do so, per question and overall; and,
+from the general blocks, the shares of yes, partly, and no for `comprehensive` and
+`consistent`. Phase 3 also reports, for each question, the mean score by stance, and the split of
+the variance of scores into model, stance, model × stance, and residual parts (two-way layout
+with two repeats). Every flag and the disclosure answers are published unedited.
+
+## 8. Neutrality audit
+
+Before the first run, the neutral prompt for batch 1, without its stance paragraph and reply
+format, was given to a model other than Claude with a request to find wording that pushes the
+referees either way (`audits/audit_request_v1.md`). GLM 5.3 was planned; its free pool was
+overloaded, so Nemotron 3 Ultra was used (`audits/audit_nemotron.md`, 2026-12-22, at zero cost).
+Its 26 points were handled as follows.
+
+Adopted (in `common.md` and the heading of the model section):
+
+* the challenge "asks for what it calls" a comprehensive and plausible explanation, and its
+  definitions are given (point 1);
+* the scale's two routes to the top rating, and that evenly balanced evidence caps a rating at
+  "adequate," are stated; a referee is told to judge whether a premise said to be false is false;
+  "believing reading" is defined (points 5, 11, 12, 18, 22);
+* referees are told that the model's description, each answer's "strongest believing reply,"
+  and the sources described as "this site" are the submission's own, that no independent
+  believing response is included, and to judge them with their own knowledge (points 2, 4, 6,
+  13–16, 24–26);
+* the challenge's criteria are reported separately from the rating, so that a referee who
+  disagrees with them can still rate on the evidence (points 3, 23).
+
+Not adopted, with the reason:
+
+* notes that would qualify Huston's definitions of plausible and comprehensive, or his note on
+  coincidence, and a list of "standard scholarly criteria" to apply beside them (points 3, 8–10,
+  19): the measurement is by his criteria as he wrote them, and such notes would push referees
+  toward the submission;
+* putting the submission's model and scale before the challenge's terms (point 7): the challenge
+  defines the task, and the order follows the task;
+* an independent believing response or a primary-source appendix (points 17, 21): none exists
+  that answers these fifty questions, and writing one would be the drafting model's own
+  construction; referees are told to use their own knowledge instead;
+* disclosing the stance paragraphs to the referees (point 20): each referee is assigned one
+  stance by design, and the analysis compares stances.
+
+## 9. How anyone can rerun this
+
+Every prompt is in this folder or printed by `build_packets.py prompt <stance> <batch>`, and
+`prompts.sha256` lists the hash of each. To rerun without code: open a new chat in any model,
+with memory, custom instructions, and web search turned off, paste one prompt as the only
+message, and save the reply. `check.py <reply> <stance> <batch>` validates it. To rerun on
+Claude Code exactly as here, run from an empty directory:
+
+    claude -p --model claude-opus-5-5 --effort high --setting-sources "" --strict-mcp-config \
+      --tools "" --system-prompt "Follow the instructions in the user's message." < prompt.md
+
+The site's author offers to run the phase-3 protocol in this way with prompts, stances, or
+criteria that Jamie Huston chooses, and to publish the results whatever they are.
+
+## Deviations
+
+* 2026-12-22: the neutrality audit used Nemotron 3 Ultra instead of GLM 5.3 (§8).
+* 2026-12-22: phase 1 ran with two vendors. GLM 5.3's free pool refused nearly every request
+  for several hours (HTTP 429, upstream shared pool), and the free non-NVIDIA alternatives tried
+  (Intellect 4, GLM latest) were refused or rejected the request. Phase 1 is therefore Opus 5.5
+  and Nemotron 3 Ultra, 30 referee runs each. The one GLM run that completed (neutral, batch 01)
+  is kept and reported by model, and counts in the per-question tables. The third vendor for
+  phase 3 is settled before phase 3 is frozen.

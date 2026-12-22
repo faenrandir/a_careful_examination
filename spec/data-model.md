@@ -158,3 +158,13 @@ verse windows, Oahspe's invented names, GeoNames place-name words for Yemen, Oma
 with counts near Nihm, Strong's primitive roots, and ancient Egyptian persons from Wikidata. Full
 downloads stay in a git-ignored cache; `sources.toml` records each download's URL, date, and
 SHA-256 and each extract's SHA-256.
+
+### D.15 — The blind review of the challenge response
+
+`static/documents/challenge_review/` holds the hand-written instructions (`common.md`, the three
+`stance_*.md`, the two reply formats, `instructions_factcheck.md`, `audit_request.md`), the
+packets `build_packets.py` writes, `prompts.sha256`, `protocol.md`, and the neutrality audit.
+Each phase folder holds its frozen `prompts.sha256`, the replies and their full records under
+`responses/`, `run_log.csv`, `triage.csv`, and the outputs of `aggregate.py`. The maintainer
+chose the referees, stances, blinding, and the measurement against Huston's criteria on
+2026-12-21 (protocol §2).

@@ -114,3 +114,12 @@ Documents* to the cache and rewrites `emd_documents.csv` and `emd_sources.toml`.
 `python3 analysis/coincidence_base_rates/fetch.py` downloads the sources and rewrites the §D.14
 extracts and `sources.toml`. `uv run analysis/coincidence_base_rates/analyze.py` reads only the
 extracts, uses fixed random seeds, and writes the figures, `stats.json`, and `figures.sha256`.
+
+### I.17 — Review commands
+
+`python3 analysis/challenge_review/build_packets.py` writes the packets and `prompts.sha256`;
+`… prompt <role> <batch>` prints one prompt. `run_review.py run <phase> <model> <role> <batch>`
+runs one reviewer (models `opus`, `glm`, `nemotron`; roles `neutral`, `believing`, `skeptical`,
+`factcheck`), `batch <phase> <model> [roles]` every missing run, `relog <phase>` rebuilds the
+log, and `audit [model]` the neutrality audit. `check.py <reply> <role> <batch>` validates a
+reply. `uv run analysis/challenge_review/aggregate.py <phase>` writes the results.
