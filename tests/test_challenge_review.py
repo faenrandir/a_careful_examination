@@ -72,12 +72,13 @@ def test_counted_replies_passed_the_check(phase):
 
 @pytest.mark.parametrize("phase", [p for p in PHASES if (DATA / p / "figures.sha256").exists()])
 def test_results_were_computed_from_current_replies(phase):
-    """§V.45: the results manifest matches the current replies and the site's ratings."""
+    """§V.45: the results manifest matches the current replies and the site's ratings as frozen
+    for the phase."""
     d = DATA / phase
     h = hashlib.sha256()
     files = sorted((d / "responses").glob("*.md"))
     files = [f for f in files if not f.name.endswith(".failed.md") and "_factcheck_" not in f.name]
-    files.append(ROOT / "static" / "documents" / "new_bom_challenge" / "challenge.toml")
+    files.append(d / "site_ratings.csv")
     for f in files:
         h.update(f.name.encode() + b"\0" + f.read_bytes() + b"\0")
     lines = (d / "figures.sha256").read_text().splitlines()

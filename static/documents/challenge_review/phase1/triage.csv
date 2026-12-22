@@ -1,56 +1,56 @@
-id,question,origin,finding,verification,verdict,action
-F001,14,factcheck,Linked witness chart is an empty WIP page,content/documents/book_of_mormon/witnesses/chart.md has one empty row,confirmed,fix
-F002,19,factcheck,Same empty witness chart cited for dictation without notes,as above,confirmed,fix
-F003,17,factcheck,"Quotation 'nobody has ever even claimed ...' is from question 20, not 17","challenge_2026-12-21.txt lines 172, 181",confirmed,fix
-F004,17,factcheck,"Lucy Mack Smith 1853 reads 'mode of travelling', not 'travelings'","archive.org BiographicalSketchesOfJosephSmithTheProphet (1853), djvu text",confirmed,fix
-F005,20,factcheck,Same Lucy Mack Smith misquotation,as above,confirmed,fix
-F006,22,factcheck,Same Lucy Mack Smith misquotation,as above,confirmed,fix
-F007,50,factcheck,"Paul H. Dunn was a General Authority from 1964, not 1976",checker: Church History Biographical Database; 1976 is the First Quorum date,pending,fix
-F008,5,factcheck,"'choice above all other lands' is 1 Ne 2:20, Ether 2:7, 10, 15; Ether 2:12 says 'a choice land'","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix
-F009,6,factcheck,Alma 3:4: the Amlicites mark themselves 'after the manner of the Lamanites',"Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix
-F010,6,factcheck,"Alma 44:12-14: scalp taken during the parley, before Zerahemnah's defeat","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix
-F011,9,factcheck,"Ten Commandments run Mosiah 12:35-13:24, not 13:12-24","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix
-F012,9,factcheck,'all the fruit of the vineyard' already in Jacob 5:28,"Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix
-F013,9,factcheck,Matthew 19:30 KJV reads 'many that are first shall be last',KJV text (analysis/coincidence_base_rates/cache/kjv.txt),confirmed,fix
-F014,9,factcheck,"'Hess and others' is Wilford M. Hess alone; finds botany sound in most, not all, points",checker: RSC chapter,pending,fix
-F015,16,factcheck,"Words of Mormon 1:3-7 gives a reason for a second account, not an account of a lost one","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix
-F016,16,factcheck,"A. J. Davis's text was edited by Fishbough, not 'published as dictated'","checker: William Davis, Visions in a Seer Stone",pending,fix
-F017,31,factcheck,"1 Ne 17:4: eight years is the whole wilderness period, not after Nahom","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix
-F018,33,factcheck,Ether 15:2 quotation runs 'nearly two millions of his people' and 'two millions of mighty men' together,"Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix
-F019,38,factcheck,"Hel 12:13 ('if he say unto the earth: Move, and it is moved') and Hel 10:8 do not have the stated form exactly","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt) (current text; earliest text has the if-and)",partly,fix
-F020,37,factcheck,"Boyd and Farrell Edwards are physicists, not statisticians",checker: USU physics faculty,pending,fix
-F021,1,factcheck,"Vogel's view is a pious fraud (P2), not sincere belief",checker: Making of a Prophet summary; matches Vogel 2004 preface,pending,decide
-F022,1,factcheck,"Kingston revelation: 'sell a copyright', not 'secure'",checker: Deseret News transcription,pending,fix
-F023,2,factcheck,'a few hours a day at the scribe's pace' has no source,checker,pending,fix
-F024,3,factcheck,Pelagian replies match 'point by point' overstates; page notes variance,"site page line 24: 'significant variance in justification, rationale, and presentation'",confirmed,fix
-F025,3,factcheck,Premortal-existence page quotes no preacher on premortal existence,site page: Alma 13:3 'points more towards the foreknowledge of God'; no preacher on premortal existence quoted,confirmed,fix
-F026,3,factcheck,Campbell 'first reviewer to analyze' (Cole's Reflector earlier),checker,pending,fix
-F027,4,factcheck,Name the Qur'an translation quoted,checker: quran.com 4:80,pending,fix
-F028,5,factcheck,Pride/riches/fine apparel as revival stock: cited pages do not cover it,checker: site pages,pending,fix
-F029,10,factcheck,Ellen White 'visions for seventy years' overstated; co-founder,checker: search results,pending,fix
-F030,12,factcheck,"Taves (2016) studies three founders, not ordinary people",checker: Princeton UP,pending,fix
-F031,13,factcheck,'single pass' needs qualifying; 'many' reversals but three examples; Vogel/Hamer convergence not shown,checker: site pages,pending,fix
-F032,14,factcheck,Emma's 1828 scribal role uncertain; Metcalfe asserts but has not shown,checker: Church history topic; site page,pending,fix
-F033,15,factcheck,Isaac Hale did not watch the stone-in-hat dictation,"checker: Howe 1834, 262-266",pending,fix
-F034,17,factcheck,A. J. Davis was 19-20 during the dictation (Nov 1845-Jan 1847),checker,pending,fix
-F035,19,factcheck,"Alling identified by the 1908 Wayne County Journal, not Vogel; visits undated",checker: Vogel EMD entry,pending,fix
-F036,22,factcheck,JSP does not say the Articles were written before dictation ended,checker: JSP,pending,fix
-F037,24,factcheck,Same Articles dating,checker: JSP,pending,fix
-F038,23,factcheck,Early Saints first placed the narrative around the Great Lakes,checker,pending,fix
-F039,26,factcheck,Voree witnesses (1845) attested undisturbed ground; the seven (1851) handled plates,checker,pending,fix
-F040,27,factcheck,"Clark's 'eye of faith' is thirdhand, 1827-28, plates covered, not the 1829 vision","checker: Clark, Gleanings by the Way",pending,fix
-F041,27,factcheck,'in the spirit ... in the body also' is Whitmer only,checker,pending,fix
-F042,28,factcheck,Harris rebaptized 1842; in the church in 1844,checker,pending,fix
-F043,29,factcheck,Book of Abraham produced 'the same way' not supported by the Gospel Topics essay,checker,pending,fix
-F044,30,factcheck,Pliny quotations are Bostock and Riley (1855); Holland 1601 differs,checker,pending,fix
-F045,35,factcheck,'other European maps ... NHM-related names' is Jenkins quoted by Lindsay,checker,pending,fix
-F046,36,factcheck,Gershon begins with a hard g in Hebrew,checker,pending,fix
-F047,40,factcheck,The KnoWhy quotes Welch directly,checker,pending,fix
-F048,41,factcheck,Romans 11 and Isaiah 5 are not in the 'New Testament influence' section,"possible-sources.md: Romans 11 under 'Patchwork', Isaiah 5 under 'Old Testament'; Q41 links the NT anchor",confirmed,fix
-F049,42,factcheck,Smith log home on the Palmyra side (Wayne County from 1823),checker,pending,fix
-F050,43,factcheck,Kowallis: writer gathered information; 'eyewitness account' overstates,checker: BYU Studies 37:3,pending,fix
-F051,45,factcheck,Tar and feathering on the night of 24-25 March 1832,checker,pending,fix
-F052,46,factcheck,'too mean to mention' names five men,checker: JSP,pending,fix
-F053,47,factcheck,Comparison page does not discuss the Qur'an or Ellen White,the_principles_of_nature_challenge.md never mentions the Qur'an or Ellen White; Q47 places the link after all three,confirmed,fix
-F054,49,factcheck,"Quotations are from a 2014 New Era article, not missionary teaching",testimony page lines 196-202: the three phrases are quoted from the New Era; Preach My Gospel is cited only for the general point,confirmed,fix
-F055,50,factcheck,'flowing unto you' in Richards' report; Mentinah 'fraud' unsupported,checker,pending,fix
+id,question,origin,finding,verification,verdict,action,applied
+F001,14,factcheck,Linked witness chart is an empty WIP page,content/documents/book_of_mormon/witnesses/chart.md has one empty row,confirmed,fix,2026-12-22
+F002,19,factcheck,Same empty witness chart cited for dictation without notes,as above,confirmed,fix,2026-12-22
+F003,17,factcheck,"Quotation 'nobody has ever even claimed ...' is from question 20, not 17","challenge_2026-12-21.txt lines 172, 181",confirmed,fix,2026-12-22
+F004,17,factcheck,"Lucy Mack Smith 1853 reads 'mode of travelling', not 'travelings'","archive.org BiographicalSketchesOfJosephSmithTheProphet (1853), djvu text",confirmed,fix,2026-12-22
+F005,20,factcheck,Same Lucy Mack Smith misquotation,as above,confirmed,fix,2026-12-22
+F006,22,factcheck,Same Lucy Mack Smith misquotation,as above,confirmed,fix,2026-12-22
+F007,50,factcheck,"Paul H. Dunn was a General Authority from 1964, not 1976",checker: Church History Biographical Database; 1976 is the First Quorum date; consistent with standard references,confirmed,fix,2026-12-22
+F008,5,factcheck,"'choice above all other lands' is 1 Ne 2:20, Ether 2:7, 10, 15; Ether 2:12 says 'a choice land'","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix,2026-12-22
+F009,6,factcheck,Alma 3:4: the Amlicites mark themselves 'after the manner of the Lamanites',"Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix,2026-12-22
+F010,6,factcheck,"Alma 44:12-14: scalp taken during the parley, before Zerahemnah's defeat","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix,2026-12-22
+F011,9,factcheck,"Ten Commandments run Mosiah 12:35-13:24, not 13:12-24","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix,2026-12-22
+F012,9,factcheck,'all the fruit of the vineyard' already in Jacob 5:28,"Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix,2026-12-22
+F013,9,factcheck,Matthew 19:30 KJV reads 'many that are first shall be last',KJV text (analysis/coincidence_base_rates/cache/kjv.txt),confirmed,fix,2026-12-22
+F014,9,factcheck,"'Hess and others' is Wilford M. Hess alone; finds botany sound in most, not all, points",checker: RSC chapter by Wilford M. Hess,confirmed,fix,2026-12-22
+F015,16,factcheck,"Words of Mormon 1:3-7 gives a reason for a second account, not an account of a lost one","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix,2026-12-22
+F016,16,factcheck,"A. J. Davis's text was edited by Fishbough, not 'published as dictated'","checker: William Davis, Visions in a Seer Stone",pending,fix,
+F017,31,factcheck,"1 Ne 17:4: eight years is the whole wilderness period, not after Nahom","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix,2026-12-22
+F018,33,factcheck,Ether 15:2 quotation runs 'nearly two millions of his people' and 'two millions of mighty men' together,"Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt)",confirmed,fix,2026-12-22
+F019,38,factcheck,"Hel 12:13 ('if he say unto the earth: Move, and it is moved') and Hel 10:8 do not have the stated form exactly","Book of Mormon text (Project Gutenberg, analysis/coincidence_base_rates/cache/bom.txt) (current text; earliest text has the if-and)",partly,fix,2026-12-22
+F020,37,factcheck,"Boyd and Farrell Edwards are physicists, not statisticians",checker: USU physics faculty,pending,fix,
+F021,1,factcheck,"Vogel's view is a pious fraud (P2), not sincere belief",checker: Making of a Prophet summary; matches Vogel 2004 preface,pending,decide,
+F022,1,factcheck,"Kingston revelation: 'sell a copyright', not 'secure'",checker: Deseret News transcription,pending,fix,
+F023,2,factcheck,'a few hours a day at the scribe's pace' has no source,checker,pending,fix,
+F024,3,factcheck,Pelagian replies match 'point by point' overstates; page notes variance,"site page line 24: 'significant variance in justification, rationale, and presentation'",confirmed,fix,2026-12-22
+F025,3,factcheck,Premortal-existence page quotes no preacher on premortal existence,site page: Alma 13:3 'points more towards the foreknowledge of God'; no preacher on premortal existence quoted,confirmed,fix,2026-12-22
+F026,3,factcheck,Campbell 'first reviewer to analyze' (Cole's Reflector earlier),checker,pending,fix,
+F027,4,factcheck,Name the Qur'an translation quoted,checker: quran.com 4:80,pending,fix,
+F028,5,factcheck,Pride/riches/fine apparel as revival stock: cited pages do not cover it,checker: site pages,pending,fix,
+F029,10,factcheck,Ellen White 'visions for seventy years' overstated; co-founder,checker: search results,pending,fix,
+F030,12,factcheck,"Taves (2016) studies three founders, not ordinary people",checker: Princeton UP,pending,fix,
+F031,13,factcheck,'single pass' needs qualifying; 'many' reversals but three examples; Vogel/Hamer convergence not shown,checker: site pages,pending,fix,
+F032,14,factcheck,Emma's 1828 scribal role uncertain; Metcalfe asserts but has not shown,checker: Church history topic; site page,pending,fix,
+F033,15,factcheck,Isaac Hale did not watch the stone-in-hat dictation,"checker: Howe 1834, 262-266",pending,fix,
+F034,17,factcheck,A. J. Davis was 19-20 during the dictation (Nov 1845-Jan 1847),checker,pending,fix,
+F035,19,factcheck,"Alling identified by the 1908 Wayne County Journal, not Vogel; visits undated",checker: Vogel EMD entry,pending,fix,
+F036,22,factcheck,JSP does not say the Articles were written before dictation ended,checker: JSP,pending,fix,
+F037,24,factcheck,Same Articles dating,checker: JSP,pending,fix,
+F038,23,factcheck,Early Saints first placed the narrative around the Great Lakes,checker,pending,fix,
+F039,26,factcheck,Voree witnesses (1845) attested undisturbed ground; the seven (1851) handled plates,checker,pending,fix,
+F040,27,factcheck,"Clark's 'eye of faith' is thirdhand, 1827-28, plates covered, not the 1829 vision","Clark, Gleanings by the Way (1842), 256-257 (archive.org gleaningsbyway00clarrich): secondhand (a Palmyra lawyer to Clark), undated, placed by Clark with the Three's testimony and echoing it ('shown unto me by the power of God and not of man'); only the closing clause mentions a cloth. Q28 now names the source",partly,fix,2026-12-22
+F041,27,factcheck,'in the spirit ... in the body also' is Whitmer only,checker,pending,fix,
+F042,28,factcheck,Harris rebaptized 1842; in the church in 1844,checker: Wikipedia; Q28 now says back in the church by the early 1840s,confirmed,fix,2026-12-22
+F043,29,factcheck,Book of Abraham produced 'the same way' not supported by the Gospel Topics essay,checker,pending,fix,
+F044,30,factcheck,Pliny quotations are Bostock and Riley (1855); Holland 1601 differs,checker,pending,fix,
+F045,35,factcheck,'other European maps ... NHM-related names' is Jenkins quoted by Lindsay,checker,pending,fix,
+F046,36,factcheck,Gershon begins with a hard g in Hebrew,checker,pending,fix,
+F047,40,factcheck,The KnoWhy quotes Welch directly,checker,pending,fix,
+F048,41,factcheck,Romans 11 and Isaiah 5 are not in the 'New Testament influence' section,"possible-sources.md: Romans 11 under 'Patchwork', Isaiah 5 under 'Old Testament'; Q41 links the NT anchor",confirmed,fix,2026-12-22
+F049,42,factcheck,Smith log home on the Palmyra side (Wayne County from 1823),checker,pending,fix,
+F050,43,factcheck,Kowallis: writer gathered information; 'eyewitness account' overstates,checker: BYU Studies 37:3,pending,fix,
+F051,45,factcheck,Tar and feathering on the night of 24-25 March 1832,checker,pending,fix,
+F052,46,factcheck,'too mean to mention' names five men,checker: JSP,pending,fix,
+F053,47,factcheck,Comparison page does not discuss the Qur'an or Ellen White,the_principles_of_nature_challenge.md never mentions the Qur'an or Ellen White; Q47 places the link after all three,confirmed,fix,2026-12-22
+F054,49,factcheck,"Quotations are from a 2014 New Era article, not missionary teaching",testimony page lines 196-202: the three phrases are quoted from the New Era; Preach My Gospel is cited only for the general point,confirmed,fix,2026-12-22
+F055,50,factcheck,'flowing unto you' in Richards' report; Mentinah 'fraud' unsupported,checker,pending,fix,

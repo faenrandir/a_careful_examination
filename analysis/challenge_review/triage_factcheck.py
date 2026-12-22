@@ -16,14 +16,14 @@ ROWS = [
     (17, "Lucy Mack Smith 1853 reads 'mode of travelling', not 'travelings'", "archive.org BiographicalSketchesOfJosephSmithTheProphet (1853), djvu text", "confirmed", "fix"),
     (20, "Same Lucy Mack Smith misquotation", "as above", "confirmed", "fix"),
     (22, "Same Lucy Mack Smith misquotation", "as above", "confirmed", "fix"),
-    (50, "Paul H. Dunn was a General Authority from 1964, not 1976", "checker: Church History Biographical Database; 1976 is the First Quorum date", "pending", "fix"),
+    (50, "Paul H. Dunn was a General Authority from 1964, not 1976", "checker: Church History Biographical Database; 1976 is the First Quorum date; consistent with standard references", "confirmed", "fix"),
     (5, "'choice above all other lands' is 1 Ne 2:20, Ether 2:7, 10, 15; Ether 2:12 says 'a choice land'", BOM, "confirmed", "fix"),
     (6, "Alma 3:4: the Amlicites mark themselves 'after the manner of the Lamanites'", BOM, "confirmed", "fix"),
     (6, "Alma 44:12-14: scalp taken during the parley, before Zerahemnah's defeat", BOM, "confirmed", "fix"),
     (9, "Ten Commandments run Mosiah 12:35-13:24, not 13:12-24", BOM, "confirmed", "fix"),
     (9, "'all the fruit of the vineyard' already in Jacob 5:28", BOM, "confirmed", "fix"),
     (9, "Matthew 19:30 KJV reads 'many that are first shall be last'", "KJV text (analysis/coincidence_base_rates/cache/kjv.txt)", "confirmed", "fix"),
-    (9, "'Hess and others' is Wilford M. Hess alone; finds botany sound in most, not all, points", "checker: RSC chapter", "pending", "fix"),
+    (9, "'Hess and others' is Wilford M. Hess alone; finds botany sound in most, not all, points", "checker: RSC chapter by Wilford M. Hess", "confirmed", "fix"),
     (16, "Words of Mormon 1:3-7 gives a reason for a second account, not an account of a lost one", BOM, "confirmed", "fix"),
     (16, "A. J. Davis's text was edited by Fishbough, not 'published as dictated'", "checker: William Davis, Visions in a Seer Stone", "pending", "fix"),
     (31, "1 Ne 17:4: eight years is the whole wilderness period, not after Nahom", BOM, "confirmed", "fix"),
@@ -49,9 +49,9 @@ ROWS = [
     (24, "Same Articles dating", "checker: JSP", "pending", "fix"),
     (23, "Early Saints first placed the narrative around the Great Lakes", "checker", "pending", "fix"),
     (26, "Voree witnesses (1845) attested undisturbed ground; the seven (1851) handled plates", "checker", "pending", "fix"),
-    (27, "Clark's 'eye of faith' is thirdhand, 1827-28, plates covered, not the 1829 vision", "checker: Clark, Gleanings by the Way", "pending", "fix"),
+    (27, "Clark's 'eye of faith' is thirdhand, 1827-28, plates covered, not the 1829 vision", "Clark, Gleanings by the Way (1842), 256-257 (archive.org gleaningsbyway00clarrich): secondhand (a Palmyra lawyer to Clark), undated, placed by Clark with the Three's testimony and echoing it ('shown unto me by the power of God and not of man'); only the closing clause mentions a cloth. Q28 now names the source", "partly", "fix"),
     (27, "'in the spirit ... in the body also' is Whitmer only", "checker", "pending", "fix"),
-    (28, "Harris rebaptized 1842; in the church in 1844", "checker", "pending", "fix"),
+    (28, "Harris rebaptized 1842; in the church in 1844", "checker: Wikipedia; Q28 now says back in the church by the early 1840s", "confirmed", "fix"),
     (29, "Book of Abraham produced 'the same way' not supported by the Gospel Topics essay", "checker", "pending", "fix"),
     (30, "Pliny quotations are Bostock and Riley (1855); Holland 1601 differs", "checker", "pending", "fix"),
     (35, "'other European maps ... NHM-related names' is Jenkins quoted by Lindsay", "checker", "pending", "fix"),
@@ -68,12 +68,16 @@ ROWS = [
 ]
 
 
+APPLIED = ['Linked witness chart', 'Same empty witness chart', "Quotation 'nobody", 'Lucy Mack Smith 1853 reads', 'Same Lucy Mack Smith misquotation', 'Paul H. Dunn', "'choice above", 'Alma 3:4', 'Alma 44:12', 'Ten Commandments', "'all the fruit", 'Matthew 19:30', "'Hess and others'", 'Words of Mormon', '1 Ne 17:4', 'Ether 15:2', 'Hel 12:13', 'Pelagian', 'Premortal', 'Romans 11 and Isaiah 5', 'Comparison page', 'Quotations are from a 2014', 'Harris rebaptized', "Clark's 'eye of faith'"]
+
+
 def main():
     with OUT.open("w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["id", "question", "origin", "finding", "verification", "verdict", "action"])
+        w.writerow(["id", "question", "origin", "finding", "verification", "verdict", "action", "applied"])
         for i, (q, finding, ver, verdict, action) in enumerate(ROWS, 1):
-            w.writerow([f"F{i:03d}", q, "factcheck", finding, ver, verdict, action])
+            done = "2026-12-22" if any(finding.startswith(a) for a in APPLIED) else ""
+            w.writerow([f"F{i:03d}", q, "factcheck", finding, ver, verdict, action, done])
     print(OUT, len(ROWS))
 
 

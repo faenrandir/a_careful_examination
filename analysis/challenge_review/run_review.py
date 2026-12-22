@@ -228,10 +228,26 @@ def summarize(model: str, record: dict) -> dict:
             "seconds": secs}
 
 
+def freeze_ratings(phase: str) -> None:
+    """Write <phase>/site_ratings.csv from challenge.toml before the phase's first run."""
+    f = OUT / phase / "site_ratings.csv"
+    if f.exists():
+        return
+    f.parent.mkdir(parents=True, exist_ok=True)
+    import tomllib
+    reg = tomllib.loads((ROOT / "static/documents/new_bom_challenge/challenge.toml").read_text())
+    with f.open("w", newline="") as out:
+        w = csv.writer(out)
+        w.writerow(["question", "rating"])
+        for q in reg["question"]:
+            w.writerow([q["n"], q["rating"]])
+
+
 def run(phase: str, model: str, role: str, batch: int) -> int:
     if role == "factcheck" and model != "opus":
         sys.exit("the fact-checker runs on opus only (it needs web tools)")
     md, js = paths(phase, model, role, batch)
+    freeze_ratings(phase)
     prompt = build_packets.prompt(role, batch)
     record = {"phase": phase, "model": model, "role": role, "batch": batch,
               "date": dt.date.today().isoformat(),

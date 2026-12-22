@@ -40,7 +40,7 @@ section = "I"
 label = "Why write a book at all"
 text = "If you think the Book of Mormon is a hoax, why did Joseph Smith do it? If Smith’s motives were those usually attributed to him--profit, power, women--there was no need to produce a book, right? Plenty of others could (and, indeed, have) tricked people with religious hoaxes, without producing big, complex books. Indeed, Smith gained plenty of devoted followers just from his reported revelations and stories of visions. Why, then, did he write the Book of Mormon?"
 rating = "strong"
-short_answer = "The alternative is not a hoax. Smith most probably believed the book was the record he had been called to bring forth. It answered the questions that troubled him and his culture: which church was right, the origin of the American Indians, and the Bible's authority."
+short_answer = "On the alternative the book is not a hoax. Smith most probably believed the book was the record he had been called to bring forth. It answered the questions that troubled him and his culture: which church was right, the origin of the American Indians, and the Bible's authority."
 
 [[question]]
 n = 2
@@ -191,7 +191,7 @@ n = 20
 section = "II"
 label = "No one saw him compose it beforehand"
 text = "How do you account for the fact that nobody ever claimed to see Smith writing the Book of Mormon, or portions of it, during the time before he says he produced it? Critics have pointed to his mother’s assertion that he told stories about Native Americans, but nobody has ever even claimed to have seen him telling specific Book of Mormon stories before the short period when he claims to have dictated the manuscript."
-rating = "strong"
+rating = "adequate"
 short_answer = "Oral composition leaves no drafts to see. His mother heard years of evening stories about the ancient inhabitants of America (their dress, cities, warfare, and worship), the book's subject matter, but as a believer she took them as revealed. He also dictated the opening in 1828, a year earlier."
 
 [[question]]
@@ -255,7 +255,7 @@ n = 28
 section = "IV"
 label = "The witnesses who stayed"
 text = "A. Of the seven witnesses who rejoined the church or who were always faithful to it, what were their motives for continued activity in the church, especially during times of persecution and sacrifice? B. Of those who outlived Joseph Smith, what reason did they have to maintain the fraud (or how did they continue to be deceived) after he was gone?"
-rating = "strong"
+rating = "adequate"
 short_answer = "Belief and family: three of the seven were Smith's father and brothers, and two Whitmers died by 1836. Only Cowdery and Harris long outlived Smith, after years in other churches (Harris followed Strang, who had his own plates), and both returned as believers. No one was maintaining a fraud."
 
 [[question]]

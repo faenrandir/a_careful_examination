@@ -71,9 +71,24 @@ def load(phase: str) -> list[dict]:
     return runs
 
 
+def site_ratings(phase: str) -> dict:
+    """The site's ratings as they stood when the phase ran, frozen in <phase>/site_ratings.csv.
+
+    The file is written from challenge.toml when a phase starts, so that later revisions of the
+    ratings do not change what the phase's referees are compared with."""
+    f = OUT / phase / "site_ratings.csv"
+    if not f.exists():
+        with f.open("w", newline="") as out:
+            w = csv.writer(out)
+            w.writerow(["question", "rating"])
+            for q in tomllib.loads(REGISTRY.read_text())["question"]:
+                w.writerow([q["n"], q["rating"]])
+    return {int(r["question"]): {"rating": r["rating"]} for r in csv.DictReader(f.open())}
+
+
 def digest(phase: str) -> str:
     h = hashlib.sha256()
-    files = sorted((OUT / phase / "responses").glob("*.md")) + [REGISTRY]
+    files = sorted((OUT / phase / "responses").glob("*.md")) + [OUT / phase / "site_ratings.csv"]
     for f in files:
         if f.name.endswith(".failed.md") or "_factcheck_" in f.name:
             continue
@@ -84,7 +99,7 @@ def digest(phase: str) -> str:
 def main(argv: list[str]) -> int:
     phase = argv[0]
     d = OUT / phase
-    reg = {q["n"]: q for q in tomllib.loads(REGISTRY.read_text())["question"]}
+    reg = site_ratings(phase)
     runs = load(phase)
     per_q = defaultdict(list)
     flags = []

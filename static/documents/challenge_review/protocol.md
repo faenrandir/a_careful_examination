@@ -93,7 +93,9 @@ loaded. Any change to a rating or to a substantive claim is decided by the site'
 
 ## 7. Aggregation (fixed before any run)
 
-Ratings are scored weak 1, partial 2, adequate 3, strong 4. For each question:
+Ratings are scored weak 1, partial 2, adequate 3, strong 4. The site's ratings are those in
+force when the phase ran, frozen in `<phase>/site_ratings.csv` before its first run, so a rating
+revised after a phase does not change that phase's comparison. For each question:
 
 * the distribution of the panel's ratings, its median, and its mean score;
 * the share of runs that give the site's rating;
