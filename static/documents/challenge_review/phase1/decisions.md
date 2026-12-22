@@ -97,3 +97,9 @@ D-believe, batch 4 (2026-12-22): Q36 (the *-ôn* ending, Bowen), Q45–50 (the c
 with the model's answer; Alston and Plantinga; Moroni 7; Alma 32). Fact-check fixes applied:
 Q36 Gershon's hard *g* and the KJV count (192); Q46 the five men named in the December 1838
 letter; Q48 "not risky" narrowed; Q50 the groups named as the testimony page names them.
+
+Fact-check triage completed (2026-12-22): the remaining 27 findings were verified and applied
+(Q1–5, 10, 12–17, 19, 22–24, 26, 29, 30, 35, 40, 42, 43, 45, 50). Notable: Q16 now quotes
+Fishbough's 1847 statement of his corrections to Davis's text; Q50 no longer calls the Mentinah
+text a fraud, and cites FAIR that no credible evidence shows it is ancient. All 55 fact-check
+findings in `triage.csv` are now applied.
