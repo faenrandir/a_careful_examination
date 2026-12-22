@@ -27,7 +27,7 @@ These pages answer every question from a single explanation, described on [the m
 
 Evidence that several answers share is collected on resource pages: [the Book of Mormon witnesses in their world](/new-bom-challenge/witnesses/) and [other revealed texts and their believers](/new-bom-challenge/comparisons/). Every appeal to chance in the answers is listed, with its base rate where one could be measured, in [the coincidence ledger](/new-bom-challenge/coincidences/).
 
-The r/mormon contributors whose ideas are used are listed on [the credits page](/new-bom-challenge/credits/).
+The r/mormon contributors whose ideas are used are listed on [the credits page](/new-bom-challenge/credits/). Why I answered the challenge, and what I propose to do with the prize, is in [a statement from the respondent](/new-bom-challenge/statement/).
 
 ## Scorecard
 
