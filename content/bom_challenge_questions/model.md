@@ -66,9 +66,9 @@ Evidence that bears on the range includes the made [plate replicas](/how-could-j
 
 P1 strains most: it needs a sincere believer to act as an unbelieving fraud for years, and the character questions count against it. P2, P3, and P4 each fit the answers about equally. P4 asks the most of Smith's psychology, since he must come to experience a made object as an ancient record, and P2 asks the most of his ethics, since he must judge that deception served the truth. Taves documents the first kind of experience and Vogel argues for the second.
 
-### Why the model does not choose one
+### Why the model does not choose a sidecar position
 
-The model does not name a best position, for three reasons.
+The model does not name a best sidecar position, for three reasons.
 
 1. **The record of the events cannot decide.** The positions differ on matters such as whether Smith looked at the plates, whether the witnesses handled them uncovered or saw them in vision, and what Smith believed about the object. On each of these the surviving accounts are few, mostly written decades later, and contradictory, with first-hand accounts on both sides ([the documentary record of the Book of Mormon's origin](/documentary-record-of-book-of-mormon-origins/)). A choice among the positions would be a choice of which accounts to trust, which the documents do not settle.
 2. **Scoring the positions against these fifty questions would fit the model to the challenge.** The questions were chosen by a believer to make a natural explanation look hard. A position chosen because it answers them best would be tuned to that selection, and its fit would measure the questions as much as the evidence.
