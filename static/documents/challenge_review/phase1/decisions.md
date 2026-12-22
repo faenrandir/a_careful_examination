@@ -84,3 +84,7 @@ statement was added to the Q24 believing reply (D-believe).
 
 D-believe, batch 1 (2026-12-22): stronger believing replies stated and answered in Q1, 3, 5, 6,
 7, 9, 10, 11, 13, 15, and 16, from the referees' comments.
+
+D-believe, batch 2 (2026-12-22): Q18 (Apocrypha, Adair's Tuccabatchey plates, Ingersoll, the
+Wright–Hamblin case), Q21, 22, 23, 27, 28 (Hyrum Smith 1839, Cowdery 1848), and 29 (Emma's
+details); Lucy Mack Smith's own framing of the recitals added in Q17, 20, 22, and 29.

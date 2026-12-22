@@ -50,7 +50,7 @@ ROWS = [
     (23, "Early Saints first placed the narrative around the Great Lakes", "checker", "pending", "fix"),
     (26, "Voree witnesses (1845) attested undisturbed ground; the seven (1851) handled plates", "checker", "pending", "fix"),
     (27, "Clark's 'eye of faith' is thirdhand, 1827-28, plates covered, not the 1829 vision", "Clark, Gleanings by the Way (1842), 256-257 (archive.org gleaningsbyway00clarrich): secondhand (a Palmyra lawyer to Clark), undated, placed by Clark with the Three's testimony and echoing it ('shown unto me by the power of God and not of man'); only the closing clause mentions a cloth. Q28 now names the source", "partly", "fix"),
-    (27, "'in the spirit ... in the body also' is Whitmer only", "checker", "pending", "fix"),
+    (27, "'in the spirit ... in the body also' is Whitmer only", "Whitmer to Anthony Metcalf, 1887 (quoted on the witnesses page); Harris's double description is Clark's report. Q27 now attributes each", "confirmed", "fix"),
     (28, "Harris rebaptized 1842; in the church in 1844", "checker: Wikipedia; Q28 now says back in the church by the early 1840s", "confirmed", "fix"),
     (29, "Book of Abraham produced 'the same way' not supported by the Gospel Topics essay", "checker", "pending", "fix"),
     (30, "Pliny quotations are Bostock and Riley (1855); Holland 1601 differs", "checker", "pending", "fix"),
@@ -68,7 +68,7 @@ ROWS = [
 ]
 
 
-APPLIED = ['Linked witness chart', 'Same empty witness chart', "Quotation 'nobody", 'Lucy Mack Smith 1853 reads', 'Same Lucy Mack Smith misquotation', 'Paul H. Dunn', "'choice above", 'Alma 3:4', 'Alma 44:12', 'Ten Commandments', "'all the fruit", 'Matthew 19:30', "'Hess and others'", 'Words of Mormon', '1 Ne 17:4', 'Ether 15:2', 'Hel 12:13', 'Pelagian', 'Premortal', 'Romans 11 and Isaiah 5', 'Comparison page', 'Quotations are from a 2014', 'Harris rebaptized', "Clark's 'eye of faith'"]
+APPLIED = ['Linked witness chart', 'Same empty witness chart', "Quotation 'nobody", 'Lucy Mack Smith 1853 reads', 'Same Lucy Mack Smith misquotation', 'Paul H. Dunn', "'choice above", 'Alma 3:4', 'Alma 44:12', 'Ten Commandments', "'all the fruit", 'Matthew 19:30', "'Hess and others'", 'Words of Mormon', '1 Ne 17:4', 'Ether 15:2', 'Hel 12:13', 'Pelagian', 'Premortal', 'Romans 11 and Isaiah 5', 'Comparison page', 'Quotations are from a 2014', 'Harris rebaptized', "Clark's 'eye of faith'", "'in the spirit ... in the body also'"]
 
 
 def main():
