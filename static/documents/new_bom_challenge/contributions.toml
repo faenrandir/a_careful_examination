@@ -837,7 +837,7 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 16
-body_sha256 = "00fedb2efb8a55e82ae7dd37bf7228f425034cf7979ed72396386929e075b2ba"
+body_sha256 = "23d7c1bd633e4edef26e95f12481e5267f878539e4f4827e7a769401b7b922f0"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -883,7 +883,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 17
-body_sha256 = "882b11fa205b29649ec02a6e0731ed3af77bd4fd8d70ac4a00ec70e7f57b7adc"
+body_sha256 = "cf36f59be374cd5b385919471a275567bad9ddd0e9a2b00a3e13392ed0c3272d"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -990,7 +990,7 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 19
-body_sha256 = "8ea2099b3585928ed88827c17fd264d278526572c6194aa446d1677a1b075d66"
+body_sha256 = "fbf17eac60381174a29d6a351ab8b62e45e18a0985291d5266e990d57d9c10a5"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -1154,7 +1154,7 @@ evidence = "https://www.reddit.com/r/mormon/comments/zmdr0n/_/j0ho94x/"
 
 [[answer]]
 q = 23
-body_sha256 = "9ad79a83b0c971be18c9a906df8e35d87830d857e3d3d1f7eab0afd434697cab"
+body_sha256 = "37d65ffb44525375e7fcbf4782d5fd22b487a535dd6677d56bcf42964dd8eaac"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -1466,7 +1466,7 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 30
-body_sha256 = "fbceb43775bee4f8b244f1319340d710cccc4f379e39191ee01fe252e3f212b7"
+body_sha256 = "f5a55ccd8d223851b3f584797e0c70027c72efe9faa6932939e54d1906847e16"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -1502,7 +1502,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 31
-body_sha256 = "1531786661f5b94f2cbedf3ea50130669513f7d9daecf3fe240dcf93d1a38e53"
+body_sha256 = "34ffe74bbe73781d732c2beda230e63f79d31a7e944149e9c2ce862ca0323b80"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -1610,7 +1610,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 34
-body_sha256 = "25e0e7a40a7a447917c49a2f25bb072ec7f9112d8e192335ef9410afa0c5febd"
+body_sha256 = "5aeaafd2e4ed3ef2d0ac29a048e22cae794f6057c6e13fe3e841dea7b97fa307"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -1743,7 +1743,7 @@ evidence = "/base-rates-for-book-of-mormon-name-coincidences/#4-jershon"
 
 [[answer]]
 q = 37
-body_sha256 = "4323d28f4b9fbdb9611a0fc563ea642601cbd3f281a624f95695738b8ec4a5d9"
+body_sha256 = "ebd7b4967f2eb0b231bb89f9c7a80e3489338166ca2cd918a0a0885014580da8"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 

@@ -103,3 +103,14 @@ Fact-check triage completed (2026-12-22): the remaining 27 findings were verifie
 Fishbough's 1847 statement of his corrections to Davis's text; Q50 no longer calls the Mentinah
 text a fraud, and cites FAIR that no credible evidence shows it is ancient. All 55 fact-check
 findings in `triage.csv` are now applied.
+
+D-rerate revisions (2026-12-22): Q16 (premise answered by documented single-draft works; Alma
+10:5 dropped; narrator self-corrections; the Benjamin/Mosiah correction; the engraving rejoinder
+conceded), Q17 (Davis's per-sitting rate from the scribe's introduction), Q19 (the King James
+chapters and the italics evidence; which sessions the "no book" testimony covers), Q23 (1830s
+and Pratt 1840; the Williams document's status; many fits versus no fit without adjustment),
+Q30 (parts A–D answered; Pliny demoted; 1 Nephi 17:12 and "which was called" engaged), Q31
+(Deuteronomy 8 template; the heading from Nihm measured; the silence argument downweighted),
+Q34 (Piankh, not Piye; Pavorane and Sidon removed; the test's method noted), Q37 (both Edwards
+results in the body; Alma 36 treated as built; the Clarke claim removed). Ratings kept for now;
+Q31 and Q37 go to bwv549 as decisions.

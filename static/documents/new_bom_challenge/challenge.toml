@@ -160,7 +160,7 @@ section = "II"
 label = "No extensive revisions"
 text = "Why weren’t there extensive revisions? Again, the existing manuscripts clearly show a single draft with no substantial revisions. This is unheard of for such a complex, original work. How do you account for Smith’s production of a coherent, consistent work in a single draft?"
 rating = "strong"
-short_answer = "A single dictated draft is what oral composition produces, and the text keeps spoken self-corrections (\"weapons of peace, or they buried the weapons of war\"). The opening was dictated twice after the 116 pages were lost, and Smith revised the text in 1837, changing \"mother of God\" (1 Nephi 11:18)."
+short_answer = "A single draft of a long work is not unheard of: Andrew Jackson Davis dictated a longer book in one draft, and oral epics are composed in performance. The opening was dictated twice, and in 1837 Smith corrected a slip of content (\"king Benjamin,\" Mosiah 21:28)."
 
 [[question]]
 n = 17
@@ -168,7 +168,7 @@ section = "II"
 label = "The speed of dictation"
 text = "All relevant historical evidence--concurrent events inspired by the text (such as the presentation of the plates to witnesses or the institution of baptism), the presence of scribes whose handwriting is on the manuscript--suggests that the entire manuscript was produced in less than three months. That’s a miraculously, blindingly quick speed for the creation of an original, complex text. How do you account for such a miraculously fast process of production? If your response is to claim that he worked on it in secret ahead of that time, please produce documentary evidence that such was the case, if possible."
 rating = "strong"
-short_answer = "About 4,200 words a day is half an hour of speech and several hours of a scribe's handwriting, so the scribe set the pace. Andrew Jackson Davis dictated a longer book at twenty. The story was told for years and its opening dictated in 1828 (the lost 116 pages)."
+short_answer = "About 4,200 words a day is half an hour of speech and several hours of a scribe's handwriting, so the scribe set the pace. Andrew Jackson Davis's scribe recorded about 2,100 words a sitting. Smith had told stories of these peoples for years and dictated the opening in 1828."
 
 [[question]]
 n = 18
@@ -184,7 +184,7 @@ section = "II"
 label = "No witness to research or notes"
 text = "How do you explain the lack of any witness ever testifying that Smith did any research or used any notes or existing manuscripts during the production of the Book of Mormon? Wouldn’t someone have seen him at the library, or digging through the shelves at some learned minister’s house? Despite the insistence of critics that Smith must have done research and had access to various maps and books, nobody has ever claimed to have actually seen him with any such materials, or even to have seen him in places that might have had the materials he allegedly used in the composition."
 rating = "strong"
-short_answer = "The model needs no library research or notes: Smith composed aloud from the Bible, sermons, and popular ideas he already knew, and witnesses saw no notes. Contemporaries did describe his reading. Pomeroy Tucker said he \"frequently perused the bible,\" and neighbors recalled novels and Captain Kidd stories."
+short_answer = "The model needs no library research: Smith composed aloud from what he knew. The King James chapters show that a written source entered the text whatever the witnesses saw, by memory or a Bible out of sight. Pomeroy Tucker said Smith \"frequently perused the bible.\""
 
 [[question]]
 n = 20
@@ -280,7 +280,7 @@ section = "V"
 label = "Bountiful"
 text = "Bountiful. 1 Nephi describes a hidden oasis area in a specific area on the eastern coast of the Arabian subcontinent, which recent exploration has found to be authentic, in the place where the Book of Mormon says it should be, and having the features (such as wood, fruit, and fresh water) which the Book of Mormon says it had. https://evidencecentral.org/recency/evidence/bountiful"
 rating = "strong"
-short_answer = "Southern Arabia's fertility was proverbial: Morse's 1806 Geography describes coastal fruit and \"honey and wax in plenty.\" \"Nearly eastward\" allows a long coast, believing scholars disagree on the site, and the narrative ignores Dhofar's inhabitants while building a ship from local timber."
+short_answer = "Southern Arabia's fertility was proverbial: Morse's 1806 Geography describes coastal fruit and \"honey and wax in plenty,\" and Bountiful's fruit, wild honey, and ore follow Deuteronomy 8. The text describes no hidden oasis or fresh water, and the location's specificity rests on Nahom (question 35)."
 
 [[question]]
 n = 32
@@ -304,7 +304,7 @@ section = "V"
 label = "Egyptian names"
 text = "Egyptian names. The Book of Mormon claims to have been influenced by Egyptian language and culture and, indeed, there are several authentic, original Egyptian names in the text, such as Korihor, Pahoran, Paanchi, and Pacumeni. https://www.youtube.com/watch?v=aDluejNS4_0"
 rating = "strong"
-short_answer = "They resemble Egyptian names (Korihor/Herihor, Paanchi/Piankhi) without matching them. Each has a likely source: Korah, Paran, Anthon's Pavorane, other Book of Mormon names. The book forms name clusters (anti-, gid-, pa-), and Egyptian pa- (\"the\") is common, so resemblances are expected."
+short_answer = "They resemble Egyptian names (Korihor/Herihor, Paanchi/Piankh) without matching them. Korihor echoes Korah, and Pahoran Paran. The book forms name clusters (anti-, gid-, pa-), Egyptian pa- (\"the\") is common, and a published test finds Egyptian resemblances no more often than in invented names."
 
 [[question]]
 n = 35
@@ -328,7 +328,7 @@ section = "V"
 label = "Chiasmus"
 text = "Chiasmus. The Book of Mormon uses this ancient style of writing extensively, meaningfully, and beautifully, far more so than the King James Bible does. Note: It’s not reasonable to suggest that something as balanced, extensive, and beautiful as Alma 36 could be anything other than a conscious artistic creation. https://archive.bookofmormoncentral.org/content/chiasmus-alma-36-0"
 rating = "strong"
-short_answer = "Ring structures arise naturally in oral composition and appear in Smith's later dictation (an 1833 letter, D&C 76) and in other dictated books. The form was also diagrammed in Horne's Introduction, advertised in Palmyra in 1825. Smith never mentioned chiasmus, as expected if it was unintended."
+short_answer = "Chiasmus is not uniquely ancient. Short ring structures arise in oral composition and in Smith's later dictation, and the King James Bible is full of the form. Alma 36, a conversion told as a before and after, is the kind of structure a composer steeped in it could build."
 
 [[question]]
 n = 38
