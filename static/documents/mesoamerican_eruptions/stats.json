@@ -1,0 +1,302 @@
+{
+ "rules": {
+  "min_uncertainty_years": 50,
+  "span": [
+   -3000,
+   421
+  ],
+  "window": [
+   -400,
+   500
+  ],
+  "target": 34
+ },
+ "mesoamerica": {
+  "eruptions_in_span": 84,
+  "vei_counts_in_span": {
+   "0": 1,
+   "2": 1,
+   "3": 15,
+   "4": 17,
+   "5": 5,
+   "6": 1,
+   "unknown": 44
+  },
+  "covering_target": [
+   {
+    "volcano": "Popocatépetl",
+    "year": -200,
+    "unc": 300,
+    "vei": 5,
+    "country": "Mexico"
+   },
+   {
+    "volcano": "San Martín Tuxtla",
+    "year": -150,
+    "unc": 300,
+    "vei": null,
+    "country": "Mexico"
+   },
+   {
+    "volcano": "Apoyeque",
+    "year": -50,
+    "unc": 100,
+    "vei": 6,
+    "country": "Nicaragua"
+   },
+   {
+    "volcano": "Pico de Orizaba",
+    "year": 40,
+    "unc": 40,
+    "vei": 3,
+    "country": "Mexico"
+   },
+   {
+    "volcano": "Turrialba",
+    "year": 40,
+    "unc": 50,
+    "vei": 4,
+    "country": "Costa Rica"
+   },
+   {
+    "volcano": "Tacaná",
+    "year": 70,
+    "unc": 100,
+    "vei": 4,
+    "country": "Mexico-Guatemala"
+   },
+   {
+    "volcano": "Acatenango",
+    "year": 90,
+    "unc": 100,
+    "vei": null,
+    "country": "Guatemala"
+   },
+   {
+    "volcano": "San Martín Tuxtla",
+    "year": 120,
+    "unc": 200,
+    "vei": null,
+    "country": "Mexico"
+   },
+   {
+    "volcano": "Irazú",
+    "year": 430,
+    "unc": 500,
+    "vei": 3,
+    "country": "Costa Rica"
+   }
+  ],
+  "largest_vei_covering_target": 6,
+  "share_of_years_with_at_least_that_vei": 0.065,
+  "share_of_years_by_largest_vei": {
+   "-1": 0.0,
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.044,
+   "4": 0.175,
+   "5": 0.716,
+   "6": 0.065
+  },
+  "nearest": [
+   {
+    "volcano": "Pico de Orizaba",
+    "year": 40,
+    "unc": 40,
+    "vei": 3
+   },
+   {
+    "volcano": "Turrialba",
+    "year": 40,
+    "unc": 50,
+    "vei": 4
+   },
+   {
+    "volcano": "Tacaná",
+    "year": 70,
+    "unc": 100,
+    "vei": 4
+   },
+   {
+    "volcano": "El Chichón",
+    "year": -20,
+    "unc": 50,
+    "vei": null
+   },
+   {
+    "volcano": "Pico de Orizaba",
+    "year": 90,
+    "unc": 40,
+    "vei": 3
+   },
+   {
+    "volcano": "Acatenango",
+    "year": 90,
+    "unc": 100,
+    "vei": null
+   }
+  ],
+  "vei5plus_in_span": [
+   {
+    "volcano": "Apoyeque",
+    "year": -2550,
+    "unc": 1500,
+    "vei": 5
+   },
+   {
+    "volcano": "El Chichón",
+    "year": -2030,
+    "unc": 100,
+    "vei": 5
+   },
+   {
+    "volcano": "Popocatépetl",
+    "year": -200,
+    "unc": 300,
+    "vei": 5
+   },
+   {
+    "volcano": "Masaya",
+    "year": -170,
+    "unc": 100,
+    "vei": 5
+   },
+   {
+    "volcano": "Apoyeque",
+    "year": -50,
+    "unc": 100,
+    "vei": 6
+   },
+   {
+    "volcano": "Masaya",
+    "year": 150,
+    "unc": 0,
+    "vei": 5
+   }
+  ]
+ },
+ "model_area": {
+  "eruptions_in_span": 21,
+  "vei_counts_in_span": {
+   "2": 1,
+   "4": 1,
+   "5": 1,
+   "unknown": 18
+  },
+  "covering_target": [
+   {
+    "volcano": "San Martín Tuxtla",
+    "year": -150,
+    "unc": 300,
+    "vei": null,
+    "country": "Mexico"
+   },
+   {
+    "volcano": "Tacaná",
+    "year": 70,
+    "unc": 100,
+    "vei": 4,
+    "country": "Mexico-Guatemala"
+   },
+   {
+    "volcano": "Acatenango",
+    "year": 90,
+    "unc": 100,
+    "vei": null,
+    "country": "Guatemala"
+   },
+   {
+    "volcano": "San Martín Tuxtla",
+    "year": 120,
+    "unc": 200,
+    "vei": null,
+    "country": "Mexico"
+   }
+  ],
+  "largest_vei_covering_target": 4,
+  "share_of_years_with_at_least_that_vei": 0.124,
+  "share_of_years_by_largest_vei": {
+   "-1": 0.861,
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.009,
+   "3": 0.006,
+   "4": 0.059,
+   "5": 0.059,
+   "6": 0.006
+  },
+  "nearest": [
+   {
+    "volcano": "Tacaná",
+    "year": 70,
+    "unc": 100,
+    "vei": 4
+   },
+   {
+    "volcano": "El Chichón",
+    "year": -20,
+    "unc": 50,
+    "vei": null
+   },
+   {
+    "volcano": "Acatenango",
+    "year": 90,
+    "unc": 100,
+    "vei": null
+   },
+   {
+    "volcano": "San Martín Tuxtla",
+    "year": 120,
+    "unc": 200,
+    "vei": null
+   },
+   {
+    "volcano": "El Chichón",
+    "year": 190,
+    "unc": 150,
+    "vei": null
+   },
+   {
+    "volcano": "San Martín Tuxtla",
+    "year": -150,
+    "unc": 300,
+    "vei": null
+   }
+  ],
+  "vei5plus_in_span": [
+   {
+    "volcano": "El Chichón",
+    "year": -2030,
+    "unc": 100,
+    "vei": 5
+   }
+  ]
+ },
+ "mesoamerica_with_plunket_uruñuela": {
+  "largest_vei_covering_target": 6,
+  "share_of_years_with_at_least_that_vei": 0.072
+ },
+ "evolv2k": {
+  "events_ad25_45": [
+   {
+    "year": 31,
+    "lat": -45.0,
+    "vssi": 0.95,
+    "kind": "south",
+    "location": "N/A"
+   }
+  ],
+  "tropical_events_between": [
+   "85 BC",
+   "AD 169"
+  ],
+  "largest_100bc_ad170": {
+   "year": -43,
+   "lat": 53.5,
+   "vssi": 48.0,
+   "kind": "north",
+   "location": "Okmok (Alaska)"
+  }
+ }
+}

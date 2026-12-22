@@ -1,0 +1,32 @@
+# Written by analysis/mesoamerican_eruptions/fetch.py (§V.37). Each extract's sha256 is
+# checked by tests/test_mesoamerican_eruptions.py.
+
+[[file]]
+name = "gvp_eruptions.csv"
+url = "https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW%3ASmithsonian_VOTW_Holocene_Eruptions&outputFormat=csv&CQL_FILTER=BBOX%28GeoLocation%2C-106.0%2C8.0%2C-82.5%2C23.0%29"
+retrieved = "2026-12-21"
+sha256 = "1036e48683625723626d147120b9402ce1e866058b08e00e141e010ad35ac847"
+
+[[file]]
+name = "gvp_volcanoes.csv"
+url = "https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW%3ASmithsonian_VOTW_Holocene_Volcanoes&outputFormat=csv&CQL_FILTER=BBOX%28GeoLocation%2C-106.0%2C8.0%2C-82.5%2C23.0%29"
+retrieved = "2026-12-21"
+sha256 = "d42a2bd27099ea7d65ae4d1c5d4e9266a5b026ef132181e8c3e09ec302d3cb56"
+
+[[file]]
+name = "evolv2k_v4.tab"
+url = "https://doi.pangaea.de/10.1594/PANGAEA.971968?format=textfile"
+retrieved = "2026-12-21"
+sha256 = "468deb97903816df90f1fd6bc810afdcb928d3ef463ba4a341318932d09f8b40"
+
+[[file]]
+name = "ne_countries.geojson"
+url = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson"
+retrieved = "2026-12-21"
+sha256 = "caf8f81fa13901b4380805bcabdbaa715c63bd70784bb88e3aa1703e3f29d726"
+
+[[file]]
+name = "candidates.csv"
+url = ""
+retrieved = ""
+sha256 = "062527d60d1293c707b1c902cc479edb49045375512db635a3f3c94073b3e081"

@@ -44,6 +44,7 @@ Read what the task touches:
 | `analysis/`, `static/documents/mormonism_classification/`, `static/documents/hmk_eternity_alone/` | `spec/invariants/survey.md`, `spec/invariants/hmk.md`, `spec/data-model.md` |
 | `static/documents/about_apostates/leaving_statements/`, `templates/components/statement*.html` | `spec/invariants/statements.md`, `spec/data-model.md` |
 | `analysis/new_bom_challenge/`, `static/documents/new_bom_challenge/`, `content/bom_challenge_questions/`, `scripts/archive_links.py` | `spec/invariants/challenge.md`, `spec/data-model.md`, `spec/interfaces.md` |
+| `analysis/mesoamerican_eruptions/`, `static/documents/mesoamerican_eruptions/` | `spec/invariants/eruptions.md`, `spec/data-model.md`, `spec/interfaces.md` |
 | choosing what to work on | `spec/tasks.md` (open first), `spec/open-questions.md` |
 
 Rules:

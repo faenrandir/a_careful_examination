@@ -96,3 +96,8 @@ resource page (its `slug`); `confirm NAME ...` records the current hash and toda
 `contributions.toml`, after the page's points have been rechecked; `check` lists entries whose
 page has changed since and exits 1 if any exist.
 
+### I.14 — Eruption analysis commands
+
+`python3 analysis/mesoamerican_eruptions/fetch.py` downloads the §D.12 extracts and rewrites
+`sources.toml`. `uv run analysis/mesoamerican_eruptions/figures.py` reads only the extracts and
+writes the figures, `stats.json`, and `figures.sha256` (`--no-animation`: drafts only).

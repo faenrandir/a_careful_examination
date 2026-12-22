@@ -127,3 +127,14 @@ were last checked; `reviewed` is the date bwv549 reviewed the page, or empty. Th
 answer's points from each origin is computed at build time and shown on the answer page and the
 landing page.
 
+### D.12 — The Mesoamerican eruption extracts
+
+`static/documents/mesoamerican_eruptions/` holds the inputs of the eruption analysis.
+`fetch.py` (§I.14) writes `gvp_eruptions.csv` and `gvp_volcanoes.csv` (Smithsonian GVP Holocene records
+within 106°W–82.5°W, 8°N–23°N), `evolv2k_v4.tab` (eVolv2k version 4 from PANGAEA, unchanged), and
+`ne_countries.geojson` (Natural Earth 1:50m countries clipped to the same extent), and records each
+file's URL, retrieval date, and SHA-256 in `sources.toml`. `candidates.csv`, hand-edited, lists the
+eruptions proposed as matches for 3 Nephi 8 with `id`, `volcano`, `eruption`, `year_from`,
+`year_to` (negative for BC), `vei`, `date_source`, `date_url`, `proposed_by`, and `proposed_url`.
+The maintainer chose the region (all of Mesoamerica, with Sorenson's model area counted
+separately) and the spans (3000 BC–AD 421 compared, 400 BC–AD 500 animated) on 2026-12-21.

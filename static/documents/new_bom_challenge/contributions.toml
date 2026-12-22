@@ -1903,7 +1903,7 @@ evidence = "https://www.patheos.com/blogs/danpeterson/2020/05/some-notes-on-oliv
 
 [[answer]]
 q = 42
-body_sha256 = "0abdbe4eb2e6e8dea932116bcb25d213cf97906e29fe5a68ae8f7f2e7ca6c5ed"
+body_sha256 = "35e96076df045ccb7670c95f16c00c5bcfdf15cc929c9b6b995952f049e7c878"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1944,7 +1944,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 43
-body_sha256 = "09d2c38f35c8940505b469d8150e50bd3515e759255adc75473141efeda1798e"
+body_sha256 = "8865bc67bdcfb1c49669b871b0792eaf2bc4c0b12dfb569a542cc8200b160bab"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1977,6 +1977,11 @@ evidence = "#the-question-s-parts"
 summary = "Eruptions were frequent in Mesoamerica, so no particular eruption confirms the chapter."
 origin = "reddit"
 evidence = "https://www.reddit.com/r/mormon/comments/10m8dmk/_/j620ncc/"
+
+[[answer.point]]
+summary = "No catalogued eruption is dated to the 30s AD; the eruptions near AD 34 in Sorenson's lands are of common size, and the ice cores show a quiet period."
+origin = "ai-analysis"
+evidence = "/mesoamerican-eruptions-and-3-nephi-8/"
 
 [[answer.point]]
 summary = "The details Kowallis cites as volcanic are the biblical ones, such as darkness that may be felt."
