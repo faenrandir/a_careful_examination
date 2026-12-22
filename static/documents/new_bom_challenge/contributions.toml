@@ -92,7 +92,7 @@ reviewed = ""
 [[page]]
 slug = "statement"
 file = "bom_challenge_questions/statement.md"
-body_sha256 = "c889b3c8037c5629cfdc3085b5c5896da7772a2d4af58238d4146d7d8e8338dc"
+body_sha256 = "eacf50a1e5772f1fb9ea4ca42a9433b524634b5389c8cb2d7c1948c595f81c0a"
 estimated = "2026-12-21"
 reviewed = ""
 
