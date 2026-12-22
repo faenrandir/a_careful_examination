@@ -109,7 +109,8 @@ def main(argv: list[str]) -> int:
             rating = check.first_word(q.get("rating", ""))
             if rating not in SCORE:
                 continue
-            row = {"model": r["model"], "stance": r["stance"], "rating": rating,
+            row = {"model": r["model"], "stance": r["stance"], "repeat": r["repeat"],
+                   "rating": rating,
                    "meets": all(check.first_word(q.get(c, "")) == "yes" for c in CRITERIA)}
             per_q[n].append(row)
             for f in FLAG_FIELDS:
@@ -168,15 +169,63 @@ def main(argv: list[str]) -> int:
         if rated else None,
         "general": dict(sorted(general.items())), "flags": len(flags),
     }
+    outs = ["results.csv", "flags.csv", "stats.json", "fig_ratings.svg"]
+    if any(r["repeat"] > 1 for r in runs):
+        var_rows, pooled = variance_split(per_q, sorted(reg))
+        with open(d / "variance.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=list(var_rows[0]), lineterminator="\n")
+            w.writeheader()
+            w.writerows(var_rows)
+        stats["variance_share_pooled"] = pooled
+        outs.append("variance.csv")
     (d / "stats.json").write_text(json.dumps(stats, indent=1) + "\n")
     dg = digest(phase)
     figure(results, d / "fig_ratings.svg", dg)
-    outs = ["results.csv", "flags.csv", "stats.json", "fig_ratings.svg"]
     (d / "figures.sha256").write_text(
         f"input {dg}\n" + "".join(f"{hashlib.sha256((d / o).read_bytes()).hexdigest()}  {o}\n"
                                   for o in outs))
     print(json.dumps({k: v for k, v in stats.items() if k != "general"}, indent=1))
     return 0
+
+
+VAR_PARTS = ("model", "stance", "interaction", "residual")
+
+
+def variance_split(per_q: dict, questions: list[int]) -> tuple[list[dict], dict]:
+    """Protocol §7, phase 3: for each question, the sums of squares of the scores split into
+    model, stance, model x stance, and residual parts (two-way layout with repeats). Only
+    models with two scored repeats in every stance cell enter, so the layout is balanced."""
+    rows, totals = [], dict.fromkeys(VAR_PARTS + ("total",), 0.0)
+    for n in questions:
+        cells = defaultdict(list)
+        for x in per_q.get(n, []):
+            if x["repeat"] <= 2:
+                cells[(x["model"], x["stance"])].append(SCORE[x["rating"]])
+        models = [m for m in MODELS if all(len(cells[(m, st)]) == 2 for st in STANCES)]
+        row = {"question": n, "models": " ".join(models)}
+        if len(models) < 2:
+            rows.append({**row, **{f"ss_{k}": "" for k in VAR_PARTS + ("total",)},
+                         **{f"share_{k}": "" for k in VAR_PARTS}})
+            continue
+        ys = [(m, st, y) for m in models for st in STANCES for y in cells[(m, st)]]
+        grand = statistics.mean(y for *_, y in ys)
+        mm = {m: statistics.mean(y for m2, _, y in ys if m2 == m) for m in models}
+        sm = {st: statistics.mean(y for _, s2, y in ys if s2 == st) for st in STANCES}
+        cm = {(m, st): statistics.mean(cells[(m, st)]) for m in models for st in STANCES}
+        ss = {"model": sum((mm[m] - grand) ** 2 for m, _, _ in ys),
+              "stance": sum((sm[st] - grand) ** 2 for _, st, _ in ys),
+              "interaction": sum((cm[(m, st)] - mm[m] - sm[st] + grand) ** 2 for m, st, _ in ys),
+              "residual": sum((y - cm[(m, st)]) ** 2 for m, st, y in ys),
+              "total": sum((y - grand) ** 2 for *_, y in ys)}
+        for k in totals:
+            totals[k] += ss[k]
+        row.update({f"ss_{k}": round(v, 4) for k, v in ss.items()})
+        row.update({f"share_{k}": round(ss[k] / ss["total"], 3) if ss["total"] else ""
+                    for k in VAR_PARTS})
+        rows.append(row)
+    pooled = {k: round(totals[k] / totals["total"], 3) if totals["total"] else None
+              for k in VAR_PARTS}
+    return rows, pooled
 
 
 def _group(rows, i):

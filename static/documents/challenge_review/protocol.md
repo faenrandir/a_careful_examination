@@ -108,7 +108,8 @@ when it answers yes to all four of `parts_answered`, `substance`, `plausible`, a
 from the general blocks, the shares of yes, partly, and no for `comprehensive` and
 `consistent`. Phase 3 also reports, for each question, the mean score by stance, and the split of
 the variance of scores into model, stance, model × stance, and residual parts (two-way layout
-with two repeats). Every flag and the disclosure answers are published unedited.
+with two repeats; only models with both repeats in all three stances enter a question's split,
+written to `phase3/variance.csv`). Every flag and the disclosure answers are published unedited.
 
 ## 8. Neutrality audit
 
