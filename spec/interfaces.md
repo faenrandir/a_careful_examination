@@ -127,4 +127,4 @@ reply. `uv run analysis/challenge_review/aggregate.py <phase>` writes the result
 ### I.18 — Text measurement command
 
 `python3 analysis/challenge_measurements/measure.py` reads the cached texts (fetched by §I.16)
-and rewrites the §D.16 files.
+and rewrites the §D.16 files; `chiasm.py` beside it rewrites the question 37 files.

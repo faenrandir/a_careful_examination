@@ -175,4 +175,5 @@ chose the referees, stances, blinding, and the measurement against Huston's crit
 
 `static/documents/challenge_measurements/` holds the internal repeats (question 24), the
 forward references and the verses searched for them (question 25), `stats.json`, and
-`outputs.sha256`, written by `measure.py` (§I.18) on 2026-12-22 at the review's request (D-measure).
+`outputs.sha256`, written by `measure.py` (§I.18) on 2026-12-22 at the review's request (D-measure),
+and `q37_chiasm.json` with `q37_chiasm.sha256`, written by `chiasm.py` (D-chiasm).

@@ -90,13 +90,14 @@ def test_results_were_computed_from_current_replies(phase):
 
 
 def test_text_measurements_match_sources():
-    """§V.46: the Q24/Q25 measurements were computed from the recorded texts, unedited."""
+    """§V.46: the Q24/Q25/Q37 measurements were computed from the recorded texts, unedited."""
     meas = ROOT / "static" / "documents" / "challenge_measurements"
     rates = ROOT / "static" / "documents" / "coincidence_base_rates"
     recorded = {d["name"]: d["sha256"]
                 for d in tomllib.loads((rates / "sources.toml").read_text())["download"]}
     lines = (meas / "outputs.sha256").read_text().splitlines()
     assert len(lines) == 6
+    lines += (meas / "q37_chiasm.sha256").read_text().splitlines()
     for line in lines:
         value, name = line.split("  ", 1)
         if name.startswith("source:"):

@@ -34,6 +34,6 @@ Test: tests/test_challenge_review.py::test_results_were_computed_from_current_re
 
 In `static/documents/challenge_measurements/outputs.sha256`, the `source:` lines equal the
 SHA-256 that `sources.toml` (§D.14) records for the Book of Mormon and King James downloads, and
-every other line equals the hash of the output it names.
+every other line equals the hash of the output it names; `q37_chiasm.sha256` obeys the same rule.
 
 Test: tests/test_challenge_review.py::test_text_measurements_match_sources

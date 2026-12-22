@@ -138,3 +138,11 @@ Q37 to adequate.
 Chosen (bwv549, 2026-12-22): Opus 5.5 and Nemotron 3 Ultra, with GLM 5.3 retried slowly in the
 background; completed GLM runs reported separately; the deviation recorded in the protocol.
 Probe on 2026-12-22: GLM 5.3, Gemma 4 31B, and Intellect-4 free pools returned 429 on 8 of 9 tries.
+
+Q37 measurement (2026-12-22, `analysis/challenge_measurements/chiasm.py`): of the 61 pairs in
+the 13 chiastic structures proposed on this site for Smith's 1833 Saxton letter, 8 share a
+word as Edwards's Rule 2 requires, and no structure keeps more than 2 (L at least 1/3 even as
+simple chiasms). A mechanical version with word or phrase elements failed Edwards's controls
+(Mosiah 3:18–19 L = 0.99 against Edwards's 0.0011; Helaman 6:9–11 0.11 against 0.000096), so
+it decides nothing. No modern comparator of Alma 36's strength was found; Q37 moved to adequate
+as D-chiasm specified.

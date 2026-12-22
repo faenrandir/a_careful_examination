@@ -327,8 +327,8 @@ n = 37
 section = "V"
 label = "Chiasmus"
 text = "Chiasmus. The Book of Mormon uses this ancient style of writing extensively, meaningfully, and beautifully, far more so than the King James Bible does. Note: It’s not reasonable to suggest that something as balanced, extensive, and beautiful as Alma 36 could be anything other than a conscious artistic creation. https://archive.bookofmormoncentral.org/content/chiasmus-alma-36-0"
-rating = "strong"
-short_answer = "Chiasmus is not uniquely ancient. Short ring structures arise in oral composition and in Smith's later dictation, and the King James Bible is full of the form. Alma 36, a conversion told as a before and after, is the kind of structure a composer steeped in it could build."
+rating = "adequate"
+short_answer = "Chiasmus is not uniquely ancient: short ring structures arise in oral composition and in Smith's later dictation. But on the Edwards measure Alma 36 is unlikely to be chance, and no modern text, including Smith's 1833 Saxton letter, has been shown to match it."
 
 [[question]]
 n = 38
