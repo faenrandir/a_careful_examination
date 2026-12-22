@@ -66,7 +66,7 @@ slug = "witnesses"
 file = "bom_challenge_questions/witnesses.md"
 body_sha256 = "917ad28692aa411b146cbe4e58b8bf7ae19857bd85d6576d785f04f199fffda5"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[page]]
 slug = "comparisons"
@@ -94,7 +94,7 @@ slug = "statement"
 file = "bom_challenge_questions/statement.md"
 body_sha256 = "eacf50a1e5772f1fb9ea4ca42a9433b524634b5389c8cb2d7c1948c595f81c0a"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[page]]
 slug = "exchange-history"
@@ -267,7 +267,7 @@ evidence = "/bushman-on-19th-century-phrasing-and-theology-in-the-book-of-mormon
 q = 4
 body_sha256 = "4a46f2b2764915b8baa6ee952ee00e490d9c85d5588e4ebfca8355944aa38085"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The question's observation is correct: honor is not deification, and the book neither deifies Smith nor demands obedience or sacrifice to him."
@@ -323,7 +323,7 @@ evidence = "#the-strongest-believing-reply"
 q = 5
 body_sha256 = "2ae82fc00cced2759b4ada70441dafeb8af57e392133cb591a5c757503ecd63b"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The book is not a hoax, so flattery as a sales technique is not predicted; it reflects its author's culture."
@@ -359,7 +359,7 @@ evidence = "#the-strongest-believing-reply"
 q = 6
 body_sha256 = "9285cfc9973c7849c88917cf45babb76c012e349f3ab7470b370f78a23dc673e"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The book's King James register explains the missing frontier vocabulary."
@@ -405,7 +405,7 @@ evidence = "#the-strongest-believing-reply"
 q = 7
 body_sha256 = "f8174a7117ea6462e01a07b8bd5f4795c703f35201cf35b048da1aad42531f30"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "Scripture by a sincere believer is not written to entertain."
@@ -451,7 +451,7 @@ evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc
 q = 8
 body_sha256 = "bc48c38a4f8d16adf7bd3c70fbe4a6a2672f6e21e871a49a609fdd292d8418bd"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "Smith composed aloud and quoted the King James Bible, adapting it as he went."
@@ -512,7 +512,7 @@ evidence = "/townsend-third-isaiah-in-bom-2022/"
 q = 9
 body_sha256 = "83815c65613facb2d87ece65befbff81c8585f59ec6c93076388d0c50c5baeb2"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "A sincere author of scripture writes doctrinal chapters to teach, not to serve a deception."
@@ -583,7 +583,7 @@ evidence = "https://rsc.byu.edu/book-mormon-jacob-through-words-mormon-learn-joy
 q = 10
 body_sha256 = "1533430e72fe541ee886dcc7d542b5cd5ae4e2c7264ef938f66b67e652e29883"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "A hoax for money does not explain his persistence; sincere belief does."
@@ -619,7 +619,7 @@ evidence = "#the-strongest-believing-reply"
 q = 11
 body_sha256 = "9ff054d59bbd52614e9703ade031245075548113cdc70e2734f9331064e23626"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "A hoax does not explain his defense of the book; sincere belief does."
@@ -650,7 +650,7 @@ evidence = "#the-strongest-believing-reply"
 q = 12
 body_sha256 = "74f02626c96a226d00a4fffbed806e24e91fa6a555e39c662a1ca0a7118a63d4"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "Smith was a believer of normal mind in a culture that accepted revelation and seer stones."
@@ -691,7 +691,7 @@ evidence = "#the-strongest-believing-reply"
 q = 13
 body_sha256 = "0fa222665f76b9a34ffb4f654694243be7811d09aee54f55902ea43cf1b42a64"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The model is single-pass oral composition, which the manuscript evidence supports."
@@ -737,7 +737,7 @@ evidence = "#the-strongest-believing-reply"
 q = 14
 body_sha256 = "bba7440911ca4e02ad0969409e4fa7a8a7396ece4f4a812a2c137cbca0b1b1fd"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The scribes were fellow believers taking dictation, not partners in a deception."
@@ -788,7 +788,7 @@ evidence = "#the-strongest-believing-reply"
 q = 15
 body_sha256 = "a768a59806adf7055c3c7617cbb648c950d5f3cdaa2523fde959535675dee9a8"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The hat was not a device for reading hidden notes."
@@ -829,7 +829,7 @@ evidence = "/the-significance-of-the-seer-stone/"
 q = 16
 body_sha256 = "d6d197b576446b76dbeb05106f8ccc024340b03f43e82ccfc57e40eccc788425"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "A single dictated draft is what oral composition produces."
@@ -875,7 +875,7 @@ evidence = "#the-strongest-believing-reply"
 q = 17
 body_sha256 = "fb1f9b8976a227583109208a8b151ce8fcfdb2ebfd47115920f85afdffd27d41"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The timeline is accepted; the book was composed aloud after years of telling its stories."
@@ -926,7 +926,7 @@ evidence = "#the-strongest-believing-reply"
 q = 18
 body_sha256 = "043c768c5580a0a2001376cc2b99a47f7796914cdc9fa580cfbc7329baaaad79"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The plates were a physical object treated as the record; the book was composed by Smith whatever they were."
@@ -977,7 +977,7 @@ evidence = "/new-bom-challenge/witnesses/#when-anyone-saw-the-engravings"
 q = 19
 body_sha256 = "61493928ea578d201ce7653d27bb4f877b193309538dc5d7da554950f12042e5"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The model does not say he researched; he composed from what he already knew."
@@ -1018,7 +1018,7 @@ evidence = "/reasons-to-discount-emmas-bom-testimony/"
 q = 20
 body_sha256 = "581ac0d1c30bf9809bd8957128232eab936015a091d94188949b8c0f96db3d27"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "He composed aloud after years of telling the stories."
@@ -1054,7 +1054,7 @@ evidence = "#the-strongest-believing-reply"
 q = 21
 body_sha256 = "77c19c25871aedccd34316f33b15ece77c95e23e42c1888aad90666345f3acb2"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "No conspiracy is required: the scribes, family, and witnesses were believers."
@@ -1090,7 +1090,7 @@ evidence = "#the-strongest-believing-reply"
 q = 22
 body_sha256 = "bbf213e8a267cad88945b1ea97869bf8d011c0b66727cc73605c9d4316255ef0"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The setting is part of a story a sincere believer had imagined for years, not labor to fool the locals."
@@ -1141,7 +1141,7 @@ evidence = "https://www.reddit.com/r/mormon/comments/zmdr0n/_/j0ho94x/"
 q = 23
 body_sha256 = "347d31b0d01281407f2eab0e771bab50a07a65c01972977c5e98beaaf00566c3"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The map can be matched to real settings because it is general: few distances, mostly relative directions."
@@ -1177,7 +1177,7 @@ evidence = "#the-question-s-parts"
 q = 24
 body_sha256 = "1e0f93b8cde700f10bda332819324afa2d232eb6396f390105ad08d7d0846402"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "Smith composed aloud, and he and his scribe could and did reread the manuscript."
@@ -1213,7 +1213,7 @@ evidence = "#the-question-s-parts"
 q = 25
 body_sha256 = "5b22a301a278e7f794f091bb92502424f653f4e1bc292f0a7e2d0c26b0a82a4c"
 estimated = "2026-12-21"
-reviewed = ""
+reviewed = "2026-12-21"
 
 [[answer.point]]
 summary = "The premise is overstated: the book is generally but not remarkably consistent, with discontinuities."
@@ -1247,7 +1247,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 26
-body_sha256 = "f90d30203f630d26fd32573df6976adaa990f34493d5bb126faaa8c9be047fc9"
+body_sha256 = "6d52fba62b96412ec161f2310bcaf88853ef9edd95c595125f0b85be0b82015e"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1286,9 +1286,19 @@ summary = "Strang's witnesses also testified to handling plates and never formal
 origin = "ai-source"
 evidence = "/new-bom-challenge/witnesses/#witnesses-to-other-plates"
 
+[[answer.point]]
+summary = "Vivid perceptions without an outside source are common among healthy people and are experienced as real seeing, so the Three's sincerity and vividness cannot decide between the believing reading and the model."
+origin = "direction"
+evidence = "/new-bom-challenge/witnesses/#what-this-resolves-and-what-it-does-not"
+
+[[answer.point]]
+summary = "The Eight saw engravings; no one but Smith is reported seeing characters on the uncovered plates before June 1829."
+origin = "direction"
+evidence = "/new-bom-challenge/witnesses/#when-anyone-saw-the-engravings"
+
 [[answer]]
 q = 27
-body_sha256 = "dffef7ac3bb51bca649d368f32b14710e5a7af7de5ebd21293d335e96d6f2157"
+body_sha256 = "825ee00946ef8dbd18761e22a815c55395e3854a90f5bd27605ab6919b9d7f93"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1329,7 +1339,7 @@ evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
 
 [[answer]]
 q = 28
-body_sha256 = "e16c0fec07042bba5c5d40b4c3ba0602404a02762ed1c856cd664c5b7af54a31"
+body_sha256 = "5236e061e1d88af7897453b16eae1eb20d47982afdfea328d217ae34e35650f4"
 estimated = "2026-12-21"
 reviewed = ""
 
@@ -1352,6 +1362,11 @@ evidence = "/new-bom-challenge/witnesses/#they-did-not-separate-the-book-from-th
 summary = "Harris's path through Strang's movement shows his conviction attached to other plates as well."
 origin = "ai-analysis"
 evidence = "#the-strongest-believing-reply"
+
+[[answer.point]]
+summary = "Late in life Harris still described his experience both as sight as sure as seeing a hand and as sight with the eye of faith, two descriptions of one experience."
+origin = "direction"
+evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
 
 [[answer]]
 q = 29
