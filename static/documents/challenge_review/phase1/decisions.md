@@ -114,3 +114,9 @@ Q30 (parts A–D answered; Pliny demoted; 1 Nephi 17:12 and "which was called" e
 Q34 (Piankh, not Piye; Pavorane and Sidon removed; the test's method noted), Q37 (both Edwards
 results in the body; Alma 36 treated as built; the Clarke claim removed). Ratings kept for now;
 Q31 and Q37 go to bwv549 as decisions.
+
+Q31 source search (2026-12-22): the referees asked for an English source before 1830 that
+describes a fertile coast east of Yemen. Niebuhr, *Travels through Arabia* (Edinburgh, 1792),
+vol. 2, 104–9, counts Hadramaut (east of Yemen, reaching to Oman) as part of "Arabia the Happy,"
+says "the hills are extremely fertile, and are intersected by well-watered vales," and names
+Dafar as an incense port. No timber or fruit is described. Added to Q31; rating kept at strong.
