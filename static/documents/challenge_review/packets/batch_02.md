@@ -21,8 +21,8 @@ The book does use the American word for one item on the list. It names "corn" am
 **Does the book depict Indians as Smith's contemporaries imagined them?** It does, in biblical English. The book's Lamanites have the features that white Americans of the period attributed to Indians:
 
 * they wander "in the wilderness with a short skin girdle about their loins and their heads shaven," "dwelling in tents" and "feeding upon beasts of prey" (Enos 1:20), and are "naked, save it were skin which was girded about their loins" (Alma 3:5);
-* they mark themselves "with red in their foreheads" (Alma 3:4), as Indians were known to paint themselves for war;
-* a scalp is taken from a defeated chief and held up on a sword (Alma 44:12–14);
+* they mark themselves "with red in their foreheads" (Alma 3:4, said of the Amlicites, who did so "after the manner of the Lamanites"), as Indians were known to paint themselves for war;
+* a soldier scalps an enemy chief during a parley and holds the scalp up on his sword (Alma 44:12–14);
 * they are cursed with a dark skin and become "an idle people, full of mischief and subtlety," who "seek in the wilderness for beasts of prey" (2 Nephi 5:21, 24).
 
 The book's larger story is also the period's. Many Americans of the 1820s explained the earthworks of the Ohio and Mississippi valleys by supposing that a vanished civilized race had built them and that the ancestors of the Indians had destroyed it (the Mound Builder myth). In the Book of Mormon, a literate, temple-building people is destroyed by its savage, dark-skinned kin, who survive to become the Indians.
@@ -32,6 +32,8 @@ The book's larger story is also the period's. Many Americans of the 1820s explai
 ## The strongest believing reply
 
 Latter-day Saint scholars argue that the book's silence on frontier stereotypes shows that it is not a product of frontier lore, and that, on a limited geography, the Lamanites were one people among many in ancient Mesoamerica rather than the ancestors of all American Indians. The first argument is answered above: the stereotypes are present, and only the vocabulary is absent, as its biblical register requires. The second does not explain why the book's details of dress, war, and character match the image of Indians held in New York in the 1820s rather than anything distinctive of Mesoamerica.
+
+Believers also argue that a translation into biblical English predicts the absence of frontier vocabulary as well as composition does, and that the book names animals and grains that were unfamiliar to the frontier: "cureloms and cumoms" ([Ether 9:19](https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/9?lang=eng&id=p19#p19)) and "neas" and "sheum" ([Mosiah 9:9](https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/9?lang=eng&id=p9#p9)). Brant Gardner reads the book's descriptions of Lamanites as Nephite polemic against a rival people, not as ethnography. The reply is that the first point is right: the missing words are neutral between the origins, which is why this answer rests on the stereotypes that are present, not on the words that are absent. The unfamiliar names are left untranslated, so they say nothing about the setting either way. Polemic would explain why the descriptions are hostile, but not why they match the image of Indians held in New York in the 1820s.
 
 ## Sources
 
@@ -75,6 +77,8 @@ That explanation fits the circumstances of the dictation. In 1828 Martin Harris 
 ## The strongest believing reply
 
 The believing reading is that the book's undramatic material is evidence of a translated record rather than a composed one: an inventor would have written for effect. But an untrained author composing scripture by dictation is not expected to write for effect, as the comparison with Spalding's manuscript shows. And the book's own explanation of its silence about Nephi's later conflicts, in 2 Nephi 5, fits the loss of the 116 pages as well as it fits an ancient editor's choice.
+
+A stronger form of the reply is that the slow material serves a coherent editorial program, the stated purposes of Nephi and Mormon and the narrator-driven structure that Grant Hardy describes in *Understanding the Book of Mormon* (2010), and that ancient chronicles such as Numbers and Chronicles are as full of lists and troop movements. The reply is that the comparison with biblical chronicles makes dullness neutral between the origins, which is this answer's conclusion: an author imitating the Bible imitates its chronicles too. The editorial program is a design that a single composer can sustain, as the catalogue of the narrators' promises and their fulfillment shows (question 25).
 
 ## Sources
 
@@ -155,11 +159,11 @@ That subject was current in Smith's time and place. The gathering of Israel was 
 
 **How does it promote a hoax? What function does it serve?** It serves the function the question assigns to it if authentic: it illustrates the destiny of the faithful and urges faithfulness, as Jacob 6 draws out. That function does not depend on the book being ancient.
 
-**The wider note (1 Nephi 8, Mosiah 13, Moroni 7).** The same answer applies, and these chapters show the composition process more plainly than Jacob 5 does. Mosiah 13:12–24 reproduces the Ten Commandments in the wording of the King James translation of Exodus 20. Moroni 7:45 follows the King James wording of 1 Corinthians 13:4–7 ("charity suffereth long, and is kind, and envieth not…"), a letter written more than six centuries after Lehi left Jerusalem. The vision of the tree of life in 1 Nephi 8 closely resembles a dream of Joseph Smith Sr. that Lucy Mack Smith recorded in her history of the family ([Lucy Mack Smith's history, chapter 14](https://www.gutenberg.org/ebooks/45619)).
+**The wider note (1 Nephi 8, Mosiah 13, Moroni 7).** The same answer applies, and these chapters show the composition process more plainly than Jacob 5 does. Mosiah 12:35–36 and 13:12–24 reproduce the Ten Commandments in the wording of the King James translation of Exodus 20. Moroni 7:45 follows the King James wording of 1 Corinthians 13:4–7 ("charity suffereth long, and is kind, and envieth not…"), a letter written more than six centuries after Lehi left Jerusalem. The vision of the tree of life in 1 Nephi 8 closely resembles a dream of Joseph Smith Sr. that Lucy Mack Smith recorded in her history of the family ([Lucy Mack Smith's history, chapter 14](https://www.gutenberg.org/ebooks/45619)).
 
 ## Where the allegory's material comes from
 
-The allegory's sources are collected in Potential sources for the Allegory of the Olive Tree, which this section summarizes. The allegory combines Paul's olive tree in Romans 11, which supplies the grafting of wild branches into a tame tree, with Isaiah's song of the vineyard in Isaiah 5, which supplies the lord of the vineyard who has done all he can. The seam between the two is still visible. Curt van den Heuvel observed that at Jacob 5:41 ("What could I have done more for my vineyard?"), where the text repeats Isaiah 5:4, its focus shifts from the tree to the vineyard, and from then on it speaks of "the fruit of the vineyard" ([van den Heuvel, via Exploring Mormonism](https://exploringmormonism.com/jacob-5-why-vinyards-and-olives/)).
+The allegory's sources are collected in Potential sources for the Allegory of the Olive Tree, which this section summarizes. The allegory combines Paul's olive tree in Romans 11, which supplies the grafting of wild branches into a tame tree, with Isaiah's song of the vineyard in Isaiah 5, which supplies the lord of the vineyard who has done all he can. The seam between the two is still visible. Curt van den Heuvel observed that at Jacob 5:41 ("What could I have done more for my vineyard?"), where the text repeats Isaiah 5:4, its focus shifts from the tree to the vineyard, and from then on it speaks mostly of "the fruit of the vineyard" (verses 42, 54, and 60; once earlier, in verse 28) (the sources of the allegory, which credit the observation to van den Heuvel; [Exploring Mormonism](https://exploringmormonism.com/jacob-5-why-vinyards-and-olives/)).
 
 **The evidence in detail**
 
@@ -168,7 +172,7 @@ The allegory's sources are collected in Potential sources for the Allegory of th
 * Matthew 3:10, "every tree which bringeth not forth good fruit is hewn down, and cast into the fire"; compare Jacob 5:42, 46, 49 and 6:7.
 * Luke 13:7, "why cumbereth it the ground?"; compare Jacob 5:9, 49, 66.
 * Luke 13:8, "I shall dig about it, and dung it"; compare Jacob 5:47, 64, 76.
-* Matthew 19:30, "the first shall be last; and the last shall be first"; compare Jacob 5:63.
+* Matthew 19:30, "many that are first shall be last; and the last shall be first"; compare Jacob 5:63.
 
 Jacob's commentary in chapter 6 continues the pattern, with Romans 10:21 (Jacob 6:4), Revelation 21:8 and 14:11 (Jacob 6:10), and Matthew 7:13–14 (Jacob 6:11). New Testament wording runs through the whole Book of Mormon, as the Latter-day Saint scholar Nicholas Frederick has documented (excerpts).
 
@@ -182,15 +186,17 @@ The identity of Zenos is discussed in Zenos and the Allegory of the Olive Tree.
 
 ## The strongest believing reply
 
-Latter-day Saint scholars argue that Zenos was a genuine ancient prophet whose writings were on the brass plates, and that the allegory's horticulture is accurate for ancient Mediterranean olive culture beyond what a New York farm boy would know ([Hess and others, "Botanical Comparisons in the Allegory of the Olive Tree"](https://rsc.byu.edu/book-mormon-jacob-through-words-mormon-learn-joy/botanical-comparisons-allegory-olive-tree)).
+Latter-day Saint scholars argue that Zenos was a genuine ancient prophet whose writings were on the brass plates, and that the allegory's horticulture is accurate for ancient Mediterranean olive culture beyond what a New York farm boy would know ([Hess, "Botanical Comparisons in the Allegory of the Olive Tree"](https://rsc.byu.edu/book-mormon-jacob-through-words-mormon-learn-joy/botanical-comparisons-allegory-olive-tree)).
 
 Two points answer this. First, the same study observes that tame and wild plants behave under tending as apple trees do in an American orchard, so the horticulture in Jacob 5 is common orchard practice; the olive-specific claims are taken up in Question 41. Second, accurate horticulture would not explain why a prophet older than 600 BC uses the phrasing of Matthew, Luke, and Paul. Composition in the 1820s predicts that phrasing, and an ancient origin needs an added explanation for it.
+
+Believers make three further points. Zenos has a consistent portrait across the four places that quote him (1 Nephi 19, Alma 33, Helaman 8, and 3 Nephi 10), as John Welch has argued, which suggests a real source on the brass plates. Hugh Nibley compared Zenos's prayer in Alma 33 with the Thanksgiving Hymns of the Dead Sea Scrolls. And the New Testament phrasing may come from the translation, which used the King James idiom familiar to Smith, as Royal Skousen and Brant Gardner argue. The reply is that the four Zenos passages were dictated within the same few weeks by one speaker, so a consistent portrait is expected on either origin; that a prayer of persecution and deliverance resembles other such prayers follows from their common source in the Psalms; and that a translator's idiom would explain the English wording of Jacob 5 but not its structure, which develops Paul's figure of grafting branches into a tame olive tree (Romans 11:17–24), an idea first attested centuries after Zenos is supposed to have lived.
 
 ## Sources
 
 * **This site:** Potential sources for the Allegory of the Olive Tree, Zenos and the Allegory of the Olive Tree, The New Testament in the Book of Mormon, and Religious interest and capability suggested by Joseph Smith's 1832 statement.
 * **My reply to Huston:** this answer is a shortened form of a [reply I addressed to Huston on r/mormon on 2022-11-28](https://www.reddit.com/r/mormon/comments/z32o41/_/iy4dtl1/), which asked whether that was the depth of answer he wanted. The archive holds no reply.
-* **Scholarship:** Hess and others on the allegory's botany; Frederick on the New Testament in the Book of Mormon; van den Heuvel on the seam at verse 41.
+* **Scholarship:** Hess on the allegory's botany; Frederick on the New Testament in the Book of Mormon; van den Heuvel on the seam at verse 41.
 * **Others on r/mormon:** u/JohnH2 [added](https://www.reddit.com/r/mormon/comments/z32o41/_/ixmdz1b/) that the allegory leaves room for British Israelism and similar beliefs of the age of discovery, which held that peoples far from Palestine descended from Israel.
 
 ---
@@ -215,12 +221,14 @@ The question asks why Smith did not abandon "his alleged hoax" when it failed to
 
 Two further points:
 
-* **Persistence was not unusual among founders of new religious movements in his era.** James Strang, who claimed to have found and translated the Voree plates in 1845, led his followers until his assassination in 1856 ([the Voree plates](https://en.wikipedia.org/wiki/Voree_plates)). Ellen G. White, whose visions founded Seventh-day Adventism, maintained them for seventy years. Their persistence is evidence of their conviction. It is not evidence that their revelations were true, and Latter-day Saints do not take it as such.
+* **Persistence was not unusual among founders of new religious movements in his era.** James Strang, who claimed to have found and translated the Voree plates in 1845, led his followers until his assassination in 1856 ([the Voree plates](https://en.wikipedia.org/wiki/Voree_plates)). Ellen G. White, a founder of Seventh-day Adventism, maintained her claim to prophetic visions from 1844 until her death in 1915. Their persistence is evidence of their conviction. It is not evidence that their revelations were true, and Latter-day Saints do not take it as such.
 * **Smith's calling did bring him standing.** He led a growing church, a city, and a militia, and was a candidate for president of the United States in 1844. A sincere belief and the rewards of leadership can coexist. The model does not require that he gained nothing, only that belief, not gain, explains why he kept on.
 
 ## The strongest believing reply
 
 The believing reply is that only the truth of his claims explains such persistence. The reply is that sincere belief explains it equally well, and that persistence in claims of revelation is common among religious founders whose claims Latter-day Saints reject. Persistence shows that Smith believed. It cannot show what he believed was true.
+
+A stronger form of the reply is that Smith persisted in claims about physical events, an angel, metal plates, and witnesses who saw them, and that several witnesses kept their testimony after breaking with him. The reply is that on the model Smith believed the book and his revelations throughout, and that the plates and the witnesses are separate questions (question 21; questions 26 to 28). The record also shows that money mattered to the project: Martin Harris mortgaged his farm to pay for the printing, and in 1830 Smith sent men to Canada to sell the book's copyright. These are compatible with a sincere believer who needed money to publish, and they are part of the record a fair account of his motives includes.
 
 ## Sources
 

@@ -3,6 +3,7 @@
     python3 analysis/challenge_review/run_review.py run phase1 opus neutral 3
     python3 analysis/challenge_review/run_review.py run phase1 glm factcheck 3   # (refused: factcheck is opus only)
     python3 analysis/challenge_review/run_review.py batch phase1 glm          # every missing run of one model
+    python3 analysis/challenge_review/run_review.py batch phase3 opus neutral,believing,skeptical 2
     python3 analysis/challenge_review/run_review.py audit                     # neutrality audit (protocol §7)
 
 Models:
@@ -55,14 +56,15 @@ LOG_FIELDS = ("run", "date", "model_requested", "model_served", "provider", "pro
               "status", "corrections", "cost_usd", "input_tokens", "output_tokens", "seconds")
 
 
-def stem(model: str, role: str, batch: int) -> str:
-    return f"{model}_{role}_b{batch:02d}"
+def stem(model: str, role: str, batch: int, rep: int = 1) -> str:
+    """Run name; a repeat after the first gets the suffix _r<rep> (phase 3 has two repeats)."""
+    return f"{model}_{role}_b{batch:02d}" + (f"_r{rep}" if rep > 1 else "")
 
 
-def paths(phase: str, model: str, role: str, batch: int) -> tuple[Path, Path]:
+def paths(phase: str, model: str, role: str, batch: int, rep: int = 1) -> tuple[Path, Path]:
     d = OUT / phase / "responses"
     d.mkdir(parents=True, exist_ok=True)
-    s = stem(model, role, batch)
+    s = stem(model, role, batch, rep)
     return d / f"{s}.md", d / f"{s}.json"
 
 
@@ -243,13 +245,13 @@ def freeze_ratings(phase: str) -> None:
             w.writerow([q["n"], q["rating"]])
 
 
-def run(phase: str, model: str, role: str, batch: int) -> int:
+def run(phase: str, model: str, role: str, batch: int, rep: int = 1) -> int:
     if role == "factcheck" and model != "opus":
         sys.exit("the fact-checker runs on opus only (it needs web tools)")
-    md, js = paths(phase, model, role, batch)
+    md, js = paths(phase, model, role, batch, rep)
     freeze_ratings(phase)
     prompt = build_packets.prompt(role, batch)
-    record = {"phase": phase, "model": model, "role": role, "batch": batch,
+    record = {"phase": phase, "model": model, "role": role, "batch": batch, "repeat": rep,
               "date": dt.date.today().isoformat(),
               "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest(), "exchanges": []}
     workdir = Path(tempfile.mkdtemp(prefix="review-"))
@@ -280,24 +282,34 @@ def run(phase: str, model: str, role: str, batch: int) -> int:
     if found:
         md.rename(md.with_suffix(".failed.md"))
     js.write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8")
-    log(phase, {"run": stem(model, role, batch), "date": record["date"],
+    log(phase, {"run": stem(model, role, batch, rep), "date": record["date"],
                 "model_requested": OPUS if model == "opus" else FREE_MODELS[model],
                 "prompt_sha256": record["prompt_sha256"], "status": status,
                 "corrections": corrections, **summarize(model, record)})
-    print(f"{stem(model, role, batch)}: {status}" + (f" ({'; '.join(found)})" if found else ""))
+    print(f"{stem(model, role, batch, rep)}: {status}" + (f" ({'; '.join(found)})" if found else ""))
     return 0 if status == "ok" else 1
 
 
-def batch_all(phase: str, model: str, roles: tuple[str, ...]) -> int:
-    for b in range(1, build_packets.BATCHES + 1):
-        for role in roles:
-            if role == "factcheck" and model != "opus":
-                continue
-            md, _ = paths(phase, model, role, b)
-            if md.exists() or md.with_suffix(".failed.md").exists():
-                continue
-            run(phase, model, role, b)
-    return 0
+def batch_all(phase: str, model: str, roles: tuple[str, ...], reps: int = 1) -> int:
+    """Every missing run of one model. For a free model, a run the provider refuses is skipped
+    and left missing, so a later call retries it; an Opus error stops the batch."""
+    missing = 0
+    for rep in range(1, reps + 1):
+        for b in range(1, build_packets.BATCHES + 1):
+            for role in roles:
+                if role == "factcheck" and model != "opus":
+                    continue
+                md, _ = paths(phase, model, role, b, rep)
+                if md.exists() or md.with_suffix(".failed.md").exists():
+                    continue
+                try:
+                    run(phase, model, role, b, rep)
+                except SystemExit as e:
+                    if model == "opus":
+                        raise
+                    missing += 1
+                    print(f"{stem(model, role, b, rep)}: skipped ({str(e)[:200]})", file=sys.stderr)
+    return 1 if missing else 0
 
 
 def audit(model: str = "nemotron") -> int:
@@ -321,10 +333,11 @@ def audit(model: str = "nemotron") -> int:
 
 def main(argv: list[str]) -> int:
     if argv[:1] == ["run"]:
-        return run(argv[1], argv[2], argv[3], int(argv[4]))
+        return run(argv[1], argv[2], argv[3], int(argv[4]), int(argv[5]) if len(argv) > 5 else 1)
     if argv[:1] == ["batch"]:
-        roles = tuple(argv[3].split(",")) if len(argv) > 3 else ROLES
-        return batch_all(argv[1], argv[2], roles)
+        roles = tuple(argv[3].split(",")) if len(argv) > 3 and argv[3] else ROLES
+        reps = int(argv[4]) if len(argv) > 4 else 1
+        return batch_all(argv[1], argv[2], roles, reps)
     if argv[:1] == ["relog"]:
         return relog(argv[1])
     if argv[:1] == ["audit"]:

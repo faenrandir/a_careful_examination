@@ -52,11 +52,13 @@ def test_counted_replies_passed_the_check(phase):
     reply, and every run used its phase's frozen prompt."""
     d = DATA / phase
     frozen = manifest(d / "prompts.sha256")
+    if not (d / "run_log.csv").exists():
+        pytest.skip(f"{phase} has not started")
     with open(d / "run_log.csv", newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     assert rows
     for r in rows:
-        model, role, b = r["run"].rsplit("_", 2)
+        model, role, b = re.sub(r"_r\d+$", "", r["run"]).rsplit("_", 2)
         assert r["prompt_sha256"] == frozen[f"{role}_{b[1:]}"], r["run"]
         record = json.loads((d / "responses" / f"{r['run']}.json").read_text())
         assert record["prompt_sha256"] == r["prompt_sha256"]

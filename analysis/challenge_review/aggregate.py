@@ -63,10 +63,11 @@ def load(phase: str) -> list[dict]:
     for md in sorted((OUT / phase / "responses").glob("*.md")):
         if md.name.endswith(".failed.md"):
             continue
-        model, role, b = md.stem.rsplit("_", 2)
+        m = re.match(r"^([a-z]+)_([a-z]+)_b(\d+)(?:_r(\d+))?$", md.stem)
+        model, role, b = m.group(1), m.group(2), int(m.group(3))
         if role == "factcheck":
             continue
-        runs.append({"model": model, "stance": role, "batch": int(b[1:]),
+        runs.append({"model": model, "stance": role, "batch": b, "repeat": int(m.group(4) or 1),
                      "stem": md.stem, "reply": check.parse(md.read_text(encoding="utf-8"))})
     return runs
 

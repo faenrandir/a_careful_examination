@@ -169,3 +169,15 @@ criteria that Jamie Huston chooses, and to publish the results whatever they are
   and Nemotron 3 Ultra, 30 referee runs each. The one GLM run that completed (neutral, batch 01)
   is kept and reported by model, and counts in the per-question tables. The third vendor for
   phase 3 is settled before phase 3 is frozen.
+* 2026-12-22: phase 3 runs with Opus 5.5 and Nemotron 3 Ultra, 60 referee runs each (10 batches
+  × 3 stances × 2 repeats), chosen by the site's author (D-vendor). GLM 5.3 is retried in the
+  background on the same frozen prompts; any GLM runs that complete are reported by model and
+  count in the per-question tables. A probe on 2026-12-22 found the free pools of GLM 5.3,
+  Gemma 4 31B, and Intellect 4 refusing 8 of 9 requests.
+
+## Phase 3 freeze
+
+Frozen on 2026-12-22, after the phase 2 revisions, before the first phase 3 run. The prompts are
+listed in `phase3/prompts.sha256` (SHA-256 of that file: `53129b3981737faf126be94c4448adc64b471e9f05a782696925fbdb9788d463`). The packets used in phase 1
+are kept in `phase1/packets/`. A second repeat of a run is named with the suffix `_r2`.
+
