@@ -92,3 +92,8 @@ details); Lucy Mack Smith's own framing of the recitals added in Q17, 20, 22, an
 D-believe, batch 3 (2026-12-22): Q30–35 and 37–42. Q37 now reports both of the Edwards study's
 results in the body (chance for the Doctrine and Covenants and Book of Abraham, not chance for
 Alma 36 and Mosiah 5:10–12), which a referee found used selectively.
+
+D-believe, batch 4 (2026-12-22): Q36 (the *-ôn* ending, Bowen), Q45–50 (the cost to P2 stated
+with the model's answer; Alston and Plantinga; Moroni 7; Alma 32). Fact-check fixes applied:
+Q36 Gershon's hard *g* and the KJV count (192); Q46 the five men named in the December 1838
+letter; Q48 "not risky" narrowed; Q50 the groups named as the testimony page names them.

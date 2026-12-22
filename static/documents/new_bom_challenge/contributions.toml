@@ -1702,7 +1702,7 @@ evidence = "/nhm-nahom-resources/"
 
 [[answer]]
 q = 36
-body_sha256 = "cde901296422605f630416c9d3c162384efa7258ad9e089b731e3f60052b99a6"
+body_sha256 = "fc5fae4cce2479d5a6feb1ce2aad058bbd16625008885dd1b21dcbdb07f6a43b"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -2066,8 +2066,8 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 45
-body_sha256 = "17cf5ef8377bad8cc966776a06262af2cfffb34e169abfe12d1e7cc1d203954b"
-estimated = "2026-12-21"
+body_sha256 = "5258ce269d18488bed82e2c314eab61b0e2d28c953a299062e7c0f938a3bba3b"
+estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
 [[answer.point]]
@@ -2097,7 +2097,7 @@ evidence = "#the-premise"
 
 [[answer]]
 q = 46
-body_sha256 = "4ecaf13d63620b038f429b2047f6f9c3981598c43e23c2977054e18a418d3e22"
+body_sha256 = "6d98f595cd76b7b115c69f53d1f844548d4931b4d71c2b9eb44079f7145d9b82"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -2128,7 +2128,7 @@ evidence = "#the-premise"
 
 [[answer]]
 q = 47
-body_sha256 = "464ad566caa0339866b34f1be654d8e1e3d358561f5b8d0fa0d759732c9eb6d8"
+body_sha256 = "ebea3d6bc1b6fe87bc139f053e831f70cef113552717f2a70b39f8a8f24caa44"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -2159,7 +2159,7 @@ evidence = "https://www.reddit.com/r/mormon/comments/z7hyz7/_/iy75pyp/"
 
 [[answer]]
 q = 48
-body_sha256 = "a2d1ead831d11dd1fa346824ede278114f1ae54d390459fc17a82a92b59ee844"
+body_sha256 = "4554c731c591dea194cd00ea9b380ba5a7f258093bd2a15d5c7db1cf4f034d8c"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -2190,7 +2190,7 @@ evidence = "#the-strongest-believing-reply"
 
 [[answer]]
 q = 49
-body_sha256 = "5190f9e891f598ec5080f4175cb6efde3ea78e5e93ae9f07d854e2757fb410df"
+body_sha256 = "06042fe9c426016567f87574ac51933dd22b650ca470d62242322cd331a1ea0a"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 
@@ -2226,7 +2226,7 @@ evidence = "/testimony-spiritual-experiences-truth/#witnesses-of-divergent-belie
 
 [[answer]]
 q = 50
-body_sha256 = "37fe921b1dd9d3f8884dfe9ed2ed08e978e6e68b2e2028f5798609103e9a46b5"
+body_sha256 = "e049633369785d28bc8b613bed06d059861f915e388ea4f2d466b5d4ce43c13c"
 estimated = "2026-12-22"
 reviewed = "2026-12-21"
 

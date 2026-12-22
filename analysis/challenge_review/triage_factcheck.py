@@ -55,20 +55,20 @@ ROWS = [
     (29, "Book of Abraham produced 'the same way' not supported by the Gospel Topics essay", "checker", "pending", "fix"),
     (30, "Pliny quotations are Bostock and Riley (1855); Holland 1601 differs", "checker", "pending", "fix"),
     (35, "'other European maps ... NHM-related names' is Jenkins quoted by Lindsay", "checker", "pending", "fix"),
-    (36, "Gershon begins with a hard g in Hebrew", "checker", "pending", "fix"),
+    (36, "Gershon begins with a hard g in Hebrew", "checker; standard Hebrew pronunciation. Q36 now says so and attributes the soft g to an English reading", "confirmed", "fix"),
     (40, "The KnoWhy quotes Welch directly", "checker", "pending", "fix"),
     (41, "Romans 11 and Isaiah 5 are not in the 'New Testament influence' section", "possible-sources.md: Romans 11 under 'Patchwork', Isaiah 5 under 'Old Testament'; Q41 links the NT anchor", "confirmed", "fix"),
     (42, "Smith log home on the Palmyra side (Wayne County from 1823)", "checker", "pending", "fix"),
     (43, "Kowallis: writer gathered information; 'eyewitness account' overstates", "checker: BYU Studies 37:3", "pending", "fix"),
     (45, "Tar and feathering on the night of 24-25 March 1832", "checker", "pending", "fix"),
-    (46, "'too mean to mention' names five men", "checker: JSP", "pending", "fix"),
+    (46, "'too mean to mention' names five men", "JSP letter of 16 December 1838 (site excerpt): McLellin, John Whitmer, David Whitmer, Cowdery, Harris. Q46 now lists them and dates the letter to Liberty Jail", "confirmed", "fix"),
     (47, "Comparison page does not discuss the Qur'an or Ellen White", "the_principles_of_nature_challenge.md never mentions the Qur'an or Ellen White; Q47 places the link after all three", "confirmed", "fix"),
     (49, "Quotations are from a 2014 New Era article, not missionary teaching", "testimony page lines 196-202: the three phrases are quoted from the New Era; Preach My Gospel is cited only for the general point", "confirmed", "fix"),
     (50, "'flowing unto you' in Richards' report; Mentinah 'fraud' unsupported", "checker", "pending", "fix"),
 ]
 
 
-APPLIED = ['Linked witness chart', 'Same empty witness chart', "Quotation 'nobody", 'Lucy Mack Smith 1853 reads', 'Same Lucy Mack Smith misquotation', 'Paul H. Dunn', "'choice above", 'Alma 3:4', 'Alma 44:12', 'Ten Commandments', "'all the fruit", 'Matthew 19:30', "'Hess and others'", 'Words of Mormon', '1 Ne 17:4', 'Ether 15:2', 'Hel 12:13', 'Pelagian', 'Premortal', 'Romans 11 and Isaiah 5', 'Comparison page', 'Quotations are from a 2014', 'Harris rebaptized', "Clark's 'eye of faith'", "'in the spirit ... in the body also'"]
+APPLIED = ['Linked witness chart', 'Same empty witness chart', "Quotation 'nobody", 'Lucy Mack Smith 1853 reads', 'Same Lucy Mack Smith misquotation', 'Paul H. Dunn', "'choice above", 'Alma 3:4', 'Alma 44:12', 'Ten Commandments', "'all the fruit", 'Matthew 19:30', "'Hess and others'", 'Words of Mormon', '1 Ne 17:4', 'Ether 15:2', 'Hel 12:13', 'Pelagian', 'Premortal', 'Romans 11 and Isaiah 5', 'Comparison page', 'Quotations are from a 2014', 'Harris rebaptized', "Clark's 'eye of faith'", "'in the spirit ... in the body also'", "Gershon begins with a hard g", "'too mean to mention'"]
 
 
 def main():

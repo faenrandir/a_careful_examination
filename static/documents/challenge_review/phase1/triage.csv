@@ -44,13 +44,13 @@ F042,28,factcheck,Harris rebaptized 1842; in the church in 1844,checker: Wikiped
 F043,29,factcheck,Book of Abraham produced 'the same way' not supported by the Gospel Topics essay,checker,pending,fix,
 F044,30,factcheck,Pliny quotations are Bostock and Riley (1855); Holland 1601 differs,checker,pending,fix,
 F045,35,factcheck,'other European maps ... NHM-related names' is Jenkins quoted by Lindsay,checker,pending,fix,
-F046,36,factcheck,Gershon begins with a hard g in Hebrew,checker,pending,fix,
+F046,36,factcheck,Gershon begins with a hard g in Hebrew,checker; standard Hebrew pronunciation. Q36 now says so and attributes the soft g to an English reading,confirmed,fix,2026-12-22
 F047,40,factcheck,The KnoWhy quotes Welch directly,checker,pending,fix,
 F048,41,factcheck,Romans 11 and Isaiah 5 are not in the 'New Testament influence' section,"possible-sources.md: Romans 11 under 'Patchwork', Isaiah 5 under 'Old Testament'; Q41 links the NT anchor",confirmed,fix,2026-12-22
 F049,42,factcheck,Smith log home on the Palmyra side (Wayne County from 1823),checker,pending,fix,
 F050,43,factcheck,Kowallis: writer gathered information; 'eyewitness account' overstates,checker: BYU Studies 37:3,pending,fix,
 F051,45,factcheck,Tar and feathering on the night of 24-25 March 1832,checker,pending,fix,
-F052,46,factcheck,'too mean to mention' names five men,checker: JSP,pending,fix,
+F052,46,factcheck,'too mean to mention' names five men,"JSP letter of 16 December 1838 (site excerpt): McLellin, John Whitmer, David Whitmer, Cowdery, Harris. Q46 now lists them and dates the letter to Liberty Jail",confirmed,fix,2026-12-22
 F053,47,factcheck,Comparison page does not discuss the Qur'an or Ellen White,the_principles_of_nature_challenge.md never mentions the Qur'an or Ellen White; Q47 places the link after all three,confirmed,fix,2026-12-22
 F054,49,factcheck,"Quotations are from a 2014 New Era article, not missionary teaching",testimony page lines 196-202: the three phrases are quoted from the New Era; Preach My Gospel is cited only for the general point,confirmed,fix,2026-12-22
 F055,50,factcheck,'flowing unto you' in Richards' report; Mentinah 'fraud' unsupported,checker,pending,fix,
