@@ -115,4 +115,4 @@ python3 analysis/challenge_measurements/measure.py    # find the repeats and mea
 
 The script uses only the Python standard library and gives the same output on every run; `outputs.sha256` records the SHA-256 of the two source texts and of every output.
 
-This page was drafted by an AI model (Claude, Anthropic) at my request on 22 December 2026, which also designed the measurements, wrote the script, and read the forward references. I have not yet reviewed this page.
+This page was drafted by an AI model (Claude, Anthropic) at my request on 22 December 2026, which also designed the measurements, wrote the script, and read the forward references. I reviewed the page on 22 December 2026.
