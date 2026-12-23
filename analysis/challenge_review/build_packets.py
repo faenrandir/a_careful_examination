@@ -64,6 +64,9 @@ def strip_page(text: str, internal: str) -> str:
     return re.sub(r"\n{3,}", "\n\n", text).strip()
 
 
+FROZEN = OUT / "frozen"
+
+
 def terms() -> str:
     """Huston's definitions, verbatim from the frozen copy (his contact line omitted)."""
     paras = [p.strip() for p in CHALLENGE.read_text(encoding="utf-8-sig").split("\n\n") if p.strip()]
@@ -73,6 +76,9 @@ def terms() -> str:
 
 
 def rubric() -> str:
+    """The rating scale, from the frozen copy once a phase is frozen (the live page may change)."""
+    if (FROZEN / "rubric.md").exists():
+        return (FROZEN / "rubric.md").read_text(encoding="utf-8").rstrip("\n")
     m = body(CONTENT / "methods.md")
     table = re.search(r"\| Rating \| Meaning \|.*?(?=\n\n)", m, flags=re.S).group(0)
     table = re.sub(r'<span class="rating rating-[a-z]+">([a-z]+)</span>', r"\1", table)
@@ -80,6 +86,9 @@ def rubric() -> str:
 
 
 def model() -> str:
+    """The model page as the referees see it, from the frozen copy once a phase is frozen."""
+    if (FROZEN / "model.md").exists():
+        return (FROZEN / "model.md").read_text(encoding="utf-8").rstrip("\n")
     return strip_page(body(CONTENT / "model.md"), "drop")
 
 

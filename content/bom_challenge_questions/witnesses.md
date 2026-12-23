@@ -1,7 +1,7 @@
 +++
 title = "The Book of Mormon witnesses in their world"
 path = "/new-bom-challenge/witnesses/"
-updated = "2026-12-21"
+updated = "2026-12-22"
 description = "A resource for the New Book of Mormon Challenge: who the eleven witnesses were, what they said they experienced, how they described it later, and how witnesses to other plates compare."
 
 [extra]
@@ -114,7 +114,7 @@ One reading of this pattern is that the object handled under a cloth in 1827 and
 ## What the positions on props say
 
 * **P1, deliberate deceiver.** Smith showed the Eight an object he had made and led the Three into a vision by suggestion and prayer.
-* **P2, utilitarian believer, and P3, reluctant user.** Smith believed in the record and showed a made object to stand for it, as a concession to the witnesses' need to see (P3) or because he judged it would help them believe what he believed was true (P2). The Three's vision was real to them, received as the revelation promised, "by your faith."
+* **P2, utilitarian believer, and P3, reluctant user.** Smith believed in the record and showed a made object to stand for it, as a concession to the witnesses' need to see (P3) or because he judged it would help them believe what he believed was true (P2). His record elsewhere shows concealment of this kind for a religious purpose ([instances of arguable deception](/new-bom-challenge/deception/)). The Three's vision was real to them, received as the revelation promised, "by your faith."
 * **P4, believer in the props' power.** Smith and the witnesses alike experienced the object as the plates. Ann Taves calls this a "materialization" of the plates ([Taves 2014](https://doi.org/10.1163/15685276-12341315)).
 
 On every position the witnesses were sincere. None requires a conspiracy among them.
