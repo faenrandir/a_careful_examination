@@ -1,7 +1,7 @@
 +++
 title = "How the answers to the New Book of Mormon Challenge were written and rated"
 path = "/new-bom-challenge/methods/"
-updated = "2026-12-21"
+updated = "2026-12-22"
 description = "The structure of each answer, the order in which sources are used, the definitions of the strength ratings, and the credit and archiving policies."
 
 [extra]
@@ -19,7 +19,7 @@ Every answer page has the same parts, in the same order:
 3. **The premise.** Many questions assume that a naturalistic explanation must be a conscious hoax, or state a fact that the evidence does not support. This part says what the question assumes and whether [the model](/new-bom-challenge/model/) shares the assumption. Where the model's positions on props would answer differently, this part says so. The model does not choose among the positions, for reasons given on [the model page](/new-bom-challenge/model/#why-the-model-does-not-choose-a-sidecar-position).
 4. **The question's parts**, answered in Huston's order and under his letters.
 5. **The evidence**, with longer material collapsed under a summary line.
-6. **The strongest believing reply**, stated as its proponents state it, and a response to it.
+6. **Believing arguments and replies**: each believing argument, stated as its proponents state it, with the reply beneath it.
 7. **The rating**, with what evidence would change it.
 8. **Sources**, in the order given below.
 
