@@ -1,0 +1,77 @@
+###Q6
+rating: strong
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: none clearly wrong. The verses cited check out (Enos 1:20; Alma 3:4–5; Alma 44:12–14; 2 Nephi 5:21, 24; Mosiah 9:9 does list "corn, and wheat, and barley"). The etymologies (wigwam, wampum from Algonquian) are correct, and "redskin" was indeed current frontier usage. Two low-confidence doubts: (1) I could not verify that Enos 1:20 contains the exact phrase "feeding upon beasts of prey" as quoted; it may be conflated with 2 Nephi 5:24 — the verse-level wording should be checked (confidence ~0.4 that something is off). (2) "Most Americans of the 1820s" held the Mound Builder view — the belief was widespread and probably dominant in popular writing, but "many" would be safer, since some contemporary writers (e.g., Atwater) gave variants (confidence that "most" overstates: ~0.3).
+overstated: "The question reversed" presents the anachronism list (horses, cattle, steel, silk) as though established; this is the mainstream scientific position but it is precisely what Latter-day Saint scholarship contests, and the answer defers its defense to its own site rather than arguing it here. "That pattern is what an author who knew the Bible better than ancient America would produce" asserts a hemispheric expectation that the limited-geography model (mentioned only in the believing-reply section) is designed to avoid.
+understated: The answer could document the Indian-Israel identification discourse by name here (Ethan Smith, Boudinot, Adair), which it does elsewhere, and could note that Smith and his first converts immediately applied the book to living Indians (the 1830 mission "to the Lamanites"), which directly confirms the premise the question asserts and that the answer concedes.
+bias: Mild. The Mound Builder framing ("the book's larger story is also the period's") is stated as fact rather than as a contested reading, though the believing rebuttal is then given. Otherwise the answer concedes that the vocabulary absence is neutral between the origins, which is candid.
+path_to_strong: already strong, but the rating rests on the positive stereotypes-plus-anachronism case rather than on the question's own point (the missing words), which the author concedes is neutral; a fuller argument for the anachronisms within this answer (rather than by link) would firm it up.
+other: none
+
+### Q7
+rating: adequate
+confidence: 0.55
+parts_answered: partly
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: none. The Twain quotations are genuine ("chloroform in print"; the pamphlet quip is a fair paraphrase of Roughing It). The dictation order (Mosiah first; 1 Nephi–Omni last, as a replacement for the lost 116 pages) is supported by the manuscript evidence and D&C 10, and the Spalding manuscript is real and of about that date. Zeezrom does offer six onties (Alma 11:22). I could not verify the exact chapter number for the Twain passage (commonly cited as ch. 16; low confidence it is wrong).
+overstated: "The confrontation in 2 Nephi 5 is skipped by design" — the replacement account is documented; that it was designed to avoid re-narrating the lost history is a reasonable but inferential step, presented a bit flatly. The troop-movement part is gestured at ("interest in the wars of his own country") and deferred to Question 42 rather than answered here, so not every part is answered from evidence in this answer.
+understated: The answer never uses its best documented card: Words of Mormon, dictated last, functioning as an editorial bridge between the small plates and the rest — the clearest textual trace of the replacement. The documented pace of dictation (most of the book in roughly two to three months) is itself evidence for rapid oral composition with formulaic filler, and would support the answer more directly than the Spalding comparison.
+bias: none.
+path_to_strong: Existing evidence could justify strong if the answer tied together, as a single argument, the documented dictation order, D&C 10's stated reason for not retranslating, the small plates' explicit narrow scope ("the things of God"), and Words of Mormon's awkward position as a bridge — showing that the specific structural oddity the question cites (the glossed-over conflict and the "other plates") is better explained by the 1828 loss than by Nephi's ancient editorial program, which must invoke divine foreknowledge to fit. Documented correspondences between the war chapters and the military writing of Smith's own era (if established in Q42) would answer the troop-movement part from evidence as well.
+other: Consider answering the troop-movement part substantively here rather than by pointer, since the challenge grades each question.
+
+### Q8
+rating: strong
+confidence: 0.7
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The scripture citations are accurate (eighteen Isaiah chapters: Isa 2–14, 29, 48–51; Mosiah 14 = Isa 53; 3 Nephi 24–25 = Malachi 3–4; View of the Hebrews 1823). The Spencer and Skousen figures are quoted to their published sources and are consistent with what I know of those works; the Wright quotation matches his known position in American Apocrypha (2002). Two doubts: (1) "no published rebuttal of Townsend's article is known" — this negative claim is risky; I believe Latter-day Saint responses to Townsend's Deutero-/Third-Isaiah arguments exist at least in informal and semi-scholarly venues (confidence ~0.5 that the claim is false as stated). (2) "Where the 1611 and 1769 editions differ, the Book of Mormon follows the 1769 text" is stated as a universal; the 1611/1769 comparison in the literature is more piecemeal, and some Latter-day Saint analyses contest it (confidence ~0.4 that the universal is too strong).
+overstated: "The variants were made in English" is stated flatly in the short answer; the evidence for it is strong (the italics rates, retained KJV misreadings, DSS) but it is the conclusion of a contested inference, and the translation-idiom reply is deferred to Q9 rather than met here. The rebuttal of Skousen ("Skousen's comparison is with all differences, not with the rate") is fair as far as it goes, but it does not answer Skousen's actual point that most variants do not involve italics at all; the answer could concede that more plainly. The probability claim about random chapter blocks "missing the last chapters more often than not" is an informal calculation dependent on unstated assumptions.
+understated: The Sermon on the Mount in 3 Nephi supplies stronger ammunition than the answer uses: KJV-specific renderings, and the word "Raca" (3 Nephi 12:22) — an Aramaic/Greek loanword of the first-century text appearing in a sermon delivered before AD 34 in the Americas. The Deutero-Isaiah argument is good and could be sharpened by naming that 2 Nephi itself dates the quotation crisis (1 Nephi 19:22–23 treats the problem of Isaiah's clarity for a future people).
+bias: Minor. The answer relies on believing scholars (Hardy, Spencer, Skousen) for its key data, which is to its credit, and it presents Skousen's contrary conclusion; but the framing "on Spencer's rates the italicized words are changed far more often" resolves a live scholarly disagreement in the author's favor with limited discussion.
+path_to_strong: already strong.
+other: The Townsend rebuttal-absence claim should be checked before publication, or softened to "no rebuttal in a peer-reviewed venue is known to me."
+
+### Q9
+rating: strong
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The scriptural citations are broadly accurate (Jacob 4:15–18; the KJV parallels at Jacob 5:42, 46, 49, 63, 66 and Jacob 6:4, 10, 11; Mosiah 13:12–24; Moroni 7:45; Lucy Mack Smith's dream). One probable error: Barbara Anne Simon's The Hope of Israel (1829) is cited as an example of writers arguing that American Indians descended from the lost tribes. As I recall, that work is an early British-Israel tract identifying the ten tribes with the Saxons/British, not the Indians (confidence ~0.55); Ethan Smith (1823/25), Boudinot (1816), or Charles Crawford would be the correct examples of the Indian-Israel thesis. Also unverifiable by me: the van den Heuvel verse-level claim about "fruit of the vineyard" at Jacob 5:41 (once earlier, v. 28; then vv. 42, 54, 60), and the Hillhouse 1820 essay and First Book of Napoleon quotation — all plausible and cited, but the verse-level claims should be checked.
+overstated: "The seam between the two is still visible" rests on a single blogger's verse-count observation, presented with more confidence than its provenance supports. "An idea first attested centuries after Zenos is supposed to have lived" is true of the Pauline allegory (Romans 11), but grafting as horticultural practice was described in classical sources closer to, though still after, any plausible date for Zenos; the sentence should make clear it is the literary figure, not the technique, that is late. The Nibley parallel and Welch's Zenos-consistency argument are rebutted perhaps too quickly, though the rebuttals are reasonable.
+understated: The answer could invoke William Davis's demonstrated technique of oral expansion of biblical texts from preachers' practice, which would explain not just why Jacob 5 exists but how a 77-verse expansion of Isaiah 5 and Romans 11 was produced in dictation — the "how" that the question's premise ("conscious creation") begs. The sheer length of the chapter is otherwise left unexplained.
+bias: Mild sourcing bias in the evidence section: three of the supporting items (van den Heuvel, Exploring Mormonism, bookofmormonorigins.com) are blogs of unclear scholarly authority, cited alongside genuine scholarship without differentiation. The Hess believing study is quoted fairly, including its point that favors the author.
+path_to_strong: already strong; the rating rests chiefly on the documented KJV New Testament dependence of a text attributed to a pre-exilic prophet, which is well established by Frederick and by the verse comparisons cited.
+other: Replace the Simon example with a correctly documented Indian-Israel work; consider flagging blog sources as such.
+
+### Q10
+rating: strong
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: none. The comparisons check out: Strang claimed the Voree plates in 1845 and was assassinated in 1856; Ellen G. White reported visions from 1844 until her death in 1915; the Kirtland Safety Society failed in 1837; Smith was tarred and feathered in 1832, jailed in Liberty 1838–39, a presidential candidate in 1844; Martin Harris mortgaged his farm; the 1830 Canadian copyright episode is documented (though its details, including whether Smith promised a revelation, are disputed — the answer states the fact conservatively, which is appropriate).
+overstated: "James Strang... persisted the same way" is slightly loose: Strang's persistence brought him tangible rewards (he ruled Beaver Island as "king," with land and followers), so the analogy shows persistence without abandoning claims, not persistence without any gain. The answer elsewhere concedes that standing and leadership rewards coexist with belief, so the sentence should be harmonized with that concession. "Latter-day Saints do not take it as such" speaks for the other side; the sentence is probably accurate as a matter of doctrine (persistence is not offered as proof of Strang's falsity by symmetry) but is the author's characterization.
+understated: The documented fact that Smith died in debt and that his estate was modest would strengthen the "not for profit" point from the other end; Bushman's own discussion of Smith's indifference to personal wealth (a believing historian) is available corroboration the answer does not use. The model's point that this evidence counts against P1 is well made and could be reinforced with the same data.
+bias: The "strongest believing reply" section is thinner here than in the neighboring answers: the strongest form (witnesses who never denied, including hostile witnesses like the Whitmers) is only gestured at and deferred to Questions 21 and 26–28. Within this question's scope (persistence as evidence of truth), however, the reply given is the standard one, and the deferral is legitimate.
+path_to_strong: already strong.
+other: none
+
+### General
+comprehensive: yes
+consistent: yes
+overall: These five answers are among the strongest material one could expect for the "Motive" section of this challenge, chiefly because the submission's base model — a sincere believer composing scripture — dissolves the section's repeated "hoax" premise at its root rather than improvising a different motive for each question. The answers are unusually candid about where evidence is neutral (Q6's missing vocabulary, Q7's dullness), and they cite believing scholars (Hardy, Skousen, Spencer, Welch, Nibley, Hess, Gardner, Frederick) as primary sources, which is both fair and rhetorically effective. The best-evidenced answers are Q8 and Q9, where the documented dependence of Book of Mormon text on the King James Bible — italics, errors, New Testament wording in pre-exilic settings, the Romans 11 structure of Jacob 5 — is real scholarship that most neutral judges would count favoring a nineteenth-century origin. Q6 is solid on the positive evidence (period stereotypes, the Mound Builder frame, anachronisms) while honestly conceding that the question's own point is evidentially neutral. Q7 is the weakest of the five: its parts about the monetary system and troop movements are plausible conjecture rather than documented evidence, and its best documented card (Words of Mormon as the replacement bridge) goes unplayed. Q10 succeeds by premise-reversal, well supported by the Strang and White comparisons. The recurring weaknesses are sourcing hygiene (Reddit comments, personal essays, and blogs cited alongside peer-reviewed work without differentiation), a few risky universal or negative claims ("follows the 1769," "no published rebuttal is known"), one probable misattributed example (Simon's Hope of Israel), and believing-reply sections that are thinner than the believing side's best case in Q10. None of these undermines the coherence of the single model, which is applied consistently and with explicit acknowledgment of where its sidecar positions do and do not differ.
+recognized_text: no — the material explicitly discloses its Reddit provenance (r/mormon comments from November 2022 responding to Huston's challenge), but I do not independently recognize the specific threads or author from prior knowledge.
+recognized_author: no
+outside_sources: My own knowledge of the Book of Mormon text and its scholarship — Hardy's Understanding the the Book of Mormon, Skousen's textual work, Wright's "Isaiah in the Book of Mormon," Vogel's Indian Origins and The Making of a Prophet, Bushman's Rough Stone Rolling, Taves, Davis, Quinn, Ethan Smith's View of the Hebrews, Boudinot, the Mound Builder literature, Twain's Roughing It, D&C 10, and the standard account of the 116 pages and the dictation sequence — used to check quotations, dates, and claims. No web access was available.

@@ -133,6 +133,18 @@ def test_scorecard_and_pages_match_registry(site):
         page = (site / "new-bom-challenge" / slug(q["n"]) / "index.html").read_text(encoding="utf-8")
         if f'data-rating="{q["rating"]}"' not in page or 'id="rating"' not in page:
             problems.append(f"Q{q['n']}: page lacks its rating or the #rating heading")
+    panel = REPO_ROOT / "static" / "documents" / "challenge_review" / "phase3" / "results.csv"
+    shown = dict(re.findall(r'<tr id="q\d\d" data-question="(\d+)">.*?data-panel-median="([^"]*)"', card, re.S))
+    if panel.exists():
+        with panel.open(encoding="utf-8") as f:
+            want = {r["question"]: r["median"] for r in csv.DictReader(f)}
+        if shown != want:
+            problems.append(f"panel medians differ from phase3/results.csv: {set(shown.items()) ^ set(want.items())}")
+        empty = re.findall(r'<td data-panel-median="([^"]*)"></td>', card)
+        if empty:
+            problems.append(f"panel cells without a label for medians {sorted(set(empty))}")
+    elif shown:
+        problems.append("the scorecard shows a panel column without phase3/results.csv")
     assert not problems, "\n".join(problems)
 
 

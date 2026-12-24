@@ -28,7 +28,8 @@ Test: tests/test_new_bom_challenge.py::test_registry_is_complete_and_verbatim
 
 The built /new-bom-challenge/ lists each question once, with the registry's rating, and shows
 rating counts equal to the registry's. Each built answer page shows its question's rating and
-a heading with id `rating`.
+a heading with id `rating`. When the blind review's `phase3/results.csv` exists, the scorecard also
+shows, for each question, the panel's median rating from that file, and no panel column otherwise.
 
 Test: tests/test_new_bom_challenge.py::test_scorecard_and_pages_match_registry
 

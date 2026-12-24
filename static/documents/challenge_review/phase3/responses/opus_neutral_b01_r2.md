@@ -1,0 +1,89 @@
+### Q1
+rating: strong
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: (1) "Most historians who do not accept the book as ancient, including Dan Vogel, John Hamer, and William Davis, hold some version of this view." No survey supports "most." The Davis attribution is doubtful. As I understand him, Davis in *Visions in a Seer Stone* brackets the question of sincerity and inspiration rather than arguing for a sincere-believer model. He should be cited for the production mechanism, not for the motive. Confidence moderate.
+(2) Joseph Smith–History 1:34 is cited as evidence of Smith's understanding "from 1823 onward." That text is an 1838–39 account. It shows how Smith later described his calling, not what he believed in 1823. The answer should say so.
+(3) Andrew Jackson Davis was born in August 1826, so he was 19–20 during the dictation (1845–47), not simply "at the age of 20." The word count (320,000 in the model, "over 300,000" here) should be stated once and sourced. Both points are minor.
+(4) James Strang is offered as an example of sincere belief in a self-produced revelation. Strang's sincerity is itself disputed, and many historians read the Voree plates as deliberately manufactured. He is better offered as a parallel to P2 than as evidence for the base.
+overstated: The "most historians" claim. The case of Strang as clean evidence of sincerity. The statement that "on every position he believed the book" conflicts with the model's own description of P1 as "an unbelieving fraud." Either P1 is not a position within this model, or the sentence is false for P1.
+understated: The answer could show more firmly that part of Huston's premise is false. Huston says Smith "gained plenty of devoted followers just from his reported revelations and stories of visions." But the earliest First Vision account (1832) was not published in Smith's lifetime, and the first published accounts date to 1840–42. The church was organized only after the book was printed, and early converts commonly cite the book itself as what drew them. The answer says Smith had no following in 1827–29 but does not draw this out. The profit point could also cite the revelation to Martin Harris about paying the printer's debt (D&C 19). That revelation shows money concerns and revelation in the same frame, which is exactly what the model claims.
+bias: Mild selective use of evidence. The answer cites only evidence for sincerity. It does not mention the hostile evidence for a money motive: the 1833–34 Hurlbut/Howe affidavits (e.g., Ingersoll), the 1826 Bainbridge proceeding over "glass looking" for pay, or Fawn Brodie's well-known "impostor who came to believe" reading. These sources are late, hostile, or partisan, and the model can absorb them, since paid treasure seeking fits folk-magic belief. A fair treatment would name and weigh them rather than leave them out. The believing case is otherwise stated charitably, including the "stronger form" about deception moving to the plates.
+path_to_strong: already strong
+other: Fix the P1 wording here and in the model. A base asserting sincere belief cannot include an "unbelieving fraud" as one of its own positions without breaching Huston's rule against mutually exclusive components. Either drop P1 from the model's range or redefine it, e.g., as a believer who also sought gain. Replace Reddit and "this site" citations with primary sources where possible.
+
+### Q2
+rating: adequate
+confidence: 0.5
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: partly
+facts: (1) "What it does not consider is that an author who believes he is writing scripture does not weigh the risk of exposure." The record contradicts this. The preface to the 1830 edition and the revelation now D&C 10 explicitly weigh the risk that the lost 116 pages would be altered to expose the translator, and they give the reason Smith did not re-dictate them. Smith visibly weighed exposure and responded within his religious framework. This is also inconsistent with the model's sidecar positions P2 and P3, in which Smith controls how the plates are shown. High confidence.
+(2) "Others in his era produced similar volumes in the same way" (A. J. Davis). The process was not the same. Davis dictated in a magnetic trance induced by an operator, over about 15 months rather than about three, and his scribe William Fishbough edited the text substantially. The comparison holds for "long dictated text experienced as revealed," not for pace or method. Moderate–high confidence.
+(3) "Quotes Isaiah chapters written after Lehi is said to have left Jerusalem." This is the critical consensus on Isaiah 40–55. It should be stated as such, because conservative and believing scholars defend the unity of Isaiah.
+(4) The 65-day, 4,200-words-a-day figures are consistent with standard reconstructions of the 1829 dictation (Welch and others) and are acceptable as approximations.
+overstated: "Length was cheap for an oral composer." Sustaining about 4,200 words a day of coherent narrative for weeks is demanding, and this pace is the believing side's central point (Q17). Calling it "cheap" minimizes rather than answers it. "The work lay in the composition, which Smith had been rehearsing for years" is asserted without documentation in this answer. Part B's list (steel, horses, other animals, the Mosiah 21:28 "Benjamin" reading) is presented as settled, though each has a published believing reply: semantic or loan-shift readings, an abridger's error. The KJV-1769 dependence is the strongest item, and it should lead.
+understated: Lucy Mack Smith's history (1844–45) recalls Joseph giving family "recitals" about the ancient inhabitants, their dress, travel, buildings and warfare, years before the dictation. That is the documentary support Part A needs for prolonged preparation, and the answer omits it. Part C could note that the book itself claims to be a heavily abridged selection ("not a hundredth part"). Length was therefore a deliberate feature of the work the author believed in, which strengthens the sincere-author reading.
+bias: Mild. Part B lists contested anachronisms without acknowledging that believers answer them, and the "strongest believing reply" addresses only length and time, not B. The wording "length was cheap" is minimizing.
+path_to_strong: (a) Ground Part A in Lucy Mack Smith's account of the recitals and in the documented 1829 timeline. (b) Restate B honestly: Smith did weigh the risk of exposure (1830 preface, D&C 10) and responded within his belief. That fits the base and removes an inconsistency. (c) Lead B with the KJV 1769 dependence, including italicized words and KJV mistranslations reproduced in the Isaiah and Sermon on the Mount sections. Engage Skousen's and others' believing replies, and show why they require auxiliary assumptions. (d) Qualify the Davis comparison. With these changes the existing evidence would support "strong."
+other: Keep the Davis figures (word count, dates) identical across answers.
+
+### Q3
+rating: partial
+confidence: 0.5
+parts_answered: partly
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: (1) "The new episodes with Jesus, in 3 Nephi, follow the King James Bible closely." This is true of 3 Nephi 12–14, 20–22 and 24–25. It is not true of chapters 11, 15–19, 23 and 26–28, which are largely non-KJV narrative: the descent, the healing and blessing of children, the sacrament, the prayers, the Twelve. High confidence.
+(2) The felix culpa list: Ambrose, Aquinas (who cites the Exsultet), Leibniz and Milton are sound. Augustine taught that God brings good out of evil, which is related, but he did not present the Fall as a step forward. I cannot confirm Wycliffe. More important, 2 Nephi 2:22–25 says that without the Fall Adam and Eve would have had no children. That is a distinct claim from felix culpa, which treats the Fall as a sin made fortunate by redemption. The parallel is real but not exact. Moderate confidence.
+(3) Campbell first published the review in the *Millennial Harbinger* in February 1831. I believe the *Delusions* pamphlet edition is Boston, 1832. Moderate confidence. The quoted passage matches my recollection.
+(4) I cannot verify the 2016 date or venue of Tad Callister's statement, or the identity of the 1824 Philadelphia Quaker book. Both need full citations. I do not assert that either is wrong.
+(5) The Bushman remark ("very much 19th century theology") is unsourced in the answer. Bushman holds the book to be inspired, and the quotation needs its context.
+(6) "Alma 13 speaks of a calling before birth." Alma 13:3 speaks of being called "from the foundation of the world... according to the foreknowledge of God." Read alone, it need not teach premortal existence at all, which would strengthen the answer's point.
+overstated: The claim about 3 Nephi following the KJV. "The doctrines were not what made it offensive" holds for Campbell and the 1829–31 Palmyra press, which mocked the "gold bible" claim. Later persecution (Missouri, Illinois) arose mainly from gathering, politics, economics and, later, plural marriage. That supports the answer, but it should be argued with that evidence, not asserted. Summarizing the theology as "Arminian, broadly Methodist" oversimplifies. The book's anti-Masonic "secret combinations," its restorationist interest in authority, and its early near-modalist Christology (Mosiah 15; Ether 3) are not standard Methodism.
+understated: The 1830 text's Christology ("the mother of God," "the Eternal Father" in 1 Nephi 11) was revised by Smith in the 1837 edition, consistent with his theology developing. That bears directly on whose theology the book carries. Campbell's fuller sentence ("every error and almost every truth discussed in N. York for the last ten years") is stronger than the portion quoted.
+bias: Selective use of Skousen. The answer uses his observation that the book's concerns are those of Early Modern English Protestantism. It does not say that Skousen draws the opposite conclusion, namely divine translation into a language Smith did not speak, or that his Early Modern English thesis is itself a major believing argument, contested by others. It also equates the fortunate Fall with 2 Nephi 2 without noting the difference believers stress. Relying on the author's own Reddit comments as sources is weak for a journal.
+path_to_strong: Answer the Jesus-visit part from existing evidence. (a) 3 Nephi 15:16–24 explicitly builds the visit on John 10:16 ("other sheep"), a biblical hook available to any Bible reader. (b) The Hebrew-Indian theory (Adair 1775, Boudinot 1816, Ethan Smith 1823/1825) and older colonial speculation about apostolic preaching in the Americas gave the episode a ready setting. (c) Acknowledge which parts of 3 Nephi are non-KJV and show that their content (sacrament, baptism, ordination, prayers) tracks the same Protestant controversies. (d) Correct the felix culpa and Skousen points. (e) Add the 1837 Christological revisions. (f) Document the causes of persecution from contemporary sources, for example the 1833 Jackson County manifesto, which lists "pretended revelations" alongside political and racial grievances.
+other: Replace the Reddit and "this site" citations with the primary sources they summarize.
+
+### Q4
+rating: strong
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: none. I checked the scripture quotations (2 Nephi 3:7, 9, 11, 15; 2 Nephi 27; Ether 5; 3 Nephi 21:10–11; D&C 21:4–5; D&C 28:2), the dates (Anthon, February 1828; 2 Nephi dictated about June 1829; D&C 21, 6 April 1830; D&C 28, September 1830) and Qur'an 4:80. They agree with my knowledge.
+overstated: "Self-deification is not the pattern such texts lead one to expect." The survey is limited to books. Smith's milieu included figures whose followers treated them as divine (Ann Lee among the Shakers) and a contemporary who claimed a divine identity (Robert Matthews, "Matthias," who visited Kirtland in 1835). The expectation behind the question is not baseless. The model still answers it, because a sincere instrument would not deify himself, but the comparison set should be acknowledged.
+understated: The answer concludes that the evidence does not decide. It could argue that the self-references lean toward modern composition. 2 Nephi 27's Anthon episode was dictated more than a year after the event. The "I cannot read a sealed book" exchange is reported only in Smith's 1838 history, after 2 Nephi 27 existed, and Anthon's own letters (1834, 1841) contradict it. The witness prophecies (2 Nephi 27:12; Ether 5) concern an event Smith arranged within weeks. None of these "prophecies" concerns an event outside the author's knowledge or control at the time of dictation.
+bias: none beyond the submission's position. The answer accepts the question's reading of 2 Nephi 3 where it is correct.
+path_to_strong: already strong
+other: Make the timing argument explicit, and engage the believing reply that these are fulfilled prophecies rather than only "restraint as authenticity."
+
+### Q5
+rating: strong
+confidence: 0.55
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: (1) "Its first readers were white Protestant Americans." The title page names the Lamanites (Native Americans) first among its addressees, and the first organized mission (October 1830) went to them. The "intended audience" in the question's sense includes Native Americans, whom the book also exalts as a remnant of Israel to be restored. Moderate–high confidence.
+(2) The quotations from 1 Nephi 2:20, 13:12–19, Ether 2:7–12, 3 Nephi 21:22 and the Methodist General Rules are accurate. "Burned-over district" is a later label (Finney, retrospectively; popularized by Whitney Cross), which is a minor anachronism.
+overstated: "It does flatter its first readers" is stated flatly. The same prophecies threaten those readers. 3 Nephi 16:10 foretells the gospel being taken from the Gentiles for their "lyings, and of deceits, and of mischiefs." 3 Nephi 20:15–16 and 21:12–21 have the remnant of Jacob tread down unrepentant Gentiles "as a lion." 2 Nephi 28 denounces the latter-day churches. The book honors the nation's founding and condemns its people and churches. "Mixed" is the accurate description.
+understated: The book's racial framing (1 Nephi 13:15; 2 Nephi 5:21; the 1830 "white and a delightsome" in 2 Nephi 30:6, which Smith revised in 1840) bears directly on whether readers are told they are favored. It ties the book to the racial and national assumptions of its time, which supports the model. It needs careful handling, since the book links skin to righteousness rather than to inherent worth. The American jeremiad scholarship (e.g., Bercovitch) would document the pride–prosperity–judgment cycle better than "this site."
+bias: One-sided selection in the main section. The book's denunciations of Gentile readers are mentioned only in the believing reply (Mormon 8), and 3 Nephi 16, 20–21 and the title page's Lamanite audience are omitted. With the fuller picture the answer still holds: a sincere believer in the jeremiad tradition both exalts the nation and warns it. The current presentation leans harder than the text supports.
+path_to_strong: already strong
+other: Rewrite the first part as "the book exalts America and its founding while threatening its Gentile inhabitants, the jeremiad pattern," and add the Lamanite audience.
+
+### General
+comprehensive: partly
+consistent: partly
+overall: For Section I, the submission's central move is sound. Huston's motive questions presuppose a hoax for gain, and a sincere-composer model, a coherent position with scholarly support (Taves; Vogel, in part; others), removes most of their force. The answers are substantive, generally accurate on scripture and dates, and more charitable to the believing side than most such submissions. The main weaknesses are these. (1) The model's P1, an "unbelieving fraud," contradicts its own base of sincere belief. This breaches Huston's rule against mutually exclusive components and makes the repeated claim that "on every position he believed the book" false. (2) Several claims outrun the evidence: "most historians," the Davis comparison as "the same way," "length was cheap," and the claim that 3 Nephi's Jesus episodes "follow the KJV closely." (3) One statement is contradicted by the record: that a sincere author "does not weigh the risk of exposure," against the 1830 preface and D&C 10. (4) Evidence is sometimes selected one-sidedly: Skousen's contrary conclusion, the book's threats against Gentiles, and the hostile money-motive sources are left out. (5) The answers rely heavily on the author's own site and Reddit comments. Q3 leaves the "new episodes with Jesus" part only partly answered, though existing evidence (3 Nephi 15 and John 10:16; the Hebrew-Indian literature) would close it. With corrections, all five could reach "strong."
+recognized_text: yes — I recognized Huston's challenge questions, the Campbell *Delusions* passage, and the scripture and D&C texts. I did not recognize the submission's own text.
+recognized_author: no
+outside_sources: None consulted; no tools were used. From general knowledge I drew on: Lucy Mack Smith's history (the recitals); the 1830 Book of Mormon preface and D&C 10 and 19; the title page; 3 Nephi 15–16, 20–21 and 2 Nephi 28; the 1837 and 1840 textual revisions; Andrew Jackson Davis's dictation circumstances (Fishbough, duration); Anthon's 1834 and 1841 letters; Robert Matthews ("Matthias") and Ann Lee; Brodie's interpretation; the Hurlbut/Howe affidavits and the 1826 proceeding; the 1833 Jackson County manifesto; Bercovitch on the American jeremiad; and the publication history of the First Vision accounts.

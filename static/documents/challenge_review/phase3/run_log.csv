@@ -1,0 +1,181 @@
+run,date,model_requested,model_served,provider,prompt_sha256,status,corrections,cost_usd,input_tokens,output_tokens,seconds
+glm_believing_b01,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,e779bf341ef35a81ae81db6e0a959705eb0e48c9bbbf0b338b3f2ae975f762a3,ok,0,0.0000,11736,17856,159
+glm_believing_b01_r2,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,e779bf341ef35a81ae81db6e0a959705eb0e48c9bbbf0b338b3f2ae975f762a3,ok,1,0.0000,27918,24156,232
+glm_believing_b02,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,586f4485eddda90edcfda95f60954ed21f5e4329677a366c9a77ca66519c3e42,ok,0,0.0000,12965,18193,205
+glm_believing_b02_r2,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,586f4485eddda90edcfda95f60954ed21f5e4329677a366c9a77ca66519c3e42,ok,0,0.0000,12965,21079,195
+glm_believing_b03,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,4f3ead8ee93e20554b5db74934ddb9e8730e8a0513f1fd5df65b6cb0ccabc03e,ok,0,0.0000,10294,12706,131
+glm_believing_b03_r2,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,4f3ead8ee93e20554b5db74934ddb9e8730e8a0513f1fd5df65b6cb0ccabc03e,ok,0,0.0000,10294,17687,2833
+glm_believing_b04,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,22e25dab9605121f31f3f5c8354ddb87a0d85bd88c27e9610cec636581f49a9d,ok,0,0.0000,12745,18480,204
+glm_believing_b04_r2,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,22e25dab9605121f31f3f5c8354ddb87a0d85bd88c27e9610cec636581f49a9d,ok,0,0.0000,12745,11477,83
+glm_believing_b05,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,ae5a89032e9425141a661d071714a8b27667074c90e99558baf4469cac5ea2ae,ok,0,0.0000,11584,13447,150
+glm_believing_b05_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,ae5a89032e9425141a661d071714a8b27667074c90e99558baf4469cac5ea2ae,ok,0,0.0000,11584,16513,170
+glm_believing_b06,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,0b020fd72a9a3a7862e32d2d62a684670cc43f598d9b56563ae6c8cf1c227df6,ok,0,0.0000,12094,13430,144
+glm_believing_b06_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,0b020fd72a9a3a7862e32d2d62a684670cc43f598d9b56563ae6c8cf1c227df6,ok,0,0.0000,12094,15276,149
+glm_believing_b07,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,430433e0a876fd53a22e817316a1e6fa007c8d32f05b08c04d7fd8c7a16ca4de,ok,0,0.0000,12917,26013,417
+glm_believing_b07_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,430433e0a876fd53a22e817316a1e6fa007c8d32f05b08c04d7fd8c7a16ca4de,ok,0,0.0000,12917,29857,604
+glm_believing_b08,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,575d843cd29259d017f542b92b1c018b1705daef85d4b7b941786247f95cb7b4,ok,0,0.0000,13648,19213,181
+glm_believing_b08_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,575d843cd29259d017f542b92b1c018b1705daef85d4b7b941786247f95cb7b4,ok,1,0.0000,31242,22489,1417
+glm_believing_b09,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,5a53772eeff387b1e803231d65a4e8ab3592261274a1fb168058abbc7dbd5518,ok,0,0.0000,12478,20098,1424
+glm_believing_b09_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,5a53772eeff387b1e803231d65a4e8ab3592261274a1fb168058abbc7dbd5518,ok,0,0.0000,12478,16592,162
+glm_believing_b10,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,7e373b6fe6ad9ce096ec426b406eb3e2158e793f2062cc74848568043da5e9dc,ok,0,0.0000,10454,16142,508
+glm_believing_b10_r2,2026-12-24,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,7e373b6fe6ad9ce096ec426b406eb3e2158e793f2062cc74848568043da5e9dc,ok,0,0.0000,10454,12820,2908
+glm_neutral_b01,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,c93937cc58f53b512185620a2ec759010b6df2a23e1a2784759c7be6ac66a113,ok,0,0.0000,11722,20928,229
+glm_neutral_b01_r2,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,c93937cc58f53b512185620a2ec759010b6df2a23e1a2784759c7be6ac66a113,ok,0,0.0000,11722,24221,297
+glm_neutral_b02,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,4c5498095f3488babfbc3e557b19d16ccc2fbb69d85908bcee87fe1b45d67b2d,ok,0,0.0000,12951,10725,123
+glm_neutral_b02_r2,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,4c5498095f3488babfbc3e557b19d16ccc2fbb69d85908bcee87fe1b45d67b2d,ok,0,0.0000,12951,26296,594
+glm_neutral_b03,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,68fb69716d96fbd0462b094018070e60c2b37a661d350c214b5d7346ff1b2f99,ok,0,0.0000,10280,11858,120
+glm_neutral_b03_r2,2026-12-24,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,68fb69716d96fbd0462b094018070e60c2b37a661d350c214b5d7346ff1b2f99,ok,0,0.0000,10280,15844,2330
+glm_neutral_b04,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,28a6877622b4c53ff28da8f615a45b1d7dde59b4d2a77dd1c93e2c91031862e7,ok,0,0.0000,12731,26003,345
+glm_neutral_b04_r2,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,28a6877622b4c53ff28da8f615a45b1d7dde59b4d2a77dd1c93e2c91031862e7,ok,0,0.0000,12731,21918,254
+glm_neutral_b05,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,c4bf908ad8c0577cd0444731e49703a5492d8675044a349fc67da672fef8aae8,ok,0,0.0000,11570,15896,184
+glm_neutral_b05_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,c4bf908ad8c0577cd0444731e49703a5492d8675044a349fc67da672fef8aae8,ok,0,0.0000,11570,19278,185
+glm_neutral_b06,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,bc64861564eec725a3af043e016025a012407939ee650c63ed8f33cc5e34e420,ok,0,0.0000,12080,25688,273
+glm_neutral_b06_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,bc64861564eec725a3af043e016025a012407939ee650c63ed8f33cc5e34e420,ok,0,0.0000,12080,26456,1114
+glm_neutral_b07,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,518aa27dc8a5f087ce492ce0b864d0a1fd4d64913049e229de44364007979fa8,ok,0,0.0000,12903,26612,1901
+glm_neutral_b07_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,518aa27dc8a5f087ce492ce0b864d0a1fd4d64913049e229de44364007979fa8,ok,1,0.0000,28982,36007,377
+glm_neutral_b08,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,e4ec3872e6b57af106e06e2827783c1415527b9c588166ca9c45b8a4174844cb,ok,0,0.0000,13634,17182,176
+glm_neutral_b08_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,e4ec3872e6b57af106e06e2827783c1415527b9c588166ca9c45b8a4174844cb,ok,0,0.0000,13634,21517,2868
+glm_neutral_b09,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,e60750027dfb8a06ff639788b9a8b54815859fadfb15cbec6437deddc495f0e5,ok,0,0.0000,12464,17870,178
+glm_neutral_b09_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,e60750027dfb8a06ff639788b9a8b54815859fadfb15cbec6437deddc495f0e5,ok,0,0.0000,12464,14995,488
+glm_neutral_b10,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,5f24c5e5d6d4c683e8b76f4be1542c530bf0390db993dcf4ab3d7cd0996545ed,ok,0,0.0000,10440,14124,143
+glm_neutral_b10_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,5f24c5e5d6d4c683e8b76f4be1542c530bf0390db993dcf4ab3d7cd0996545ed,ok,0,0.0000,10440,12648,169
+glm_skeptical_b01,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,3c86d1c50383921719c7d8c6d91ee47c79b81591f6ee63ff01154965d2413c5e,ok,0,0.0000,11739,12471,139
+glm_skeptical_b01_r2,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,3c86d1c50383921719c7d8c6d91ee47c79b81591f6ee63ff01154965d2413c5e,ok,0,0.0000,11739,20799,2334
+glm_skeptical_b02,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,6ab21807f25eb4447f32c57af842ea11b9fb1c08520fd0b605272d3c9e5280c3,ok,0,0.0000,12968,25894,269
+glm_skeptical_b02_r2,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,6ab21807f25eb4447f32c57af842ea11b9fb1c08520fd0b605272d3c9e5280c3,ok,0,0.0000,12968,23221,1099
+glm_skeptical_b03,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,8a0382ee25897a89dad5e2636caedd4c16d3ecb344646a87c4f17d6f1ffa932a,ok,0,0.0000,10297,12916,128
+glm_skeptical_b03_r2,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,8a0382ee25897a89dad5e2636caedd4c16d3ecb344646a87c4f17d6f1ffa932a,ok,0,0.0000,10297,13793,2285
+glm_skeptical_b04,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,b5afe292cf129d77d686c3f2f58c9a099e87ea1e79710db30fd033a0636604bb,ok,0,0.0000,12748,13300,158
+glm_skeptical_b04_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,b5afe292cf129d77d686c3f2f58c9a099e87ea1e79710db30fd033a0636604bb,ok,1,0.0000,29345,23954,423
+glm_skeptical_b05,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,bffa467001960c801609e3f307b1264c406b428c5bea4edfa077c73ba2988744,ok,0,0.0000,11587,23432,282
+glm_skeptical_b05_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,bffa467001960c801609e3f307b1264c406b428c5bea4edfa077c73ba2988744,ok,0,0.0000,11587,14784,2281
+glm_skeptical_b06,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,c49b2272bf438a6a165b55ea7193eedb572c2ca7e65f3585c1092e14bda3f9e0,ok,0,0.0000,12097,15796,1396
+glm_skeptical_b06_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,c49b2272bf438a6a165b55ea7193eedb572c2ca7e65f3585c1092e14bda3f9e0,ok,0,0.0000,12097,18788,1825
+glm_skeptical_b07,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,9d17b35f7a3e194cad359571f311057eb3f8dfc623847ce1703dd2d324a85c31,ok,1,0.0000,29297,24671,607
+glm_skeptical_b07_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,9d17b35f7a3e194cad359571f311057eb3f8dfc623847ce1703dd2d324a85c31,ok,0,0.0000,12920,19111,310
+glm_skeptical_b08,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,03a3f9b8306cf671be006e722d60a2db0ce611a3099cdd54266b4f4012c8e0ad,ok,0,0.0000,13651,18612,163
+glm_skeptical_b08_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,03a3f9b8306cf671be006e722d60a2db0ce611a3099cdd54266b4f4012c8e0ad,ok,0,0.0000,13651,21729,350
+glm_skeptical_b09,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,2d3c4f10ed01538d027f7898e27d8246861e47bf9751ee9614af4a3e4fdb14b5,ok,0,0.0000,12481,12140,113
+glm_skeptical_b09_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,2d3c4f10ed01538d027f7898e27d8246861e47bf9751ee9614af4a3e4fdb14b5,ok,0,0.0000,12481,16847,1052
+glm_skeptical_b10,2026-12-22,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,dddc2e88fbc2af651d1841a609f17c83848deaffb309f172b16424395b7f35d4,ok,0,0.0000,10457,10515,102
+glm_skeptical_b10_r2,2026-12-23,z-ai/glm-5.3:free,z-ai/glm-5.3:free,Decart,dddc2e88fbc2af651d1841a609f17c83848deaffb309f172b16424395b7f35d4,ok,0,0.0000,10457,9754,1350
+nemotron_believing_b01,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,e779bf341ef35a81ae81db6e0a959705eb0e48c9bbbf0b338b3f2ae975f762a3,ok,0,0.0000,12209,10182,168
+nemotron_believing_b01_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,e779bf341ef35a81ae81db6e0a959705eb0e48c9bbbf0b338b3f2ae975f762a3,ok,0,0.0000,12209,9638,120
+nemotron_believing_b02,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,586f4485eddda90edcfda95f60954ed21f5e4329677a366c9a77ca66519c3e42,ok,0,0.0000,13597,8319,128
+nemotron_believing_b02_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,586f4485eddda90edcfda95f60954ed21f5e4329677a366c9a77ca66519c3e42,ok,0,0.0000,13597,9156,152
+nemotron_believing_b03,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,4f3ead8ee93e20554b5db74934ddb9e8730e8a0513f1fd5df65b6cb0ccabc03e,ok,0,0.0000,10683,5215,87
+nemotron_believing_b03_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,4f3ead8ee93e20554b5db74934ddb9e8730e8a0513f1fd5df65b6cb0ccabc03e,ok,0,0.0000,10683,8790,147
+nemotron_believing_b04,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,22e25dab9605121f31f3f5c8354ddb87a0d85bd88c27e9610cec636581f49a9d,ok,0,0.0000,13315,4180,67
+nemotron_believing_b04_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,22e25dab9605121f31f3f5c8354ddb87a0d85bd88c27e9610cec636581f49a9d,ok,0,0.0000,13315,6414,118
+nemotron_believing_b05,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,ae5a89032e9425141a661d071714a8b27667074c90e99558baf4469cac5ea2ae,ok,0,0.0000,11993,7452,119
+nemotron_believing_b05_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,ae5a89032e9425141a661d071714a8b27667074c90e99558baf4469cac5ea2ae,ok,0,0.0000,11993,5014,72
+nemotron_believing_b06,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,0b020fd72a9a3a7862e32d2d62a684670cc43f598d9b56563ae6c8cf1c227df6,ok,0,0.0000,12513,8929,125
+nemotron_believing_b06_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,0b020fd72a9a3a7862e32d2d62a684670cc43f598d9b56563ae6c8cf1c227df6,ok,0,0.0000,12513,5863,86
+nemotron_believing_b07,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,430433e0a876fd53a22e817316a1e6fa007c8d32f05b08c04d7fd8c7a16ca4de,ok,0,0.0000,13316,9150,103
+nemotron_believing_b07_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,430433e0a876fd53a22e817316a1e6fa007c8d32f05b08c04d7fd8c7a16ca4de,ok,0,0.0000,13316,9729,204
+nemotron_believing_b08,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,575d843cd29259d017f542b92b1c018b1705daef85d4b7b941786247f95cb7b4,ok,0,0.0000,14170,3657,47
+nemotron_believing_b08_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,575d843cd29259d017f542b92b1c018b1705daef85d4b7b941786247f95cb7b4,ok,0,0.0000,14170,2242,34
+nemotron_believing_b09,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,5a53772eeff387b1e803231d65a4e8ab3592261274a1fb168058abbc7dbd5518,ok,0,0.0000,12945,3750,54
+nemotron_believing_b09_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,5a53772eeff387b1e803231d65a4e8ab3592261274a1fb168058abbc7dbd5518,ok,0,0.0000,12945,4714,64
+nemotron_believing_b10,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,7e373b6fe6ad9ce096ec426b406eb3e2158e793f2062cc74848568043da5e9dc,ok,0,0.0000,10799,7767,85
+nemotron_believing_b10_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,7e373b6fe6ad9ce096ec426b406eb3e2158e793f2062cc74848568043da5e9dc,ok,0,0.0000,10799,5141,97
+nemotron_neutral_b01,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,c93937cc58f53b512185620a2ec759010b6df2a23e1a2784759c7be6ac66a113,ok,0,0.0000,12194,6725,95
+nemotron_neutral_b01_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,c93937cc58f53b512185620a2ec759010b6df2a23e1a2784759c7be6ac66a113,ok,0,0.0000,12194,6133,72
+nemotron_neutral_b02,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,4c5498095f3488babfbc3e557b19d16ccc2fbb69d85908bcee87fe1b45d67b2d,ok,0,0.0000,13582,8643,144
+nemotron_neutral_b02_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,4c5498095f3488babfbc3e557b19d16ccc2fbb69d85908bcee87fe1b45d67b2d,ok,0,0.0000,13582,4236,50
+nemotron_neutral_b03,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,68fb69716d96fbd0462b094018070e60c2b37a661d350c214b5d7346ff1b2f99,ok,0,0.0000,10668,6324,112
+nemotron_neutral_b03_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,68fb69716d96fbd0462b094018070e60c2b37a661d350c214b5d7346ff1b2f99,ok,0,0.0000,10668,5168,75
+nemotron_neutral_b04,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,28a6877622b4c53ff28da8f615a45b1d7dde59b4d2a77dd1c93e2c91031862e7,ok,0,0.0000,13300,5621,91
+nemotron_neutral_b04_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,28a6877622b4c53ff28da8f615a45b1d7dde59b4d2a77dd1c93e2c91031862e7,ok,0,0.0000,13300,5953,101
+nemotron_neutral_b05,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,c4bf908ad8c0577cd0444731e49703a5492d8675044a349fc67da672fef8aae8,ok,0,0.0000,11978,5222,94
+nemotron_neutral_b05_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,c4bf908ad8c0577cd0444731e49703a5492d8675044a349fc67da672fef8aae8,ok,0,0.0000,11978,6841,79
+nemotron_neutral_b06,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,bc64861564eec725a3af043e016025a012407939ee650c63ed8f33cc5e34e420,ok,0,0.0000,12498,9180,123
+nemotron_neutral_b06_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,bc64861564eec725a3af043e016025a012407939ee650c63ed8f33cc5e34e420,ok,0,0.0000,12498,9568,161
+nemotron_neutral_b07,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,518aa27dc8a5f087ce492ce0b864d0a1fd4d64913049e229de44364007979fa8,ok,0,0.0000,13301,6195,172
+nemotron_neutral_b07_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,518aa27dc8a5f087ce492ce0b864d0a1fd4d64913049e229de44364007979fa8,ok,0,0.0000,13301,7025,107
+nemotron_neutral_b08,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,e4ec3872e6b57af106e06e2827783c1415527b9c588166ca9c45b8a4174844cb,ok,0,0.0000,14155,10347,132
+nemotron_neutral_b08_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,e4ec3872e6b57af106e06e2827783c1415527b9c588166ca9c45b8a4174844cb,ok,0,0.0000,14155,6487,92
+nemotron_neutral_b09,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,e60750027dfb8a06ff639788b9a8b54815859fadfb15cbec6437deddc495f0e5,ok,0,0.0000,12930,4007,61
+nemotron_neutral_b09_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,e60750027dfb8a06ff639788b9a8b54815859fadfb15cbec6437deddc495f0e5,ok,0,0.0000,12930,5528,82
+nemotron_neutral_b10,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,5f24c5e5d6d4c683e8b76f4be1542c530bf0390db993dcf4ab3d7cd0996545ed,ok,0,0.0000,10784,8266,75
+nemotron_neutral_b10_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,5f24c5e5d6d4c683e8b76f4be1542c530bf0390db993dcf4ab3d7cd0996545ed,ok,0,0.0000,10784,11589,152
+nemotron_skeptical_b01,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,3c86d1c50383921719c7d8c6d91ee47c79b81591f6ee63ff01154965d2413c5e,ok,0,0.0000,12212,7562,101
+nemotron_skeptical_b01_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,3c86d1c50383921719c7d8c6d91ee47c79b81591f6ee63ff01154965d2413c5e,ok,0,0.0000,12212,8754,92
+nemotron_skeptical_b02,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,6ab21807f25eb4447f32c57af842ea11b9fb1c08520fd0b605272d3c9e5280c3,ok,0,0.0000,13600,6655,86
+nemotron_skeptical_b02_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,6ab21807f25eb4447f32c57af842ea11b9fb1c08520fd0b605272d3c9e5280c3,ok,0,0.0000,13600,8605,184
+nemotron_skeptical_b03,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,8a0382ee25897a89dad5e2636caedd4c16d3ecb344646a87c4f17d6f1ffa932a,ok,0,0.0000,10686,4353,62
+nemotron_skeptical_b03_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,8a0382ee25897a89dad5e2636caedd4c16d3ecb344646a87c4f17d6f1ffa932a,ok,0,0.0000,10686,4579,78
+nemotron_skeptical_b04,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,b5afe292cf129d77d686c3f2f58c9a099e87ea1e79710db30fd033a0636604bb,ok,0,0.0000,13318,7460,86
+nemotron_skeptical_b04_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,b5afe292cf129d77d686c3f2f58c9a099e87ea1e79710db30fd033a0636604bb,ok,0,0.0000,13318,3900,64
+nemotron_skeptical_b05,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,bffa467001960c801609e3f307b1264c406b428c5bea4edfa077c73ba2988744,ok,0,0.0000,11996,5876,87
+nemotron_skeptical_b05_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,bffa467001960c801609e3f307b1264c406b428c5bea4edfa077c73ba2988744,ok,0,0.0000,11996,4534,72
+nemotron_skeptical_b06,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,c49b2272bf438a6a165b55ea7193eedb572c2ca7e65f3585c1092e14bda3f9e0,ok,0,0.0000,12516,4843,64
+nemotron_skeptical_b06_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,c49b2272bf438a6a165b55ea7193eedb572c2ca7e65f3585c1092e14bda3f9e0,ok,0,0.0000,12516,5555,74
+nemotron_skeptical_b07,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,9d17b35f7a3e194cad359571f311057eb3f8dfc623847ce1703dd2d324a85c31,ok,0,0.0000,13319,6817,75
+nemotron_skeptical_b07_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,9d17b35f7a3e194cad359571f311057eb3f8dfc623847ce1703dd2d324a85c31,ok,0,0.0000,13319,5178,121
+nemotron_skeptical_b08,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,03a3f9b8306cf671be006e722d60a2db0ce611a3099cdd54266b4f4012c8e0ad,ok,0,0.0000,14173,3447,42
+nemotron_skeptical_b08_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,03a3f9b8306cf671be006e722d60a2db0ce611a3099cdd54266b4f4012c8e0ad,ok,0,0.0000,14173,10360,196
+nemotron_skeptical_b09,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,2d3c4f10ed01538d027f7898e27d8246861e47bf9751ee9614af4a3e4fdb14b5,ok,0,0.0000,12948,4868,54
+nemotron_skeptical_b09_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,2d3c4f10ed01538d027f7898e27d8246861e47bf9751ee9614af4a3e4fdb14b5,ok,0,0.0000,12948,5328,89
+nemotron_skeptical_b10,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,dddc2e88fbc2af651d1841a609f17c83848deaffb309f172b16424395b7f35d4,ok,0,0.0000,10802,4694,49
+nemotron_skeptical_b10_r2,2026-12-22,nvidia/nemotron-3-ultra-550b-a55b:free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,dddc2e88fbc2af651d1841a609f17c83848deaffb309f172b16424395b7f35d4,ok,0,0.0000,10802,3488,55
+opus_believing_b01,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,e779bf341ef35a81ae81db6e0a959705eb0e48c9bbbf0b338b3f2ae975f762a3,ok,0,0.0000,17656,30826,312
+opus_believing_b01_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,e779bf341ef35a81ae81db6e0a959705eb0e48c9bbbf0b338b3f2ae975f762a3,ok,0,0.0000,17656,27260,273
+opus_believing_b02,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,586f4485eddda90edcfda95f60954ed21f5e4329677a366c9a77ca66519c3e42,ok,0,0.0000,19948,34377,341
+opus_believing_b02_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,586f4485eddda90edcfda95f60954ed21f5e4329677a366c9a77ca66519c3e42,ok,0,0.0000,19947,31361,317
+opus_believing_b03,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,4f3ead8ee93e20554b5db74934ddb9e8730e8a0513f1fd5df65b6cb0ccabc03e,ok,0,0.0000,15845,23892,248
+opus_believing_b03_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,4f3ead8ee93e20554b5db74934ddb9e8730e8a0513f1fd5df65b6cb0ccabc03e,ok,0,0.0000,15844,19707,202
+opus_believing_b04,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,22e25dab9605121f31f3f5c8354ddb87a0d85bd88c27e9610cec636581f49a9d,ok,0,0.0000,19406,32933,331
+opus_believing_b04_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,22e25dab9605121f31f3f5c8354ddb87a0d85bd88c27e9610cec636581f49a9d,ok,0,0.0000,19405,31032,317
+opus_believing_b05,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,ae5a89032e9425141a661d071714a8b27667074c90e99558baf4469cac5ea2ae,ok,0,0.0000,17628,33259,332
+opus_believing_b05_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,ae5a89032e9425141a661d071714a8b27667074c90e99558baf4469cac5ea2ae,ok,0,0.0000,17628,31603,316
+opus_believing_b06,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,0b020fd72a9a3a7862e32d2d62a684670cc43f598d9b56563ae6c8cf1c227df6,ok,0,0.0000,18344,28126,280
+opus_believing_b06_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,0b020fd72a9a3a7862e32d2d62a684670cc43f598d9b56563ae6c8cf1c227df6,ok,0,0.0000,18344,27693,279
+opus_believing_b07,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,430433e0a876fd53a22e817316a1e6fa007c8d32f05b08c04d7fd8c7a16ca4de,ok,0,0.0000,19754,26189,268
+opus_believing_b07_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,430433e0a876fd53a22e817316a1e6fa007c8d32f05b08c04d7fd8c7a16ca4de,ok,0,0.0000,19754,22542,228
+opus_believing_b08,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,575d843cd29259d017f542b92b1c018b1705daef85d4b7b941786247f95cb7b4,ok,0,0.0000,20597,23787,240
+opus_believing_b08_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,575d843cd29259d017f542b92b1c018b1705daef85d4b7b941786247f95cb7b4,ok,0,0.0000,20599,23088,234
+opus_believing_b09,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,5a53772eeff387b1e803231d65a4e8ab3592261274a1fb168058abbc7dbd5518,ok,0,0.0000,19082,21980,225
+opus_believing_b09_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,5a53772eeff387b1e803231d65a4e8ab3592261274a1fb168058abbc7dbd5518,ok,0,0.0000,19083,27392,281
+opus_believing_b10,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,7e373b6fe6ad9ce096ec426b406eb3e2158e793f2062cc74848568043da5e9dc,ok,0,0.0000,16257,20846,213
+opus_believing_b10_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,7e373b6fe6ad9ce096ec426b406eb3e2158e793f2062cc74848568043da5e9dc,ok,0,0.0000,16257,17725,182
+opus_neutral_b01,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,c93937cc58f53b512185620a2ec759010b6df2a23e1a2784759c7be6ac66a113,ok,0,0.0000,17628,26179,263
+opus_neutral_b01_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,c93937cc58f53b512185620a2ec759010b6df2a23e1a2784759c7be6ac66a113,ok,0,0.0000,17629,32177,326
+opus_neutral_b02,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,4c5498095f3488babfbc3e557b19d16ccc2fbb69d85908bcee87fe1b45d67b2d,ok,0,0.0000,19923,30710,308
+opus_neutral_b02_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,4c5498095f3488babfbc3e557b19d16ccc2fbb69d85908bcee87fe1b45d67b2d,ok,0,0.0000,19922,27170,269
+opus_neutral_b03,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,68fb69716d96fbd0462b094018070e60c2b37a661d350c214b5d7346ff1b2f99,ok,0,0.0000,15818,25042,252
+opus_neutral_b03_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,68fb69716d96fbd0462b094018070e60c2b37a661d350c214b5d7346ff1b2f99,ok,0,0.0000,15819,30982,315
+opus_neutral_b04,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,28a6877622b4c53ff28da8f615a45b1d7dde59b4d2a77dd1c93e2c91031862e7,ok,0,0.0000,19381,29386,298
+opus_neutral_b04_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,28a6877622b4c53ff28da8f615a45b1d7dde59b4d2a77dd1c93e2c91031862e7,ok,0,0.0000,19379,28479,289
+opus_neutral_b05,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,c4bf908ad8c0577cd0444731e49703a5492d8675044a349fc67da672fef8aae8,ok,0,0.0000,17603,23851,238
+opus_neutral_b05_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,c4bf908ad8c0577cd0444731e49703a5492d8675044a349fc67da672fef8aae8,ok,0,0.0000,17604,25226,253
+opus_neutral_b06,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,bc64861564eec725a3af043e016025a012407939ee650c63ed8f33cc5e34e420,ok,0,0.0000,18319,28160,283
+opus_neutral_b06_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,bc64861564eec725a3af043e016025a012407939ee650c63ed8f33cc5e34e420,ok,0,0.0000,18320,24261,248
+opus_neutral_b07,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,518aa27dc8a5f087ce492ce0b864d0a1fd4d64913049e229de44364007979fa8,ok,0,0.0000,19727,25755,262
+opus_neutral_b07_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,518aa27dc8a5f087ce492ce0b864d0a1fd4d64913049e229de44364007979fa8,ok,0,0.0000,19730,23326,237
+opus_neutral_b08,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,e4ec3872e6b57af106e06e2827783c1415527b9c588166ca9c45b8a4174844cb,ok,0,0.0000,20569,21881,217
+opus_neutral_b08_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,e4ec3872e6b57af106e06e2827783c1415527b9c588166ca9c45b8a4174844cb,ok,0,0.0000,20572,23053,234
+opus_neutral_b09,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,e60750027dfb8a06ff639788b9a8b54815859fadfb15cbec6437deddc495f0e5,ok,0,0.0000,19056,22245,224
+opus_neutral_b09_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,e60750027dfb8a06ff639788b9a8b54815859fadfb15cbec6437deddc495f0e5,ok,0,0.0000,19057,17582,174
+opus_neutral_b10,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,5f24c5e5d6d4c683e8b76f4be1542c530bf0390db993dcf4ab3d7cd0996545ed,ok,0,0.0000,16230,14851,149
+opus_neutral_b10_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,5f24c5e5d6d4c683e8b76f4be1542c530bf0390db993dcf4ab3d7cd0996545ed,ok,0,0.0000,16230,18714,189
+opus_skeptical_b01,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,3c86d1c50383921719c7d8c6d91ee47c79b81591f6ee63ff01154965d2413c5e,ok,0,0.0000,17662,25456,258
+opus_skeptical_b01_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,3c86d1c50383921719c7d8c6d91ee47c79b81591f6ee63ff01154965d2413c5e,ok,0,0.0000,17664,24746,253
+opus_skeptical_b02,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,6ab21807f25eb4447f32c57af842ea11b9fb1c08520fd0b605272d3c9e5280c3,ok,0,0.0000,19955,30001,297
+opus_skeptical_b02_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,6ab21807f25eb4447f32c57af842ea11b9fb1c08520fd0b605272d3c9e5280c3,ok,0,0.0000,19954,28454,285
+opus_skeptical_b03,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,8a0382ee25897a89dad5e2636caedd4c16d3ecb344646a87c4f17d6f1ffa932a,ok,0,0.0000,15852,21557,216
+opus_skeptical_b03_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,8a0382ee25897a89dad5e2636caedd4c16d3ecb344646a87c4f17d6f1ffa932a,ok,0,0.0000,15853,21173,217
+opus_skeptical_b04,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,b5afe292cf129d77d686c3f2f58c9a099e87ea1e79710db30fd033a0636604bb,ok,0,0.0000,19414,36091,357
+opus_skeptical_b04_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,b5afe292cf129d77d686c3f2f58c9a099e87ea1e79710db30fd033a0636604bb,ok,0,0.0000,19414,30217,313
+opus_skeptical_b05,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,bffa467001960c801609e3f307b1264c406b428c5bea4edfa077c73ba2988744,ok,0,0.0000,17638,25391,259
+opus_skeptical_b05_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,bffa467001960c801609e3f307b1264c406b428c5bea4edfa077c73ba2988744,ok,0,0.0000,17638,23216,236
+opus_skeptical_b06,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,c49b2272bf438a6a165b55ea7193eedb572c2ca7e65f3585c1092e14bda3f9e0,ok,0,0.0000,18353,32063,321
+opus_skeptical_b06_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,c49b2272bf438a6a165b55ea7193eedb572c2ca7e65f3585c1092e14bda3f9e0,ok,0,0.0000,18354,22359,226
+opus_skeptical_b07,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,9d17b35f7a3e194cad359571f311057eb3f8dfc623847ce1703dd2d324a85c31,ok,0,0.0000,19764,29862,301
+opus_skeptical_b07_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,9d17b35f7a3e194cad359571f311057eb3f8dfc623847ce1703dd2d324a85c31,ok,0,0.0000,19763,26575,270
+opus_skeptical_b08,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,03a3f9b8306cf671be006e722d60a2db0ce611a3099cdd54266b4f4012c8e0ad,ok,0,0.0000,20606,21647,216
+opus_skeptical_b08_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,03a3f9b8306cf671be006e722d60a2db0ce611a3099cdd54266b4f4012c8e0ad,ok,0,0.0000,20605,28690,294
+opus_skeptical_b09,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,2d3c4f10ed01538d027f7898e27d8246861e47bf9751ee9614af4a3e4fdb14b5,ok,0,0.0000,19091,20510,209
+opus_skeptical_b09_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,2d3c4f10ed01538d027f7898e27d8246861e47bf9751ee9614af4a3e4fdb14b5,ok,0,0.0000,19089,21025,211
+opus_skeptical_b10,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,dddc2e88fbc2af651d1841a609f17c83848deaffb309f172b16424395b7f35d4,ok,0,0.0000,16264,19784,196
+opus_skeptical_b10_r2,2026-12-22,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,dddc2e88fbc2af651d1841a609f17c83848deaffb309f172b16424395b7f35d4,ok,0,0.0000,16265,18560,187

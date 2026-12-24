@@ -3,6 +3,10 @@
     (§V.32). Content invokes it as {{ <challenge_scorecard /> }}. -#}
 {% component challenge_scorecard(path="static/documents/new_bom_challenge/challenge.toml") %}
 {%- set d = load_data(path=path, format="toml") -%}
+{#- The blind panel's median rating per question (§T.25), shown once phase 3 has results. -#}
+{%- set panel = load_data(path="static/documents/challenge_review/phase3/results.csv", format="csv", required=false) -%}
+{%- set_global mcol = -1 -%}
+{%- if panel %}{% for h in panel.headers %}{% if h == "median" %}{% set_global mcol = loop.index0 %}{% endif %}{% endfor %}{% endif -%}
 {%- set ratings = ["strong", "adequate", "partial", "weak", "pending"] -%}
 <table class="challenge-counts">
 <thead><tr><th scope="col">Rating</th><th scope="col">Questions</th></tr></thead>
@@ -15,7 +19,7 @@
 {%- for s in d.section %}
 <h3 id="section-{{ s.id | lower }}">Section {{ s.id }}: {{ s.title }}</h3>
 <table class="challenge-scorecard">
-<thead><tr><th scope="col">No.</th><th scope="col">Question</th><th scope="col">Rating</th><th scope="col">Short answer</th></tr></thead>
+<thead><tr><th scope="col">No.</th><th scope="col">Question</th><th scope="col">Rating</th>{% if mcol >= 0 %}<th scope="col"><a href="{{ get_url(path='/new-bom-challenge/review/') }}">Panel</a></th>{% endif %}<th scope="col">Short answer</th></tr></thead>
 <tbody>
 {%- for x in d.question %}{% if x.section == s.id %}
 {%- if x.n < 10 %}{% set_global slug = "q0" ~ x.n %}{% else %}{% set_global slug = "q" ~ x.n %}{% endif -%}
@@ -23,6 +27,10 @@
 <td>{{ x.n }}</td>
 <td>{% if x.rating != "pending" %}<a href="{{ get_url(path='/new-bom-challenge/' ~ slug ~ '/') }}">{{ x.label }}</a>{% else %}{{ x.label }}{% endif %}</td>
 <td><span class="rating rating-{{ x.rating }}" data-rating="{{ x.rating }}">{{ x.rating }}</span></td>
+{%- if mcol >= 0 %}{% set_global med = "" %}{% for rec in panel.records %}{% if rec[0] == x.n ~ "" %}{% set_global med = rec[mcol] %}{% endif %}{% endfor %}
+{%- set lab = "" %}{% if med != "" %}{% set m = med | float %}{% if m == 4 %}{% set lab = "strong" %}{% elif m == 3.5 %}{% set lab = "adequate–strong" %}{% elif m == 3 %}{% set lab = "adequate" %}{% elif m == 2.5 %}{% set lab = "partial–adequate" %}{% elif m == 2 %}{% set lab = "partial" %}{% elif m == 1.5 %}{% set lab = "weak–partial" %}{% elif m == 1 %}{% set lab = "weak" %}{% endif %}{% endif %}
+<td data-panel-median="{{ med }}">{% if lab in ["strong", "adequate", "partial", "weak"] %}<span class="rating rating-{{ lab }}">{{ lab }}</span>{% else %}{{ lab }}{% endif %}</td>
+{%- endif %}
 <td>{{ x.short_answer | markdown(inline=true) | safe }}</td>
 </tr>
 {%- endif %}{% endfor %}

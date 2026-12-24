@@ -1,7 +1,7 @@
 +++
 title = "How the answers to the New Book of Mormon Challenge were written and rated"
 path = "/new-bom-challenge/methods/"
-updated = "2026-12-22"
+updated = "2026-12-24"
 description = "The structure of each answer, the order in which sources are used, the definitions of the strength ratings, and the credit and archiving policies."
 
 [extra]
@@ -44,7 +44,7 @@ Each answer receives one rating. A rating judges the answer, not the question: i
 | <span class="rating rating-weak">weak</span> | The answer is possible but not well supported, and on this point the evidence leans toward the believing reading. |
 | <span class="rating rating-pending">pending</span> | The answer has not yet been written. |
 
-The AI model proposed each rating with its reasons and the evidence that would change it, and I reviewed and approved each one. They will be checked later by a panel of AI models that see the answers without the ratings, following the protocol used in [the analysis of Helen Mar Kimball's sealing](/helen-mar-kimball-eternity-alone/), and any disagreement will be shown on the scorecard.
+The AI model proposed each rating with its reasons and the evidence that would change it, and I reviewed and approved each one. They were then checked by a panel of AI models from three vendors that saw the answers without the ratings, following the protocol used in [the analysis of Helen Mar Kimball's sealing](/helen-mar-kimball-eternity-alone/). The panel's median rating for each question is shown on the scorecard beside the site's, and the [blind review](/new-bom-challenge/review/) reports the results in full.
 
 ## Credit and quotation
 

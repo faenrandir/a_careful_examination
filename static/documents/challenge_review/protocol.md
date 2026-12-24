@@ -175,6 +175,9 @@ criteria that Jamie Huston chooses, and to publish the results whatever they are
   background on the same frozen prompts; any GLM runs that complete are reported by model and
   count in the per-question tables. A probe on 2026-12-22 found the free pools of GLM 5.3,
   Gemma 4 31B, and Intellect 4 refusing 8 of 9 requests.
+* 2026-12-24: the GLM 5.3 retries completed all 60 of its phase 3 runs, on the frozen prompts, after
+  about two days of refusals (HTTP 429). Phase 3 therefore has the planned 180 referee runs from
+  three vendors, and GLM counts in every table like the other two models.
 
 ## Phase 3 freeze
 

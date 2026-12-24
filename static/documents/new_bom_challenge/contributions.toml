@@ -43,15 +43,15 @@ description = "a count, comparison, or argument the AI made while drafting"
 [[page]]
 slug = "model"
 file = "bom_challenge_questions/model.md"
-body_sha256 = "8a45e751f488ecdb3763c82d4b5b7d3596561b531e42b0ac1c2c87ed3f658c10"
-estimated = "2026-12-22"
-reviewed = "2026-12-22"
+body_sha256 = "5ec0dcc769fc256c946b31142afdf1333f9e8a4c14cc79ab3da35cb824391429"
+estimated = "2026-12-24"
+reviewed = ""
 
 [[page]]
 slug = "methods"
 file = "bom_challenge_questions/methods.md"
-body_sha256 = "b79df3e3353b8e313dbb0a228e3ecb9b158b359793460dc142a8c53c3ff0bb8d"
-estimated = "2026-12-22"
+body_sha256 = "d09221085d949bd89b6f08ae0402428861d661babaa6072261f7a91aa34518d8"
+estimated = "2026-12-24"
 reviewed = ""
 
 [[page]]
@@ -87,6 +87,13 @@ slug = "deception"
 file = "bom_challenge_questions/deception.md"
 body_sha256 = "4a82594becd9b3c5c43b18379b31dd59e29d454346f87bcefe8830a1f52c4c47"
 estimated = "2026-12-22"
+reviewed = ""
+
+[[page]]
+slug = "review"
+file = "bom_challenge_questions/review.md"
+body_sha256 = "5d448538ef6adbbc0bd5ce6728b428a8561bc7dbd80c492b09517479aa3c292b"
+estimated = "2026-12-24"
 reviewed = ""
 
 [[page]]

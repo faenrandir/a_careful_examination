@@ -131,6 +131,11 @@ disagreements shown on the scorecard; the protocol is `static/documents/challeng
 90 referee and 10 fact-check runs, at no cost) is running. Then triage (phase 2) and the frozen
 measurement run on the revised answers (phase 3).
 
+2026-12-24: phase 2 triage done; phase 3 complete, 180 referee runs from three vendors on the
+prompts frozen on 2026-12-22. Results are on /new-bom-challenge/review/ and in the scorecard's
+panel column (§V.32). Open: triage of the phase 3 flags, if the maintainer wants one, and the
+maintainer's review of the review page.
+
 ### T26 — Provenance statement and contribution estimates
 
 **Status:** in progress
