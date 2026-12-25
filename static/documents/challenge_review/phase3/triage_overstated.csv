@@ -178,3 +178,32 @@ O176,30,referees: opus x1,The turn's location is not generic,,confirmed,fix: 'th
 O177,30,referees: opus x1,'A route lined with them' needs a source,,confirmed,fix: reworded and qualified,2026-12-25
 O178,30,referees: opus x1,Nahom alone is introduced passively while the party names its own camps,Q35 handles this argument,rejected,none,
 O179,30,referees: opus x1,Citing Reddit users adds no weight,the site's source order includes others' Reddit; kept as attribution,rejected,none,
+O180,31,referees: glm x4; nemotron x3; opus x4,'Bountiful adds little on its own' discounts a modest conditional fit at the one green stretch of coast,,confirmed,"fix: stated as a modest further fit, not counted apart from Nahom and the direction",2026-12-25
+O181,31,referees: opus x3,'Selected from the coast because it met them' misdescribes Aston's survey; timber for a ship not engaged,Aston's coastal survey,confirmed,fix: survey's best fit; timber discussed,2026-12-25
+O182,31,referees: glm x1; nemotron x1; opus x3,'Follow Deuteronomy 8' claims derivation; it is a parallel,,confirmed,"fix: 'echo' (description, body, rating, short answer)",2026-12-25
+O183,31,referees: opus x1,The specificity rests on Nahom and the direction 'nearly eastward',,confirmed,fix: stated (body and short answer),2026-12-25
+O184,31,referees: glm x1; opus x1,The fresh-water point scores against loose wording; a place of much fruit implies water,,confirmed,fix: stated; dropped from the short answer,2026-12-25
+O185,31,referees: glm x1; nemotron x1,Niebuhr's notice is not the detailed knowledge believers rely on,the text says Niebuhr says nothing of timber or fruit,resolved earlier,none,
+O186,32,referees: opus x3,'A submerged or buried site almost anywhere could be matched' overreaches; Jerusalem requires replacement by water near Mormon,Alma 21:1,confirmed,fix: narrowed (body and short answer),2026-12-25
+O187,32,referees: glm x1,The AD 300 terminus neither favors nor excludes AD 34,,confirmed,fix: stated,2026-12-25
+O188,32,referees: opus x3,The Atlantis remark does no evidential work,,confirmed,fix: removed,2026-12-25
+O189,32,referees: nemotron x2; opus x1,Sorenson's placement was constrained by his reading of the text,,confirmed,fix: stated,2026-12-25
+O190,32,referees: glm x2; opus x2,'Not unusual' rests on an unpublished survey,the text already names the closed caldera and marks the survey as unpublished,resolved earlier,none,
+O191,32,referees: nemotron x1,"There are six cities, not ten","3 Nephi 9:3–10 floods four and sinks or buries six, ten in all",rejected,none,
+O192,33,referees: glm x3; nemotron x4; opus x4,"'Any story will match' is sweeping; the text's window (after about 587 BC, before Mosiah I) brackets La Venta's decline",Omni 1:15–21,confirmed,"fix: the window and La Venta's date stated (body, reply, short answer)",2026-12-25
+O193,33,referees: opus x3,Roylance is a non-specialist; believing specialists hold the correspondence real but limited,Sorenson; Clark; Gardner,confirmed,fix: stated,2026-12-25
+O194,33,referees: glm x1,'None of these fits' omits the loose readings believers propose,,confirmed,fix: the readings named,2026-12-25
+O195,33,referees: opus x1,Sorenson's geography was built largely from internal constraints,,confirmed,fix: stated,2026-12-25
+O196,33,referees: glm x1,Later parts of Roylance's series may qualify Part 1,not checked,not verified,none,
+O197,34,referees: glm x5; nemotron x3; opus x5,"The base-rate test is the site's own and unreviewed, its rule permissive, yet it is called 'a published test'",,confirmed,"fix: status, rule and limits stated (body, reply, rating, short answer)",2026-12-25
+O198,34,referees: glm x1; nemotron x1; opus x2,The single-name test does not answer Nibley's paired Theban names; 'not of one family' answers a claim he did not make,,confirmed,fix: sentence replaced with the test's limit,2026-12-25
+O199,34,referees: glm x1; opus x3,Pahoran–Paran is as loose as the Egyptian resemblances; no source offered for Paanchi,,confirmed,"fix: 'may echo', looseness and Paanchi stated (body and short answer)",2026-12-25
+O200,34,referees: glm x1; opus x1,'Equally expected from composition' and 'follows from the commonness of pa-' state conjecture as settled,,confirmed,"fix: 'suggests', 'may'",2026-12-25
+O201,34,referees: nemotron x1,The Anthon matches are not shown,linked to the Anthon page,rejected,none,
+O202,35,referees: glm x2; nemotron x2; opus x5,'Not very' surprising rests on a test against mostly modern place names; ancient attestation unmeasured,,confirmed,"fix: heading softened, the test's basis stated (body and short answer)",2026-12-25
+O203,35,referees: glm x2; opus x4,The h/ḥ point is stated as settled though the plain-h nhm is rendered 'mourn' in the KJV; Maraqten is one reading,Ezekiel 24:23; Proverbs 5:11,confirmed,"fix: pun on plain-h survives in weaker form; Maraqten marked as one specialist, secondhand",2026-12-25
+O204,35,referees: nemotron x1; opus x4,'The eastward turn is a feature of any journey' is false as stated (Aden needs no turn),,confirmed,fix: narrowed to the defensible version,2026-12-25
+O205,35,referees: opus x1,"Comparing Nahom with Lemuel, Laman and Shazer is unfair, since the party named those",1 Nephi 16:13,confirmed,fix: stated,2026-12-25
+O206,35,referees: glm x1,Part D presumes Smith knew the Hebrew root,,confirmed,"fix: the Nahum echo given, the intended fit conditional",2026-12-25
+O207,35,referees: glm x2,'Not unknown' overstates; no access shown; 'American libraries' should be 'some',Lindsay,confirmed,"fix: stated (premise, rating, short answer)",2026-12-25
+O208,35,referees: nemotron x1,A basic map shows that east from Nihm reaches the sea,the reply is to Lindsay's direction point; now narrowed,rejected,none,
