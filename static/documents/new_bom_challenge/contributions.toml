@@ -1741,7 +1741,7 @@ evidence = "/nhm-nahom-resources/"
 
 [[answer]]
 q = 36
-body_sha256 = "a682ff90cbb08eaa319dd3e8e758a276f0e6ff5ddb85fdf4a3f77de7ba19a462"
+body_sha256 = "a6bdfb7d423bcec2d81aacc039b668c8e7277fcac82534cc5ce50203620eb3d3"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1818,7 +1818,7 @@ evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
 
 [[answer]]
 q = 38
-body_sha256 = "aa25a52e71a2a7f1713e2029ee300ac766aedbea346fdd6b75169d5e99997eaa"
+body_sha256 = "08e24bfa95b676fe9576e2cf7ce502396c662088b9f6cec534425706e7f17f6f"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1864,7 +1864,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 39
-body_sha256 = "1c5930920e1ce29c32168938019bab48981fd2ccbccb3ab34e533973f08fe05d"
+body_sha256 = "e0244112ce26fe897d0816a157790e2dd25710e0be21683e6b4a14f1a46001c6"
 estimated = "2026-12-25"
 reviewed = ""
 
