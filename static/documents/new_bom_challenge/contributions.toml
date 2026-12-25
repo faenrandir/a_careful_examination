@@ -1541,7 +1541,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 31
-body_sha256 = "aea42b7779af6c86b427144d8180fee94c25e02f3c0e4cccb7a784b7063d002a"
+body_sha256 = "8bda42c75db541218df8e3416d60603db693f945d2e7e114b55890c450c22cea"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1577,7 +1577,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 32
-body_sha256 = "88e6e90b719b1b3a7ab27c2bbf63eee004c4768f9c5262ff83add9ee0269fa86"
+body_sha256 = "581d3624eff0e8a170fd78ec29b8c8aa1858a099497434b71680699a156ae213"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1613,7 +1613,7 @@ evidence = "/new-bom-challenge/coincidences/"
 
 [[answer]]
 q = 33
-body_sha256 = "9d2caa4b2c359a4b80ec192e0bcf9ef6a20c48754c8d8fab43ad02ca1548493d"
+body_sha256 = "b3304b7ae161d432b2979024238b6f6db5c1560a6787a5cfa3da7f3390387da3"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1649,7 +1649,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 34
-body_sha256 = "3c1572b5e2ded62457a35624b14327c41100d9a8df7fbe082fcd81307741d7ee"
+body_sha256 = "ff2f6900bc63a39acd0c9457396c221a3e8c155d54cc8e3396f4b6ddd53f328f"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1700,7 +1700,7 @@ evidence = "/base-rates-for-book-of-mormon-name-coincidences/#5-egyptian-names"
 
 [[answer]]
 q = 35
-body_sha256 = "875f1f2e6a156c09ef46403535ff67297df657c89d4a2e940e410537cd42c7fe"
+body_sha256 = "8072f8b7897e8c58caf59ce27be20e40c676fb1aac53da1649e1f831141f0031"
 estimated = "2026-12-25"
 reviewed = ""
 
