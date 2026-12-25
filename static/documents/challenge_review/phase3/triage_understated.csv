@@ -1,0 +1,30 @@
+id,question,origin,finding,verification,verdict,action,applied
+U001,1,referees: glm x3; opus x2,"The book did not pay: the Canadian copyright failed, sales were slow, and Harris sold land to pay the printer","JSP Martin Harris (151 acres, deed 7 Apr. 1831)",confirmed,added,2026-12-25
+U002,1,referees: opus x1,Smith's 1832 history says he first sought the plates 'to obtain riches',"JSP History, circa summer 1832, p. 5",confirmed,added,2026-12-25
+U003,1,referees: opus x2,"The premise that visions alone drew followers reverses the order: the First Vision was published in 1840, the church followed the book",Orson Pratt 1840 (JSP),confirmed,added,2026-12-25
+U004,1,referees: opus x2,The 'women' motive is answered by timing and Jacob 2,Jacob 2:27–30; Gospel Topics essay,confirmed,added,2026-12-25
+U005,1,referees: glm x1; opus x2,The Indian-origins debate could be documented (View of the Hebrews),linked to the Mound Builder page; Q18 and Q9 cite View of the Hebrews,rejected,none,
+U006,1,referees: opus x1,D&C 3's rebuke of Smith is odd for a con,the model makes no con claim; covered in question 10,deferred,see question 10,
+U007,2,referees: glm x1; opus x6,Lucy Mack Smith's recitals are the documentary support for preparation and are omitted,"Lucy Mack Smith 1853, 84–85",confirmed,added,2026-12-25
+U008,2,referees: glm x1; nemotron x2,The 65 days exclude the 116 pages dictated in 1828,,confirmed,added,2026-12-25
+U009,2,referees: glm x2; opus x2,The KJV dependence should lead part B,it already leads part B,resolved earlier,none,
+U010,2,referees: nemotron x2,The dictation pace is remarkable,covered in questions 16 and 17,deferred,see question 17,
+U011,3,referees: opus x2,Campbell's fuller sentence ('every error and almost every truth discussed in N. York') is the sharper witness,"Campbell, Delusions",confirmed,added,2026-12-25
+U012,3,referees: opus x1,"The controversies are built into the plot (Nehor, Korihor, Moroni 8)",Alma 1; Alma 30; Moroni 8,confirmed,"added, with the believing reply",2026-12-25
+U013,3,referees: opus x2,The 1837 changes to the Christology of 1 Nephi 11 show the theology within Smith's development,"1 Nephi 11:18, 21 (1830 and 1837)",confirmed,added,2026-12-25
+U014,3,referees: opus x1,2 Nephi 29 ('A Bible! A Bible!') answers the 'heretical' point,,confirmed,added,2026-12-25
+U015,3,referees: opus x3,"Later persecution arose chiefly from politics, economics, and plural marriage",,confirmed,"added, linking question 11",2026-12-25
+U016,3,referees: glm x4; nemotron x1,Campbell's 1831 review deserves more weight; anti-Masonry could be developed,Campbell is quoted and the freemasonry item named,resolved earlier,none,
+U017,3,referees: nemotron x4,The combination of doctrines is distinctive,the answer already says the combination is distinctive,resolved earlier,none,
+U018,3,referees: opus x2,"Earlier premortal existence (Origen, More, Wordsworth)","Origen, Glanvill and More are cited",resolved earlier,none,
+U019,4,referees: glm x1; opus x3,Huston's parenthetical ('the only part... even obliquely') is false and should be said plainly,the challenge text,confirmed,added,2026-12-25
+U020,4,referees: glm x1; opus x3,Prophecies of the book's own production fit composition after the event,,confirmed,"added, with the believing reading",2026-12-25
+U021,4,referees: opus x1,Mosiah 8:13–16 describes the seer's office Smith held,,confirmed,added,2026-12-25
+U022,4,referees: opus x1,JST Genesis 50 repeats the self-placement in a text of undisputed modern origin,JST Genesis 50:33,confirmed,added,2026-12-25
+U023,4,referees: nemotron x3,The name specificity is cited by believers as evidence for authenticity,the answer reads it as the author writing himself in; the believing reading is now stated,confirmed in part,covered by the added sentence,2026-12-25
+U024,4,referees: glm x2,The escalation could be traced past 1830,outside the question's scope,rejected,none,
+U025,5,referees: glm x5; nemotron x1; opus x1,The book's racial framing flattered its readers and is not developed,"2 Nephi 5:21; 2 Nephi 30:6 (1830, 1840)",confirmed,added,2026-12-25
+U026,5,referees: opus x3,"Hatch's populist point (priestcraft, the learned, costly churches) is cited but not used",2 Nephi 9:28–29; 26:29–31; 28,confirmed,added,2026-12-25
+U027,5,referees: opus x4,Bercovitch's American Jeremiad documents the pattern,,confirmed,added,2026-12-25
+U028,5,referees: opus x3,"Barlow's Columbiad, View of the Hebrews and Boudinot as analogues",not checked for the extent of the parallel,not verified,none,
+U029,5,referees: glm x1; nemotron x4,The condemnation of Gentile pride could be weighed more,"Mormon 8:35–41 and 3 Nephi 16, 21 are already cited",resolved earlier,none,
