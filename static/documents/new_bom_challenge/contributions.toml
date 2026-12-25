@@ -851,8 +851,8 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 16
-body_sha256 = "9a62c84ddf74e27b83318071ea7ecf193f22f326b3894cf64356e77e1e5146f1"
-estimated = "2026-12-24"
+body_sha256 = "cd395c1ec1c8d3fae33cffd66847fa131814c2f0e4d66b9213531f14c3a0a274"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -897,8 +897,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 17
-body_sha256 = "3830cdb55d6f2ce93ba1559f329d512f3c4d7a7ee4b627d0f78d64b34d335480"
-estimated = "2026-12-24"
+body_sha256 = "3eedbc0153b8890c021edaabe4cded16fd6c782bd7c0af9dba3e4b21ae87c12c"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -1029,8 +1029,8 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 19
-body_sha256 = "d01f83c9df84c5801e12f448f56e9cfabd3f36232cca25e05ffaf2d0104bd192"
-estimated = "2026-12-24"
+body_sha256 = "953e29976c5bc132008d7aa6fe4af0652c34eb977c75f40c7d6810e8031d8d68"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -1070,8 +1070,8 @@ evidence = "/reasons-to-discount-emmas-bom-testimony/"
 
 [[answer]]
 q = 20
-body_sha256 = "47b98dc435137383a4a78e188e4d691d64ec3adc3f05ab2d882f6ea907f19e27"
-estimated = "2026-12-24"
+body_sha256 = "012fb6b876b53c42528ade54565dd1374696afb1993dc27ebca069300c980fab"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]

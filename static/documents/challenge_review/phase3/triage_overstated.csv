@@ -92,3 +92,29 @@ O090,15,referees: glm x1,Whitmer and Harris observed the externals firsthand,,co
 O091,15,referees: glm x1,The D&C 10 reading is one-sided,,confirmed,fix: the believing reading stated,2026-12-25
 O092,15,referees: glm x3; opus x1,'Eyewitnesses agree' overstates the late and divided accounts,the phrase no longer appears,resolved earlier,none,
 O093,15,referees: nemotron x1,Judging the stone's treasure record is a double standard,the point concerns whether the method gives independent reason for trust,rejected,none,
+O094,16,referees: glm x4; opus x8,"The Davis and Parry–Lord comparisons answer length and a single draft, not the book's interlocking narrative complexity; one case does not make a norm",Principles of Nature is discursive cosmology; South Slavic epic is traditional retelling,confirmed,fix: the limits of the comparisons stated; 'normal form' already gone,2026-12-25
+O095,16,referees: opus x4,The 1837 correction is what a translator would do too; it does not show authorship,,confirmed,"fix: 'as an author would, or a translator'; believers also accept the text was not fixed",2026-12-25
+O096,16,referees: opus x1,'Printed from that one draft' for Davis understates Fishbough's editing,,confirmed,fix: 'after its scribe's light editing',2026-12-25
+O097,16,referees: glm x2; nemotron x1; opus x1,The coherence measurements rest on the site's own essays and are stated as established,,confirmed,fix: attributed to the site's count and reading,2026-12-25
+O098,16,referees: glm x2; opus x5,Replacing the 116 pages called 'a substantial revision',the phrase no longer appears,resolved earlier,none,
+O099,16,referees: nemotron x1,A promise in Ether 1:2–5 is unfulfilled,Ether 1:2 names the source of the account; it is not a promise to tell something later,rejected,none,
+O100,17,referees: glm x3; nemotron x1; opus x2,"'4,200 words in half an hour' assumes reading speed, not composition",,confirmed,"fix: stated as reading speed, composition slower; short answer 'under an hour'",2026-12-25
+O101,17,referees: opus x2,Pauses between phrases are not time for structural planning,,confirmed,fix: planning placed before 1829 and between sessions,2026-12-25
+O102,17,referees: glm x1; opus x3,'The ordinary skill of preachers and exhorters' overstates the comparison,,confirmed,"fix: 'a related skill', with the difference stated",2026-12-25
+O103,17,referees: glm x2; nemotron x1; opus x3,Davis never sustained Smith's daily output; per-sitting equivalence is not sustained equivalence,"300,000 words in about fifteen months",confirmed,fix: Davis's daily average stated,2026-12-25
+O104,17,referees: glm x3; opus x4,"'Storytelling about these peoples for years' overstates Lucy's late, general account","Lucy says 'occasionally', about ancient inhabitants",confirmed,"fix: attributed to Lucy, decades later, about the continent's inhabitants (body and short answer)",2026-12-25
+O105,17,referees: opus x1,The King James passages are a modest share and lower the load only slightly,,confirmed,fix: stated,2026-12-25
+O106,17,referees: opus x1,The measurements do not address the believing complexity claims,,confirmed,fix: 'in part',2026-12-25
+O107,17,referees: opus x1,Rereading the manuscript is an inference,already attributed to Metcalfe with Emma's contrary statement,resolved earlier,none,
+O108,19,referees: glm x4; opus x3,'The text settles that a written source entered the book' begs the question against believing translation views,,confirmed,fix: settles King James wording only; how it entered is disputed,2026-12-25
+O109,19,referees: opus x4,'The witnesses' testimony cannot have been complete' holds only on the model,,confirmed,fix: made conditional,2026-12-25
+O110,19,referees: glm x1; opus x2,'Several people said they had' seen him reading: in effect one late hostile witness,Tucker 1867,confirmed,fix: narrowed,2026-12-25
+O111,19,referees: opus x1,'The evidence that he knew the Bible is strong' rests on late and partly hostile sources,,confirmed,"fix: sources named, 'substantial'",2026-12-25
+O112,19,referees: glm x1,'Most believing scholars' is unsupported,,confirmed,"fix: 'many', with Skousen",2026-12-25
+O113,19,referees: nemotron x3; opus x1,"Palmyra's books show availability, not use",the answer already says the sources for maps and learned works are thin,rejected,none,
+O114,19,referees: opus x1,'Accounts commonly played down a prophet's education' is a broad generalization,cited to William Davis,rejected,none,
+O115,20,referees: glm x5; opus x6,Lucy's recitals are claimed as 'Book of Mormon material',the phrase no longer appears; the body says 'general subject',resolved earlier,none,
+O116,20,referees: glm x3; opus x6,The convert-silence explanation is untestable and does not cover the hostile neighbors of 1833,Hurlbut affidavits,confirmed,"fix: called untestable and compatible, the neighbors addressed",2026-12-25
+O117,20,referees: opus x1,'Show that the material and the method were in place' is too strong,,confirmed,fix: 'are consistent with',2026-12-25
+O118,20,referees: glm x1,Testimony to rehearsal 'in his mind' cannot exist,,confirmed,fix: the two separated,2026-12-25
+O119,18,referees: all models,Q18's overstatements,worked through in the recheck rounds recheck1–recheck6 (protocol.md),resolved in rechecks,"see the review page, rechecks of question 18",
