@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<!-- input-sha256: 3a87aacf1ccaaeb89d0f71553b899e7399a451f2a6cb455698f575a6cd8e6403 -->
+<!-- input-sha256: 8b51a5dc31679b278da2ae07ad1d7a79e96f5fc325ed8f8bfbb6d32971ff60ed -->
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="662.4pt" viewBox="0 0 460.8 662.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -34,13 +34,21 @@ z
    </g>
    <g id="patch_3">
     <path d="M 36.864 228.749231 
-L 396.288 228.749231 
-L 396.288 219.768019 
+L 276.48 228.749231 
+L 276.48 219.768019 
 L 36.864 219.768019 
 z
 " clip-path="url(#pe996ac1edc)" style="fill: #5a9be5; stroke: #fdfcfa; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
+    <path d="M 276.48 228.749231 
+L 396.288 228.749231 
+L 396.288 219.768019 
+L 276.48 219.768019 
+z
+" clip-path="url(#pe996ac1edc)" style="fill: #1f5fae; stroke: #fdfcfa; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
     <path d="M 36.864 240.263606 
 L 396.288 240.263606 
 L 396.288 231.282394 
@@ -48,23 +56,39 @@ L 36.864 231.282394
 z
 " clip-path="url(#pe996ac1edc)" style="fill: #5a9be5; stroke: #fdfcfa; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_5">
+   <g id="patch_6">
     <path d="M 36.864 251.777981 
-L 396.288 251.777981 
-L 396.288 242.796769 
+L 276.48 251.777981 
+L 276.48 242.796769 
 L 36.864 242.796769 
 z
 " clip-path="url(#pe996ac1edc)" style="fill: #9cc3ee; stroke: #fdfcfa; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_6">
+   <g id="patch_7">
+    <path d="M 276.48 251.777981 
+L 396.288 251.777981 
+L 396.288 242.796769 
+L 276.48 242.796769 
+z
+" clip-path="url(#pe996ac1edc)" style="fill: #5a9be5; stroke: #fdfcfa; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
     <path d="M 36.864 263.292356 
+L 156.672 263.292356 
+L 156.672 254.311144 
+L 36.864 254.311144 
+z
+" clip-path="url(#pe996ac1edc)" style="fill: #5a9be5; stroke: #fdfcfa; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 156.672 263.292356 
 L 396.288 263.292356 
 L 396.288 254.311144 
-L 36.864 254.311144 
+L 156.672 254.311144 
 z
 " clip-path="url(#pe996ac1edc)" style="fill: #1f5fae; stroke: #fdfcfa; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_7">
+   <g id="patch_10">
     <path d="M 36.864 274.806731 
 L 396.288 274.806731 
 L 396.288 265.825519 
@@ -434,7 +458,7 @@ L 0 3.5
      </g>
     </g>
    </g>
-   <g id="patch_8">
+   <g id="patch_11">
     <path d="M 36.864 622.656 
 L 396.288 622.656 
 " style="fill: none; stroke: #e3e0da; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
@@ -594,7 +618,7 @@ L 396.288 622.656
     <text style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(403.47648 46.048215)">rating</text>
    </g>
    <g id="legend_1">
-    <g id="patch_9">
+    <g id="patch_12">
      <path d="M 43.614 24.935068 
 L 58.614 24.935068 
 L 58.614 19.685068 
@@ -605,7 +629,7 @@ z
     <g id="text_108">
      <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="64.614" y="24.935068" transform="rotate(-0 64.614 24.935068)">weak</text>
     </g>
-    <g id="patch_10">
+    <g id="patch_13">
      <path d="M 99.3015 24.935068 
 L 114.3015 24.935068 
 L 114.3015 19.685068 
@@ -616,7 +640,7 @@ z
     <g id="text_109">
      <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="120.3015" y="24.935068" transform="rotate(-0 120.3015 24.935068)">partial</text>
     </g>
-    <g id="patch_11">
+    <g id="patch_14">
      <path d="M 159.445641 24.935068 
 L 174.445641 24.935068 
 L 174.445641 19.685068 
@@ -627,7 +651,7 @@ z
     <g id="text_110">
      <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="180.445641" y="24.935068" transform="rotate(-0 180.445641 24.935068)">adequate</text>
     </g>
-    <g id="patch_12">
+    <g id="patch_15">
      <path d="M 231.083531 24.935068 
 L 246.083531 24.935068 
 L 246.083531 19.685068 

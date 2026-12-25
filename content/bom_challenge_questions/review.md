@@ -1,7 +1,7 @@
 +++
 title = "Blind review of the answers by a panel of AI models"
 path = "/new-bom-challenge/review/"
-updated = "2026-12-24"
+updated = "2026-12-25"
 description = "A panel of AI models, from more than one vendor and told to read as neutral, believing, or skeptical referees, rated the fifty answers to the New Book of Mormon Challenge without seeing the site's ratings. The protocol, every prompt, and every reply are published so that anyone can rerun it at no cost."
 
 [extra]
@@ -14,7 +14,7 @@ importance = 3
 
 The fifty answers were reviewed twice by a panel of AI models that never saw the site's strength ratings. Each referee rated every answer on the site's scale (strong, adequate, partial, weak), judged it against Jamie Huston's own criteria, and listed factual concerns, overstatements, bias, and ways to strengthen it. A separate fact-checking run with web access checked the answers' factual claims against their sources.
 
-In the final round (phase 3), which measured the revised answers with the prompts frozen in advance, 180 referee runs from three vendors gave the site's rating 75 percent of the time, and the panel's mean score was 0.12 points below the site's on a four-point scale. The panel's median rating equalled the site's on 46 of the fifty questions. It was lower on question 18 (partial against adequate), the runs split evenly between strong and adequate on questions 7 and 34, which the site rates strong, and it was higher on question 25 (strong against adequate). In 89 percent of ratings the referee judged that the answer met all four of Huston's criteria.
+In the final round (phase 3), which measured the revised answers with the prompts frozen in advance, 180 referee runs from three vendors gave the site's rating 75 percent of the time, and the panel's mean score was 0.12 points below the site's on a four-point scale. The panel's median rating equalled the site's on 46 of the fifty questions. It was lower on question 18 (partial against adequate), which was then revised and measured again in five rounds by Opus 5.5 alone, whose median reached adequate in two of them ([the rechecks](#rechecks-of-question-18)), the runs split evenly between strong and adequate on questions 7 and 34, which the site rates strong, and it was higher on question 25 (strong against adequate). In 89 percent of ratings the referee judged that the answer met all four of Huston's criteria.
 
 The first round (phase 1) served as a critique. Its 61 valid referee runs gave the site's rating 73 percent of the time, and when they disagreed they rated lower: the mean panel score was 0.20 points below the site's on a four-point scale. The panel's median was below the site's rating on twelve questions. After phase 1, 55 verified factual corrections were made, five ratings were lowered from strong to adequate (questions 20, 28, 31, 36, and 37), and the answers the panel rated lower were revised.
 
@@ -70,6 +70,23 @@ Phase 3 measured the answers as frozen on 22 December 2026. The following change
 * a new page of [instances of arguable deception](/new-bom-challenge/deception/) in Smith's record, linked from eleven answers;
 * on the [model](/new-bom-challenge/model/) page, references to that record in the descriptions of positions P2 and P3;
 * after phase 3 ended, the corrections from the triage of its factual flags, in all fifty answers, their short answers, the model and witnesses pages, and three supporting pages. One of them corrected a measurement: the list of biblical names behind the [base rates for name coincidences](/base-rates-for-book-of-mormon-name-coincidences/) had missed the names the King James Bible prints only in capitals (Jehovah, Jah), so one of Oahspe's long invented names, Jehovih, is one letter from a biblical name, not none.
+
+### Rechecks of question 18
+
+Question 18 was the one answer whose phase 3 median fell below the site's rating, so it was revised from the referees' reports and measured again in recheck rounds, each with its own frozen prompts in a folder of its own (`recheck1` to `recheck5`; the [protocol](/documents/challenge_review/protocol.md) lists what changed before each). A round reran the batch that holds question 18 (questions 16 to 20) six times: three stances, twice each. Every round used Opus 5.5 only, because the free Nemotron 3 Ultra service failed every request on 25 December with a provider error, and GLM's free service had needed two days for phase 3. Opus was the strictest of the three models in phase 3, so a round measures the answer against its strictest referee and not against the full panel.
+
+| Round | Partial | Adequate | Opus mean | Opus median |
+|---|---|---|---|---|
+| Phase 3 (Opus runs only) | 5 | 1 | 2.17 | partial |
+| `recheck1` | 3 | 3 | 2.50 | between |
+| `recheck2` | 2 | 4 | 2.67 | adequate |
+| `recheck3` | 2 | 4 | 2.67 | adequate |
+| `recheck4` | 4 | 2 | 2.33 | partial |
+| `recheck5` | 3 | 3 | 2.50 | between |
+
+*Table 2. Opus 5.5 ratings of question 18 (adequate = 3, partial = 2) in phase 3 and in each recheck round. The site rates it adequate. Each round's `results.csv` holds the full tables.*
+
+The first revision, which added the evidence on [how the plates could have been made](/how-could-joseph-smith-created-plates/), raised the Opus mean from 2.17 to 2.50, and the median reached adequate in the second and third rounds. The later revisions, which narrowed claims the referees found stronger than their evidence, left the mean between 2.33 and 2.67. The differences among these rounds are within the variation between repeats of the same prompt (section 4), so the rounds do not show that any one of the later revisions moved the rating. Every run in the later rounds judged that part B, which asks who made the plates, when, and where they went, cannot be rated above adequate on existing evidence, because no document records any of these on either account. The partial ratings came mostly from the believing referees, whose remaining objection is that the answer shows a blank stack of plates to have been within the household's skills and tools but cannot estimate the labor of engraving it. The other four questions in the batch kept their ratings in every round. After `recheck5`, two sentences of the answer were corrected for consistency with its own caveats; no round measures that final wording.
 
 ## 5. How anyone can rerun the review
 

@@ -92,8 +92,8 @@ reviewed = ""
 [[page]]
 slug = "review"
 file = "bom_challenge_questions/review.md"
-body_sha256 = "c16c00201809dff3fe2e933d0e0d4a005ddb105200f3ef8bd32ffbe7dbb60ef6"
-estimated = "2026-12-24"
+body_sha256 = "32f933687d3da90bf5d2a7743b9ef9a435c5ef18fb9f8a77684d308b641b22a0"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[page]]
@@ -948,7 +948,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 18
-body_sha256 = "d7d789853c0f2de1e369bffa444bd760a013330cfd64052ff51cdf74aa28d460"
+body_sha256 = "d04cf9ee612c57b3ee52888ec8b2fae2562243fcdb91d3f14127391dfe4c50c8"
 estimated = "2026-12-25"
 reviewed = ""
 

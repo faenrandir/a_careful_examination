@@ -1,15 +1,17 @@
 {
  "phase": "recheck4",
- "valid_runs": 1,
- "ratings": 5,
+ "valid_runs": 6,
+ "ratings": 30,
  "questions_rated": 5,
- "agreement": 0.4,
- "mean_diff": -0.6,
+ "agreement": 0.466,
+ "mean_diff": -0.533,
  "mean_diff_by_model": {
-  "opus": -0.6
+  "opus": -0.53
  },
  "mean_diff_by_stance": {
-  "neutral": -0.6
+  "believing": -0.7,
+  "neutral": -0.4,
+  "skeptical": -0.5
  },
  "questions_panel_median_below_ours": [
   16,
@@ -17,10 +19,18 @@
   18
  ],
  "questions_panel_median_above_ours": [],
- "meets_criteria_share": 0.6,
+ "meets_criteria_share": 0.9,
  "general": {
-  "comprehensive_yes": 1,
-  "consistent_partly": 1
+  "comprehensive_partly": 2,
+  "comprehensive_yes": 4,
+  "consistent_partly": 1,
+  "consistent_yes": 5
  },
- "flags": 28
+ "flags": 168,
+ "variance_share_pooled": {
+  "model": null,
+  "stance": null,
+  "interaction": null,
+  "residual": null
+ }
 }
