@@ -1741,7 +1741,7 @@ evidence = "/nhm-nahom-resources/"
 
 [[answer]]
 q = 36
-body_sha256 = "517d792485da37a25740f2d88297bee9a1c4d416f1d5267981f58feb4dae3fd0"
+body_sha256 = "a682ff90cbb08eaa319dd3e8e758a276f0e6ff5ddb85fdf4a3f77de7ba19a462"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1782,7 +1782,7 @@ evidence = "/base-rates-for-book-of-mormon-name-coincidences/#4-jershon"
 
 [[answer]]
 q = 37
-body_sha256 = "b88bfb53896ee4a7ae574eb0c83e29f7f2adca4a5dae5882539cf08c44766c81"
+body_sha256 = "94df11bb11cb93cad8bc3de75da7aa285430977c8be7f3a31e927dce03168b0c"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1818,7 +1818,7 @@ evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
 
 [[answer]]
 q = 38
-body_sha256 = "2b8a53d15a6e3157548746450bcd9f47d940d50bf0cf8acf44e1e23f7d458de7"
+body_sha256 = "aa25a52e71a2a7f1713e2029ee300ac766aedbea346fdd6b75169d5e99997eaa"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1900,7 +1900,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 40
-body_sha256 = "79e45704df04f76fca1642295dedeb7923f5c8ac08cba4a2bbc61fa07d559481"
+body_sha256 = "996b0d1d035c85f466ffdf94c3f23eec3b7b76022fafd63a6c90da4550983967"
 estimated = "2026-12-25"
 reviewed = ""
 
