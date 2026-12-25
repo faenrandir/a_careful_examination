@@ -371,7 +371,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 6
-body_sha256 = "e02a17ac8a5f8541c31f1d2994ebd38db6ae13ab3ca91770754a194aa2caa5f0"
+body_sha256 = "716d1d04fccabb964291fb01eda7845297ea966b7932bee3c33887ab6a7a8e83"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -417,7 +417,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 7
-body_sha256 = "2efec01b8d6c91fcbaf4b5a51063798e797939bd1e02d0cdf3f6aeb59ad34700"
+body_sha256 = "2b7995c99516c0d6469f71ce6088bb480e69543b45d634af316b5503d069997f"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -463,7 +463,7 @@ evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc
 
 [[answer]]
 q = 8
-body_sha256 = "7ad58b3f3a11bf2b0e161af288576ce41878019a63a45e08183baf2b2902fb43"
+body_sha256 = "d94a96017623ae26e99db403c2c64a515ba0cf479dd781f9e403c0159401cd8e"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -524,7 +524,7 @@ evidence = "/townsend-third-isaiah-in-bom-2022/"
 
 [[answer]]
 q = 9
-body_sha256 = "0abb685a38a1d62fc3f479a973871a39062dc1142b9a031a964598b062ee5a2f"
+body_sha256 = "17179e64bd57ee4dc892c8fddfdc7e9c87f76d0b511dd523697c8f0fb182fec3"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -595,7 +595,7 @@ evidence = "https://rsc.byu.edu/book-mormon-jacob-through-words-mormon-learn-joy
 
 [[answer]]
 q = 10
-body_sha256 = "4592749605a5fc5d42819969941735f7eab28227572ea6bb7a0802ef9c694b9b"
+body_sha256 = "b123a6fdb79312a3653a2a5d6d252434b64ef07c1edf739e10153c1f6880f96d"
 estimated = "2026-12-25"
 reviewed = ""
 
