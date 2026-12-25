@@ -1541,7 +1541,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 31
-body_sha256 = "2b8267da4537ab0f9c7952a420f0e575033ff9ddaac7e859401f5ff736ebc5c7"
+body_sha256 = "aea42b7779af6c86b427144d8180fee94c25e02f3c0e4cccb7a784b7063d002a"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1613,7 +1613,7 @@ evidence = "/new-bom-challenge/coincidences/"
 
 [[answer]]
 q = 33
-body_sha256 = "d55232e4b4b175f0638b437d938c42670b1e389d577304b585aa80135f9b41e9"
+body_sha256 = "9d2caa4b2c359a4b80ec192e0bcf9ef6a20c48754c8d8fab43ad02ca1548493d"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1649,7 +1649,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 34
-body_sha256 = "314dc4618a0417e8ebcecae2bb251ee1888287da28b51077085095a482adbb66"
+body_sha256 = "3c1572b5e2ded62457a35624b14327c41100d9a8df7fbe082fcd81307741d7ee"
 estimated = "2026-12-25"
 reviewed = ""
 
