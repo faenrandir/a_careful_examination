@@ -2136,7 +2136,7 @@ evidence = "#the-premise"
 
 [[answer]]
 q = 46
-body_sha256 = "80452fe801552aa470c7b574c6bb62ae30795835b8bf6dd597ca947f29476955"
+body_sha256 = "c682ad222bee6de59e25531ca195d802578306c65dfe771f727099712f3f8f1c"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -2167,7 +2167,7 @@ evidence = "#the-premise"
 
 [[answer]]
 q = 47
-body_sha256 = "9800db5f1ebd44d06ec2e3facd6ddf831ce9858ad6d7ade14739cf6116ec3ee4"
+body_sha256 = "8726ae665eb6ece1046eff6c6822e6f906317c2510c83164094ba0bff713569b"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -2198,7 +2198,7 @@ evidence = "https://www.reddit.com/r/mormon/comments/z7hyz7/_/iy75pyp/"
 
 [[answer]]
 q = 48
-body_sha256 = "636d948125e1ec1649beb6f4b85692d22a48eaeb3702a530e9299ceac39a9be4"
+body_sha256 = "d14c1b9a6fcdf9ee49021d76c6ccfbd299066572eaaf2057830a397ec838b8db"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -2229,7 +2229,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 49
-body_sha256 = "6a91d321ac46548a77fe8ec2084fc3fd4f6965fa04c198b84f2577ac9344f314"
+body_sha256 = "86b14fa95b94a1916184bf7417bd77ffeae49797098cf83b932d30c4f6b25178"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -2265,7 +2265,7 @@ evidence = "/testimony-spiritual-experiences-truth/#witnesses-of-divergent-belie
 
 [[answer]]
 q = 50
-body_sha256 = "b57854b1aa5f994c7608ab31d7549427bf347388764071ae8e38d4417feec99b"
+body_sha256 = "d7f446964b11df0cda2bd7b567f3847879684161ca9dd2027ec97581ed117417"
 estimated = "2026-12-25"
 reviewed = ""
 
