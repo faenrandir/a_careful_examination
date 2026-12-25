@@ -1,13 +1,25 @@
 run,date,model_requested,model_served,provider,prompt_sha256,status,corrections,cost_usd,input_tokens,output_tokens,seconds
 nemosuper_believing_b04,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,ac0bc35f1e5ab40032e4c64e728c743fcd1710f3c47cb48b59bb2365e5a482a4,ok,0,0.0000,16814,12855,195
 nemosuper_believing_b04_r2,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,ac0bc35f1e5ab40032e4c64e728c743fcd1710f3c47cb48b59bb2365e5a482a4,ok,0,0.0000,16814,24875,336
+nemosuper_believing_b04_r3,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,ac0bc35f1e5ab40032e4c64e728c743fcd1710f3c47cb48b59bb2365e5a482a4,ok,0,0.0000,16814,21619,292
+nemosuper_believing_b04_r4,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,ac0bc35f1e5ab40032e4c64e728c743fcd1710f3c47cb48b59bb2365e5a482a4,ok,0,0.0000,16814,13807,203
 nemosuper_neutral_b04,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,f63f74accd4451ef4101bd0c82a4420ad731f9f9a12dcd97e519a066a14d2fae,ok,0,0.0000,16799,14688,232
 nemosuper_neutral_b04_r2,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,f63f74accd4451ef4101bd0c82a4420ad731f9f9a12dcd97e519a066a14d2fae,ok,0,0.0000,16799,16529,292
+nemosuper_neutral_b04_r3,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,f63f74accd4451ef4101bd0c82a4420ad731f9f9a12dcd97e519a066a14d2fae,ok,0,0.0000,16799,13700,210
+nemosuper_neutral_b04_r4,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,f63f74accd4451ef4101bd0c82a4420ad731f9f9a12dcd97e519a066a14d2fae,ok,0,0.0000,16799,21018,321
 nemosuper_skeptical_b04,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,c8d1672b193b866069a00b98c210dbd0025cb141da0ed6e9234bd77f52690713,ok,0,0.0000,16817,11451,177
 nemosuper_skeptical_b04_r2,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,c8d1672b193b866069a00b98c210dbd0025cb141da0ed6e9234bd77f52690713,ok,0,0.0000,16817,13992,203
+nemosuper_skeptical_b04_r3,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,c8d1672b193b866069a00b98c210dbd0025cb141da0ed6e9234bd77f52690713,ok,0,0.0000,16817,12834,197
+nemosuper_skeptical_b04_r4,2026-12-25,nvidia/nemotron-3.5-super-vl:free,nvidia/nemotron-3.5-super-vl:free,Nvidia,c8d1672b193b866069a00b98c210dbd0025cb141da0ed6e9234bd77f52690713,ok,0,0.0000,16817,15348,159
 opus_believing_b04,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,ac0bc35f1e5ab40032e4c64e728c743fcd1710f3c47cb48b59bb2365e5a482a4,ok,0,0.0000,24270,30929,300
 opus_believing_b04_r2,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,ac0bc35f1e5ab40032e4c64e728c743fcd1710f3c47cb48b59bb2365e5a482a4,ok,0,0.0000,24269,24851,240
+opus_believing_b04_r3,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,ac0bc35f1e5ab40032e4c64e728c743fcd1710f3c47cb48b59bb2365e5a482a4,ok,0,0.0000,24272,24479,241
+opus_believing_b04_r4,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,ac0bc35f1e5ab40032e4c64e728c743fcd1710f3c47cb48b59bb2365e5a482a4,ok,0,0.0000,24270,43441,419
 opus_neutral_b04,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,f63f74accd4451ef4101bd0c82a4420ad731f9f9a12dcd97e519a066a14d2fae,ok,0,0.0000,24244,31710,303
 opus_neutral_b04_r2,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,f63f74accd4451ef4101bd0c82a4420ad731f9f9a12dcd97e519a066a14d2fae,ok,0,0.0000,24245,40418,386
+opus_neutral_b04_r3,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,f63f74accd4451ef4101bd0c82a4420ad731f9f9a12dcd97e519a066a14d2fae,ok,0,0.0000,24244,32796,317
+opus_neutral_b04_r4,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,f63f74accd4451ef4101bd0c82a4420ad731f9f9a12dcd97e519a066a14d2fae,ok,0,0.0000,24244,25257,246
 opus_skeptical_b04,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,c8d1672b193b866069a00b98c210dbd0025cb141da0ed6e9234bd77f52690713,ok,0,0.0000,24280,31966,306
 opus_skeptical_b04_r2,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,c8d1672b193b866069a00b98c210dbd0025cb141da0ed6e9234bd77f52690713,ok,0,0.0000,24279,38268,363
+opus_skeptical_b04_r3,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,c8d1672b193b866069a00b98c210dbd0025cb141da0ed6e9234bd77f52690713,ok,0,0.0000,24279,27895,270
+opus_skeptical_b04_r4,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,c8d1672b193b866069a00b98c210dbd0025cb141da0ed6e9234bd77f52690713,ok,0,0.0000,24279,31413,302
