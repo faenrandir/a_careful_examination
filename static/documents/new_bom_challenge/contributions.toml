@@ -121,12 +121,12 @@ reviewed = "2026-12-21"
 
 [[answer]]
 q = 1
-body_sha256 = "87d557169a75e4ac3af974ee4a29438429c6aeb83ea609c1dcf66cfcceec5146"
-estimated = "2026-12-24"
+body_sha256 = "99b3a3ad2f6603da4c2438adcd5b3bdf13564a84be2e01d5a1fa3eca4ba285b2"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
-summary = "The alternative is not a hoax: Smith composed the book orally, the view of most historians who reject an ancient origin."
+summary = "The alternative is not a hoax: Smith composed the book orally, a view many historians who reject an ancient origin hold."
 origin = "site"
 evidence = "/two-models-for-bom-origins/"
 
@@ -167,8 +167,8 @@ evidence = "https://en.wikipedia.org/wiki/Voree_plates"
 
 [[answer]]
 q = 2
-body_sha256 = "dc1d57ad48b65fef39e8194f5ab9687e7e15b2b1b6058fdbd824fae73cdb65bc"
-estimated = "2026-12-24"
+body_sha256 = "edfdfecdb1393501e6ee5e2295b1a194bd9f8c1e4bac9f5234b62460115adc45"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -208,8 +208,8 @@ evidence = "/how-could-joseph-smith-composed-bom/"
 
 [[answer]]
 q = 3
-body_sha256 = "7815df2f56f8d7dcb9271f49a68d816b0e0b09d6c117fe1aa4352912cc320b9a"
-estimated = "2026-12-24"
+body_sha256 = "71d6164ff10960295e1ebeb5b376759b7674a47f23f6fb8bce05322d4bbf17de"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -279,8 +279,8 @@ evidence = "/bushman-on-19th-century-phrasing-and-theology-in-the-book-of-mormon
 
 [[answer]]
 q = 4
-body_sha256 = "f5175f1fc1849ed828d97d0aeefd990aefe511836f6c224f7da290a9236e15be"
-estimated = "2026-12-24"
+body_sha256 = "cdc994ab1082e15a79e7973184bbd03999e89e71ac1b558288f224a24acc7b9a"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -335,8 +335,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 5
-body_sha256 = "adde572afb5e7ba4b92a708f5816d13f71c863e3035ec129aa8de580631a9cee"
-estimated = "2026-12-24"
+body_sha256 = "3a524b7b0c8f013ecb4078fe296a6cac7d48d76c8cc5b15cf09703629e38ce73"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -371,8 +371,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 6
-body_sha256 = "23272e7677d4d167915d8e2e26cebd9e45759917af26d76c1c27888d69dea709"
-estimated = "2026-12-24"
+body_sha256 = "e02a17ac8a5f8541c31f1d2994ebd38db6ae13ab3ca91770754a194aa2caa5f0"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -417,8 +417,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 7
-body_sha256 = "f5dab65aed2c68d584621e518f1fa5520a5bf2c2225d17ad1236caccd57dc862"
-estimated = "2026-12-24"
+body_sha256 = "2efec01b8d6c91fcbaf4b5a51063798e797939bd1e02d0cdf3f6aeb59ad34700"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -463,8 +463,8 @@ evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc
 
 [[answer]]
 q = 8
-body_sha256 = "8456701e707ce5f925926ff2db3fddf5784d68efb579861406477d439636ca15"
-estimated = "2026-12-24"
+body_sha256 = "7ad58b3f3a11bf2b0e161af288576ce41878019a63a45e08183baf2b2902fb43"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -524,8 +524,8 @@ evidence = "/townsend-third-isaiah-in-bom-2022/"
 
 [[answer]]
 q = 9
-body_sha256 = "646eb844a1f862473a55d0c478bfe744b929c99c104479dc194b34309c93cea1"
-estimated = "2026-12-24"
+body_sha256 = "0abb685a38a1d62fc3f479a973871a39062dc1142b9a031a964598b062ee5a2f"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -595,8 +595,8 @@ evidence = "https://rsc.byu.edu/book-mormon-jacob-through-words-mormon-learn-joy
 
 [[answer]]
 q = 10
-body_sha256 = "64d685a7ee4d458c695e9db8bd5bd3c2b4df6ff0d11ac42585f8bb137db0fe20"
-estimated = "2026-12-22"
+body_sha256 = "4592749605a5fc5d42819969941735f7eab28227572ea6bb7a0802ef9c694b9b"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]

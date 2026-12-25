@@ -48,7 +48,7 @@ section = "I"
 label = "Why such a long book"
 text = "A. Why did he write such a long book? One would think that, in general, the longer the book, the more work would be involved. Also, isn’t the point of being a con man to avoid hard work, such as would be involved in the writing of a book? B. A long book just creates more opportunities for mistakes that would give away the con, right? C. Wouldn’t a much shorter book have worked just as well (assuming that a book was needed at all)?"
 rating = "strong"
-short_answer = "Length was cheap for an oral composer: about 65 working days at the scribe's pace. Smith believed he was restoring a thousand-year history to stand beside the Bible, which is long. And the long book does contain the mistakes the question expects, such as King James errors and anachronisms."
+short_answer = "For an oral composer the cost of length lay in composition, not writing: about 65 working days at the scribe's pace. Smith believed he was restoring a thousand-year history to stand beside the Bible, which is long. The long book contains mistakes of the kind expected, though believers contest each."
 
 [[question]]
 n = 3
@@ -64,7 +64,7 @@ section = "I"
 label = "Why the book does not deify Smith"
 text = "Why doesn’t the text deify Smith, demanding obedience and sacrifice to him, for example, as one would expect a hoax to do? (Please note that the only part of the Book of Mormon which even obliquely mentions Joseph Smith himself, 2 Nephi 3, says that he will be “great” and “bless[ed],” not that he should be “obeyed” or any such thing, and that his “greatness” is only based on the “work” he will do, namely, “to bring forth [God’s] word.”)"
 rating = "strong"
-short_answer = "The book foretells Smith as a seer named Joseph, \"great like unto Moses,\" who brings forth God's word. It never deifies him or demands obedience to him. A sincere believer would cast himself as God's instrument in this way, setting up April 1830: \"his word ye shall receive.\""
+short_answer = "The book foretells Smith as a seer named Joseph, \"great like unto Moses,\" who brings forth God's word. It never deifies him or demands obedience to him. A sincere believer would cast himself as God's instrument in this way, anticipating April 1830: \"his word ye shall receive.\""
 
 [[question]]
 n = 5
@@ -72,7 +72,7 @@ section = "I"
 label = "Why the book does not flatter its readers"
 text = "Why doesn’t the text flatter the intended audience, as one would expect from a hoax? The Book of Mormon says that the converted reader will be spiritually saved, but nowhere does it say that they are inherently special or better than others. On the contrary, the book is famous for having warnings against pride as one of its cardinal themes. How do you account for this?"
 rating = "strong"
-short_answer = "It does flatter its first readers: America is \"choice above all other lands,\" Columbus and the American Revolution are divinely guided (1 Nephi 13), and repentant Gentiles join Israel. Its warnings against pride were standard revival preaching. The model is not a hoax and predicts neither flattery nor its absence."
+short_answer = "It gives its first readers a privileged, mostly conditional place: America is \"choice above all other lands,\" Columbus and the Revolution are divinely guided (1 Nephi 13), and repentant Gentiles join Israel. Its warnings against pride were standard revival preaching. The model predicts neither flattery nor its absence."
 
 [[question]]
 n = 6
@@ -80,7 +80,7 @@ section = "I"
 label = "No period vocabulary for American Indians"
 text = "Why doesn’t the text use any of the most common vocabulary from Joseph Smith’s time and place related to Native Americans (e.g. feathers, beads, maize, teepee, wigwam, redskin, wampum, etc.), if the book was intended to depict them and their origin, as most hoax theories suppose?"
 rating = "strong"
-short_answer = "The book is written as biblical scripture, where frontier words such as wigwam and redskin do not belong. In that English it depicts Indians as Smith's contemporaries imagined them (shaven heads, skin girdles, red war paint, scalping) and tells the period's Mound Builder story."
+short_answer = "The book is written as biblical scripture, where frontier words such as wigwam and redskin do not belong. In that English it depicts Indians much as Smith's contemporaries imagined them (shaven heads, red war paint, scalping) and tells the period's Mound Builder story."
 
 [[question]]
 n = 7
@@ -88,7 +88,7 @@ section = "I"
 label = "Why the book is often dull"
 text = "Why is the Book of Mormon often so boring? If it were a hoax, we would expect it to be crafted for popularity, which involves exciting readers, right? So why are there so many sections consisting of abstruse minutiae (like the monetary system in Alma 11), slow narratives that hardly advance the plot (like the many inconsequential troop movements in the latter half of Alma), and extensive biblical quotations (like the Isaiah chapters of 2 Nephi), etc.? Why isn’t there more drama and conflict (such as when the long foreshadowed showdown between Nephi and his older brothers seems imminent in 2 Nephi 5, only to be glossed over in favor of dozens of subsequent chapters of quotation and prophecy, never to be revisited)?"
 rating = "strong"
-short_answer = "A long text dictated as scripture by an untrained author is expected to be slow and repetitive, and Spalding's manuscript of about 1812 is no livelier. The confrontation in 2 Nephi 5 is skipped by design: the book sends readers to \"other plates,\" a replacement for the lost 116 pages."
+short_answer = "A long text dictated as scripture by an untrained author is likely to be slow and repetitive; Spalding's manuscript of about 1812 is no livelier. For 2 Nephi 5 the book cites \"other plates,\" which fits an ancient editor's choice and a replacement for the lost 116 pages."
 
 [[question]]
 n = 8
@@ -112,7 +112,7 @@ section = "I"
 label = "Why he kept on when it did not pay"
 text = "Why didn’t Joseph Smith abandon his alleged hoax when it did not make him rich and give him a life of ease? Indeed, he was often in debt due to his role as a leader (such as after the Kirtland banking disaster). What was his motive for sticking with the project after years of failing to profit from it?"
 rating = "strong"
-short_answer = "Because he believed in his calling. Persistence without profit is what sincere belief predicts and counts against a hoax for money, which the model does not propose. Founders whose claims Latter-day Saints reject, such as James Strang, persisted the same way."
+short_answer = "Because he believed in his calling. Persistence without profit is what sincere belief predicts and counts against a hoax for money, which the model does not propose. Founders whose claims Latter-day Saints reject, such as James Strang, also persisted in their claims."
 
 [[question]]
 n = 11
