@@ -3,6 +3,12 @@
     python3 analysis/challenge_review/build_packets.py              # write packets and manifest
     python3 analysis/challenge_review/build_packets.py prompt neutral 3      # print one prompt
     python3 analysis/challenge_review/build_packets.py prompt factcheck 3
+    python3 analysis/challenge_review/build_packets.py recheck recheck1 4    # a recheck round
+
+A recheck round re-rates revised answers after phase 3 (protocol, "Recheck rounds"): it writes
+<round>/packets/batch_NN.md for the batches named, from the live answers, freezes the live model
+page and rubric in <round>/frozen/, and writes <round>/prompts.sha256. run_review.py uses a
+round's own packets and frozen copies whenever <round>/packets/ exists.
 
 Writes, under static/documents/challenge_review/:
 
@@ -65,6 +71,14 @@ def strip_page(text: str, internal: str) -> str:
 
 
 FROZEN = OUT / "frozen"
+PACKETS = OUT / "packets"
+
+
+def use(round_name: str) -> None:
+    """Read packets and frozen copies from a recheck round's own folder."""
+    global FROZEN, PACKETS
+    FROZEN = OUT / round_name / "frozen"
+    PACKETS = OUT / round_name / "packets"
 
 
 def terms() -> str:
@@ -124,7 +138,8 @@ def read(name: str) -> str:
 
 
 def prompt(role: str, n: int) -> str:
-    packet = read(f"packets/{'factcheck' if role == 'factcheck' else 'batch'}_{n:02d}.md")
+    kind = "factcheck" if role == "factcheck" else "batch"
+    packet = (PACKETS / f"{kind}_{n:02d}.md").read_text(encoding="utf-8").strip()
     qs = re.findall(r"^## Question (\d+)$", packet, flags=re.M)
     first, last = qs[0], qs[-1]
     if role == "factcheck":
@@ -144,7 +159,32 @@ def sha(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
+def recheck(round_name: str, numbers: list[int]) -> None:
+    """Write a recheck round's packets, frozen model and rubric, and prompt manifest."""
+    use(round_name)
+    live_model = strip_page(body(CONTENT / "model.md"), "drop")
+    m = body(CONTENT / "methods.md")
+    table = re.search(r"\| Rating \| Meaning \|.*?(?=\n\n)", m, flags=re.S).group(0)
+    table = re.sub(r'<span class="rating rating-[a-z]+">([a-z]+)</span>', r"\1", table)
+    live_rubric = "\n".join(line for line in table.splitlines() if "pending" not in line)
+    FROZEN.mkdir(parents=True, exist_ok=True)
+    PACKETS.mkdir(parents=True, exist_ok=True)
+    for name, text in (("model.md", live_model), ("rubric.md", live_rubric)):
+        if not (FROZEN / name).exists():
+            (FROZEN / name).write_text(text + "\n", encoding="utf-8")
+    groups, sections = batches()
+    for n in numbers:
+        text = "\n\n---\n\n".join(question_block(q, sections, "drop") for q in groups[n - 1])
+        (PACKETS / f"batch_{n:02d}.md").write_text(text + "\n", encoding="utf-8")
+    lines = [f"{sha(prompt(role, n))}  {role}_{n:02d}" for n in numbers for role in STANCES]
+    (OUT / round_name / "prompts.sha256").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"wrote {round_name}: batches {numbers}; manifest sha256 {sha(chr(10).join(lines))[:12]}")
+
+
 def main(argv: list[str]) -> int:
+    if argv[:1] == ["recheck"]:
+        recheck(argv[1], [int(x) for x in argv[2:]])
+        return 0
     if argv[:1] == ["prompt"]:
         sys.stdout.write(prompt(argv[1], int(argv[2])))
         return 0

@@ -948,8 +948,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 18
-body_sha256 = "bb45eec455e99209e8a71ffe5e94233991610606ec17e29a75430f55b66b4578"
-estimated = "2026-12-24"
+body_sha256 = "d7d789853c0f2de1e369bffa444bd760a013330cfd64052ff51cdf74aa28d460"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -986,6 +986,31 @@ evidence = "#the-question-s-parts"
 summary = "Plates of the described size can be made with 1820s tools, as Trent Told did."
 origin = "site"
 evidence = "/how-could-joseph-smith-created-plates/"
+
+[[answer.point]]
+summary = "The family's cooper shop, Palmyra's blacksmiths, and the Kinderhook plates show the means were at hand."
+origin = "direction"
+evidence = "/how-could-joseph-smith-created-plates/#3-tools-and-skills-in-the-household-and-the-neighborhood"
+
+[[answer.point]]
+summary = "Palmyra's hardware store and silversmith, and Cowdery's blacksmithing, are documented before mid-1829."
+origin = "ai-source"
+evidence = "/how-could-joseph-smith-created-plates/#3-tools-and-skills-in-the-household-and-the-neighborhood"
+
+[[answer.point]]
+summary = "At the reported size, tinplate, brass, or copper leaves match the reported weight and gold does not."
+origin = "ai-analysis"
+evidence = "/how-could-joseph-smith-created-plates/#5-weight"
+
+[[answer.point]]
+summary = "View of the Hebrews (1825) and Webb's Freemason's Monitor put sacred records in graves and under a raised stone."
+origin = "ai-source"
+evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "A blacksmith in the family's town and a cooper shop made plate-making plausible, as argued on Reddit."
+origin = "reddit"
+evidence = "/how-could-joseph-smith-created-plates/#3-tools-and-skills-in-the-household-and-the-neighborhood"
 
 [[answer.point]]
 summary = "Later finds do not supply ideas Smith lacked; those were in his Bible and newspapers."

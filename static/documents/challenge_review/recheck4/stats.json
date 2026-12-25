@@ -1,0 +1,26 @@
+{
+ "phase": "recheck4",
+ "valid_runs": 1,
+ "ratings": 5,
+ "questions_rated": 5,
+ "agreement": 0.4,
+ "mean_diff": -0.6,
+ "mean_diff_by_model": {
+  "opus": -0.6
+ },
+ "mean_diff_by_stance": {
+  "neutral": -0.6
+ },
+ "questions_panel_median_below_ours": [
+  16,
+  17,
+  18
+ ],
+ "questions_panel_median_above_ours": [],
+ "meets_criteria_share": 0.6,
+ "general": {
+  "comprehensive_yes": 1,
+  "consistent_partly": 1
+ },
+ "flags": 28
+}

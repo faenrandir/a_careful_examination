@@ -5,6 +5,8 @@
     python3 analysis/challenge_review/run_review.py batch phase1 glm          # every missing run of one model
     python3 analysis/challenge_review/run_review.py batch phase3 opus neutral,believing,skeptical 2
     python3 analysis/challenge_review/run_review.py audit                     # neutrality audit (protocol §7)
+    python3 analysis/challenge_review/run_review.py batch recheck1 nemotron neutral,believing,skeptical 2
+                                       # a recheck round: only the batches in recheck1/packets/
 
 Models:
   opus      Claude Opus 5.5 through the Claude Code CLI on the maintainer's subscription. Each run
@@ -245,9 +247,18 @@ def freeze_ratings(phase: str) -> None:
             w.writerow([q["n"], q["rating"]])
 
 
+def use_round(phase: str) -> list[int]:
+    """A recheck round reads its own packets and frozen copies; return the batches it has."""
+    if (OUT / phase / "packets").is_dir():
+        build_packets.use(phase)
+        return sorted(int(p.stem[-2:]) for p in (OUT / phase / "packets").glob("batch_*.md"))
+    return list(range(1, build_packets.BATCHES + 1))
+
+
 def run(phase: str, model: str, role: str, batch: int, rep: int = 1) -> int:
     if role == "factcheck" and model != "opus":
         sys.exit("the fact-checker runs on opus only (it needs web tools)")
+    use_round(phase)
     md, js = paths(phase, model, role, batch, rep)
     freeze_ratings(phase)
     prompt = build_packets.prompt(role, batch)
@@ -295,7 +306,7 @@ def batch_all(phase: str, model: str, roles: tuple[str, ...], reps: int = 1) -> 
     and left missing, so a later call retries it; an Opus error stops the batch."""
     missing = 0
     for rep in range(1, reps + 1):
-        for b in range(1, build_packets.BATCHES + 1):
+        for b in use_round(phase):
             for role in roles:
                 if role == "factcheck" and model != "opus":
                     continue

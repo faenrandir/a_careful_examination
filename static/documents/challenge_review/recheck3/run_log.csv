@@ -1,0 +1,7 @@
+run,date,model_requested,model_served,provider,prompt_sha256,status,corrections,cost_usd,input_tokens,output_tokens,seconds
+opus_believing_b04,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,ee5423e1ba8e4bed03c1b16e3079c70aa446ec2ecff610c529f5d2af45addc8f,ok,0,0.0000,23836,30837,297
+opus_believing_b04_r2,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,ee5423e1ba8e4bed03c1b16e3079c70aa446ec2ecff610c529f5d2af45addc8f,ok,0,0.0000,23835,39512,380
+opus_neutral_b04,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,3f579c14747e961f1caefde500488746adb24bc66c9dd419a0773dbc28597ef3,ok,0,0.0000,23808,36485,346
+opus_neutral_b04_r2,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,3f579c14747e961f1caefde500488746adb24bc66c9dd419a0773dbc28597ef3,ok,0,0.0000,23809,32651,318
+opus_skeptical_b04,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,4a5f0d99054785ede8545bd1a58944f30c2574583a7ef378830a6855a7ea0c3f,ok,0,0.0000,23843,33554,320
+opus_skeptical_b04_r2,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,4a5f0d99054785ede8545bd1a58944f30c2574583a7ef378830a6855a7ea0c3f,ok,0,0.0000,23840,29903,289

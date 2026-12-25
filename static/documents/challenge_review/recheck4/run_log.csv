@@ -1,0 +1,2 @@
+run,date,model_requested,model_served,provider,prompt_sha256,status,corrections,cost_usd,input_tokens,output_tokens,seconds
+opus_neutral_b04,2026-12-25,claude-opus-5-5,claude-opus-5-5,Claude Code subscription,bcc68e64c6a1ae5d10d0312cac143f9eac22d39023188340ed0fab59b7dc6ec2,ok,1,0.0000,79763,38481,352
