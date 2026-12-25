@@ -208,7 +208,7 @@ section = "III"
 label = "A consistent internal map"
 text = "A. How do you account for the fact that the text creates a consistent, coherent physical map? If it were the work of a young man trying to fool the locals, how would he create such a complex, detailed physical setting? How would he keep all those details straight? (B. And, again, why would he bother to do that? It was unnecessary labor.)"
 rating = "adequate"
-short_answer = "The map is simple (lands north and south joined by a narrow neck, seas east and west) and is summarized in one passage, Alma 22. Smith had told stories of these peoples from 1823, and Cowdery drew on the manuscript in June 1829. No quantitative test exists yet."
+short_answer = "The map's frame is simple (lands north and south joined by a narrow neck, seas east and west) and is summarized in one passage, Alma 22. Smith told stories of ancient Americans from 1823, by his mother's account, and Cowdery drew on the manuscript in June 1829."
 
 [[question]]
 n = 23
@@ -216,7 +216,7 @@ section = "III"
 label = "The map fits real places"
 text = "How do you account for the fact that this map can reasonably be correlated to real world sites, even including climate, elevation, and distances between sites? Wherever the events may have actually taken place or not is irrelevant; the fact that this complex, detailed map can be perfectly matched onto any real world settings at all is astonishing. A. How and B. why did Smith accomplish this?"
 rating = "strong"
-short_answer = "The map is general: two seas, a narrow neck, a river, up and down, few distances. Believers have fitted it to both continents joined at Panama, the Great Lakes, the Heartland, and Mesoamerica, and the Church takes no position. Fitting many places shows vagueness, not history."
+short_answer = "The map is general: two seas, a narrow neck, a river, up and down, few distances. Believers have fitted it to both continents joined at Panama, the Great Lakes, the Heartland, and Mesoamerica, and the Church takes no position. No setting fits without adjustment, and none is confirmed."
 
 [[question]]
 n = 24
@@ -224,7 +224,7 @@ section = "III"
 label = "Exact quotations across the text"
 text = "Parts of the Book of Mormon quote other parts of the Book of Mormon, separated by dozens or even hundreds of pages, with perfect accuracy, though all evidence suggests that Smith (and any potential co-conspirators) didn’t refer to notes or review existing manuscript portions. That makes sense if ancient speakers and editors had access to previous text, but are you ascribing this to memory, or luck, or what? A. How and B. why?"
 rating = "strong"
-short_answer = "The best-known example (God \"surrounded with numberless concourses of angels\" in Alma 36:22 and 1 Nephi 1:8) was dictated in reverse order: Alma first, 1 Nephi weeks later. Cowdery drew on the manuscript in June 1829, and the other long repeats are formulas."
+short_answer = "The best-known example (God \"surrounded with numberless concourses of angels\" in Alma 36:22 and 1 Nephi 1:8) was dictated in reverse order: Alma first, 1 Nephi weeks later. Cowdery drew on the manuscript in June 1829, and the other long exact repeats are formulas."
 
 [[question]]
 n = 25
@@ -232,7 +232,7 @@ section = "III"
 label = "Tangents tied up without loose ends"
 text = "Both major and minor editorial tangents are later tied up with flawless consistency; even though the narrative voice often shifts between episodes, including for long flashbacks, there are no loose ends. A. How do you account for this intricacy, and yet again, B. why would Smith go to the great trouble of creating such a complex yet seamless work? Nothing about this aspect of the text could have reasonably advanced his alleged hoax, so why bother?"
 rating = "adequate"
-short_answer = "There are loose ends: the 1830 text twice names king Benjamin where Mosiah appears to be meant, corrected in 1837 and 1849. The narrators' 11 promises to tell something later are all kept, 7 within a week of dictation; the long ones concern the book's large structure."
+short_answer = "There are loose ends: the 1830 text twice names king Benjamin where Mosiah appears to be meant, corrected in 1837 and 1849. By this site's count the narrators' 11 promises to tell something later are all kept, 7 within about a week of dictation."
 
 [[question]]
 n = 26

@@ -118,3 +118,29 @@ O116,20,referees: glm x3; opus x6,The convert-silence explanation is untestable 
 O117,20,referees: opus x1,'Show that the material and the method were in place' is too strong,,confirmed,fix: 'are consistent with',2026-12-25
 O118,20,referees: glm x1,Testimony to rehearsal 'in his mind' cannot exist,,confirmed,fix: the two separated,2026-12-25
 O119,18,referees: all models,Q18's overstatements,worked through in the recheck rounds recheck1–recheck6 (protocol.md),resolved in rechecks,"see the review page, rechecks of question 18",
+O120,21,referees: glm x2; opus x1,"'None reported a conspiracy, because none had taken part in one' states the model's inference as fact",,confirmed,"fix: 'fits the model's reading', silence cannot show it",2026-12-25
+O121,21,referees: glm x3; nemotron x3; opus x4,'No one besides Smith needed to know anything' rests on an undocumented maker who need not have known the purpose,"no maker, materials, or purchase documented",confirmed,fix: Smith could have made it; the maker point marked as undocumented (body and short answer),2026-12-25
+O122,21,referees: opus x3,'A small private commission need leave no record' is untestable,,confirmed,fix: marked as an untestable possibility,2026-12-25
+O123,21,referees: opus x1,'The witnesses who left continued to defend the book' needs qualifying,Harris's equivocal statements; Burnett 1838,confirmed,fix: qualified,2026-12-25
+O124,21,referees: nemotron x1; opus x1,'What oral composition looks like' is equally what the believing account describes,,confirmed,fix: stated,2026-12-25
+O125,21,referees: opus x1,'A vision received by faith' is stated as settled; the Three's testimony describes an angel,"Burnett to Lyman Johnson, 1838",confirmed,fix: the Three's statement and Burnett's report given; vision framed as the model's reading,2026-12-25
+O126,21,referees: glm x2,The financial incentive applied to anyone with embarrassing knowledge,,confirmed,fix: 'chiefly',2026-12-25
+O127,21,referees: opus x2,'Most handling was through a cloth' passes over the Eight's uncovered handling,the answer already separates the Eight's statement,resolved earlier,none,
+O128,22,referees: glm x3; nemotron x3; opus x6,'Evidence shows the manuscript was reread during dictation' overstates Cowdery's Articles,the body already says the Articles do not show directly that Smith reread,resolved earlier,none in the body; short answer already says Cowdery drew on the manuscript,
+O129,22,referees: glm x1; nemotron x2; opus x5,'The map is simple' understates the war chapters' many relative positions,Clark 1989; Sorenson 1992,confirmed,"fix: the frame called simple, the content not (body, rating, short answer)",2026-12-25
+O130,22,referees: opus x2,'Oral composers keep consistent worlds' asserted without a comparison case,,confirmed,fix: stated,2026-12-25
+O131,22,referees: glm x2; opus x3,'A setting rehearsed for years' rests on one late recollection about other topics,Lucy Mack Smith 1844–45,confirmed,fix: attributed to his mother's late account (reply and short answer),2026-12-25
+O132,22,referees: nemotron x2,Some travel times constrain the geography,"the answer says distances are rare, not absent",rejected,none,
+O133,23,referees: glm x5; nemotron x1; opus x5,"'Fitting many places shows vagueness, not history' is stronger than the body",,confirmed,"fix: short answer 'no setting fits without adjustment, and none is confirmed'",2026-12-25
+O134,23,referees: opus x3,The closing line misreads Huston's 'any real world settings at all','at all' means 'even one',confirmed,fix: sentence removed,2026-12-25
+O135,23,referees: glm x1,'Says almost nothing about climate' understates believing constraints,"Sorenson, Clark",confirmed,"fix: 'says little', with the constraints believers cite",2026-12-25
+O136,23,referees: glm x1,"The Church's neutrality is policy, not evidence",the answer reports it as context,rejected,none,
+O137,23,referees: opus x1,Requiring no adjustment is a demanding standard,"the answer's claim is that none is confirmed, which holds",rejected,none,
+O138,24,referees: glm x5; nemotron x2; opus x6,"Rereading is stated as shown ('suggests the opposite', 'could and did')","Cowdery's Articles show consultation, not Smith's rereading",confirmed,"fix: narrowed in the description, premise, and part A",2026-12-25
+O139,24,referees: glm x3; nemotron x3; opus x5,"The repeat measurement is the site's own, exact-match, and unpublished; 'the only long repeat' is an artefact of the threshold",Mosiah 3:8 and Helaman 14:12 near-verbatim,confirmed,"fix: the method stated, a near-verbatim example given, 'removes the need' softened",2026-12-25
+O140,25,referees: glm x4; nemotron x3; opus x3,The catalogue of 11 promises is the site's own count and definition,,confirmed,fix: attributed (body and short answer),2026-12-25
+O141,25,referees: opus x5,The slips do not discriminate between origins; ancient compilers make them and the title page allows mistakes,Mark 2:26; title page,confirmed,fix: stated,2026-12-25
+O142,25,referees: glm x2; nemotron x1; opus x1,'The large structure was known in advance' rests on a late recollection,,confirmed,fix: 'may have been',2026-12-25
+O143,25,referees: glm x1,The editors' reasoning in 1837 and 1849 is undocumented,,confirmed,fix: 'treated ... as slips',2026-12-25
+O144,25,referees: opus x1,'Hardy's design is what a gifted composer can achieve' lacks a comparison case,,confirmed,fix: stated,2026-12-25
+O145,25,referees: opus x2,"A name slip is an inconsistency, not an untied tangent",the answer treats both kinds of loose end separately,rejected,none,
