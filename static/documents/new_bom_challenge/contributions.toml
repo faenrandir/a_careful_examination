@@ -121,7 +121,7 @@ reviewed = "2026-12-21"
 
 [[answer]]
 q = 1
-body_sha256 = "5db9f52bb2b07d10239130d2e027368e442372d47ff77abdf029a7c747968d88"
+body_sha256 = "76d809eb4c96ecbda619b4fed9cbcfa23080193ba48e733a5c0bddc5523d4cd1"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -167,7 +167,7 @@ evidence = "https://en.wikipedia.org/wiki/Voree_plates"
 
 [[answer]]
 q = 2
-body_sha256 = "19bcd87322911327a905950fdeb3a0255db0ce4d539f52d0a56bad06208cd9a9"
+body_sha256 = "01a875cd01d9dee34334992150530be4a3e002c7a55d4eca8be54b7d8a3a3cae"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -208,7 +208,7 @@ evidence = "/how-could-joseph-smith-composed-bom/"
 
 [[answer]]
 q = 3
-body_sha256 = "24b592d15236ce30848c05eca1546b10f825cbb4fdec5b147110b6d44155fc27"
+body_sha256 = "734a192afa200383ffef729293ee08993857148d5760948b95824177fc218901"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -279,7 +279,7 @@ evidence = "/bushman-on-19th-century-phrasing-and-theology-in-the-book-of-mormon
 
 [[answer]]
 q = 4
-body_sha256 = "6f10aba0290c3c7c5f63cacad8ac4cdfd1c9730a099cce3d92ba0a90a23f9625"
+body_sha256 = "4e3a20f1c7dce05610816187bd22ded03cb3c2acf9ca62e7ebce712c4bbb6d1c"
 estimated = "2026-12-25"
 reviewed = ""
 
