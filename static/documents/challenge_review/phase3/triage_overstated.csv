@@ -63,3 +63,32 @@ O061,10,referees: opus x3,'Persistence shows that Smith believed' is too strong,
 O062,10,referees: opus x3,'Any more than the apostles abandoned theirs' is rhetoric,,confirmed,fix: removed,2026-12-25
 O063,10,referees: opus x1,The first believing argument is a weak version,careful believers argue persistence rules out fraud for gain,confirmed,"fix: stronger version stated, reply adjusted",2026-12-25
 O064,10,referees: glm x2; nemotron x1,Strang 'persisted the same way' though he gained standing on Beaver Island,,confirmed,fix: short answer 'also persisted in their claims',2026-12-25
+O065,11,referees: opus x4,"'Because he believed it' holds cleanly only on the base, P4; on P2 and P3 he maintained claims about the plates he knew were not literal","model.md P2, P3",confirmed,fix: stated in the first part,2026-12-25
+O066,11,referees: glm x2; nemotron x1; opus x4,"Persistence counts against P1 only modestly: the claims still paid in standing, and deceivers bound to a movement persist",,confirmed,"fix: 'only modestly', with the reason",2026-12-25
+O067,11,referees: glm x1; opus x1,'Steadfastness shows conviction' is too strong,,confirmed,fix: 'is consistent with' (body and short answer),2026-12-25
+O068,11,referees: opus x1,'Recanting would have cost him everything' asserted without support,,confirmed in part,fix: framed as on the model,2026-12-25
+O069,11,referees: opus x1,Liberty Jail and Carthage were not persecution for the book directly,1838 Missouri charges; Nauvoo Expositor,confirmed,fix: the causes stated,2026-12-25
+O070,11,referees: glm x1; opus x1,The Strang analogy carries weight on one source and his sincerity is disputed,the answer already says 'whether Strang was sincere or not',rejected,none,
+O071,11,referees: nemotron x1,The short answer's 'cannot show the book is ancient' is absolute,"steadfastness alone cannot; the answer says so of steadfastness, not of the whole believing case",rejected,none,
+O072,12,referees: glm x6; opus x7,"'Sincere belief predicts no wavering' is too strong; believers often doubt, deceivers persist, and a true prophet would not waver either",,confirmed,"fix: 'unsurprising', and the observation called non-discriminating (description, body, rating, short answer)",2026-12-25
+O073,12,referees: opus x4,"The gift for oral composition, cited as independent support, is inferred from the book itself",,confirmed,fix: removed from the independent list and stated as not independent,2026-12-25
+O074,12,referees: opus x1,An 'ordinary experience' understates P4's demand on Smith's psychology,model.md: P4 asks the most of his psychology,confirmed,fix: P4 noted,2026-12-25
+O075,12,referees: glm x1,'Most people who have such experiences are not mentally ill' lacks a source,,confirmed,fix: narrowed to 'not in themselves a sign of mental illness',2026-12-25
+O076,12,referees: opus x3,"Only P1 is said to require hiding doubt, though P2 requires concealing knowledge about the plates",the answer already says that on P2 and P3 he concealed knowledge about the object,resolved earlier,none,
+O077,13,referees: glm x3; opus x2; nemotron x1,"Amulek's self-correction is a character's, and engravers who cannot erase would correct inline",Alma 24:19 narrator-level correction,confirmed,fix: the weakness stated and a narrator-level example added,2026-12-25
+O078,13,referees: glm x2; opus x2; nemotron x1,"The three features are presented as settled; the King James errors bear on literal translation, not directly on ancient origin","Skousen, Gardner",confirmed,"fix: 'over a literal translation', contested, with the looser believing view stated",2026-12-25
+O079,13,referees: nemotron x1,Skousen's conclusion is misrepresented,Skousen holds the English was revealed,confirmed in part,fix: his view stated beside the quotation,2026-12-25
+O080,13,referees: glm x3; opus x2,"Davis's reply does not meet Carmack's syntactic claims, and the Smiths' reading aloud is undocumented",,confirmed,"fix: 'may have been available', undocumented household reading, Carmack's reply, debate open",2026-12-25
+O081,13,referees: glm x2; opus x2,'Loses its basis' and 'no longer the one critics hold' are too strong,the phrases no longer appear,resolved earlier,none,
+O082,14,referees: glm x3; opus x3,'Writing did not come easily ... Speaking did' overstates; Emma said he could not dictate a coherent letter; the dictation habit is documented mostly from the 1830s,Emma Smith 1879; 1832 holograph,confirmed,"fix: narrowed, with Emma's statement and the dating of the evidence",2026-12-25
+O083,14,referees: opus x4,"On P2 and P3, Emma was deceived about the plates at close range, the question's own scenario",model's question 29 row,confirmed,fix: stated,2026-12-25
+O084,14,referees: glm x1; nemotron x1,"'A practiced skill' is Davis's argument, not a settled finding",,confirmed,fix: attributed to Davis,2026-12-25
+O085,14,referees: glm x1; opus x1,The scribes 'saw what they reported' treats late testimony with too much confidence,Emma 1879; Whitmer 1880s,confirmed,"fix: 'reported, most of them decades later' (body and short answer)",2026-12-25
+O086,14,referees: glm x1; opus x1,The Metcalfe suggestion conflicts with Emma's account of resuming without the manuscript,Emma Smith 1879,confirmed,fix: the tension stated,2026-12-25
+O087,14,referees: nemotron x1,The dictation rate is extraordinary and presented as routine,covered in questions 16–17,deferred,see question 17,
+O088,15,referees: glm x1; opus x6,'Shutting out the room is an aid to ... composing from inner imagery' is conjecture,,confirmed,fix: marked as inference,2026-12-25
+O089,15,referees: nemotron x3; opus x2,'No evidence that the stone ever found the treasures' is absolute; Harris told of a pin,Harris 1859,confirmed,"fix: 'no independent or contemporary evidence', with the pin story",2026-12-25
+O090,15,referees: glm x1,Whitmer and Harris observed the externals firsthand,,confirmed,fix: stated,2026-12-25
+O091,15,referees: glm x1,The D&C 10 reading is one-sided,,confirmed,fix: the believing reading stated,2026-12-25
+O092,15,referees: glm x3; opus x1,'Eyewitnesses agree' overstates the late and divided accounts,the phrase no longer appears,resolved earlier,none,
+O093,15,referees: nemotron x1,Judging the stone's treasure record is a double standard,the point concerns whether the method gives independent reason for trust,rejected,none,
