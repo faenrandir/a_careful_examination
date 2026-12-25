@@ -1936,8 +1936,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 41
-body_sha256 = "6dcb3c86d9bc7b9b8f620270997abf2d5aade57ba8553eff9679e664de962d32"
-estimated = "2026-12-24"
+body_sha256 = "40950fa4d338793904db88bc1b7b29df5097786b2fefbb41dac40156a3dddfc0"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -1977,8 +1977,8 @@ evidence = "https://www.patheos.com/blogs/danpeterson/2020/05/some-notes-on-oliv
 
 [[answer]]
 q = 42
-body_sha256 = "12b4da2e668ac74ca85cf217512311f1ddc0c88b53323db8af3761fbf8406677"
-estimated = "2026-12-24"
+body_sha256 = "a1da543a745e4dd4965fb696136fef29e46b2d556f45aa96d91a3f19f0cf1523"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -2018,8 +2018,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 43
-body_sha256 = "645707a184fffd3447ec106fa5249751d463baf0d6e973f4b5d26d8df50f15bb"
-estimated = "2026-12-24"
+body_sha256 = "e864a7044ab45ab9a265aded2f395fccf9f874d34c09755b3285e8f33f36398b"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -2064,8 +2064,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 44
-body_sha256 = "f368859f6cfa4bbbdd2464f5a3e8e963ec7f7a227a78901ec417159beac84dc0"
-estimated = "2026-12-24"
+body_sha256 = "296ad152c46d730dce2f6737f07ebd69666478ae0c2cce96201ed74f879a07dd"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -2105,8 +2105,8 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 45
-body_sha256 = "fce46ca9506c6f389ed71103dcf6aeb183d89e755f2f0f9d1cdd35ea1e23a0b6"
-estimated = "2026-12-24"
+body_sha256 = "8ce60b03e6163b0792fb31381d9238c2d9ed3c27e19944e52278d0fcb98472b8"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]

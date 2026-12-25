@@ -233,3 +233,28 @@ O231,40,referees: glm x2; nemotron x1; opus x3,"'It does not' is stronger than t
 O232,40,referees: glm x1; nemotron x2; opus x1,The Temple Scroll parallel is answered too quickly,Joshua 10:26; Esther 7:10,confirmed,"fix: the parallel conceded as closest, with its date",2026-12-25
 O233,40,referees: opus x2,'Three-page chapter' belittles; Welch's claim was modest,,confirmed,fix: removed; Welch's modesty noted,2026-12-25
 O234,40,referees: glm x1; opus x1,'Concern for the tree follows from Deuteronomy' stretches the verse,the text says the command concerns the body,resolved earlier,none,
+O235,41,referees: glm x6; opus x6,"'An author who knew olive culture first hand would not have made wild branches yield tame fruit' ignores that an allegory may bend nature, as Paul does; Jacob 5:18 credits the root",Romans 11:24; Jacob 5:18; Columella,confirmed,"fix: the error shows dependence on Paul, not ignorance; Columella's belief noted",2026-12-25
+O236,41,referees: opus x2,Columella's wild-into-tame practice is not general orchard knowledge,,confirmed,"fix: stated, with Romans 11 as the source",2026-12-25
+O237,41,referees: glm x1,"Root-crown regrowth, longevity and topmost grafting are olive-specific",the reply already treats these,resolved earlier,none,
+O238,41,referees: opus x1,Listing Hillhouse without evidence of availability adds little,the text says there is no evidence Smith read it and the allegory needs nothing from it,rejected,none,
+O239,42,referees: opus x6,'No battlefield has yielded remains on that scale' is an argument from silence presented as decisive,,confirmed,"fix: marked as modest evidence, with reasons",2026-12-25
+O240,42,referees: opus x2,'Exactly this kind' overstates; some of Clinton's forts were Iroquoian villages,,confirmed,fix: 'of this kind'; the Iroquoian identification noted,2026-12-25
+O241,42,referees: glm x5,'Most of the evidence for this equipment is later' is stated as settled,,confirmed,"fix: 'surviving evidence', earlier history uncertain",2026-12-25
+O242,42,referees: opus x1,The short answer leads with steel swords the war chapters do not name,the body says the war chapters name no material and gives the steel passages elsewhere,rejected,none,
+O243,42,referees: glm x2,'Iron was never smelted anywhere in the pre-Columbian Americas' ignores the Norse,the text no longer says this,resolved earlier,none,
+O244,42,referees: opus x2,Attributing the casualty point to a Reddit user is unnecessary,the site's source order includes others' Reddit; kept as attribution,rejected,none,
+O245,43,referees: glm x5; nemotron x2; opus x2,"'Among the quietest of the last 2,500 years' is a superlative the ice-core record does not rank",,confirmed,fix: 'little volcanic sulfate',2026-12-25
+O246,43,referees: opus x3,"The catalog is incomplete for moderate eruptions, dating ranges prevent ruling out as much as confirming, and a VEI 4 can devastate nearby",,confirmed,fix: stated,2026-12-25
+O247,43,referees: opus x3,"'A theological number, not a volcanological one' is asserted",Exodus 10:22–23,confirmed,"fix: the source stated, volcanic plausibility left open",2026-12-25
+O248,43,referees: glm x1,The failure of fires is handled by a vague appeal to theme,,confirmed,fix: the detail conceded as the best volcanic fit,2026-12-25
+O249,43,referees: opus x2,The Ngram is weak evidence,,confirmed,fix: marked as a rough measure,2026-12-25
+O250,43,referees: glm x2; nemotron x2; opus x3,'Every element of 3 Nephi 8 has a biblical source' overreaches,the text and short answer now say 'main elements',resolved earlier,none,
+O251,44,referees: opus x2,'Most historians' who hold Smith wrote the book also hold him sincere; Brodie and Vogel are variations,,confirmed,"fix: 'many', with the variations",2026-12-25
+O252,44,referees: opus x3,The concealment argument edges toward choosing P2,,confirmed,"fix: 'resembles', and concealment does not choose among the positions",2026-12-25
+O253,44,referees: glm x2; opus x1,The denials' narrow wording (Bennett's 'spiritual wifery') is not acknowledged; the concealment dates from the 1840s,,confirmed,fix: stated,2026-12-25
+O254,44,referees: opus x1,The manual's selection risks implying the Church hides the matter; its Gospel Topics essay acknowledges the secrecy,,confirmed,fix: the essay cited,2026-12-25
+O255,44,referees: glm x2,'Same capacity that produced the book' and 'borrowed from' asserted,,confirmed,"fix: 'on the model', 'drew on'",2026-12-25
+O256,44,referees: glm x1; opus x1,'Largely trinitarian' is contestable,the text says 'trinitarian or modalist',resolved earlier,none,
+O257,45,referees: glm x1,'Most historians' asserted without citation,,confirmed,fix: 'many',2026-12-25
+O258,45,referees: opus x4,'Two of its four positions avoid the tension' ignores that P3 also knowingly presents a stand-in,"the text now says Hiram does not tell P2, P3 and P4 apart",resolved earlier,none,
+O259,45,referees: glm x1; opus x2,Ellen White's hostility was mild,the short answer now names Ann Lee and Strang,resolved earlier,none,
