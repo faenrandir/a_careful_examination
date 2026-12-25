@@ -320,7 +320,7 @@ section = "V"
 label = "Jershon"
 text = "Jershon. Alma correlates the unique word “Jershon” with “inheritance,” which is an accurate reading of that word in Hebrew: https://knowhy.bookofmormoncentral.org/knowhy/why-was-jershon-called-a-land-of-inheritance"
 rating = "adequate"
-short_answer = "The text never translates the name. Jershon's verses use \"inherit\" more than other lands', in the two scenes where its land is given away, but in about half of random shuffles the book's strongest pun is at least as strong. Jershon is one letter from the biblical Gershon."
+short_answer = "The text never translates the name. Jershon's verses use \"inherit\" more than other lands', in the two scenes where its land is given away, but in about half of this site's random shuffles the book's strongest pun is at least as strong. Jershon is one letter from the biblical Gershon."
 
 [[question]]
 n = 37
@@ -336,7 +336,7 @@ section = "V"
 label = "Hebrew-like syntax"
 text = "Hebrew writing style. The first printed edition had extensive uses of oddly ungrammatical phrasing, not present in the King James translation of the Bible, which were largely revised in future editions of the book, and which turn out to reflect a thorough use of literal Hebrew syntax (such as the first edition’s pervasive use of “if-and” statements instead of our typical “if-then.”) https://www.fairlatterdaysaints.org/answers/Question:_What_do_%22if-and_conditionals%22_tell_us_about_the_Book_of_Mormon_translation%3F"
 rating = "strong"
-short_answer = "The if-and conditional is rare: about fifteen cases against about 620 uses of \"if\" besides \"as if.\" Several follow the KJV's \"say unto this mountain … it shall be done\" (Helaman 10:9 nearly reproduces Matthew 21:21). Most first-edition grammar is nonstandard English, and the book says its Hebrew was altered."
+short_answer = "The if-and conditional is rare: about fifteen cases among about 620 uses of \"if.\" Several follow the KJV's \"say unto this mountain … it shall be done\" (Helaman 10:9 nearly reproduces Matthew 21:21). The first edition's nonstandard grammar is mostly English, and the book says its Hebrew was altered."
 
 [[question]]
 n = 39
@@ -352,7 +352,7 @@ section = "V"
 label = "A legal procedure found in the Talmud"
 text = "3 Nephi 4:28-29 uses an obscure Hebrew legal procedure found in the Talmud, but not in the Bible. https://archive.bookofmormoncentral.org/node/220"
 rating = "strong"
-short_answer = "It does not. The rabbinic rule hangs a body after death, forbids using a tree, and buries the gibbet. Zemnarihah is hanged alive on a tree, which is then felled as a curse. Hanging on a tree, felled trees as judgment, and simile curses are all biblical."
+short_answer = "Only in that the wood is dealt with afterwards. The rabbinic rule hangs a body after death, forbids a growing tree, and buries the gibbet. Zemnarihah is hanged alive on a tree, which is felled as a curse. Hanging on trees, felled trees as judgment, and simile curses are biblical."
 
 [[question]]
 n = 41
