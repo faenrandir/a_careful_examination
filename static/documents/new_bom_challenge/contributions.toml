@@ -1106,7 +1106,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 21
-body_sha256 = "c304e1c457fb9d5b971fc49255918832d1b645b21a173d624f3046b210701b6c"
+body_sha256 = "9d577b73d6b4cc5dcd1106c9783fbeb17c488a8858965fc4535d2708c0a8f588"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1193,7 +1193,7 @@ evidence = "https://www.reddit.com/r/mormon/comments/zmdr0n/_/j0ho94x/"
 
 [[answer]]
 q = 23
-body_sha256 = "06c4e0b186752fc84718c5871fe6b9a55281b81cf9aa8c75410a1403125a94f9"
+body_sha256 = "6ed7da3638888daa1a8a237200526c540d0c49f24466345cf6f562821eeaba2f"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1229,7 +1229,7 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 24
-body_sha256 = "ce623d2b082be81864bac7b572a296e756d02884a92981d1ca34e3bf36d190bf"
+body_sha256 = "7508dc9f5c66fb36aa3f0f6d1594378308aec0fd7303cf7bd687b73da5900e08"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1265,7 +1265,7 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 25
-body_sha256 = "94815aaef3413a84cf2bdfa1e81f211be809e612b7f0a1ecf7f0b03d490ad8ef"
+body_sha256 = "0330bcad3bf3d1eac7b098861057cb62e5032e633867761341c375307389017a"
 estimated = "2026-12-25"
 reviewed = ""
 
