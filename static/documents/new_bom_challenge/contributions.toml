@@ -1741,7 +1741,7 @@ evidence = "/nhm-nahom-resources/"
 
 [[answer]]
 q = 36
-body_sha256 = "a320216d3c0d46056618117a0686bedd39423354c22f6132aeb3bc4dfa72018f"
+body_sha256 = "517d792485da37a25740f2d88297bee9a1c4d416f1d5267981f58feb4dae3fd0"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1782,7 +1782,7 @@ evidence = "/base-rates-for-book-of-mormon-name-coincidences/#4-jershon"
 
 [[answer]]
 q = 37
-body_sha256 = "995a1b14172c58f5d2ea750e01f9a3b16aa108d1f8a79dd10f611181a7c32a66"
+body_sha256 = "b88bfb53896ee4a7ae574eb0c83e29f7f2adca4a5dae5882539cf08c44766c81"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1864,7 +1864,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 39
-body_sha256 = "256c5f1aef9d4e9a1b036638359b53c591b15038ecdc1fefdd0e5d7c1ab6458a"
+body_sha256 = "1c5930920e1ce29c32168938019bab48981fd2ccbccb3ab34e533973f08fe05d"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1900,7 +1900,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 40
-body_sha256 = "a15c21f51e2162afee550edc92e01a93e713cc2e6f1a32371889a8b870b56567"
+body_sha256 = "79e45704df04f76fca1642295dedeb7923f5c8ac08cba4a2bbc61fa07d559481"
 estimated = "2026-12-25"
 reviewed = ""
 
