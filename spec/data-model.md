@@ -168,8 +168,8 @@ SHA-256 and each extract's SHA-256.
 packets `build_packets.py` writes, `prompts.sha256`, `protocol.md`, and the neutrality audit.
 Each phase folder holds its frozen `prompts.sha256`, the replies and their full records under
 `responses/`, `run_log.csv`, `triage.csv`, and the outputs of `aggregate.py`; phase 3 also holds
-`triage_overstated.csv` and `triage_understated.csv`, the triages of its overstatement and
-understatement flags. The maintainer
+`triage_overstated.csv`, `triage_understated.csv`, and `triage_bias.csv`, the triages of its
+overstatement, understatement, and bias flags. The maintainer
 chose the referees, stances, blinding, and the measurement against Huston's criteria on
 2026-12-21 (protocol §2).
 
