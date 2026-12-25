@@ -1301,7 +1301,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 26
-body_sha256 = "4128b539c09ebad3c46ca3d3b09131b7e7138788c2932d3be7f2d755c3a8c34f"
+body_sha256 = "620b732146316397390e3822476f509a13bd65a8391e579d1f209638b2d6bd07"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1398,7 +1398,7 @@ evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
 
 [[answer]]
 q = 28
-body_sha256 = "2bda35a0602cbac94407b35f40451461e6d79c33da2c97dc98ea0acb919a447b"
+body_sha256 = "86af1e2c0f0fd12f428af90f70147a94bec13bd7cd1b763d0aa8d8518ad6a745"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -1429,7 +1429,7 @@ evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
 
 [[answer]]
 q = 29
-body_sha256 = "65c547a8ace0e9f925a7e034711245d293964bedbf4be9940c50e8ef75d2ad08"
+body_sha256 = "19694715f5539aee7c0a2acf2c5a0d62ea02f78bd215ccd57853fbe2d76b9a80"
 estimated = "2026-12-25"
 reviewed = ""
 
