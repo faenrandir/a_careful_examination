@@ -144,3 +144,37 @@ O142,25,referees: glm x2; nemotron x1; opus x1,'The large structure was known in
 O143,25,referees: glm x1,The editors' reasoning in 1837 and 1849 is undocumented,,confirmed,fix: 'treated ... as slips',2026-12-25
 O144,25,referees: opus x1,'Hardy's design is what a gifted composer can achieve' lacks a comparison case,,confirmed,fix: stated,2026-12-25
 O145,25,referees: opus x2,"A name slip is an inconsistency, not an untied tangent",the answer treats both kinds of loose end separately,rejected,none,
+O146,26,referees: opus x6,"The 'third option' does not apply to the Eight on P1 to P3, where Smith knowingly showed a made object; the evidence offered is feasibility only",,confirmed,fix: stated in the premise and short answer,2026-12-25
+O147,26,referees: glm x1; nemotron x1; opus x1,'Perhaps of tin' has no documentary basis,,confirmed,fix: 'of a metal no source records',2026-12-25
+O148,26,referees: nemotron x2; opus x5,Research on individual perceptions does not explain a shared vision with matching content,,confirmed,fix: the shared-vision account marked as inference,2026-12-25
+O149,26,referees: opus x1,'Neither can decide' treats as neutral what may favor real plates for the Eight,,confirmed,fix: the believing point stated,2026-12-25
+O150,26,referees: glm x2; nemotron x2,"Strang's witnesses claimed handling, not an angel",the short answer says 'seeing and handling',resolved earlier,short answer kept to plates,
+O151,26,referees: glm x1; opus x2,'Most historians' unquantified,the text already says 'many historians',resolved earlier,none,
+O152,26,referees: glm x1,Clark's Harris report is a report of a report,the witnesses page gives its provenance,rejected,none,
+O153,27,referees: glm x3; opus x3,"'None did' believe they had been fooled is absolute, though Burnett reports Harris qualifying",Burnett 1838,confirmed,"fix: 'their statements indicate', with the Burnett exception",2026-12-25
+O154,27,referees: opus x4,"The Strang parallel is imperfect (prominence, documentation, the movement's collapse)",,confirmed,fix: stated,2026-12-25
+O155,27,referees: opus x2,The synthesis leans on late or reported statements,,confirmed,fix: stated,2026-12-25
+O156,27,referees: opus x1,'Gives its subject no reason to doubt' asserted,,confirmed,fix: 'need give',2026-12-25
+O157,27,referees: nemotron x1,'Steadfastness shows belief' stated as settled,,confirmed,fix: short answer 'indicates',2026-12-25
+O158,27,referees: nemotron x1,"Bennett, William Smith and Samuel Graham published denials",Bennett and William Smith were not witnesses to Strang's plates; Graham's later denial is reported but not verified here,rejected,none,
+O159,27,referees: glm x1,The 1838 dissenters line should be confined to the witnesses,"the sentence is about the dissenters of 1838, not Hurlbut or Howe",rejected,none,
+O160,28,referees: opus x5,'Remained deceived assumes someone was deceiving' contradicts P1 to P3; 'no one was maintaining a fraud' holds only on P4,the model's table for Q26,confirmed,fix: the second disjunct answered for P1 to P3 (body and short answer),2026-12-25
+O161,28,referees: glm x3; nemotron x1,'Believers coming home' and 'persecution confirmed their faith' asserted as fact,,confirmed,"fix: softened, other motives named",2026-12-25
+O162,28,referees: opus x1,Harris's Strang path 'shows' his conviction attached elsewhere,,confirmed,fix: 'suggests',2026-12-25
+O163,28,referees: opus x1,The Clark report may concern the covered plates,,confirmed,fix: stated,2026-12-25
+O164,28,referees: opus x1,Family loyalty does not explain Hyrum's resolve unto death,"family is offered for staying, belief for the rest",rejected,none,
+O165,29,referees: opus x3,'Most historians now hold' unquantified,,confirmed,fix: 'many',2026-12-25
+O166,29,referees: glm x1; opus x4,The coverture argument is speculative and fits poorly with Emma's open opposition to plural marriage,,confirmed,fix: replaced with the point that her opposition shows silence is best explained by belief,2026-12-25
+O167,29,referees: glm x3; nemotron x2,The polygamy dilemma omits a narrow understanding of the terms,,confirmed,fix: third possibility added,2026-12-25
+O168,29,referees: opus x1,'Mistaken only about that object' softens what P2 and P3 entail,,confirmed,fix: stated plainly,2026-12-25
+O169,29,referees: glm x2; nemotron x1; opus x1,'Contradicted by the record' is too strong for the letters,the text no longer says this,resolved earlier,none,
+O170,29,referees: nemotron x1; opus x1,The Book of Abraham aside omits believing replies,the text gives the missing-scroll and catalyst replies,resolved earlier,none,
+O171,29,referees: opus x1,Davis may not frame the downplaying of education as a general pattern,not verified,not verified,none,
+O172,30,referees: glm x3; nemotron x3; opus x3,"'No' to knowledge of the route, and 'the shape of Arabia dictates', ignore the turn and fertile coast",,confirmed,"fix: 'little, apart from' the turn and coast, with links",2026-12-25
+O173,30,referees: glm x2,'Existence and course' of the trade were not both well known,,confirmed,fix: existence and general direction only,2026-12-25
+O174,30,referees: opus x4,"Silence about towns, traders and camels is weak evidence in a compressed record",1 Nephi 6; 9,confirmed,"fix: stated (body, reply, short answer)",2026-12-25
+O175,30,referees: nemotron x1; opus x2,'Available to an author of 1829' implies access by Smith,,confirmed,"fix: 'in print', no access shown",2026-12-25
+O176,30,referees: opus x1,The turn's location is not generic,,confirmed,fix: 'the name and its place',2026-12-25
+O177,30,referees: opus x1,'A route lined with them' needs a source,,confirmed,fix: reworded and qualified,2026-12-25
+O178,30,referees: opus x1,Nahom alone is introduced passively while the party names its own camps,Q35 handles this argument,rejected,none,
+O179,30,referees: opus x1,Citing Reddit users adds no weight,the site's source order includes others' Reddit; kept as attribution,rejected,none,
