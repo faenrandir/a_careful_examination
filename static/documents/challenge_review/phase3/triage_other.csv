@@ -1,0 +1,22 @@
+id,question,origin,finding,verification,verdict,action,applied
+X001,1,referees: glm x3,The Kingston copyright revelation needs a primary source and the Toronto detail checked,"a contemporary copy is in Revelation Book 1, linked from the Joseph Smith Papers; the revelation names Kingston",not adopted,none,
+X002,1,referees: opus x3,Strang cited from Wikipedia,Speek 2006 and Quaife 1930 (Open Library),confirmed,scholarly citations added,2026-12-25
+X003,1,referees: opus x2,Davis's dictation was edited by his scribe Fishbough,the site's comparison page quotes the scribe's introduction,confirmed,added,2026-12-25
+X004,1,referees: opus x1,'Power' is not addressed,,confirmed,added a sentence linking Q4,2026-12-25
+X005,1,referees: opus x4; glm x1,The P1 tension with 'on every position he believed the book'; Brodie; 'most historians'; Hurlbut; deception about the object,addressed in the earlier triages,resolved earlier,none,
+X006,1,referees: opus x3,Replace Reddit and 'this site' citations,site source policy; primary sources are linked where they exist,rejected,none,
+X007,1,referees: glm x2,Harris and the Whitmers were invested before the book; a stronger believing reply on why a book of this nature,,not adopted,none,
+X008,2,referees: glm x2; opus x4,"Word-count arithmetic, the scribe's pace, the 'does not weigh exposure' sentence, Lucy Mack Smith, Davis's figures, Deutero-Isaiah and Benjamin",addressed in the earlier triages,resolved earlier,none,
+X009,2,referees: glm x1; opus x1,The believing reply only defers to other questions,a believing argument with content was added in the bias triage,resolved earlier,none,
+X010,2,referees: opus x1,Add the believing question why Smith did not re-dictate the lost pages,the lost pages are weighed in questions 24 and 25,not adopted,none,
+X011,2,referees: glm x1,Confirm that questions 13 and 17 deliver on the deferral,both answer the composition question,not adopted,none,
+X012,3,referees: glm x2; opus x2,Burnet and Bushman need exact citations,"Burnet, Of the State of the Dead, English 1727 and 1737 (archive.org); Bushman interview with Bill Reel, 2017 (the site's source page)",confirmed,citations added,2026-12-25
+X013,3,referees: opus x2,The Jesus visit needs the 'other sheep' hook and the Hebrew-Indian theory,3 Nephi 15:21; John 10:16,confirmed,added,2026-12-25
+X014,3,referees: glm x3; opus x3,"Name the 1824 Quaker book, correct felix culpa and the Methodist label, address Ether 3:16, 2 Nephi 29, expansion theory and Early Modern English",addressed in the earlier triages,resolved earlier,none,
+X015,3,referees: glm x2; opus x5,Replace Reddit and 'this site' citations,site source policy,rejected,none,
+X016,4,referees: opus x1,'The same on every position about props' does not hold on P1,,confirmed,reworded,2026-12-25
+X017,4,referees: opus x2,State that the premise is false rather than only that the evidence is neutral,,confirmed,added,2026-12-25
+X018,4,referees: glm x3; opus x3,"Anthon's letters, dictation order, Mosiah 8, a wider survey",addressed in the earlier triages,resolved earlier,none,
+X019,4,referees: opus x2,Replace the Reddit comparative list and cite the texts directly,the survey page cites each text,resolved earlier,none,
+X020,5,referees: opus x2,The short answer's 'predicts neither flattery nor its absence' undercuts the answer,,confirmed,short answer reworded,2026-12-25
+X021,5,referees: opus x4; glm x2,"The Lamanite audience, racial idiom, Bercovitch, Hatch, and the anti-Gentile warnings in the main answer",addressed in the earlier triages,resolved earlier,none,

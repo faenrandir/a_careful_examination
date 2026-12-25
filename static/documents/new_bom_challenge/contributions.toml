@@ -121,7 +121,7 @@ reviewed = "2026-12-21"
 
 [[answer]]
 q = 1
-body_sha256 = "76d809eb4c96ecbda619b4fed9cbcfa23080193ba48e733a5c0bddc5523d4cd1"
+body_sha256 = "0ee3e2f75aa06399aadef2e37791a44f80de1f1970eec7199a8f0857129d9f47"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -208,7 +208,7 @@ evidence = "/how-could-joseph-smith-composed-bom/"
 
 [[answer]]
 q = 3
-body_sha256 = "734a192afa200383ffef729293ee08993857148d5760948b95824177fc218901"
+body_sha256 = "71752bc020bc8a076a0c367bafa0f1cb765fbc3b030af042ff9fe8a71cf4671c"
 estimated = "2026-12-25"
 reviewed = ""
 
@@ -279,7 +279,7 @@ evidence = "/bushman-on-19th-century-phrasing-and-theology-in-the-book-of-mormon
 
 [[answer]]
 q = 4
-body_sha256 = "4e3a20f1c7dce05610816187bd22ded03cb3c2acf9ca62e7ebce712c4bbb6d1c"
+body_sha256 = "e7771b64ab51d9b7ae3e87516507d84984fedf295b3fa7416e618033a3de097b"
 estimated = "2026-12-25"
 reviewed = ""
 

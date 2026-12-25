@@ -1,0 +1,6 @@
+id,question,origin,finding,verification,verdict,action,applied
+S001,1,referees: glm x2; nemotron x1,Tie Smith's 1832 concerns to the book's rulings; use the storytelling evidence,the 1832 concerns are tied to question 3's rulings; the storytelling evidence is in questions 2 and 20,resolved earlier,none,
+S002,2,referees: glm x3; nemotron x1; opus x4,Ground part A in Lucy Mack Smith's recitals and the 116 pages; lead part B with KJV dependence; correct the exposure claim; qualify Davis,done in the earlier triages; rated strong,resolved earlier,none,
+S003,3,referees: glm x3; opus x3,"Show availability of the analogues, address Ether 3, 2 Nephi 29, the Jesus visit, Skousen, and the causes of persecution",the Jesus-visit hook was added in this triage; the rest earlier,resolved earlier,none,
+S004,4,referees: glm x3; nemotron x1; opus x2,"Widen the survey, show dictation order, state the premise false",the premise sentence was added in this triage; the rest earlier,resolved earlier,none,
+S005,5,referees: glm x2; opus x3,"Document the jeremiad pairing of election and warning, the Lamanite audience, and Hatch's populism",done in the earlier triages; the short answer now names the pairing,resolved earlier,none,
