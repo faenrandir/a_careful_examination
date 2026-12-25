@@ -1398,7 +1398,7 @@ evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
 
 [[answer]]
 q = 28
-body_sha256 = "86af1e2c0f0fd12f428af90f70147a94bec13bd7cd1b763d0aa8d8518ad6a745"
+body_sha256 = "4ee366ffc4d84f4667b97690e401891eb82dcb95890ad5649738969ffc850ef2"
 estimated = "2026-12-25"
 reviewed = ""
 
