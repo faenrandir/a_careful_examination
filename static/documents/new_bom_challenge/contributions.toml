@@ -738,7 +738,7 @@ origin = "site"
 evidence = "/lds-scholars-modern-origin-evidence/"
 
 [[answer.point]]
-summary = "Critics' older theories predate the critical text; since 2000 historians have converged on oral composition."
+summary = "Critics' older theories predate the critical text; since 2000 critical scholarship has turned toward oral composition."
 origin = "reddit"
 evidence = "https://www.reddit.com/r/mormon/comments/z7hyz7/_/iy75pyp/"
 
@@ -2136,8 +2136,8 @@ evidence = "#the-premise"
 
 [[answer]]
 q = 46
-body_sha256 = "ebe2e29c9b5c9a495c64c8c9476cfa0446f17cd13a165028bcb29023a78ba6b1"
-estimated = "2026-12-24"
+body_sha256 = "80452fe801552aa470c7b574c6bb62ae30795835b8bf6dd597ca947f29476955"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -2167,8 +2167,8 @@ evidence = "#the-premise"
 
 [[answer]]
 q = 47
-body_sha256 = "22fb4518d2f1d96a01685ab56d800954a2c9edee92809c9838eebe88d8676fe0"
-estimated = "2026-12-24"
+body_sha256 = "9800db5f1ebd44d06ec2e3facd6ddf831ce9858ad6d7ade14739cf6116ec3ee4"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -2182,7 +2182,7 @@ origin = "site"
 evidence = "/bom-parallels-with-spalding-oberlin-manuscript/"
 
 [[answer.point]]
-summary = "\"Plausible\" is judged by the reader, so the disagreement is about the weight of a believer's experience."
+summary = "The published explanations meet the challenge's definition of plausible; believers weigh the evidence, including their own experience, differently."
 origin = "ai-analysis"
 evidence = "#the-question-s-parts"
 
@@ -2198,8 +2198,8 @@ evidence = "https://www.reddit.com/r/mormon/comments/z7hyz7/_/iy75pyp/"
 
 [[answer]]
 q = 48
-body_sha256 = "ede27c1f1e8261f788b6a830a2b064fa8bc0233d2094bf8d04d775a2aa0d27de"
-estimated = "2026-12-24"
+body_sha256 = "636d948125e1ec1649beb6f4b85692d22a48eaeb3702a530e9299ceac39a9be4"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -2229,8 +2229,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 49
-body_sha256 = "181b3a6694834fde1a4303cc2756be21327d4fa5b8e8ff5e0ad96f14b54a3210"
-estimated = "2026-12-24"
+body_sha256 = "6a91d321ac46548a77fe8ec2084fc3fd4f6965fa04c198b84f2577ac9344f314"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -2265,8 +2265,8 @@ evidence = "/testimony-spiritual-experiences-truth/#witnesses-of-divergent-belie
 
 [[answer]]
 q = 50
-body_sha256 = "f903d0b034c1180bfba9887dfafdd7b4f2a9fdb26d08e02212e2057fa841c9a6"
-estimated = "2026-12-24"
+body_sha256 = "b57854b1aa5f994c7608ab31d7549427bf347388764071ae8e38d4417feec99b"
+estimated = "2026-12-25"
 reviewed = ""
 
 [[answer.point]]
@@ -2295,7 +2295,7 @@ origin = "site"
 evidence = "/testimony-spiritual-experiences-truth/"
 
 [[answer.point]]
-summary = "The Johnson case is a natural control experiment."
+summary = "The Johnson case illustrates the same answer for a modern text presented as Nephite."
 origin = "ai-analysis"
 evidence = "#the-question-s-parts"
 
