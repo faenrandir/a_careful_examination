@@ -96,7 +96,7 @@ section = "I"
 label = "The long Bible quotations"
 text = "A. Why did Joseph Smith include so many long quotations from the Bible? B. If he was creative enough to produce the rest of the Book of Mormon, why would those sections need to be there? C. Wouldn’t they be an apparently obvious flaw that detracts from the initial interest of potential readers and followers? So what’s his incentive to pad out his manuscript with such fluff? D. And if he was merely copying from the Bible, why do more than half of the quoted Isaiah verses in the Book of Mormon have significant, apparently purposeful variations from the King James Bible?"
 rating = "strong"
-short_answer = "The quotations carry the book's central theme, Israel's scattering and gathering, which comes from Isaiah. The variants were made in English: about a third involve the King James italics, King James errors are kept, the 1769 wording is followed, and the Dead Sea Scrolls do not support them."
+short_answer = "The quotations carry the book's central theme, Israel's scattering and gathering, from Isaiah. The variants arose in English: about three in ten involve the King James italics, King James errors are kept, the 1769 wording is followed, and early manuscripts such as the Dead Sea Scrolls rarely support them."
 
 [[question]]
 n = 9
@@ -160,7 +160,7 @@ section = "II"
 label = "No extensive revisions"
 text = "Why weren’t there extensive revisions? Again, the existing manuscripts clearly show a single draft with no substantial revisions. This is unheard of for such a complex, original work. How do you account for Smith’s production of a coherent, consistent work in a single draft?"
 rating = "strong"
-short_answer = "A single draft of a long work is not unheard of: Andrew Jackson Davis dictated a longer book in one draft, and oral epics are composed in performance. The opening was dictated twice, and in 1837 Smith corrected a slip of content (\"king Benjamin,\" Mosiah 21:28)."
+short_answer = "A single draft of a long work is not unheard of: Andrew Jackson Davis dictated a longer book in one draft, lightly edited by his scribe, and oral epics are composed in performance. The opening was dictated twice, and in 1837 Smith corrected a slip (\"king Benjamin,\" Mosiah 21:28)."
 
 [[question]]
 n = 17
@@ -168,7 +168,7 @@ section = "II"
 label = "The speed of dictation"
 text = "All relevant historical evidence--concurrent events inspired by the text (such as the presentation of the plates to witnesses or the institution of baptism), the presence of scribes whose handwriting is on the manuscript--suggests that the entire manuscript was produced in less than three months. That’s a miraculously, blindingly quick speed for the creation of an original, complex text. How do you account for such a miraculously fast process of production? If your response is to claim that he worked on it in secret ahead of that time, please produce documentary evidence that such was the case, if possible."
 rating = "strong"
-short_answer = "About 4,200 words a day is half an hour of speech and several hours of a scribe's handwriting, so the scribe set the pace. Andrew Jackson Davis's scribe recorded about 2,100 words a sitting. Smith had told stories of these peoples for years and dictated the opening in 1828."
+short_answer = "About 4,200 words a day is half an hour of speech and several hours of a scribe's handwriting, so the scribe set the pace. Andrew Jackson Davis's scribe recorded about 2,100 words a sitting. Smith had told stories of these peoples from 1823 and dictated the opening in 1828."
 
 [[question]]
 n = 18
@@ -208,7 +208,7 @@ section = "III"
 label = "A consistent internal map"
 text = "A. How do you account for the fact that the text creates a consistent, coherent physical map? If it were the work of a young man trying to fool the locals, how would he create such a complex, detailed physical setting? How would he keep all those details straight? (B. And, again, why would he bother to do that? It was unnecessary labor.)"
 rating = "adequate"
-short_answer = "The map is simple (lands north and south joined by a narrow neck, seas east and west) and is laid out in one passage, Alma 22. Smith had told stories of these peoples for years, and evidence shows the manuscript was reread during dictation. No quantitative test exists yet."
+short_answer = "The map is simple (lands north and south joined by a narrow neck, seas east and west) and is summarized in one passage, Alma 22. Smith had told stories of these peoples from 1823, and Cowdery drew on the manuscript in June 1829. No quantitative test exists yet."
 
 [[question]]
 n = 23
@@ -216,7 +216,7 @@ section = "III"
 label = "The map fits real places"
 text = "How do you account for the fact that this map can reasonably be correlated to real world sites, even including climate, elevation, and distances between sites? Wherever the events may have actually taken place or not is irrelevant; the fact that this complex, detailed map can be perfectly matched onto any real world settings at all is astonishing. A. How and B. why did Smith accomplish this?"
 rating = "strong"
-short_answer = "The map is general: two seas, a narrow neck, a river, up and down, few distances. Believers have fitted it to Panama, Chile, the Great Lakes, the Heartland, and Mesoamerica, and the Church takes no position. Fitting many places shows vagueness, not history."
+short_answer = "The map is general: two seas, a narrow neck, a river, up and down, few distances. Believers have fitted it to both continents joined at Panama, the Great Lakes, the Heartland, and Mesoamerica, and the Church takes no position. Fitting many places shows vagueness, not history."
 
 [[question]]
 n = 24
@@ -224,7 +224,7 @@ section = "III"
 label = "Exact quotations across the text"
 text = "Parts of the Book of Mormon quote other parts of the Book of Mormon, separated by dozens or even hundreds of pages, with perfect accuracy, though all evidence suggests that Smith (and any potential co-conspirators) didn’t refer to notes or review existing manuscript portions. That makes sense if ancient speakers and editors had access to previous text, but are you ascribing this to memory, or luck, or what? A. How and B. why?"
 rating = "strong"
-short_answer = "The best-known example (God \"surrounded with numberless concourses of angels\" in Alma 36:22 and 1 Nephi 1:8) was dictated in reverse order: Alma first, 1 Nephi weeks later. Evidence also shows that Smith and Cowdery reread the manuscript, and the repeated passages are formulas."
+short_answer = "The best-known example (God \"surrounded with numberless concourses of angels\" in Alma 36:22 and 1 Nephi 1:8) was dictated in reverse order: Alma first, 1 Nephi weeks later. Cowdery drew on the manuscript in June 1829, and the other long repeats are formulas."
 
 [[question]]
 n = 25
@@ -232,7 +232,7 @@ section = "III"
 label = "Tangents tied up without loose ends"
 text = "Both major and minor editorial tangents are later tied up with flawless consistency; even though the narrative voice often shifts between episodes, including for long flashbacks, there are no loose ends. A. How do you account for this intricacy, and yet again, B. why would Smith go to the great trouble of creating such a complex yet seamless work? Nothing about this aspect of the text could have reasonably advanced his alleged hoax, so why bother?"
 rating = "adequate"
-short_answer = "There are loose ends: the 1830 text twice names king Benjamin where Mosiah was meant, corrected in 1837 and 1849. The narrators' 11 promises to tell something later are all kept, 7 within a week of dictation; the long ones concern the book's large structure."
+short_answer = "There are loose ends: the 1830 text twice names king Benjamin where Mosiah appears to be meant, corrected in 1837 and 1849. The narrators' 11 promises to tell something later are all kept, 7 within a week of dictation; the long ones concern the book's large structure."
 
 [[question]]
 n = 26
@@ -240,7 +240,7 @@ section = "IV"
 label = "The eleven witnesses"
 text = "Eleven men have testimonies of the Book of Mormon printed inside the book–eleven who said they saw and handled the golden plates and three who had the same experience in the presence of an angel. A. If they were lying co-conspirators with Smith, what was their motive for the deception? In what way did each of them benefit? B. Can you document that such deception was consistent with what is known of their characters?\n\nOR B. If Smith deceived them, how did he do so? Can you provide any evidence for that claim?"
 rating = "adequate"
-short_answer = "They were sincere believers from Smith's circle. The Three were promised a view \"by your faith\" and had a vision in prayer; Harris spoke of a \"spiritual eye.\" The Eight, Smith and Whitmer family members, handled an object Smith showed them. Strang's witnesses testified the same way."
+short_answer = "They were sincere believers from Smith's circle. The Three were promised a view \"by your faith\" and had a vision in prayer; Harris spoke of a \"spiritual eye.\" The Eight, Smith and Whitmer relatives, handled an object Smith showed them. Strang's witnesses likewise testified to seeing and handling plates."
 
 [[question]]
 n = 27
@@ -248,7 +248,7 @@ section = "IV"
 label = "Estranged witnesses never denied"
 text = "As critics often bring up, seven of the eleven official witnesses of the Book of Mormon later fell out with Smith and left the church. Yet, none of them ever denied their testimony. Why not? What explains their steadfastness on this issue when they had nothing to gain from it, and there were incentives from enemies to recant what they had said before? Surely at least one of them would have wanted to expose the man who had fooled them (or with whom they had collaborated to defraud followers), so why didn’t any of them do so?"
 rating = "strong"
-short_answer = "They still believed the book and blamed Smith for later errors. Whitmer wrote that some of Smith's revelations were \"of the devil\" while defending the book. Seven witnesses to James Strang's plates also left his church without denying their testimony. Steadfastness shows belief, not ancient plates."
+short_answer = "They still believed the book and blamed Smith for later errors. Whitmer reported a revelation of Smith's that some revelations are \"of the devil\" and applied it to Smith's later course. Strang's witnesses, some of whom left his church, also kept their testimony. Steadfastness shows belief, not ancient plates."
 
 [[question]]
 n = 28
@@ -264,7 +264,7 @@ section = "IV"
 label = "Emma Smith"
 text = "A. Was Joseph Smith’s wife Emma in on the fraud? She observed him translating the manuscript and even briefly helped as a scribe, so it’s reasonable to suppose that she would have known if it were authentic or not. B. If she was part of a fraud, what was her motive, and can you correlate that with what’s known of her character? C. Why not expose Joseph when her feelings were hurt after he was sealed to additional women? D. Also, if she was part of a hoax, what was her motive for sticking with the story after Joseph died, and she declined to migrate across the country with Brigham Young and the main body of Latter-day Saints? Why not admit it then?"
 rating = "strong"
-short_answer = "Most probably not: she believed him. What she observed was dictation from a hat, not translation, and she had no way to check the words against an ancient text. She felt the plates only through cloth. Her 1879 testimony came in the same interview in which she denied Joseph's polygamy."
+short_answer = "Most probably not: she believed him. What she observed was dictation, from a hat in 1829, not translation, and she could not check the words against an ancient text. She felt the plates only through cloth. Her 1879 testimony came in the interview in which she denied Joseph's polygamy."
 
 [[question]]
 n = 30
@@ -272,7 +272,7 @@ section = "V"
 label = "The route through Arabia"
 text = "The Arabian travel path described in 1 Nephi matches trade routes from that time and place that are known of today, but would not have been available to Joseph Smith. https://evidencecentral.org/recency/evidence/the-frankincense-trail"
 rating = "strong"
-short_answer = "The route is general (down the Red Sea side, then east), which the shape of Arabia dictates. The incense trade was in the Bible (\"camels … from Sheba … incense,\" Isaiah 60:6) and in Pliny. The narrative mentions no towns, traders, or camels, which a real caravan road would have."
+short_answer = "The route is general (down the Red Sea side, then east), which follows the shape of Arabia. The incense trade was in the Bible (\"camels … from Sheba … incense,\" Isaiah 60:6) and in Pliny. The narrative mentions no towns, traders, or camels, which a real caravan road would have."
 
 [[question]]
 n = 31
@@ -280,7 +280,7 @@ section = "V"
 label = "Bountiful"
 text = "Bountiful. 1 Nephi describes a hidden oasis area in a specific area on the eastern coast of the Arabian subcontinent, which recent exploration has found to be authentic, in the place where the Book of Mormon says it should be, and having the features (such as wood, fruit, and fresh water) which the Book of Mormon says it had. https://evidencecentral.org/recency/evidence/bountiful"
 rating = "adequate"
-short_answer = "Southern Arabia's fertility was proverbial, and Niebuhr's 1792 English Travels describes fertile hills and the incense port of Dafar east of Yemen. Bountiful's fruit, wild honey, and ore follow Deuteronomy 8. The text describes no hidden oasis or fresh water, and the site's specificity rests on Nahom."
+short_answer = "Southern Arabia's fertility was proverbial, and Niebuhr's Travels (English, 1792), writing from report, describes fertile hills in Hadramaut and the incense port of Dafar. Bountiful's fruit, wild honey, and ore follow Deuteronomy 8. The text describes no hidden oasis or fresh water, and the site's specificity rests on Nahom."
 
 [[question]]
 n = 32
@@ -288,7 +288,7 @@ section = "V"
 label = "Samabaj"
 text = "Samabaj. The Book of Mormon describes a city named after the old world Jerusalem (Alma 21:1-2); the city apparently sunk into a lake around the time of Christ (3 Nephi 9:7). In 1985, LDS anthropologist John Sorenson suggested that the city should be in Guatemala’s Lake Atitlan. In 1996, a non-LDS explorer found a city sunken in that lake, from that same time period. (Note: whether or not these two sites are the same place doesn’t matter; the point is that the reasonable correlation is astronomically unlikely if the book is a hoax.) https://knowhy.bookofmormoncentral.org/knowhy/is-there-evidence-of-sunken-cities-in-ancient-america"
 rating = "strong"
-short_answer = "3 Nephi 9 floods four cities and sinks or buries six more, with no fixed geography, so a submerged site is easy to match. Lake Atitlán, a volcanic caldera, has several submerged shoreline sites. Samabaj's destruction is dated only to no later than AD 300."
+short_answer = "3 Nephi 9 floods four cities and sinks or buries six more, with no fixed geography, so a submerged site is easy to match. Lake Atitlán, a closed caldera whose level has varied, has other submerged structures (an unpublished survey). Samabaj's destruction is dated only to before AD 300."
 
 [[question]]
 n = 33
@@ -296,7 +296,7 @@ section = "V"
 label = "Jaredites and Olmecs"
 text = "Jaredites and Olmecs. There are many specific correlations between the Book of Mormon’s Jaredites and ancient Mexico’s Olmecs (ie, the similar timelines, populations, and degrees of civilization)? (Note: whether or not the Olmecs actually were the Jaredites is irrelevant–the point is that a purely fictional story shouldn’t be able to line up this well with any aspects of real world history [that were unknown and unknowable to Joseph Smith] at all, much less this well.) https://archive.bookofmormoncentral.org/content/who-were-jaredites-part-1-could-they-be-olmecs"
 rating = "strong"
-short_answer = "The article the challenge cites finds the Olmecs mismatched with the Jaredites in timeline, population, and religion, and concludes: \"The only correlation ... is the fact that they were annihilated at the same time.\" Any story of an ancient people destroyed before the Nephite era would share that date range."
+short_answer = "The article the challenge cites finds the Olmecs mismatched with the Jaredites in timeline, population, and religion: \"The only correlation ... is the fact that they were annihilated at the same time.\" Any story of an ancient people destroyed in the first millennium BC would share that date range."
 
 [[question]]
 n = 34
@@ -304,7 +304,7 @@ section = "V"
 label = "Egyptian names"
 text = "Egyptian names. The Book of Mormon claims to have been influenced by Egyptian language and culture and, indeed, there are several authentic, original Egyptian names in the text, such as Korihor, Pahoran, Paanchi, and Pacumeni. https://www.youtube.com/watch?v=aDluejNS4_0"
 rating = "strong"
-short_answer = "They resemble Egyptian names (Korihor/Herihor, Paanchi/Piankh) without matching them. Korihor echoes Korah, and Pahoran Paran. The book forms name clusters (anti-, gid-, pa-), Egyptian pa- (\"the\") is common, and a published test finds Egyptian resemblances no more often than in invented names."
+short_answer = "They resemble Egyptian names (Korihor/Herihor, Paanchi/Piankh) without matching them. Korihor echoes Korah, and Pahoran Paran. The book forms name clusters (anti-, gid-, pa-), Egyptian pa- (\"the\") is common, and a test published on this site with its data and code finds Egyptian resemblances no more often than in invented names."
 
 [[question]]
 n = 35
@@ -312,7 +312,7 @@ section = "V"
 label = "Nahom"
 text = "Nahom. The Book of Mormon says that a previously unknown site named “Nahom” existed in a certain time and place on the Arabian peninsula (1 Nephi 16:34). The site turns out to be real: https://evidencecentral.org/recency/evidence/nahom"
 rating = "adequate"
-short_answer = "The name was not unknown: Niebuhr's Travels through Arabia (English, 1792) describes \"the Principalities of Nehhm,\" and his map was in American libraries. The inscribed name NHM uses a different h from the Hebrew root for mourning that fits the story, and three-consonant matches are common."
+short_answer = "The name was in print: Niebuhr's Travels through Arabia (English, 1792) describes \"the Principalities of Nehhm,\" and his map was in American libraries. The inscribed NHM uses a different h from the Hebrew nḥm usually cited for mourning, though a plain-h root for groaning exists, and three-consonant matches are common."
 
 [[question]]
 n = 36
@@ -320,7 +320,7 @@ section = "V"
 label = "Jershon"
 text = "Jershon. Alma correlates the unique word “Jershon” with “inheritance,” which is an accurate reading of that word in Hebrew: https://knowhy.bookofmormoncentral.org/knowhy/why-was-jershon-called-a-land-of-inheritance"
 rating = "adequate"
-short_answer = "The text never translates the name. Jershon's verses use \"inherit\" more than other lands' verses, in the two scenes where its land is given away, but chance gives the strongest of the book's names a pun this strong, and Jershon is one letter from the biblical Gershon."
+short_answer = "The text never translates the name. Jershon's verses use \"inherit\" more than other lands', in the two scenes where its land is given away, but in about half of random shuffles the book's strongest pun is at least as strong. Jershon is one letter from the biblical Gershon."
 
 [[question]]
 n = 37
@@ -336,7 +336,7 @@ section = "V"
 label = "Hebrew-like syntax"
 text = "Hebrew writing style. The first printed edition had extensive uses of oddly ungrammatical phrasing, not present in the King James translation of the Bible, which were largely revised in future editions of the book, and which turn out to reflect a thorough use of literal Hebrew syntax (such as the first edition’s pervasive use of “if-and” statements instead of our typical “if-then.”) https://www.fairlatterdaysaints.org/answers/Question:_What_do_%22if-and_conditionals%22_tell_us_about_the_Book_of_Mormon_translation%3F"
 rating = "strong"
-short_answer = "The if-and conditional is rare: about fifteen cases against roughly 650 uses of \"if.\" Several follow the KJV's \"say unto this mountain … it shall be done\" (Helaman 10:9 nearly reproduces Matthew 21:21). Most first-edition grammar is nonstandard English, and the book says it wasn't written in Hebrew."
+short_answer = "The if-and conditional is rare: about fifteen cases against about 620 uses of \"if\" besides \"as if.\" Several follow the KJV's \"say unto this mountain … it shall be done\" (Helaman 10:9 nearly reproduces Matthew 21:21). Most first-edition grammar is nonstandard English, and the book says its Hebrew was altered."
 
 [[question]]
 n = 39
@@ -344,7 +344,7 @@ section = "V"
 label = "Mulek"
 text = "The Book of Mormon has a man named Mulek–a son of the Bible’s King Zedekiah–who is not mentioned in the Bible, yet an artifact has been found from the right time and place which suggests that this was a real person. https://evidencecentral.org/recency/evidence/mulek"
 rating = "strong"
-short_answer = "The seal reads \"Malkiyahu, son of the king,\" not Mulek. Linking them needs three unproven steps: Mulek as a short form, the seal's man as Jeremiah's Malchiah (a common name), and \"son of the king\" meaning Zedekiah's son. Zedekiah's sons were too young for Malchiah's dungeon."
+short_answer = "The unprovenanced seal reads \"Malkiyahu, son of the king,\" not Mulek. Linking them needs three unproven steps: Mulek as a short form, the seal's owner as Jeremiah's Malchiah (a common name), and \"son of the king\" meaning Zedekiah's son, who would have been at most a teenager."
 
 [[question]]
 n = 40
@@ -360,7 +360,7 @@ section = "V"
 label = "Olive cultivation"
 text = "Jacob 5 reflects an accurate and detailed understanding of Old World olive cultivation, something outside of Smith’s experience in New England. https://www.patheos.com/blogs/danpeterson/2020/05/some-notes-on-olive-cultivation-and-the-book-of-mormon.html"
 rating = "strong"
-short_answer = "Pruning, digging, dunging, grafting, and burning are all in the King James Bible (Romans 11, Luke 13, Matthew 3) and in ordinary orchard work. The allegory's central event, wild branches grafted in yielding tame fruit, follows Paul's image \"contrary to nature\" and contradicts how grafting works."
+short_answer = "Pruning, digging, dunging, grafting, and burning are in the King James Bible (Romans 11, Luke 13, Matthew 3) and in ordinary orchard work. The grafting episode takes Paul's wild branch grafted \"contrary to nature\" and adds tame fruit from the root's strength, which contradicts how grafting works."
 
 [[question]]
 n = 42
@@ -368,7 +368,7 @@ section = "V"
 label = "Warfare and fortifications"
 text = "Warfare. The war segments of the Book of Mormon reflect an accurate and detailed account of ancient warfare–such as fortifications based on ditches and earthen barriers–not the kind practiced in Smith’s time and place. https://evidencecentral.org/recency/evidence/fortifications"
 rating = "strong"
-short_answer = "Earthwork forts were Smith's landscape: DeWitt Clinton described ditches, ten-foot walls, works \"probably … picketed in,\" and three forts near Canandaigua, ten miles from the Smith farm; Adair (1775) described the same. The book's steel swords and two million dead don't fit ancient America."
+short_answer = "Earthwork forts were Smith's landscape: DeWitt Clinton described ditches, ten-foot walls, works \"probably … picketed in,\" and three forts near Canandaigua, about eleven miles from the Smith farm; Adair (1775) described the same. The book's steel swords and two million dead don't fit ancient America."
 
 [[question]]
 n = 43
@@ -376,7 +376,7 @@ section = "V"
 label = "3 Nephi 8 and volcanism"
 text = "3 Nephi 8’s catastrophe is consistent with volcanic eruptions, which were plentiful in the time and place where that narrative may have occurred, but which were (of course) alien to the time and place Joseph Smith knew. (Indeed, people today are still often surprised to learn that lightning storms tend to accompany volcanic eruptions.) https://www.youtube.com/watch?v=Cw6U-ZpGHi4"
 rating = "strong"
-short_answer = "Every element of 3 Nephi 8 has a biblical source tied to Christ's death or to prophetic judgment: darkness over the land and rent rocks (Matthew 27), darkness \"which may be felt\" (Exodus 10), thunder, tempest, and fire (Isaiah 29). Volcanoes were also widely described in Smith's day."
+short_answer = "The main elements of 3 Nephi 8 have biblical sources tied to Christ's death or to prophetic judgment: three days of darkness that \"may be felt\" (Exodus 10), rent rocks (Matthew 27), falling cities (Revelation 16), thunder, tempest, and fire (Isaiah 29). Volcanoes were also widely described in Smith's day."
 
 [[question]]
 n = 44
@@ -392,7 +392,7 @@ section = "VI"
 label = "The 1832 tarring and feathering"
 text = "In 1832, a mob broke into the home of Joseph Smith during the night, where he was staying up with a sick baby that he and his wife had adopted after their own infant twins had died. The mob dragged him outside, then tarred and feathered him. The badly beaten and bruised man spent the rest of the night with friends who slowly peeled the tar off with knives–a process that also often meant removing some of his skin with it.\n\nThe next day, after that brutal surprise attack, Joseph Smith preached a sermon and then baptized three people. The baby he’d been sitting with later died of exposure to the cold.\n\nHow are these facts consistent with the claim that Smith was an immoral con man?"
 rating = "strong"
-short_answer = "They are consistent with what the model holds: Smith was a sincere believer, not a con man. Preaching and baptizing the morning after a mob tarred him shows conviction. Sincerity under persecution, shared by Strang and Ellen White, does not show that the book is ancient."
+short_answer = "They are consistent with what the model holds: Smith was a sincere believer, not a con man. Preaching and baptizing the morning after a mob tarred him shows conviction. Sincerity under persecution, shared by Ann Lee and James Strang, does not show that the book is ancient."
 
 [[question]]
 n = 46
@@ -400,7 +400,7 @@ section = "VI"
 label = "Forgiving W. W. Phelps"
 text = "W.W. Phelps betrayed Joseph Smith and said false things to a court that helped strand Smith in the dungeon of Liberty Jail throughout a long winter. Two years later, Phelps felt deeply regretful and wrote a letter to Smith asking to be forgiven. Joseph Smith forgave Phelps and they became friends again. How can this action be consistent with the claim that Smith was an immoral fraud?"
 rating = "strong"
-short_answer = "Forgiving Phelps (\"friends at first are friends again at last\") fits the sincere believer the model describes, not a fraud. Smith could also be harsh, calling the Three Witnesses \"too mean to mention.\" Neither his kindness nor his harshness bears on the book's origin."
+short_answer = "Forgiving Phelps (\"friends at first are friends again at last\") fits the sincere believer the model describes. Smith could also be harsh: from prison in 1838 he called the dissenters, the Three Witnesses among them, \"too mean to mention.\" Neither his kindness nor his harshness bears on the book's origin."
 
 [[question]]
 n = 47
@@ -408,7 +408,7 @@ section = "VII"
 label = "No alternative in two hundred years"
 text = "Despite many thousands of smart, motivated people digging into this text over the last 200 years, nobody has yet provided what this challenge calls for: a comprehensive, plausible alternative explanation of its origin. Considering how public and well documented the events surrounding its production were, and how fairly recent in world history this was, isn’t it odd that nobody has been able to produce even a solid theory about the Book of Mormon, other than the one believed by The Church of Jesus Christ of Latter-day Saints? How do you account for the failure of doubters to adequately explain the Book of Mormon’s origin, even after all this time and effort?"
 rating = "strong"
-short_answer = "Comprehensive alternatives exist and have converged: since Brodie (1945), historians outside the Church hold that Smith wrote the book, developed by Vogel, Taves, and Davis. Believers reject them, as believers reject naturalistic accounts of other scriptures. \"Plausible\" is judged by the reader, not the challenger."
+short_answer = "Comprehensive alternatives exist and have converged: critics since Campbell (1831), and most historians outside the Church since Brodie (1945), hold that Smith wrote the book, as developed by Vogel, Taves, and Davis. Believers reject them, as believers reject naturalistic accounts of other scriptures. The reader, not the challenger, judges \"plausible.\""
 
 [[question]]
 n = 48
@@ -416,7 +416,7 @@ section = "VII"
 label = "Why include Moroni's promise"
 text = "Moroni 10:3-5 promises that readers who approach God in prayer will be told directly through the Spirit that the book is true. Why would Smith circumvent himself like that, trusting that those he was ostensibly seeking to fool would, in effect, fool themselves? Isn’t that incredibly risky? What sense would it make to include that promise, if it were a fraud?"
 rating = "strong"
-short_answer = "A sincere believer includes the method by which he found his own faith: Smith began by acting on James 1:5. The promise is not risky, because its conditions (sincere heart, real intent, faith in Christ) explain any failure, while any good feeling counts as the answer."
+short_answer = "A sincere believer includes the method that found his faith: Smith's accounts begin with prayer, the 1838 one with James 1:5. The promise is not risky: its conditions (sincere heart, real intent, faith in Christ) explain any failure, and feelings from intense to barely noticed count as the answer."
 
 [[question]]
 n = 49
@@ -432,4 +432,4 @@ section = "VII"
 label = "Test Moroni's promise yourself"
 text = "Put Moroni 10:3-5 to the test yourself, whether or not you ever have before, and regardless of your previous experiences with Latter-day Saints or anything else. Sincerely seek to find an answer to your prayers, even if you don’t believe that such answers are possible (see Alma 22:18). Consider your thoughts and feelings after these prayers. How do you account for any positive thoughts or feelings that come into your heart and mind as a result of this experiment?"
 rating = "strong"
-short_answer = "The feelings are real, and they match the emotion psychologists call elevation, which Moroni 10:3's call to ponder God's mercy sets up. The same test confirms contradictory faiths and known frauds: one Latter-day Saint received \"a confirmatory feeling just like\" the Book of Mormon's for a fraudulent Nephite record."
+short_answer = "The feelings are real and match the emotion psychologists call elevation, which Moroni 10:3's call to ponder God's mercy sets up. The same test confirms contradictory faiths and false stories: one Latter-day Saint received \"a confirmatory feeling just like\" the Book of Mormon's for a modern text presented as Nephite."

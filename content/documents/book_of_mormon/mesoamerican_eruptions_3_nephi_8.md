@@ -1,7 +1,7 @@
 +++
 title = "Was There an Exceptional Eruption in Mesoamerica around AD 34? The Volcanic Record and 3 Nephi 8"
 path = "/mesoamerican-eruptions-and-3-nephi-8/"
-updated = "2026-12-21"
+updated = "2026-12-24"
 description = "Every eruption in the Smithsonian's catalog for Mesoamerica from 3000 BC to AD 500, and the ice-core record of large eruptions worldwide, compared with the date of the destruction in 3 Nephi 8, with reproducible scripts and data."
 [taxonomies]
 categories = [
@@ -23,7 +23,7 @@ importance = 5
 
 +++
 
-**In brief.** Believing scholars read the destruction in 3 Nephi 8 as a volcanic eruption with earthquakes, and John Sorenson writes that several parts of Mesoamerica suffered "nearly simultaneous natural disasters" in the first half of the first century AD. This page compares that reading with two public records: the Smithsonian's catalog of eruptions in Mesoamerica, and the ice-core record of large eruptions worldwide. No eruption in the catalog is dated to the 30s AD. Within Sorenson's proposed Book of Mormon lands, the largest eruption whose dating range includes AD 34 is a VEI 4 (Tacaná, AD 70 ± 100), the most common size in the record. Across all of Mesoamerica, the dating range of the largest eruption in the comparison period, Apoyeque in Nicaragua (VEI 6, 50 BC ± 100), also includes AD 34, but it lies far from any proposed Book of Mormon land, and no one has proposed it. Popocatépetl, the eruption Scripture Central proposes, dates to the first half of the first century AD on its excavators' reading, and to 350–50 BC in the calibrated dates of the geologists who studied its deposits. The ice cores show the decades around AD 34 to be among the quietest of the last 2,500 years.
+**In brief.** Believing scholars read the destruction in 3 Nephi 8 as a volcanic eruption with earthquakes, and John Sorenson writes that several parts of Mesoamerica suffered "nearly simultaneous natural disasters" in the first half of the first century AD. This page compares that reading with two public records: the Smithsonian's catalog of eruptions in Mesoamerica, and the ice-core record of large eruptions worldwide. No eruption in the catalog is dated to the 30s AD. Within Sorenson's proposed Book of Mormon lands, the largest eruption whose dating range includes AD 34 is a VEI 4 (Tacaná, AD 70 ± 100), the most common known size among the region's eruptions dated from 3000 BC to AD 421. Across all of Mesoamerica, the dating range of the largest eruption in the comparison period, Apoyeque in Nicaragua (VEI 6, 50 BC ± 100), also includes AD 34, but it lies far from any proposed Book of Mormon land, and no one has proposed it. Popocatépetl, the eruption Scripture Central proposes, dates to the first half of the first century AD on its excavators' reading, and to 350–50 BC in the calibrated dates of the geologists who studied its deposits. The ice cores show the decades around AD 34 to be among the quietest of the last 2,500 years.
 
 ## 1. The argument
 

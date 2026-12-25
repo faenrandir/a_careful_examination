@@ -1584,7 +1584,7 @@
    "shuffles_whose_strongest_pun_is_at_least_as_strong": 0.663
   },
   "biblical_neighbours": {
-   "kjv_names": 3510,
+   "kjv_names": 3516,
    "book_of_mormon": {
     "names": 173,
     "one_edit_from_biblical": 57,
@@ -1636,7 +1636,7 @@
    },
    "oahspe": {
     "names": 372,
-    "one_edit_from_biblical": 103,
+    "one_edit_from_biblical": 105,
     "by_length": {
      "3-4": {
       "names": 143,
@@ -1658,12 +1658,16 @@
      },
      "7+": {
       "names": 102,
-      "one_edit_from_biblical": 0,
-      "share": 0.0,
+      "one_edit_from_biblical": 1,
+      "share": 1.0,
       "first_letter_changed": 0
      }
     },
-    "long_names_one_edit": {}
+    "long_names_one_edit": {
+     "Jehovih": [
+      "jehovah"
+     ]
+    }
    }
   }
  }

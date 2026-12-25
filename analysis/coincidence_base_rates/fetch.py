@@ -35,7 +35,8 @@ bom_lands.csv         every land the Book of Mormon names ("land of X", "land X"
                       whose name is not a capitalized word of the KJV, with the verses that name
                       it as a land.
 kjv_names.csv         every capitalized word of the KJV that never appears there in lower case
-                      (the Bible's proper names).
+                      (the Bible's proper names), including words the KJV prints only in capitals
+                      (Jehovah, Jah; added 24 December 2026).
 
 and records each download's URL, retrieval date, and SHA-256, and each extract's SHA-256, in
 sources.toml. Standard library only.
@@ -245,7 +246,9 @@ def extract_jershon_followup(bom: str, kjv: str) -> None:
     with open(OUT / "kjv_names.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["name"])
-        w.writerows([n] for n in sorted(kjv_caps) if n.lower() not in kjv_lower)
+        # The KJV prints a few names only in capitals (JEHOVAH, JAH); add them in title case.
+        kjv_upper = {u.title() for u in re.findall(r"\b[A-Z]{2,}\b", body)}
+        w.writerows([n] for n in sorted(kjv_caps | kjv_upper) if n.lower() not in kjv_lower)
     print(f"{len(lands)} lands", file=sys.stderr)
 
 

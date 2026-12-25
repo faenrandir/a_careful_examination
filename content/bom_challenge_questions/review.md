@@ -59,16 +59,17 @@ Phase 3 ran from 22 to 24 December 2026 on the prompts frozen on 22 December, wh
 * **Stances.** The believing referees rated lowest (−0.27), the neutral ones next (−0.11), and the skeptical ones about level with the site (+0.01), the same order as in phase 1.
 * **Sources of variation.** Pooled over the questions, the referee model accounts for 34 percent of the variance of the scores, the stance for 17 percent, their interaction for 18 percent, and the difference between the two runs of the same prompt for 32 percent ([`variance.csv`](/documents/challenge_review/phase3/variance.csv)). The model mattered about twice as much as the stance, and the same prompt given twice to the same model often received different ratings.
 * **Huston's criteria.** In 89 percent of ratings the referee judged that the answer met all four criteria (83 percent in phase 1). In the general assessment that closes each run, 84 percent of runs judged the answers comprehensive and 85 percent judged them consistent with one another. The rest said "partly," and none said no.
-* **Flags.** The runs raised 3,760 factual concerns, overstatements, understatements, charges of bias, and suggestions. They are published unedited in [`flags.csv`](/documents/challenge_review/phase3/flags.csv), with the [statistics](/documents/challenge_review/phase3/stats.json), and have not yet been triaged.
+* **Flags.** The runs raised 3,760 factual concerns, overstatements, understatements, charges of bias, and suggestions. They are published unedited in [`flags.csv`](/documents/challenge_review/phase3/flags.csv), with the [statistics](/documents/challenge_review/phase3/stats.json). The 644 factual concerns among them were grouped into 330 distinct claims, and each claim was checked against its source: 248 were confirmed in whole or in part and corrected, 75 were rejected, and 7 could not be verified or were left unchanged. Every verdict, with the source checked and the change made, is in [`triage.csv`](/documents/challenge_review/phase3/triage.csv). The other flags (overstatements, understatements, charges of bias, and suggestions) have not been triaged.
 
 ### Changes after the phase 3 freeze
 
-Phase 3 measured the answers as frozen on 22 December 2026. The following changes were made after the freeze, while phase 3 was running and before its results were examined, and phase 3 does not measure them:
+Phase 3 measured the answers as frozen on 22 December 2026. The following changes were made after the freeze, and phase 3 does not measure them. All but the last were made while phase 3 was running, before its results were examined:
 
 * new falsifiers for questions 1 and 29, and a reply in question 29 to Emma Smith's account of Joseph asking whether Jerusalem had walls;
 * the believing arguments in every answer synthesized and set out as pairs of argument and reply;
 * a new page of [instances of arguable deception](/new-bom-challenge/deception/) in Smith's record, linked from eleven answers;
-* on the [model](/new-bom-challenge/model/) page, references to that record in the descriptions of positions P2 and P3.
+* on the [model](/new-bom-challenge/model/) page, references to that record in the descriptions of positions P2 and P3;
+* after phase 3 ended, the corrections from the triage of its factual flags, in all fifty answers, their short answers, the model and witnesses pages, and three supporting pages. One of them corrected a measurement: the list of biblical names behind the [base rates for name coincidences](/base-rates-for-book-of-mormon-name-coincidences/) had missed the names the King James Bible prints only in capitals (Jehovah, Jah), so one of Oahspe's long invented names, Jehovih, is one letter from a biblical name, not none.
 
 ## 5. How anyone can rerun the review
 
@@ -91,7 +92,7 @@ The site's author offers to run the protocol again with prompts, stances, models
 |---|---|
 | [`protocol.md`](/documents/challenge_review/protocol.md) | The protocol, fixed before any run, with its deviations and the phase 3 freeze |
 | [`phase1/`](https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/challenge_review/phase1) | Phase 1 packets, replies, run log, results, flags, triage, and decisions |
-| [`phase3/`](https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/challenge_review/phase3) | Phase 3 replies, run log, results, flags, and the variance split |
+| [`phase3/`](https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/challenge_review/phase3) | Phase 3 replies, run log, results, flags, the variance split, and the triage of the factual flags |
 | [`analysis/challenge_review/`](https://github.com/faenrandir/a_careful_examination/tree/main/analysis/challenge_review) | The scripts that build the prompts, run the referees, check the replies, and compute the results |
 
 {{ <challenge_provenance_page slug="review" /> }}
