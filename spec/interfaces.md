@@ -119,7 +119,7 @@ extracts, uses fixed random seeds, and writes the figures, `stats.json`, and `fi
 
 `python3 analysis/challenge_review/build_packets.py` writes the packets and `prompts.sha256`;
 `… prompt <role> <batch>` prints one prompt, and `… recheck <round> <batch> ...` writes a recheck round's packets, frozen model and rubric, and prompt manifest under `<round>/`, which `run_review.py` then uses for that round. `run_review.py run <phase> <model> <role> <batch>`
-runs one reviewer (models `opus`, `glm`, `nemotron`; roles `neutral`, `believing`, `skeptical`,
+runs one reviewer (models `opus`, `glm`, `nemotron`, and `nemosuper` for recheck rounds; roles `neutral`, `believing`, `skeptical`,
 `factcheck`), `batch <phase> <model> [roles]` every missing run, `relog <phase>` rebuilds the
 log, and `audit [model]` the neutrality audit. `check.py <reply> <role> <batch>` validates a
 reply. `uv run analysis/challenge_review/aggregate.py <phase>` writes the results.

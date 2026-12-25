@@ -14,9 +14,10 @@ Models:
             CLAUDE.md, memory, settings, hooks, or plugins), no MCP servers, and no tools; the
             fact-checker gets only WebFetch and WebSearch. The prompt is the only message.
   glm       Z.ai GLM 5.3, and
-  nemotron  NVIDIA Nemotron 3 Ultra, through OpenRouter's free tier: only ids ending in ":free"
-            are sent, every request caps the price at 0, and a reply that reports any cost stops
-            the run.
+  nemotron  NVIDIA Nemotron 3 Ultra, and
+  nemosuper NVIDIA Nemotron 3.5 Super VL (used in recheck rounds while the Ultra route was down),
+            through OpenRouter's free tier: only ids ending in ":free" are sent, every request
+            caps the price at 0, and a reply that reports any cost stops the run.
 
 Each reply is saved as static/documents/challenge_review/<phase>/responses/<model>_<role>_bNN.md,
 its full record (requests, raw response, served model, usage) as .json beside it, and a row in
@@ -49,7 +50,8 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "static" / "documents" / "challenge_review"
 URL = "https://openrouter.ai/api/v1/chat/completions"
 KEY_FILE = Path.home() / ".config" / "openrouter" / "key"
-FREE_MODELS = {"glm": "z-ai/glm-5.3:free", "nemotron": "nvidia/nemotron-3-ultra-550b-a55b:free"}
+FREE_MODELS = {"glm": "z-ai/glm-5.3:free", "nemotron": "nvidia/nemotron-3-ultra-550b-a55b:free",
+               "nemosuper": "nvidia/nemotron-3.5-super-vl:free"}
 OPUS = "claude-opus-5-5"
 ROLES = ("neutral", "believing", "skeptical", "factcheck")
 SYSTEM = "Follow the instructions in the user's message."
