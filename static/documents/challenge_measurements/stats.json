@@ -1,6 +1,12 @@
 {
  "verses": 6604,
  "words": 267423,
+ "params": {
+  "weeks": 12,
+  "pages_1830": 588,
+  "far_weeks": 2,
+  "near_weeks": 1
+ },
  "q24": {
   "rule": {
    "min_words": 12,
@@ -164,7 +170,23 @@
     0.62
    ]
   ],
-  "two_place_over_2_weeks_with_connector_or_half_kjv": 8
+  "two_place_over_2_weeks_count": 17,
+  "two_place_over_2_weeks_with_connector_or_half_kjv": 8,
+  "readings": {
+   "classes": {
+    "distinctive": 1,
+    "family": 7,
+    "connector or KJV": 8,
+    "paraphrase": 1
+   },
+   "family_verses": {
+    "lake of fire and brimstone": 9,
+    "great tower": 4,
+    "swords and with cimeters": 6,
+    "prosper in the land": 21,
+    "none could deliver them": 3
+   }
+  }
  },
  "q25": {
   "candidates": 46,
@@ -190,6 +212,75 @@
    6.6
   ],
   "deferred_within_1_week": 7,
+  "deferred_over_1_week": 4,
+  "deferred": [
+   [
+    "1 Nephi 1:17",
+    "1 Nephi 10:1",
+    0.3,
+    15
+   ],
+   [
+    "1 Nephi 19:5",
+    "2 Nephi 5:31",
+    0.5,
+    24
+   ],
+   [
+    "Mosiah 21:35",
+    "Mosiah 25:18",
+    0.2,
+    7
+   ],
+   [
+    "Mosiah 28:9",
+    "Alma 17:1",
+    1.1,
+    53
+   ],
+   [
+    "Mosiah 28:19",
+    "Ether 1:1",
+    6.6,
+    325
+   ],
+   [
+    "Alma 35:13",
+    "Alma 43:3",
+    0.4,
+    18
+   ],
+   [
+    "Alma 51:10",
+    "Alma 51:34",
+    0.0,
+    2
+   ],
+   [
+    "Helaman 2:12",
+    "Helaman 3:23",
+    0.0,
+    2
+   ],
+   [
+    "Helaman 2:13",
+    "Mormon 2:27",
+    2.3,
+    112
+   ],
+   [
+    "3 Nephi 10:19",
+    "3 Nephi 11:1",
+    0.0,
+    0
+   ],
+   [
+    "3 Nephi 18:37",
+    "Moroni 2:3",
+    1.7,
+    84
+   ]
+  ],
   "unfulfilled": 0
  }
 }

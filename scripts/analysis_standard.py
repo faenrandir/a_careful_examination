@@ -219,7 +219,7 @@ def scrub(text: str) -> str:
     text = re.sub(r"<!-- BEGIN table:[\w-]+ -->.*?<!-- END table:[\w-]+ -->", " ", text, flags=re.S)
     text = re.sub(r"\]\([^)]*\)", "]", text)
     text = re.sub(r"`[^`]*`", " ", text)
-    text = re.sub(rf"\b(?:{BOOKS})\s+\d+(?::\d+(?:[–-]\d+)?)?(?:[–-]\d+(?::\d+)?)?(?:,\s*\d+(?::\d+)?)*", " ", text)
+    text = re.sub(rf"\b(?:{BOOKS})\s+\d+(?::\d+(?:[–-]\d+)?)?(?:[–-]\d+(?::\d+)?)?(?:(?:,\s*|,?\s+and\s+)\d+:\d+(?:[–-]\d+)?)*", " ", text)
     text = re.sub(rf"\b\d{{1,2}}\s+(?:{MONTHS})(?:\s+\d{{4}})?|\b(?:{MONTHS})\s+\d{{1,2}}(?:,\s*\d{{4}})?|\b(?:{MONTHS})\s+\d{{4}}", " ", text)
     text = re.sub(r"\(\s*[^()]*\*[^*()]+\*[^()]*\)", " ", text)          # citations with an italic title
     text = re.sub(r"\b(?:AD|BC|BCE|CE)\s+\d+|\b\d+\s+(?:AD|BC|BCE|CE)\b", " ", text)

@@ -98,7 +98,7 @@ def test_text_measurements_match_sources():
     recorded = {d["name"]: d["sha256"]
                 for d in tomllib.loads((rates / "sources.toml").read_text())["download"]}
     lines = (meas / "outputs.sha256").read_text().splitlines()
-    assert len(lines) == 6
+    assert len(lines) == 8, "two sources, four data files, and two generated tables"
     lines += (meas / "q37_chiasm.sha256").read_text().splitlines()
     for line in lines:
         value, name = line.split("  ", 1)

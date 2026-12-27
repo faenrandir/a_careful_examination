@@ -1,0 +1,14 @@
+[project]
+name = "challenge-measurements"
+version = "0"
+description = "The Book of Mormon's internal repeats and forward references, in print and dictation order"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[tool.site]
+page = "content/documents/book_of_mormon/internal_repeats_and_forward_references.md"
+results = "static/documents/challenge_measurements"
+stats = ["stats.json"]
