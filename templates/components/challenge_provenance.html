@@ -8,7 +8,7 @@
 {%- set n = item.point | length -%}
 <h2 id="how-made">How this answer was made</h2>
 <div class="provenance" data-question="{{ item.q }}">
-<p>This answer was drafted by an AI model (Claude, Anthropic) and {% if item.reviewed %}reviewed by bwv549 on {{ item.reviewed }}{% else %}has not yet been reviewed by bwv549{% endif %}. Its {{ n }} points are counted below by where each first appears. The AI made this estimate on {{ item.estimated }}; the <a href="{{ get_url(path='/new-bom-challenge/methods/') }}#use-of-an-ai-model">methods page</a> explains it, and the <a href="{{ get_url(path='/new-bom-challenge/') }}#how-made">landing page</a> gives it for every answer.</p>
+<p>This answer was drafted by an AI model (Claude, Anthropic) and {% if item.reviewed %}last reviewed by bwv549 on {{ item.reviewed }}{% else %}has not yet been reviewed by bwv549{% endif %}. Its {{ n }} points are counted below by where each first appears. The AI made this estimate on {{ item.estimated }}; the <a href="{{ get_url(path='/new-bom-challenge/methods/') }}#use-of-an-ai-model">methods page</a> explains it, and the <a href="{{ get_url(path='/new-bom-challenge/') }}#how-made">landing page</a> gives it for every answer.</p>
 <table class="contributions">
 <thead><tr>{% for c in d.class %}<th scope="col">{{ c.label }}</th>{% endfor %}</tr></thead>
 <tbody><tr>{% for c in d.class %}{% set k = [x for x in item.point if x.origin == c.id] | length %}<td data-origin="{{ c.id }}" data-count="{{ k }}">{% set pct = k * 100 / n %}{{ pct | round | int }}%</td>{% endfor %}</tr></tbody>

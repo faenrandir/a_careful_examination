@@ -123,9 +123,10 @@ challenge response was made. `[[class]]` lists the origin classes in priority or
 `[[answer.point]]` entries, each with `summary`, `origin` (the first class, in order, that makes
 the point), and `evidence` (a link that shows the origin: an internal path, an anchor on the
 answer page, or an external URL). `body_sha256` is the hash of the page's body when its points
-were last checked; `reviewed` is the date bwv549 reviewed the page, or empty. The share of an
-answer's points from each origin is computed at build time and shown on the answer page and the
-landing page.
+were last checked; `reviewed` is the date bwv549 last reviewed the page, or empty if bwv549 has
+not reviewed it. Minor corrections after a review leave the date in place; a substantive change is
+reviewed again, and the date is updated then. The share of an answer's points from each origin is
+computed at build time and shown on the answer page and the landing page.
 
 ### D.12 — The Mesoamerican eruption extracts
 

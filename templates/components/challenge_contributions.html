@@ -6,7 +6,7 @@
 {%- set_global total = 0 -%}
 {%- for a in d.answer %}{% set_global total = total + (a.point | length) %}{% endfor -%}
 <table class="contributions" id="contributions">
-<thead><tr><th scope="col">Question</th>{% for c in d.class %}<th scope="col">{{ c.label }}</th>{% endfor %}<th scope="col">Points</th><th scope="col">Reviewed by bwv549</th></tr></thead>
+<thead><tr><th scope="col">Question</th>{% for c in d.class %}<th scope="col">{{ c.label }}</th>{% endfor %}<th scope="col">Points</th><th scope="col">Last reviewed by bwv549</th></tr></thead>
 <tbody>
 {%- for a in d.answer | sort(attribute="q") %}
 {%- set n = a.point | length %}

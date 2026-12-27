@@ -56,7 +56,7 @@ Every external link on these pages is checked, and an archived copy is kept at t
 
 ## Use of an AI model
 
-The answers and the resource pages were drafted by an AI model (Claude, Anthropic). It worked from my earlier answers to these questions, the essays on this site, my comments on r/mormon, and the r/mormon series, and it located further sources and made some new measurements. Each page states whether I have reviewed it, and once I have, I am responsible for its content.
+The answers and the resource pages were drafted by an AI model (Claude, Anthropic). It worked from my earlier answers to these questions, the essays on this site, my comments on r/mormon, and the r/mormon series, and it located further sources and made some new measurements. Each page gives the date I last reviewed it, and I am responsible for its content as of that review. Minor corrections made after a review leave its date in place; substantive changes are reviewed again.
 
 Each answer page ends with an estimate of where its substance came from. The AI lists the answer's substantive points: its reading of the premise, its answer to each part, and its reply to the believing case. Each point is credited to the first of these, in order, that makes it:
 
