@@ -50,7 +50,7 @@ reviewed = "2026-12-26"
 [[page]]
 slug = "methods"
 file = "bom_challenge_questions/methods.md"
-body_sha256 = "95545358f52e451ef93772cfbb887c9a0c22a4f369f8357017fdd892ea649bab"
+body_sha256 = "06cebf80fef9118709507a9a64665eaac4e84b34ce098f35442ee1e575a62b18"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -85,8 +85,8 @@ reviewed = "2026-12-22"
 [[page]]
 slug = "deception"
 file = "bom_challenge_questions/deception.md"
-body_sha256 = "4a82594becd9b3c5c43b18379b31dd59e29d454346f87bcefe8830a1f52c4c47"
-estimated = "2026-12-22"
+body_sha256 = "3cafe5a243d504dc9b54de5a6fdaff9d4d5246d55b73b9d31394dd793b87921e"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[page]]
@@ -1142,7 +1142,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 22
-body_sha256 = "2a9963f742ac496b88503801a810e52b7d63d27fdb6306ad434fbede33551cb8"
+body_sha256 = "2dc1e637b9fb503ebe9095442e769b93f0f2fbb69877874dd0e9438f9932cad2"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
