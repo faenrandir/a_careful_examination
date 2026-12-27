@@ -78,8 +78,8 @@ reviewed = "2026-12-21"
 [[page]]
 slug = "coincidences"
 file = "bom_challenge_questions/coincidences.md"
-body_sha256 = "085446cca28eb0e75b5289ad79925996f1206b3dc8a07dddc3024e78421ac3df"
-estimated = "2026-12-22"
+body_sha256 = "756bfe9dad5fa3338128a7bafe2403cbbee9f161b4db5897d6abc00541e65154"
+estimated = "2026-12-27"
 reviewed = "2026-12-22"
 
 [[page]]
@@ -1229,8 +1229,8 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 24
-body_sha256 = "965aa177b5c9cca0441ab51f78e46d13270e77738e67cacd9bab64a68c484259"
-estimated = "2026-12-26"
+body_sha256 = "9176324c42959d1ebb0c24c1b292e2c6b438a377dd3b890d97abcf2f7679f9a3"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1265,8 +1265,8 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 25
-body_sha256 = "866408d4701ee932654ce966fa58a728b7f651ee2082a3c156f7b736025537b0"
-estimated = "2026-12-25"
+body_sha256 = "4192ccdb0d16b59467632ae4b9008b093a01b4c033ef6f3c19c6ae0b6760b85c"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1649,8 +1649,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 34
-body_sha256 = "ff2f6900bc63a39acd0c9457396c221a3e8c155d54cc8e3396f4b6ddd53f328f"
-estimated = "2026-12-25"
+body_sha256 = "a214d5361789be96e4f4b74f3c77264b450b3ab54dc69a6a49d6e4177f56ce65"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1696,12 +1696,12 @@ evidence = "#believing-arguments-and-replies"
 [[answer.point]]
 summary = "The book's names resemble Egyptian names no more often than Oahspe's invented names or generated names."
 origin = "ai-analysis"
-evidence = "/base-rates-for-book-of-mormon-name-coincidences/#5-egyptian-names"
+evidence = "/base-rates-for-book-of-mormon-name-coincidences/#egyptian-names"
 
 [[answer]]
 q = 35
-body_sha256 = "8072f8b7897e8c58caf59ce27be20e40c676fb1aac53da1649e1f831141f0031"
-estimated = "2026-12-25"
+body_sha256 = "f09a5672a81797fb4cf11e542a55400e02abb603c842dc132b68604bfa150a24"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1727,7 +1727,7 @@ evidence = "/nhm-nahom-resources/"
 [[answer.point]]
 summary = "67 of the book's 73 three-consonant names match a place name near Nihm, and NHM is ordinary among them."
 origin = "ai-analysis"
-evidence = "/base-rates-for-book-of-mormon-name-coincidences/#3-nahom"
+evidence = "/base-rates-for-book-of-mormon-name-coincidences/#nahom"
 
 [[answer.point]]
 summary = "Naming a burial place for what happened there follows biblical practice (Allon-bachuth)."
@@ -1741,8 +1741,8 @@ evidence = "/nhm-nahom-resources/"
 
 [[answer]]
 q = 36
-body_sha256 = "a6bdfb7d423bcec2d81aacc039b668c8e7277fcac82534cc5ce50203620eb3d3"
-estimated = "2026-12-25"
+body_sha256 = "65f6171d0d646525f6729f02cb13c462709732c6fa1b93a0791ef65b3cd276fd"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1778,7 +1778,7 @@ evidence = "#believing-arguments-and-replies"
 [[answer.point]]
 summary = "One rule finds a Hebrew-root pun for 13.5% of names, against 10.6% when the names' verses are shuffled."
 origin = "ai-analysis"
-evidence = "/base-rates-for-book-of-mormon-name-coincidences/#4-jershon"
+evidence = "/base-rates-for-book-of-mormon-name-coincidences/#jershon"
 
 [[answer]]
 q = 37

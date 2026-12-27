@@ -32,6 +32,40 @@ def test_every_internal_link_resolves(site):
     assert not fixed, f"these KNOWN_BROKEN targets now resolve; remove them from the list: {fixed}"
 
 
+#: Internal links whose #fragment names no id on the target page, each with the open bug that
+#: tracks it. The list only shrinks, as KNOWN_BROKEN does.
+KNOWN_BROKEN_ANCHORS: dict[str, str] = {
+    f"{BASE}/browse/#recently-updated": "B15",
+    f"{BASE}/hermetically-sealed-systems-in-lds-thought/#4-moronis-promise": "B15",
+    f"{BASE}/joseph-smith-capable-of-authoring-the-book-of-mormon/#own-statements": "B15",
+    f"{BASE}/questions-to-ask/#fn:hales_no_sealing": "B15",
+    f"{BASE}/reasons-to-discount-emmas-bom-testimony/#fn:losingtrack/": "B15",
+    f"{BASE}/response-to-callister-bom-manmade-or-godgiven/#fn:mcmurrinsuppress": "B15",
+    f"{BASE}/testimony-spiritual-experiences-truth/#fn:jensendaughter": "B15",
+}
+
+
+def test_every_internal_anchor_resolves(site):
+    """§V.57: every internal link's #fragment names an id on the page it points to."""
+    ids: dict[Path, set[str]] = {}
+    broken: dict[str, str] = {}
+    for page in site.rglob("*.html"):
+        html = page.read_text(encoding="utf-8", errors="replace")
+        for url, frag in re.findall(rf'href="({BASE}/[^"#?]*)#([^"]+)"', html):
+            target = site / unquote(url)[len(BASE) + 1:]
+            target = target / "index.html" if url.endswith("/") else target
+            if not target.is_file():
+                continue
+            if target not in ids:
+                ids[target] = set(re.findall(r'\bid="([^"]+)"', target.read_text(encoding="utf-8", errors="replace")))
+            if unquote(frag) not in ids[target] and frag not in ids[target]:
+                broken.setdefault(f"{url}#{frag}", str(page.relative_to(site)))
+    new = {url: where for url, where in broken.items() if url not in KNOWN_BROKEN_ANCHORS}
+    assert not new, f"links to missing anchors (target <- page): {new}"
+    fixed = sorted(set(KNOWN_BROKEN_ANCHORS) - set(broken))
+    assert not fixed, f"these KNOWN_BROKEN_ANCHORS now resolve; remove them from the list: {fixed}"
+
+
 def test_browse_entries_link_to_generated_pages(site):
     """§V.6: Browse links categories under /categories/ and topics under /tags/ (§B.1)."""
     html = (site / "browse" / "index.html").read_text(encoding="utf-8")

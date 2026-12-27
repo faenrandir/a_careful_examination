@@ -106,3 +106,21 @@ stands outside every fence as unfenced.
 
 xAI ended a request for `grok_redacted_r2` with an error and no text, and `run_api.py` crashed
 saving it. Rule: keep such a response as a provider error and send the request again.
+
+### B14 — Restructuring the analysis pages broke links to their sections
+
+**Date:** 2026-12-27 · **Status:** fixed · **Caught by:** V57
+
+Moving the base-rate and measurement pages to the analysis standard renamed their numbered
+sections, so six links from the challenge answers and the contributions registry (such as
+`#3-nahom`) pointed at ids that no longer existed. §V.5 ignored fragments. Rule: when a page's
+headings change, check the anchors that link into it.
+
+### B15 — Seven essay links name anchors that do not exist
+
+**Date:** 2026-12-27 · **Status:** open · **Caught by:** V57
+
+Links to footnote ids, a renamed section, and the Browse page's recently-updated list point at
+ids the target pages do not have; `KNOWN_BROKEN_ANCHORS` lists them. They predate the challenge
+response and belong to the essay link audit (§T.32).
+

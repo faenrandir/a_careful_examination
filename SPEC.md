@@ -6,7 +6,7 @@ The contract for this site, in plain English. The goal and constraints (C1–C8)
 | File | Holds | Ids |
 |---|---|---|
 | `spec/invariants/build.md` | build pipeline, preview, release, page dates | V1–V4, V19 |
-| `spec/invariants/urls.md` | internal links, Browse, category sorting | V5–V7 |
+| `spec/invariants/urls.md` | internal links and their anchors, Browse, category sorting | V5–V7, V57 |
 | `spec/invariants/presentation.md` | styles, homepage ordering, article metadata, contrast | V8–V12 |
 | `spec/invariants/survey.md` | the classification survey's data and outputs | V13–V15 |
 | `spec/invariants/hmk.md` | the eternity-alone analysis's data and outputs | V16–V18, V24–V29 |
@@ -22,6 +22,6 @@ The contract for this site, in plain English. The goal and constraints (C1–C8)
 | `spec/interfaces.md` | scripts, URL scheme, sort parameters, survey, analysis, export, exchange, link-archive, contributions, eruption-analysis, record, base-rate, review, measurement, geography, and analysis-standard commands | I.1–I.20 |
 | `spec/tasks.md` | build order | T1–T32 |
 | `spec/open-questions.md` | decisions awaiting the maintainer | O1–O6 |
-| `spec/bugs.md` | bug log | B1–B13 |
+| `spec/bugs.md` | bug log | B1–B15 |
 
-Next free ids: V57, D.19, I.21, T33, O7, B14, C9.
+Next free ids: V58, D.19, I.21, T33, O7, B16, C9.

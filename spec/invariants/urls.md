@@ -25,3 +25,12 @@ Every item in a category page's full resource list carries `data-updated`, `data
 and `?sort=az`. The build cannot read the query string, so sorting must happen in the browser.
 
 Test: tests/test_urls.py::test_category_items_carry_sort_keys
+
+### V57 — Every internal link's anchor exists
+
+Every link in the built HTML to `/a_careful_examination/...#fragment` names an `id` on the target
+page, except those listed in `KNOWN_BROKEN_ANCHORS` in the test, each naming an open bug; the list
+only shrinks.
+
+Test: tests/test_urls.py::test_every_internal_anchor_resolves
+
