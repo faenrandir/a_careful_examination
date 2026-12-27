@@ -1,28 +1,28 @@
 {
- "links": 760,
- "urls": 539,
+ "links": 761,
+ "urls": 540,
  "pages": 68,
  "live": {
-  "ok": 641,
+  "ok": 642,
   "refused": 101,
   "pending merge": 18
  },
  "quote": {
   "none": 482,
-  "found": 226,
+  "found": 227,
   "near": 19,
   "found by hand": 23,
   "missing": 10
  },
  "claim": {
-  "supported": 675,
+  "supported": 676,
   "catalogue": 77,
   "partial": 4,
   "not checked": 3,
   "pending": 1
  },
  "archived": {
-  "yes": 536,
+  "yes": 537,
   "exempt": 194,
   "no": 30
  }

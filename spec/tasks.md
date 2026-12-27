@@ -306,6 +306,6 @@ cited from questions 16, 22, and 25 in place of the reliance on Metcalfe's summa
 **Status:** done
 **Refs:** T28, §V.33, §I.12
 
-All 760 links on the challenge and analysis pages fetched, archived where possible, and their
+All 761 links on the challenge and analysis pages fetched, archived where possible, and their
 claims read; 15 corrections made. Verdicts in `static/documents/link_audit/`, method in the
 methods page.

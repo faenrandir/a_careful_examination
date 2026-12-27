@@ -43,14 +43,14 @@ description = "a count, comparison, or argument the AI made while drafting"
 [[page]]
 slug = "model"
 file = "bom_challenge_questions/model.md"
-body_sha256 = "1f88e5ca24868132419782b5b6c8faa802b32d13fbea635186d2c6d40f1ec15b"
+body_sha256 = "269b8c24501f22b01e3b5beb44aba4770ccb89256026e278e959b93d13f94d09"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[page]]
 slug = "methods"
 file = "bom_challenge_questions/methods.md"
-body_sha256 = "2f86ba3c44465c0db64f45149ff4c0736655cfa4a04b6b1c12d78ac17ba339ae"
+body_sha256 = "8e3be91147d28eff641f943ff30625b45ed501b69e7f539371e5b3e4ac032578"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
