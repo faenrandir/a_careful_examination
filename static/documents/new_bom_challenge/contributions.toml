@@ -948,7 +948,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 18
-body_sha256 = "284b767debb7c870d2693e28a38c7e9be4d02e3c575c826ad9b91e234e6675d6"
+body_sha256 = "d898492ee8ab7aa99d3a04ba187c6ada8e58bb7cea71a9789cc5d27cdc95bb63"
 estimated = "2026-12-26"
 reviewed = "2026-12-26"
 
