@@ -161,16 +161,6 @@ page's promise to choose a prop-use position with the reasons it does not choose
 2026-12-21: both pages and their scripts are written; the maintainer has not yet reviewed them or
 the model page's new section.
 
-### T29 — Measure the narrative modularity of the Book of Mormon
-
-**Status:** to do
-**Refs:** T28
-
-Label characters, places, themes, and doctrines across the text, and measure in print and
-dictation order how often each recurs after its introduction, how far apart its mentions are, and
-which are introduced without preparation, against a shuffled baseline. Built under the standard;
-cited from questions 16, 22, and 25 in place of the reliance on Metcalfe's summary.
-
 ### T30 — Inline links and link verification for the challenge response
 
 **Status:** to do
@@ -309,3 +299,13 @@ One unpublished note per question in `notes/new_bom_challenge/`.
 Write the standard (AGENTS.md "Analyses", `scripts/analysis_standard.py`) and apply it to the
 proposed geographies and to the challenge's own analyses: challenge_measurements,
 coincidence_base_rates, mesoamerican_eruptions, bom_origin_record, and challenge_review.
+
+### T29 — Measure the narrative modularity of the Book of Mormon
+
+**Status:** done
+**Refs:** T28
+
+Label characters, places, themes, and doctrines across the text, and measure in print and
+dictation order how often each recurs after its introduction, how far apart its mentions are, and
+which are introduced without preparation, against a shuffled baseline. Built under the standard;
+cited from questions 16, 22, and 25 in place of the reliance on Metcalfe's summary.

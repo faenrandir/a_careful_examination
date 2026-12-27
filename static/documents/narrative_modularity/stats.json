@@ -1,0 +1,372 @@
+{
+ "params": {
+  "min_mentions": 3,
+  "block_words": 2000,
+  "permutations": 1000,
+  "seed": 20261227,
+  "long_share_percent": 25,
+  "interval_percent": 95,
+  "weeks": 12,
+  "bible_books": 12,
+  "bible_verses": 10253,
+  "bom_verses": 6604,
+  "themes": 22
+ },
+ "bom_print": {
+  "words": 267257,
+  "blocks": 133,
+  "elements": 176,
+  "mentions": 5076,
+  "local": 28,
+  "local_percent": 15.9,
+  "long_range": 69,
+  "long_range_percent": 39.2,
+  "median_span_share": 0.09,
+  "long_gap": 41,
+  "long_gap_percent": 23.3,
+  "typed_first": 153,
+  "typed_first_percent": 86.9,
+  "runs": 797,
+  "runs_per_element": 4.53,
+  "median_block_span_share": 0.091,
+  "shuffled": {
+   "runs_mean": 1209.5,
+   "runs_interval": [
+    1175,
+    1243
+   ],
+   "median_span_share_mean": 0.649,
+   "median_span_share_interval": [
+    0.561,
+    0.742
+   ]
+  },
+  "runs_to_shuffled": 0.659,
+  "runs_below_every_shuffle": true
+ },
+ "bom_dictation": {
+  "words": 267257,
+  "blocks": 132,
+  "elements": 176,
+  "mentions": 5076,
+  "local": 28,
+  "local_percent": 15.9,
+  "long_range": 69,
+  "long_range_percent": 39.2,
+  "median_span_share": 0.094,
+  "long_gap": 38,
+  "long_gap_percent": 21.6,
+  "typed_first": 151,
+  "typed_first_percent": 85.8,
+  "runs": 831,
+  "runs_per_element": 4.72,
+  "median_block_span_share": 0.095,
+  "shuffled": {
+   "runs_mean": 1184.2,
+   "runs_interval": [
+    1150,
+    1217
+   ],
+   "median_span_share_mean": 0.626,
+   "median_span_share_interval": [
+    0.527,
+    0.74
+   ]
+  },
+  "runs_to_shuffled": 0.702,
+  "runs_below_every_shuffle": true
+ },
+ "bible": {
+  "words": 291737,
+  "blocks": 145,
+  "elements": 672,
+  "mentions": 13310,
+  "local": 102,
+  "local_percent": 15.2,
+  "long_range": 274,
+  "long_range_percent": 40.8,
+  "median_span_share": 0.156,
+  "long_gap": 176,
+  "long_gap_percent": 26.2,
+  "typed_first": 585,
+  "typed_first_percent": 87.1,
+  "runs": 2468,
+  "runs_per_element": 3.67,
+  "median_block_span_share": 0.16,
+  "shuffled": {
+   "runs_mean": 3473.9,
+   "runs_interval": [
+    3410,
+    3535
+   ],
+   "median_span_share_mean": 0.59,
+   "median_span_share_interval": [
+    0.521,
+    0.653
+   ]
+  },
+  "runs_to_shuffled": 0.71,
+  "runs_below_every_shuffle": true
+ },
+ "prepared_by_small_plates": 8,
+ "prepared_by_small_plates_names": [
+  "Moses",
+  "Jews",
+  "Adam",
+  "Judah",
+  "Zenock",
+  "Solomon",
+  "Lemuelites",
+  "John"
+ ],
+ "introduced_in_dictation_presupposed_in_small_plates": 6,
+ "introduced_in_dictation_presupposed_in_small_plates_names": [
+  "Nephites",
+  "Israel",
+  "Satan",
+  "Zenos",
+  "Eden",
+  "Jeremiah"
+ ],
+ "figure_names": 30,
+ "figure_bins": 400,
+ "figure_bin_words": 670.0,
+ "typed_chars": 60,
+ "geography": {
+  "places": 35,
+  "place_pairs": 57,
+  "co_mention_verses": 76,
+  "pairs_within_two_weeks": 48,
+  "pairs_within_two_weeks_percent": 84.2,
+  "co_mention_verses_in_war_chapters": 20,
+  "co_mention_verses_in_war_chapters_percent": 26.3,
+  "pairs_named_together_twice_or_more": 23,
+  "of_those_within_two_weeks": 14,
+  "of_those_within_two_weeks_percent": 60.9,
+  "war_chapters_share_of_words_percent": 11.0,
+  "war_chapters": "Alma 43-62"
+ },
+ "bom_print_minus_bible": {
+  "local_percent": {
+   "difference": 0.7,
+   "interval": [
+    -5.4,
+    6.8
+   ],
+   "interval_excludes_zero": false
+  },
+  "long_range_percent": {
+   "difference": -1.6,
+   "interval": [
+    -9.7,
+    6.6
+   ],
+   "interval_excludes_zero": false
+  },
+  "long_gap_percent": {
+   "difference": -2.9,
+   "interval": [
+    -10.0,
+    4.0
+   ],
+   "interval_excludes_zero": false
+  },
+  "typed_first_percent": {
+   "difference": -0.1,
+   "interval": [
+    -5.6,
+    5.2
+   ],
+   "interval_excludes_zero": false
+  },
+  "median_span_share": {
+   "difference": -0.067,
+   "interval": [
+    -0.116,
+    0.043
+   ],
+   "interval_excludes_zero": false
+  }
+ },
+ "bootstrap": 2000,
+ "themes": {
+  "brass_plates": {
+   "mentions": 27,
+   "first_print": "1 Nephi 3:3",
+   "first_dictation": "Mosiah 1:3",
+   "books": 6,
+   "longest_gap_dictation": 56946,
+   "span_print_share": 0.798
+  },
+  "sword_of_laban": {
+   "mentions": 4,
+   "first_print": "2 Nephi 5:14",
+   "first_dictation": "Mosiah 1:16",
+   "books": 4,
+   "longest_gap_dictation": 229645,
+   "span_print_share": 0.141
+  },
+  "director": {
+   "mentions": 14,
+   "first_print": "1 Nephi 16:10",
+   "first_dictation": "Mosiah 1:16",
+   "books": 4,
+   "longest_gap_dictation": 133495,
+   "span_print_share": 0.5
+  },
+  "interpreters": {
+   "mentions": 9,
+   "first_print": "Mosiah 8:13",
+   "first_dictation": "Mosiah 8:13",
+   "books": 3,
+   "longest_gap_dictation": 99308,
+   "span_print_share": 0.641
+  },
+  "twenty_four_plates": {
+   "mentions": 3,
+   "first_print": "Mosiah 8:9",
+   "first_dictation": "Mosiah 8:9",
+   "books": 3,
+   "longest_gap_dictation": 96201,
+   "span_print_share": 0.628
+  },
+  "title_of_liberty": {
+   "mentions": 3,
+   "first_print": "Alma 46:13",
+   "first_dictation": "Alma 46:13",
+   "books": 1,
+   "longest_gap_dictation": 6896,
+   "span_print_share": 0.03
+  },
+  "narrow_neck": {
+   "mentions": 7,
+   "first_print": "Alma 22:32",
+   "first_dictation": "Alma 22:32",
+   "books": 3,
+   "longest_gap_dictation": 53394,
+   "span_print_share": 0.467
+  },
+  "the_twelve": {
+   "mentions": 18,
+   "first_print": "1 Nephi 11:34",
+   "first_dictation": "3 Nephi 12:1",
+   "books": 4,
+   "longest_gap_dictation": 23489,
+   "span_print_share": 0.942
+  },
+  "three_disciples": {
+   "mentions": 4,
+   "first_print": "3 Nephi 28:12",
+   "first_dictation": "3 Nephi 28:12",
+   "books": 3,
+   "longest_gap_dictation": 21882,
+   "span_print_share": 0.093
+  },
+  "stripling_warriors": {
+   "mentions": 2,
+   "first_print": "Alma 53:22",
+   "first_dictation": "Alma 53:22",
+   "books": 1,
+   "longest_gap_dictation": 4371,
+   "span_print_share": 0.016
+  },
+  "secret_combinations": {
+   "mentions": 18,
+   "first_print": "2 Nephi 9:9",
+   "first_dictation": "Alma 37:30",
+   "books": 6,
+   "longest_gap_dictation": 42521,
+   "span_print_share": 0.841
+  },
+  "abominable_church": {
+   "mentions": 13,
+   "first_print": "1 Nephi 13:6",
+   "first_dictation": "1 Nephi 13:6",
+   "books": 2,
+   "longest_gap_dictation": 18116,
+   "span_print_share": 0.148
+  },
+  "law_of_moses": {
+   "mentions": 33,
+   "first_print": "1 Nephi 4:15",
+   "first_dictation": "Mosiah 2:3",
+   "books": 10,
+   "longest_gap_dictation": 55042,
+   "span_print_share": 0.946
+  },
+  "baptism": {
+   "mentions": 112,
+   "first_print": "1 Nephi 10:9",
+   "first_dictation": "Mosiah 18:10",
+   "books": 10,
+   "longest_gap_dictation": 20686,
+   "span_print_share": 0.962
+  },
+  "infant_baptism": {
+   "mentions": 8,
+   "first_print": "Moroni 8:5",
+   "first_dictation": "Moroni 8:5",
+   "books": 1,
+   "longest_gap_dictation": 209,
+   "span_print_share": 0.002
+  },
+  "holy_ghost": {
+   "mentions": 85,
+   "first_print": "1 Nephi 10:11",
+   "first_dictation": "Alma 7:10",
+   "books": 9,
+   "longest_gap_dictation": 64027,
+   "span_print_share": 0.967
+  },
+  "resurrection": {
+   "mentions": 56,
+   "first_print": "2 Nephi 2:8",
+   "first_dictation": "Mosiah 13:35",
+   "books": 8,
+   "longest_gap_dictation": 48221,
+   "span_print_share": 0.886
+  },
+  "atonement": {
+   "mentions": 31,
+   "first_print": "2 Nephi 2:10",
+   "first_dictation": "Mosiah 3:11",
+   "books": 5,
+   "longest_gap_dictation": 110007,
+   "span_print_share": 0.889
+  },
+  "fall": {
+   "mentions": 14,
+   "first_print": "2 Nephi 2:4",
+   "first_dictation": "Mosiah 3:19",
+   "books": 6,
+   "longest_gap_dictation": 51417,
+   "span_print_share": 0.825
+  },
+  "plan": {
+   "mentions": 26,
+   "first_print": "2 Nephi 9:13",
+   "first_dictation": "Alma 12:25",
+   "books": 5,
+   "longest_gap_dictation": 96655,
+   "span_print_share": 0.638
+  },
+  "holy_order": {
+   "mentions": 18,
+   "first_print": "2 Nephi 6:2",
+   "first_dictation": "Alma 4:20",
+   "books": 3,
+   "longest_gap_dictation": 92120,
+   "span_print_share": 0.84
+  },
+  "seer": {
+   "mentions": 10,
+   "first_print": "2 Nephi 3:6",
+   "first_dictation": "Mosiah 8:13",
+   "books": 2,
+   "longest_gap_dictation": 198722,
+   "span_print_share": 0.256
+  }
+ },
+ "infant_baptism_verses": "Moroni 8:5 Moroni 8:9 Moroni 8:10 Moroni 8:11 Moroni 8:12 Moroni 8:13 Moroni 8:14 Moroni 8:20",
+ "twelve_first_print_book": "1 Nephi"
+}

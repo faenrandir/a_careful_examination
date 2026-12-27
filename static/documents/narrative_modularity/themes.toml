@@ -1,0 +1,136 @@
+# Themes, doctrines, and objects of the Book of Mormon that are not proper names (hand-made input,
+# 27 December 2026). Each pattern is a case-insensitive regular expression matched against each
+# verse of the 1830-derived Project Gutenberg text; a verse counts once however many matches it has.
+# The proper names are found by rule in modularity.py and are not listed here.
+
+[[theme]]
+id = "brass_plates"
+label = "The plates of brass"
+kind = "object"
+pattern = '\bplates of brass\b|\bbrass plates\b'
+
+[[theme]]
+id = "sword_of_laban"
+label = "The sword of Laban"
+kind = "object"
+pattern = '\bsword of laban\b'
+
+[[theme]]
+id = "director"
+label = "The ball or director (Liahona)"
+kind = "object"
+pattern = '\bliahona\b|\bdirector\b|\b(?:the|this|or) compass\b|\bround ball\b|\bthe ball\b'
+
+[[theme]]
+id = "interpreters"
+label = "The interpreters"
+kind = "object"
+pattern = '\binterpreters\b|\btwo stones (?:which|will)\b'
+
+[[theme]]
+id = "twenty_four_plates"
+label = "The twenty-four gold plates"
+kind = "object"
+pattern = '\btwenty and four plates\b|\btwenty-four plates\b'
+
+[[theme]]
+id = "title_of_liberty"
+label = "The title of liberty"
+kind = "object"
+pattern = '\btitle of liberty\b'
+
+[[theme]]
+id = "narrow_neck"
+label = "The narrow neck or pass"
+kind = "place"
+pattern = '\bnarrow neck\b|\bsmall neck\b|\bnarrow pass\b|\bnarrow passage\b'
+
+[[theme]]
+id = "the_twelve"
+label = "The twelve disciples or apostles"
+kind = "group"
+pattern = '\bthe twelve\b|\btwelve disciples\b|\btwelve apostles\b|\btwelve whom\b'
+
+[[theme]]
+id = "three_disciples"
+label = "The three disciples who would not die"
+kind = "group"
+pattern = '\bthree disciples\b|\bthe three who\b|\bthe three which\b'
+
+[[theme]]
+id = "stripling_warriors"
+label = "The stripling soldiers (the word \"stripling\")"
+kind = "group"
+pattern = '\bstripling\b'
+
+[[theme]]
+id = "secret_combinations"
+label = "Secret combinations"
+kind = "theme"
+pattern = '\bsecret combination'
+
+[[theme]]
+id = "abominable_church"
+label = "The great and abominable church"
+kind = "theme"
+pattern = '\bgreat and abominable\b|\bchurch of the devil\b'
+
+[[theme]]
+id = "law_of_moses"
+label = "The law of Moses"
+kind = "doctrine"
+pattern = '\blaw of moses\b'
+
+[[theme]]
+id = "baptism"
+label = "Baptism"
+kind = "doctrine"
+pattern = '\bbaptiz|\bbaptism'
+
+[[theme]]
+id = "infant_baptism"
+label = "Baptism of little children"
+kind = "doctrine"
+pattern = '(?:baptiz|baptism)\w*\W+(?:\w+\W+){0,8}little children|little children\W+(?:\w+\W+){0,8}(?:baptiz|baptism)'
+
+[[theme]]
+id = "holy_ghost"
+label = "The Holy Ghost"
+kind = "doctrine"
+pattern = '\bholy ghost\b'
+
+[[theme]]
+id = "resurrection"
+label = "The resurrection"
+kind = "doctrine"
+pattern = '\bresurrection\b'
+
+[[theme]]
+id = "atonement"
+label = "The atonement"
+kind = "doctrine"
+pattern = '\batonement\b|\batone\b|\batoneth\b'
+
+[[theme]]
+id = "fall"
+label = "The fall of Adam"
+kind = "doctrine"
+pattern = '\bfall of adam\b|\bfall of man\b|\badam fell\b|\b(?:from|since|by|because of|reason of) the fall\b(?! (?:of it|thereof))|\bthe fall (?:came|had)\b'
+
+[[theme]]
+id = "plan"
+label = "The plan of salvation, redemption, or happiness"
+kind = "doctrine"
+pattern = '\bplan of (?:salvation|redemption|happiness|mercy|deliverance|our god)\b|\bgreat plan\b'
+
+[[theme]]
+id = "holy_order"
+label = "The high priesthood and holy order"
+kind = "doctrine"
+pattern = '\bholy order\b|\bhigh priesthood\b'
+
+[[theme]]
+id = "seer"
+label = "Seers"
+kind = "doctrine"
+pattern = '\bseers?\b'

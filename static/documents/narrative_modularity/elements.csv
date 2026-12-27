@@ -1,0 +1,849 @@
+text,name,place,mentions,span_share_print,longest_gap_print,first_print,typed_first_print,span_share_dictation,longest_gap_dictation,first_dictation,typed_first_dictation
+bom,Aaron,False,47,0.6342,71313,Mosiah 27:34,True,0.6342,71313,Mosiah 27:34,True
+bom,Abinadi,False,32,0.5834,103140,Mosiah 11:20,True,0.5834,103140,Mosiah 11:20,True
+bom,Abraham,False,27,0.9464,40917,1 Nephi 6:4,True,0.9324,40917,Mosiah 7:19,True
+bom,Adam,False,25,0.9791,48909,1 Nephi 5:11,True,0.8638,48909,Mosiah 3:11,False
+bom,Ahah,False,4,0.0405,10781,Ether 1:9,True,0.0405,10781,Ether 1:9,True
+bom,Ahaz,False,5,0.0178,4460,2 Nephi 17:1,True,0.0178,4460,2 Nephi 17:1,True
+bom,Akish,False,17,0.0287,6040,Ether 8:10,True,0.0287,6040,Ether 8:10,True
+bom,Alma,False,221,0.6425,46478,Mosiah 17:2,True,0.6425,46478,Mosiah 17:2,True
+bom,Amaleki,False,6,0.033,7452,Omni 1:12,True,0.9721,258444,Mosiah 7:6,True
+bom,Amalekites,False,15,0.107,19209,Alma 21:2,True,0.107,19209,Alma 21:2,True
+bom,Amalickiah,False,55,0.0905,10997,Alma 46:3,True,0.0905,10997,Alma 46:3,True
+bom,Amalickiahites,False,4,0.0136,3271,Alma 46:28,True,0.0136,3271,Alma 46:28,True
+bom,Amlici,False,13,0.0043,600,Alma 2:1,True,0.0043,600,Alma 2:1,True
+bom,Amlicites,False,21,0.0068,338,Alma 2:11,True,0.0068,338,Alma 2:11,True
+bom,Ammaron,False,7,0.0143,2261,4 Nephi 1:47,True,0.0143,2261,4 Nephi 1:47,True
+bom,Ammon,False,154,0.797,66823,2 Nephi 21:14,True,0.8825,66823,Mosiah 7:3,True
+bom,Ammonihah,True,25,0.3004,30622,Alma 8:6,True,0.3004,30622,Alma 8:6,True
+bom,Ammoron,False,20,0.0634,4184,Alma 52:3,True,0.0634,4184,Alma 52:3,True
+bom,Amnigaddah,False,3,0.0384,10254,Ether 1:14,True,0.0384,10254,Ether 1:14,True
+bom,Amos,False,3,0.004,991,4 Nephi 1:19,True,0.004,991,4 Nephi 1:19,True
+bom,Amulek,False,62,0.5497,66015,Alma 8:21,True,0.5497,66015,Alma 8:21,True
+bom,Amulon,False,18,0.1536,34172,Mosiah 23:31,True,0.1536,34172,Mosiah 23:31,True
+bom,Amulonites,False,6,0.0184,3291,Alma 21:3,False,0.0184,3291,Alma 21:3,False
+bom,Anti-Nephi-Lehi,False,11,0.0887,18824,Alma 24:1,True,0.0887,18824,Alma 24:1,True
+bom,Antionum,True,5,0.376,85523,Alma 31:3,True,0.376,85523,Alma 31:3,True
+bom,Antiparah,True,8,0.0067,989,Alma 56:14,True,0.0067,989,Alma 56:14,True
+bom,Antipas,True,3,0.0004,76,Alma 47:7,True,0.0004,76,Alma 47:7,True
+bom,Antipus,False,16,0.0068,417,Alma 56:9,True,0.0068,417,Alma 56:9,True
+bom,Assyria,False,8,0.0106,1284,2 Nephi 17:17,True,0.0106,1284,2 Nephi 17:17,True
+bom,Assyrian,False,3,0.0102,2201,2 Nephi 20:5,False,0.0102,2201,2 Nephi 20:5,False
+bom,Babylon,False,11,0.2464,21059,1 Nephi 1:13,False,0.2464,21059,1 Nephi 1:13,False
+bom,Benjamin,False,30,0.4581,91454,Omni 1:23,True,0.9999,144814,Mosiah 1:1,True
+bom,Bible,False,4,0.0014,237,2 Nephi 29:3,False,0.0014,237,2 Nephi 29:3,False
+bom,Bountiful,True,31,0.7418,112359,1 Nephi 17:5,True,0.5796,69010,Alma 22:29,True
+bom,Cezoram,False,3,0.0108,2664,Helaman 5:1,True,0.0108,2664,Helaman 5:1,True
+bom,Chemish,False,3,0.0003,69,Omni 1:8,True,0.0003,69,Omni 1:8,True
+bom,Christians,False,4,0.0124,3165,Alma 46:13,True,0.0124,3165,Alma 46:13,True
+bom,Cohor,False,5,0.0282,7316,Ether 7:15,True,0.0282,7316,Ether 7:15,True
+bom,Com,False,12,0.0393,8438,Ether 1:12,True,0.0393,8438,Ether 1:12,True
+bom,Corianton,False,3,0.1635,24044,Alma 31:7,True,0.1635,24044,Alma 31:7,True
+bom,Coriantor,False,6,0.0421,11088,Ether 1:6,True,0.0421,11088,Ether 1:6,True
+bom,Coriantum,False,9,0.0384,8254,Ether 1:13,True,0.0384,8254,Ether 1:13,True
+bom,Coriantumr,False,61,0.7278,118112,Omni 1:21,True,0.5581,72755,Helaman 1:15,True
+bom,Corihor,False,10,0.0352,7549,Ether 7:3,True,0.0352,7549,Ether 7:3,True
+bom,Corom,False,4,0.0365,9698,Ether 1:19,True,0.0365,9698,Ether 1:19,True
+bom,Cumeni,True,7,0.0114,1922,Alma 56:14,True,0.0114,1922,Alma 56:14,True
+bom,Cumorah,True,6,0.0051,950,Mormon 6:2,True,0.0051,950,Mormon 6:2,True
+bom,Damascus,False,3,0.0068,1289,2 Nephi 17:8,False,0.0068,1289,2 Nephi 17:8,False
+bom,David,False,7,0.7323,179747,2 Nephi 17:2,True,0.3274,71551,Mormon 2:5,True
+bom,Desolation,True,17,0.487,29471,Alma 16:11,True,0.487,29471,Alma 16:11,True
+bom,Eden,False,5,0.4687,82146,2 Nephi 2:19,False,0.6926,142000,Alma 12:21,True
+bom,Egypt,True,18,0.9471,110394,1 Nephi 5:14,True,0.8903,110394,Mosiah 7:19,True
+bom,Egyptians,False,8,0.7261,68946,1 Nephi 1:2,False,0.8133,73209,Mosiah 1:4,False
+bom,Emer,False,6,0.0309,7965,Ether 1:28,True,0.0309,7965,Ether 1:28,True
+bom,Enos,False,8,0.0046,479,Jacob 7:27,True,0.0046,479,Jacob 7:27,True
+bom,Ephraim,False,9,0.7864,207081,2 Nephi 17:2,True,0.2252,57083,Ether 7:9,True
+bom,Ethem,False,5,0.0409,10837,Ether 1:8,True,0.0409,10837,Ether 1:8,True
+bom,Ether,False,18,0.0619,11240,Ether 1:2,True,0.0619,11240,Ether 1:2,True
+bom,Eve,False,3,0.0865,23065,1 Nephi 5:11,True,0.0865,23065,1 Nephi 5:11,True
+bom,Gadianton,False,28,0.1922,27422,Helaman 2:4,False,0.1922,27422,Helaman 2:4,False
+bom,Gentiles,False,108,0.9333,165951,1 Nephi 10:11,False,0.3791,17836,3 Nephi 15:22,False
+bom,Gid,True,15,0.0829,11973,Alma 51:26,True,0.0829,11973,Alma 51:26,True
+bom,Giddianhi,False,12,0.0062,1007,3 Nephi 3:9,True,0.0062,1007,3 Nephi 3:9,True
+bom,Gideon,True,29,0.4246,42106,Mosiah 19:4,True,0.4246,42106,Mosiah 19:4,True
+bom,Gidgiddoni,False,9,0.0118,1469,3 Nephi 3:18,True,0.0118,1469,3 Nephi 3:18,True
+bom,Gilgal,True,5,0.1679,26663,3 Nephi 9:6,True,0.1679,26663,3 Nephi 9:6,True
+bom,Hearthom,False,4,0.0382,10167,Ether 1:16,True,0.0382,10167,Ether 1:16,True
+bom,Helam,True,14,0.1683,35355,Mosiah 18:12,False,0.1683,35355,Mosiah 18:12,False
+bom,Helaman,False,62,0.5113,72236,Mosiah 1:2,True,0.5113,72236,Mosiah 1:2,True
+bom,Heth,False,9,0.0383,6296,Ether 1:16,True,0.0383,6296,Ether 1:16,True
+bom,Himni,False,6,0.1643,33770,Mosiah 27:34,True,0.1643,33770,Mosiah 27:34,True
+bom,Isaac,False,13,0.8918,40917,1 Nephi 6:4,True,0.9324,40917,Mosiah 7:19,True
+bom,Isaiah,False,22,0.8512,111343,1 Nephi 15:20,False,0.861,111343,Mosiah 14:1,False
+bom,Ishmael,True,34,0.5589,72433,1 Nephi 7:2,True,0.729,117881,Alma 3:7,True
+bom,Ishmaelites,False,5,0.6748,106626,Jacob 1:13,False,0.601,86914,Alma 47:35,False
+bom,Israel,False,186,0.9825,80156,1 Nephi 5:9,False,0.9672,80156,Mosiah 7:19,True
+bom,Jacob,False,93,0.8933,28451,1 Nephi 5:14,True,0.9684,28511,Mosiah 7:19,True
+bom,Jacobites,False,4,0.6746,179489,Jacob 1:13,True,0.3284,86961,4 Nephi 1:36,True
+bom,Jared,False,64,0.0608,4132,Ether 1:32,True,0.0608,4132,Ether 1:32,True
+bom,Jarom,False,3,0.0027,658,Jarom 1:1,True,0.0027,658,Jarom 1:1,True
+bom,Jeremiah,False,4,0.8194,188910,1 Nephi 5:13,False,0.2932,48269,Helaman 8:20,True
+bom,Jershon,True,20,0.0736,8081,Alma 27:22,True,0.0736,8081,Alma 27:22,True
+bom,Jerusalem,True,147,0.9987,24035,1 Nephi 1:4,True,0.9929,24035,Mosiah 1:6,True
+bom,Jew,False,8,0.161,23276,1 Nephi 13:23,False,0.161,23276,1 Nephi 13:23,False
+bom,Jews,False,59,0.9148,104258,1 Nephi 1:2,True,0.8251,104258,Alma 11:4,False
+bom,John,False,3,0.8796,217637,1 Nephi 14:27,True,0.1857,32186,3 Nephi 28:6,False
+bom,Jordan,True,4,0.8645,197421,1 Nephi 10:9,True,0.2613,36213,Mormon 5:3,True
+bom,Joseph,False,35,0.9476,50620,1 Nephi 5:14,True,0.8282,50620,Alma 3:6,True
+bom,Josephites,False,4,0.6746,179489,Jacob 1:13,True,0.3284,86961,4 Nephi 1:36,True
+bom,Judah,False,18,0.8543,162164,1 Nephi 1:4,True,0.3932,38938,3 Nephi 24:4,False
+bom,Judea,True,5,0.0086,1478,Alma 56:9,True,0.0086,1478,Alma 56:9,True
+bom,Kib,False,5,0.0208,5359,Ether 1:31,True,0.0208,5359,Ether 1:31,True
+bom,Kim,False,3,0.0357,9539,Ether 1:21,True,0.0357,9539,Ether 1:21,True
+bom,Kish,False,4,0.0367,9760,Ether 1:18,True,0.0367,9760,Ether 1:18,True
+bom,Kishkumen,False,14,0.111,22241,Helaman 1:9,False,0.111,22241,Helaman 1:9,False
+bom,Korihor,False,12,0.0084,680,Alma 30:12,True,0.0084,680,Alma 30:12,True
+bom,Laban,False,40,0.25,23908,1 Nephi 3:3,True,0.996,200448,Mosiah 1:16,True
+bom,Lachoneus,False,14,0.0247,2790,3 Nephi 1:1,True,0.0247,2790,3 Nephi 1:1,True
+bom,Laman,False,49,0.7968,45872,1 Nephi 2:5,True,0.8284,54295,Mosiah 7:21,True
+bom,Lamanite,False,14,0.244,26998,Alma 54:2,True,0.244,26998,Alma 54:2,True
+bom,Lamanites,False,582,0.8796,24002,2 Nephi 5:14,True,0.9986,32186,Mosiah 1:5,True
+bom,Lamoni,False,39,0.0346,2579,Alma 17:21,True,0.0346,2579,Alma 17:21,True
+bom,Lebanon,False,4,0.0433,5071,2 Nephi 12:13,False,0.0433,5071,2 Nephi 12:13,False
+bom,Lehi,False,94,0.9634,24832,1 Nephi 1:4,True,0.9876,24832,Mosiah 1:4,True
+bom,Lehi-Nephi,True,6,0.0106,1829,Mosiah 7:1,True,0.0106,1829,Mosiah 7:1,True
+bom,Lehonti,False,7,0.0015,138,Alma 47:10,True,0.0015,138,Alma 47:10,True
+bom,Lemuel,False,29,0.5742,72433,1 Nephi 2:5,True,0.729,113794,Alma 3:7,True
+bom,Lemuelites,False,5,0.6748,106626,Jacob 1:13,True,0.601,86914,Alma 47:35,False
+bom,Levi,False,5,0.0975,16399,3 Nephi 24:3,True,0.0975,16399,3 Nephi 24:3,True
+bom,Lib,False,13,0.0542,9820,Ether 1:17,True,0.0542,9820,Ether 1:17,True
+bom,Limhi,False,50,0.6961,90208,Mosiah 7:9,True,0.6961,90208,Mosiah 7:9,True
+bom,Manti,True,21,0.2946,25511,Alma 1:15,True,0.2946,25511,Alma 1:15,True
+bom,Melchizedek,False,4,0.0006,82,Alma 13:14,True,0.0006,82,Alma 13:14,True
+bom,Melek,True,6,0.1849,31271,Alma 8:3,True,0.1849,31271,Alma 8:3,True
+bom,Middoni,True,15,0.017,2227,Alma 20:2,True,0.017,2227,Alma 20:2,True
+bom,Morianton,True,19,0.3337,66508,Alma 50:25,True,0.3337,66508,Alma 50:25,True
+bom,Mormon,False,32,0.7373,82740,Words of Mormon 1:1,True,0.933,82740,Mosiah 18:4,True
+bom,Moron,True,11,0.0537,5605,Ether 1:7,True,0.0537,5605,Ether 1:7,True
+bom,Moroni,False,187,0.745,87661,Words of Mormon 1:1,True,0.672,68144,Alma 43:16,True
+bom,Moronihah,False,18,0.2144,26707,Alma 62:43,True,0.2144,26707,Alma 62:43,True
+bom,Moses,False,63,0.9481,40907,1 Nephi 4:2,True,0.9869,40907,Mosiah 2:3,False
+bom,Mosiah,False,72,0.6808,41984,Omni 1:12,True,0.9952,85297,Mosiah 1:2,True
+bom,Mulek,True,16,0.3811,74498,Mosiah 25:2,True,0.3811,74498,Mosiah 25:2,True
+bom,Nehor,False,10,0.5643,118132,Alma 1:15,True,0.5643,118132,Alma 1:15,True
+bom,Nehors,False,3,0.0446,7054,Alma 16:11,True,0.0446,7054,Alma 16:11,True
+bom,Nephi,False,405,0.9593,10268,1 Nephi 1:1,True,0.9978,10875,Mosiah 1:6,True
+bom,Nephihah,True,20,0.2942,55760,Alma 4:17,True,0.2942,55760,Alma 4:17,True
+bom,Nephite,False,10,0.568,71042,Alma 8:20,True,0.568,71042,Alma 8:20,True
+bom,Nephites,False,309,0.7983,22803,2 Nephi 29:12,False,0.969,53905,Mosiah 7:15,True
+bom,Nimrod,True,3,0.0204,5315,Ether 2:1,True,0.0204,5315,Ether 2:1,True
+bom,Noah,False,42,0.6579,64113,Mosiah 7:9,True,0.6579,64113,Mosiah 7:9,True
+bom,Omer,False,12,0.0298,6243,Ether 1:29,True,0.0298,6243,Ether 1:29,True
+bom,Omner,False,8,0.2657,33770,Mosiah 27:34,True,0.2657,33770,Mosiah 27:34,True
+bom,Orihah,False,5,0.0199,4811,Ether 1:32,True,0.0199,4811,Ether 1:32,True
+bom,Pachus,False,4,0.0005,66,Alma 62:6,True,0.0005,66,Alma 62:6,True
+bom,Pacumeni,False,4,0.0028,401,Helaman 1:3,True,0.0028,401,Helaman 1:3,True
+bom,Pahoran,False,32,0.0735,11706,Alma 50:40,True,0.0735,11706,Alma 50:40,True
+bom,Philistines,False,3,0.0211,4029,2 Nephi 12:6,True,0.0211,4029,2 Nephi 12:6,True
+bom,Remaliah,False,5,0.003,546,2 Nephi 17:1,True,0.003,546,2 Nephi 17:1,True
+bom,Rezin,False,5,0.0058,748,2 Nephi 17:1,True,0.0058,748,2 Nephi 17:1,True
+bom,Riplakish,False,6,0.035,9063,Ether 1:23,True,0.035,9063,Ether 1:23,True
+bom,Sam,False,10,0.3783,71403,1 Nephi 2:5,True,0.7328,166153,Alma 3:6,True
+bom,Samaria,False,6,0.0068,744,2 Nephi 17:9,True,0.0068,744,2 Nephi 17:9,True
+bom,Samuel,False,16,0.1369,12600,Helaman 13:2,True,0.1369,12600,Helaman 13:2,True
+bom,Sariah,False,4,0.0202,3049,1 Nephi 2:5,True,0.0202,3049,1 Nephi 2:5,True
+bom,Satan,False,26,0.9488,56451,1 Nephi 13:29,False,0.7888,43544,Alma 8:9,True
+bom,Sebus,True,5,0.0126,2262,Alma 17:26,True,0.0126,2262,Alma 17:26,True
+bom,Seezoram,False,3,0.0005,122,Helaman 9:23,True,0.0005,122,Helaman 9:23,True
+bom,Seth,False,3,0.0403,10751,Ether 1:10,True,0.0403,10751,Ether 1:10,True
+bom,Shared,False,11,0.002,155,Ether 13:23,False,0.002,155,Ether 13:23,False
+bom,Shem,True,3,0.0141,3722,Mormon 2:20,True,0.0141,3722,Mormon 2:20,True
+bom,Shemlon,True,6,0.1952,38732,Mosiah 10:7,True,0.1952,38732,Mosiah 10:7,True
+bom,Sherrizah,False,3,0.0013,278,Moroni 9:7,True,0.0013,278,Moroni 9:7,True
+bom,Shez,False,6,0.0339,8929,Ether 1:24,True,0.0339,8929,Ether 1:24,True
+bom,Shiblom,False,5,0.0564,14843,Mormon 6:14,False,0.0564,14843,Mormon 6:14,False
+bom,Shilom,True,14,0.2081,38732,Mosiah 7:5,True,0.2081,38732,Mosiah 7:5,True
+bom,Shim,True,3,0.0645,13635,Mormon 1:3,True,0.0645,13635,Mormon 1:3,True
+bom,Shiz,False,23,0.0065,274,Ether 14:17,True,0.0065,274,Ether 14:17,True
+bom,Shule,False,19,0.0232,5500,Ether 1:30,True,0.0232,5500,Ether 1:30,True
+bom,Sidom,True,7,0.0022,197,Alma 15:1,True,0.0022,197,Alma 15:1,True
+bom,Sidon,True,28,0.5028,61806,Alma 2:15,True,0.5028,61806,Alma 2:15,True
+bom,Solomon,False,5,0.7022,162562,2 Nephi 5:16,True,0.3917,79598,3 Nephi 13:29,False
+bom,Syria,False,5,0.0008,71,2 Nephi 17:1,True,0.0008,71,2 Nephi 17:1,True
+bom,Teancum,False,32,0.2725,55250,Alma 50:35,True,0.2725,55250,Alma 50:35,True
+bom,Teomner,False,4,0.0012,148,Alma 58:16,True,0.0012,148,Alma 58:16,True
+bom,Zarahemla,True,139,0.7014,19777,Omni 1:12,True,0.9964,79802,Mosiah 1:1,True
+bom,Zedekiah,False,7,0.836,124869,1 Nephi 1:4,True,0.5328,61714,Helaman 6:10,True
+bom,Zeezrom,False,27,0.2904,32133,Alma 10:31,True,0.2904,32133,Alma 10:31,True
+bom,Zemnarihah,False,4,0.0013,182,3 Nephi 4:17,True,0.0013,182,3 Nephi 4:17,True
+bom,Zeniff,False,8,0.0666,13805,Mosiah 7:9,True,0.0666,13805,Mosiah 7:9,True
+bom,Zenock,False,5,0.7258,122415,1 Nephi 19:10,True,0.542,73287,Alma 33:15,False
+bom,Zenos,False,12,0.7258,81336,1 Nephi 19:10,False,0.6957,73287,Alma 33:3,True
+bom,Zerahemnah,False,13,0.0116,1001,Alma 43:5,True,0.0116,1001,Alma 43:5,True
+bom,Zion,False,41,0.9537,137129,1 Nephi 13:37,False,0.8863,137129,Mosiah 12:21,False
+bom,Zoram,False,10,0.6265,89101,1 Nephi 4:35,True,0.6666,99810,Alma 16:5,True
+bom,Zoramites,False,32,0.6746,84708,Jacob 1:13,True,0.683,86961,Alma 30:59,True
+bible,Aaron,,295,0.5652,18482,Exodus 4:14,True,,,,
+bible,Abarim,,4,0.1196,29444,Numbers 27:12,True,,,,
+bible,Abdon,,3,0.049,14253,Joshua 21:30,True,,,,
+bible,Abel,,9,0.8148,199210,Genesis 4:2,True,,,,
+bible,Abelmeholah,,3,0.2804,65382,Judges 7:22,False,,,,
+bible,Abiathar,,24,0.1079,6965,1 Samuel 22:20,True,,,,
+bible,Abib,,4,0.3221,76418,Exodus 13:4,False,,,,
+bible,Abidan,,5,0.0351,5923,Numbers 1:11,True,,,,
+bible,Abiezer,,4,0.2505,60161,Joshua 17:2,True,,,,
+bible,Abigail,,14,0.0647,11989,1 Samuel 25:3,True,,,,
+bible,Abihu,,9,0.2679,22511,Exodus 6:23,True,,,,
+bible,Abijam,,4,0.0007,147,1 Kings 14:31,True,,,,
+bible,Abimelech,,60,0.7486,165650,Genesis 20:2,True,,,,
+bible,Abinadab,,7,0.156,20814,1 Samuel 7:1,True,,,,
+bible,Abinoam,,4,0.0031,434,Judges 4:6,True,,,,
+bible,Abiram,,8,0.5151,123238,Numbers 16:1,True,,,,
+bible,Abishag,,5,0.0072,1623,1 Kings 1:3,True,,,,
+bible,Abishai,,19,0.0795,5726,1 Samuel 26:6,True,,,,
+bible,Abner,,51,0.1289,19184,1 Samuel 14:50,True,,,,
+bible,Abraham,,140,0.9284,87995,Genesis 17:5,True,,,,
+bible,Abram,,48,0.0094,298,Genesis 11:26,True,,,,
+bible,Absalom,,86,0.0734,7034,2 Samuel 3:3,True,,,,
+bible,Achan,,6,0.0431,11778,Joshua 7:1,True,,,,
+bible,Achbor,,4,0.8976,261756,Genesis 36:38,True,,,,
+bible,Achish,,20,0.107,24897,1 Samuel 21:10,True,,,,
+bible,Achor,,3,0.0214,6154,Joshua 7:24,True,,,,
+bible,Achsah,,4,0.0265,7696,Joshua 15:16,True,,,,
+bible,Achshaph,,3,0.0193,4502,Joshua 11:1,True,,,,
+bible,Achzib,,3,0.0272,5545,Joshua 15:44,True,,,,
+bible,Adah,,8,0.0807,23165,Genesis 4:19,True,,,,
+bible,Adam,,18,0.541,152125,Genesis 2:19,True,,,,
+bible,Admah,,4,0.5037,144954,Genesis 10:19,False,,,,
+bible,Adonibezek,,3,0.0001,20,Judges 1:5,False,,,,
+bible,Adonijah,,23,0.0733,19120,2 Samuel 3:4,True,,,,
+bible,Adullam,,4,0.2586,46382,Joshua 12:15,True,,,,
+bible,Adullamite,,3,0.0017,251,Genesis 38:1,True,,,,
+bible,Agag,,6,0.3122,90361,Numbers 24:7,True,,,,
+bible,Ahab,,67,0.0904,9389,1 Kings 16:28,True,,,,
+bible,Ahaz,,17,0.0238,2689,2 Kings 15:38,True,,,,
+bible,Ahaziah,,20,0.0441,6672,1 Kings 22:40,True,,,,
+bible,Ahiah,,3,0.1386,39959,1 Samuel 14:3,True,,,,
+bible,Ahiezer,,5,0.0351,5974,Numbers 1:12,True,,,,
+bible,Ahijah,,13,0.069,9509,1 Kings 11:29,True,,,,
+bible,Ahikam,,3,0.0106,2997,2 Kings 22:12,True,,,,
+bible,Ahilud,,4,0.065,11402,2 Samuel 8:16,True,,,,
+bible,Ahimaaz,,12,0.1344,26161,1 Samuel 14:50,True,,,,
+bible,Ahiman,,3,0.2327,60182,Numbers 13:22,True,,,,
+bible,Ahimelech,,12,0.0475,6965,1 Samuel 21:1,True,,,,
+bible,Ahinoam,,6,0.0549,10518,1 Samuel 14:50,True,,,,
+bible,Ahira,,5,0.0352,6120,Numbers 1:15,True,,,,
+bible,Ahisamach,,3,0.0211,3907,Exodus 31:6,True,,,,
+bible,Ahithophel,,15,0.0291,6195,2 Samuel 15:12,True,,,,
+bible,Ahitub,,6,0.0742,12684,1 Samuel 14:3,True,,,,
+bible,Aholiab,,5,0.0211,3907,Exodus 31:6,True,,,,
+bible,Aholibamah,,6,0.0028,286,Genesis 36:2,True,,,,
+bible,Ai,,27,0.0182,2367,Joshua 7:2,True,,,,
+bible,Aiah,,4,0.0544,15738,2 Samuel 3:7,True,,,,
+bible,Aijalon,,4,0.1206,20819,Joshua 21:24,True,,,,
+bible,Ain,,4,0.1561,41847,Numbers 34:11,True,,,,
+bible,Amalek,,20,0.6942,66930,Genesis 36:12,True,,,,
+bible,Amalekite,,3,0.0045,1172,1 Samuel 30:13,True,,,,
+bible,Amalekites,,22,0.7367,100756,Genesis 14:7,True,,,,
+bible,Amasa,,10,0.0328,5561,2 Samuel 17:25,True,,,,
+bible,Amaziah,,14,0.006,449,2 Kings 12:21,True,,,,
+bible,Ammiel,,4,0.4398,120554,Numbers 13:12,True,,,,
+bible,Ammihud,,8,0.4682,105270,Numbers 1:10,True,,,,
+bible,Amminadab,,8,0.532,91556,Exodus 6:23,True,,,,
+bible,Ammishaddai,,5,0.0351,5974,Numbers 1:12,True,,,,
+bible,Ammon,,57,0.9538,104057,Genesis 19:38,True,,,,
+bible,Ammonite,,4,0.3279,57958,Deuteronomy 23:3,False,,,,
+bible,Ammonites,,4,0.4268,74704,Deuteronomy 2:20,True,,,,
+bible,Amnon,,20,0.0281,7051,2 Samuel 3:2,True,,,,
+bible,Amon,,6,0.0704,20380,1 Kings 22:26,True,,,,
+bible,Amorite,,9,0.5478,60339,Genesis 10:16,False,,,,
+bible,Amorites,,67,0.9584,52544,Genesis 14:7,True,,,,
+bible,Amoz,,3,0.0038,594,2 Kings 19:2,True,,,,
+bible,Amram,,5,0.2681,56042,Exodus 6:18,True,,,,
+bible,Anah,,7,0.002,255,Genesis 36:2,True,,,,
+bible,Anak,,8,0.2337,32157,Numbers 13:22,True,,,,
+bible,Anakims,,9,0.1321,29821,Deuteronomy 1:28,True,,,,
+bible,Aphek,,8,0.3881,43916,Joshua 12:18,True,,,,
+bible,Ar,,5,0.0518,14244,Numbers 21:15,False,,,,
+bible,Arad,,4,0.2096,40291,Numbers 21:1,True,,,,
+bible,Aram,,4,0.3826,103843,Genesis 10:22,True,,,,
+bible,Araunah,,7,0.0009,98,2 Samuel 24:16,False,,,,
+bible,Arba,,3,0.0148,3869,Joshua 14:15,True,,,,
+bible,Archite,,4,0.0046,700,2 Samuel 15:32,True,,,,
+bible,Argob,,5,0.5163,116136,Deuteronomy 3:4,True,,,,
+bible,Arnon,,21,0.5563,91735,Numbers 21:13,True,,,,
+bible,Aroer,,13,0.5218,35940,Numbers 32:34,True,,,,
+bible,Arphaxad,,6,0.0015,369,Genesis 10:22,True,,,,
+bible,Asa,,24,0.0286,6587,1 Kings 15:8,True,,,,
+bible,Asahel,,11,0.0635,17181,2 Samuel 2:18,True,,,,
+bible,Asenath,,3,0.0147,4162,Genesis 41:45,True,,,,
+bible,Ashdod,,9,0.1219,31853,Joshua 11:22,True,,,,
+bible,Ashdothpisgah,,3,0.1225,34889,Deuteronomy 3:17,True,,,,
+bible,Asher,,31,0.7778,65437,Genesis 30:13,True,,,,
+bible,Ashtaroth,,10,0.2024,16999,Joshua 9:10,True,,,,
+bible,Ashtoreth,,3,0.117,33338,1 Kings 11:5,False,,,,
+bible,Askelon,,3,0.1603,25294,Judges 1:18,True,,,,
+bible,Asshur,,4,0.3874,112815,Genesis 10:11,True,,,,
+bible,Assyria,,42,0.9897,265119,Genesis 2:14,True,,,,
+bible,Ataroth,,4,0.1523,43497,Numbers 32:3,False,,,,
+bible,Athaliah,,7,0.0112,2566,2 Kings 8:26,True,,,,
+bible,Azariah,,10,0.1182,33418,1 Kings 4:2,True,,,,
+bible,Azekah,,4,0.1565,41297,Joshua 10:10,False,,,,
+bible,Azmon,,3,0.1419,41349,Numbers 34:4,False,,,,
+bible,Baal,,33,0.5876,80117,Numbers 22:41,True,,,,
+bible,Baalah,,4,0.0014,333,Joshua 15:9,True,,,,
+bible,Baalgad,,3,0.0028,432,Joshua 11:17,True,,,,
+bible,Baalim,,8,0.292,56767,Judges 2:11,True,,,,
+bible,Baalpeor,,3,0.0448,13022,Numbers 25:3,False,,,,
+bible,Baalzebub,,4,0.0018,403,2 Kings 1:2,False,,,,
+bible,Baalzephon,,3,0.265,77126,Exodus 14:2,True,,,,
+bible,Baanah,,6,0.0756,16675,2 Samuel 4:2,True,,,,
+bible,Baasha,,21,0.0553,9509,1 Kings 15:16,True,,,,
+bible,Babylon,,28,0.0275,3062,2 Kings 17:24,True,,,,
+bible,Bahurim,,5,0.0701,10263,2 Samuel 3:16,True,,,,
+bible,Balaam,,54,0.2021,23062,Numbers 22:5,True,,,,
+bible,Balak,,39,0.2396,56456,Numbers 22:2,True,,,,
+bible,Barak,,12,0.0033,253,Judges 4:6,True,,,,
+bible,Barzillai,,8,0.0299,4945,2 Samuel 17:27,True,,,,
+bible,Bashan,,30,0.5546,74288,Numbers 21:33,True,,,,
+bible,Bashemath,,6,0.0286,8050,Genesis 26:34,True,,,,
+bible,Bathsheba,,10,0.0541,12505,2 Samuel 11:3,True,,,,
+bible,Beeroth,,4,0.302,54799,Deuteronomy 10:6,True,,,,
+bible,Beerothite,,4,0.0584,16762,2 Samuel 4:2,True,,,,
+bible,Beersheba,,24,0.9471,134110,Genesis 21:14,True,,,,
+bible,Bela,,6,0.3852,93678,Genesis 14:2,True,,,,
+bible,Belial,,14,0.4309,52149,Deuteronomy 13:13,True,,,,
+bible,Benaiah,,19,0.0644,11341,2 Samuel 8:18,True,,,,
+bible,Benhadad,,22,0.07,8161,1 Kings 15:18,True,,,,
+bible,Benjamin,,99,0.8035,57550,Genesis 35:18,True,,,,
+bible,Benjamite,,7,0.2303,31502,Judges 3:15,True,,,,
+bible,Benjamites,,7,0.0794,12282,Judges 19:16,True,,,,
+bible,Beor,,8,0.5104,89946,Genesis 36:32,True,,,,
+bible,Beriah,,3,0.2924,85270,Genesis 46:17,True,,,,
+bible,Besor,,3,0.0013,356,1 Samuel 30:9,True,,,,
+bible,Betharabah,,3,0.0085,1669,Joshua 15:6,True,,,,
+bible,Bethaven,,4,0.1587,35898,Joshua 7:2,True,,,,
+bible,Bethel,,45,0.9683,135835,Genesis 12:8,True,,,,
+bible,Bethhoron,,9,0.306,47043,Joshua 10:10,False,,,,
+bible,Bethlehem,,18,0.7436,134593,Genesis 35:19,False,,,,
+bible,Bethlehemite,,4,0.107,28827,1 Samuel 16:1,True,,,,
+bible,Bethlehemjudah,,9,0.0684,15372,Judges 17:7,True,,,,
+bible,Bethpeor,,4,0.1213,23723,Deuteronomy 3:29,True,,,,
+bible,Bethshan,,3,0.0608,17712,1 Samuel 31:10,True,,,,
+bible,Bethshean,,4,0.2666,70804,Joshua 17:11,True,,,,
+bible,Bethshemesh,,14,0.3845,45549,Joshua 15:10,False,,,,
+bible,Bethuel,,9,0.0185,2526,Genesis 22:22,False,,,,
+bible,Bezaleel,,6,0.0213,3897,Exodus 31:2,True,,,,
+bible,Bezek,,3,0.0995,28997,Judges 1:4,True,,,,
+bible,Bezer,,3,0.136,38777,Deuteronomy 4:43,True,,,,
+bible,Bichri,,8,0.0025,233,2 Samuel 20:1,True,,,,
+bible,Bilhah,,9,0.0506,8465,Genesis 29:29,True,,,,
+bible,Boaz,,19,0.1867,52562,Ruth 2:1,True,,,,
+bible,Cain,,14,0.5724,166420,Genesis 4:1,True,,,,
+bible,Cainan,,5,0.0002,32,Genesis 5:9,True,,,,
+bible,Caleb,,27,0.3898,39674,Numbers 13:6,True,,,,
+bible,Canaan,,77,0.6486,31856,Genesis 9:18,True,,,,
+bible,Canaanite,,11,0.5483,49899,Genesis 12:6,True,,,,
+bible,Canaanites,,49,0.8496,65020,Genesis 10:18,True,,,,
+bible,Carmel,,14,0.4087,43670,Joshua 12:22,True,,,,
+bible,Carmelite,,4,0.072,18136,1 Samuel 30:5,True,,,,
+bible,Carmi,,5,0.4355,77199,Genesis 46:9,True,,,,
+bible,Chaldees,,11,0.9767,281636,Genesis 11:28,True,,,,
+bible,Chedorlaomer,,5,0.0014,206,Genesis 14:1,True,,,,
+bible,Chemosh,,5,0.5935,70076,Numbers 21:29,True,,,,
+bible,Cherethites,,7,0.0783,6766,1 Samuel 30:14,True,,,,
+bible,Chilion,,3,0.0075,2105,Ruth 1:2,True,,,,
+bible,Chimham,,3,0.0004,64,2 Samuel 19:37,True,,,,
+bible,Chinnereth,,4,0.1525,35912,Numbers 34:11,True,,,,
+bible,Cush,,3,0.0001,22,Genesis 10:6,True,,,,
+bible,Cushi,,5,0.0012,254,2 Samuel 18:21,True,,,,
+bible,Dagon,,6,0.0377,10847,Judges 16:23,False,,,,
+bible,Damascus,,16,0.9409,219965,Genesis 14:15,False,,,,
+bible,Dan,,51,0.9246,24621,Genesis 14:14,True,,,,
+bible,Danites,,3,0.0135,3593,Judges 13:2,True,,,,
+bible,Dathan,,7,0.0927,18613,Numbers 16:1,True,,,,
+bible,David,,553,0.3098,12221,Ruth 4:17,True,,,,
+bible,Debir,,11,0.0412,3815,Joshua 10:3,True,,,,
+bible,Deborah,,10,0.5291,153336,Genesis 35:8,True,,,,
+bible,Delilah,,6,0.0016,190,Judges 16:4,True,,,,
+bible,Deuel,,4,0.0347,7193,Numbers 1:14,True,,,,
+bible,Dibon,,5,0.1753,41343,Numbers 21:30,False,,,,
+bible,Dinah,,8,0.0479,9983,Genesis 30:21,True,,,,
+bible,Dishan,,3,0.0005,122,Genesis 36:21,True,,,,
+bible,Dishon,,4,0.0005,83,Genesis 36:21,True,,,,
+bible,Dodo,,3,0.1971,57025,Judges 10:1,True,,,,
+bible,Doeg,,4,0.0034,577,1 Samuel 21:7,True,,,,
+bible,Dor,,5,0.2807,70785,Joshua 11:2,True,,,,
+bible,Ebal,,6,0.4697,112532,Genesis 36:23,True,,,,
+bible,Ebed,,5,0.0009,122,Judges 9:26,True,,,,
+bible,Ebenezer,,3,0.0078,1547,1 Samuel 4:1,False,,,,
+bible,Eber,,8,0.3869,112353,Genesis 10:21,True,,,,
+bible,Eden,,7,0.9761,283235,Genesis 2:8,True,,,,
+bible,Edom,,42,0.9041,64991,Genesis 25:30,True,,,,
+bible,Edomite,,6,0.3709,67899,Deuteronomy 23:7,True,,,,
+bible,Edomites,,5,0.8549,228351,Genesis 36:9,True,,,,
+bible,Edrei,,8,0.1897,35140,Numbers 21:33,True,,,,
+bible,Eglon,,12,0.0475,9098,Joshua 10:3,True,,,,
+bible,Egypt,,334,0.9753,23757,Genesis 12:10,True,,,,
+bible,Egyptian,,16,0.8007,74686,Genesis 16:1,True,,,,
+bible,Egyptians,,69,0.9151,69429,Genesis 12:12,True,,,,
+bible,Ehud,,7,0.0017,161,Judges 3:15,True,,,,
+bible,Ekron,,15,0.3489,56387,Joshua 13:3,True,,,,
+bible,Elah,,13,0.8836,183626,Genesis 36:41,False,,,,
+bible,Elam,,3,0.0067,1768,Genesis 10:22,True,,,,
+bible,Elath,,3,0.5215,150638,Deuteronomy 2:8,True,,,,
+bible,Eleazar,,52,0.6841,39998,Exodus 6:23,True,,,,
+bible,Eli,,30,0.165,38878,1 Samuel 1:3,True,,,,
+bible,Eliab,,13,0.3939,71574,Numbers 1:9,True,,,,
+bible,Eliakim,,5,0.0182,4591,2 Kings 18:18,True,,,,
+bible,Eliasaph,,6,0.0347,4731,Numbers 1:14,True,,,,
+bible,Elijah,,60,0.055,6860,1 Kings 17:1,True,,,,
+bible,Elim,,4,0.2598,75729,Exodus 15:27,False,,,,
+bible,Elimelech,,6,0.0075,1310,Ruth 1:2,True,,,,
+bible,Eliphaz,,6,0.0009,134,Genesis 36:4,True,,,,
+bible,Elisha,,52,0.0552,4704,1 Kings 19:16,True,,,,
+bible,Elishama,,7,0.67,120166,Numbers 1:10,True,,,,
+bible,Elizur,,5,0.0349,5617,Numbers 1:5,True,,,,
+bible,Elkanah,,9,0.5364,155196,Exodus 6:24,True,,,,
+bible,Elon,,7,0.5803,84929,Genesis 26:34,True,,,,
+bible,Enan,,5,0.0352,6120,Numbers 1:15,True,,,,
+bible,Engannim,,3,0.0134,2314,Joshua 15:34,False,,,,
+bible,Engedi,,3,0.1637,47735,Joshua 15:62,True,,,,
+bible,Enoch,,8,0.002,479,Genesis 4:17,True,,,,
+bible,Enos,,6,0.0007,134,Genesis 4:26,True,,,,
+bible,Enrogel,,4,0.2585,65604,Joshua 15:7,True,,,,
+bible,Ephraim,,71,0.856,57666,Genesis 41:52,True,,,,
+bible,Ephraimites,,4,0.0601,17440,Joshua 16:10,False,,,,
+bible,Ephrath,,3,0.0378,10960,Genesis 35:16,False,,,,
+bible,Ephrathite,,3,0.1988,45159,1 Samuel 1:1,True,,,,
+bible,Ephron,,11,0.5295,130330,Genesis 23:8,True,,,,
+bible,Er,,5,0.3156,84828,Genesis 38:3,True,,,,
+bible,Esau,,70,0.5431,103516,Genesis 25:25,True,,,,
+bible,Eshcol,,6,0.4162,100131,Genesis 14:13,True,,,,
+bible,Eshtaol,,7,0.0762,16295,Joshua 15:33,True,,,,
+bible,Etham,,4,0.2654,77386,Exodus 13:20,True,,,,
+bible,Euphrates,,8,0.9913,120190,Genesis 2:14,True,,,,
+bible,Ezer,,3,0.0005,111,Genesis 36:21,True,,,,
+bible,Eziongaber,,3,0.0135,3928,Numbers 33:35,False,,,,
+bible,Gaal,,9,0.0015,122,Judges 9:26,True,,,,
+bible,Gaash,,3,0.2284,65303,Joshua 24:30,True,,,,
+bible,Gad,,52,0.7629,57567,Genesis 30:11,True,,,,
+bible,Gadites,,9,0.5023,104811,Deuteronomy 3:12,True,,,,
+bible,Galilee,,4,0.3769,80804,Joshua 20:7,True,,,,
+bible,Gamaliel,,5,0.0351,5845,Numbers 1:10,True,,,,
+bible,Gath,,21,0.3874,34774,Joshua 11:22,True,,,,
+bible,Gathrimmon,,3,0.0038,1093,Joshua 19:45,False,,,,
+bible,Gaza,,10,0.9544,159663,Genesis 10:19,False,,,,
+bible,Geba,,5,0.399,33709,Joshua 21:17,True,,,,
+bible,Gedaliah,,4,0.0005,59,2 Kings 25:22,True,,,,
+bible,Gehazi,,12,0.0136,2059,2 Kings 4:12,True,,,,
+bible,Gentiles,,4,0.5941,172888,Genesis 10:5,True,,,,
+bible,Gera,,6,0.7206,143036,Genesis 46:21,True,,,,
+bible,Gerar,,8,0.0399,5996,Genesis 10:19,False,,,,
+bible,Gerizim,,4,0.1534,20254,Deuteronomy 11:29,True,,,,
+bible,Gershom,,3,0.5217,139833,Exodus 2:22,True,,,,
+bible,Gershon,,16,0.4726,56067,Genesis 46:11,True,,,,
+bible,Gershonites,,7,0.255,52366,Numbers 3:21,True,,,,
+bible,Geshur,,6,0.0327,8143,2 Samuel 3:3,True,,,,
+bible,Geshurites,,4,0.1837,52921,Joshua 12:5,True,,,,
+bible,Gezer,,9,0.3034,76883,Joshua 10:33,True,,,,
+bible,Gibbethon,,5,0.306,87452,Joshua 19:44,False,,,,
+bible,Gibeah,,41,0.2518,23114,Joshua 15:57,True,,,,
+bible,Gibeon,,22,0.3079,51260,Joshua 9:3,True,,,,
+bible,Gibeonites,,5,0.001,181,2 Samuel 21:1,True,,,,
+bible,Gideon,,37,0.0101,218,Judges 6:11,True,,,,
+bible,Gideoni,,5,0.0351,5923,Numbers 1:11,True,,,,
+bible,Gihon,,4,0.8354,243340,Genesis 2:13,True,,,,
+bible,Gilboa,,6,0.069,17127,1 Samuel 28:4,False,,,,
+bible,Gilead,,65,0.8909,92644,Genesis 31:21,True,,,,
+bible,Gileadite,,7,0.2064,49560,Judges 10:3,False,,,,
+bible,Gileadites,,4,0.555,94943,Numbers 26:29,True,,,,
+bible,Gilgal,,32,0.4551,29761,Deuteronomy 11:30,True,,,,
+bible,Girgashites,,4,0.5708,126163,Genesis 15:21,False,,,,
+bible,Gittite,,6,0.0474,7397,2 Samuel 6:10,True,,,,
+bible,Golan,,3,0.1354,38777,Deuteronomy 4:43,False,,,,
+bible,Goliath,,5,0.1044,25117,1 Samuel 17:4,True,,,,
+bible,Gomorrah,,11,0.5129,141283,Genesis 10:19,False,,,,
+bible,Goshen,,14,0.4624,120577,Genesis 45:10,True,,,,
+bible,Gozan,,3,0.0092,1401,2 Kings 17:6,True,,,,
+bible,Hachilah,,3,0.0086,2456,1 Samuel 23:19,True,,,,
+bible,Hadad,,7,0.7855,228824,Genesis 36:35,True,,,,
+bible,Hadadezer,,8,0.0935,27058,2 Samuel 8:3,True,,,,
+bible,Hagar,,10,0.026,3623,Genesis 16:1,True,,,,
+bible,Haggith,,4,0.0717,19120,2 Samuel 3:4,True,,,,
+bible,Ham,,9,0.0158,1895,Genesis 5:32,True,,,,
+bible,Hamath,,14,0.6271,50651,Numbers 13:21,True,,,,
+bible,Hamor,,12,0.5479,151051,Genesis 33:19,True,,,,
+bible,Hannah,,11,0.0045,555,1 Samuel 1:2,True,,,,
+bible,Hanoch,,4,0.3537,77173,Genesis 25:4,True,,,,
+bible,Hanun,,4,0.0004,50,2 Samuel 10:1,True,,,,
+bible,Haran,,12,0.9567,265914,Genesis 11:26,True,,,,
+bible,Harosheth,,3,0.0015,327,Judges 4:2,True,,,,
+bible,Havilah,,5,0.7118,192173,Genesis 2:11,True,,,,
+bible,Hazael,,18,0.0557,10919,1 Kings 19:15,True,,,,
+bible,Hazeroth,,5,0.0725,18098,Numbers 11:35,True,,,,
+bible,Hazor,,13,0.3987,48022,Joshua 11:1,True,,,,
+bible,Heber,,6,0.4967,85299,Genesis 46:17,True,,,,
+bible,Hebrew,,11,0.458,87788,Genesis 14:13,True,,,,
+bible,Hebrews,,18,0.657,154974,Genesis 40:15,True,,,,
+bible,Hebron,,50,0.8147,56087,Genesis 13:18,True,,,,
+bible,Helon,,5,0.0346,5562,Numbers 1:9,True,,,,
+bible,Hepher,,7,0.4373,78009,Numbers 26:32,True,,,,
+bible,Hermon,,9,0.1228,32319,Deuteronomy 3:8,True,,,,
+bible,Heshbon,,27,0.2408,19073,Numbers 21:25,True,,,,
+bible,Heth,,11,0.1093,18715,Genesis 10:15,True,,,,
+bible,Hezekiah,,38,0.015,1271,2 Kings 16:20,True,,,,
+bible,Hezron,,9,0.558,77199,Genesis 46:9,True,,,,
+bible,Hilkiah,,10,0.0169,2698,2 Kings 18:18,True,,,,
+bible,Hinnom,,3,0.4137,118478,Joshua 15:8,True,,,,
+bible,Hiram,,18,0.0974,21800,2 Samuel 5:11,True,,,,
+bible,Hittite,,22,0.8413,98005,Genesis 23:10,True,,,,
+bible,Hittites,,18,0.9092,76015,Genesis 15:20,False,,,,
+bible,Hivite,,8,0.5478,98005,Genesis 10:17,False,,,,
+bible,Hivites,,15,0.7337,78888,Exodus 3:8,False,,,,
+bible,Hoglah,,4,0.1698,40804,Numbers 26:33,True,,,,
+bible,Hophni,,5,0.0099,1709,1 Samuel 1:3,True,,,,
+bible,Hor,,12,0.1401,29048,Numbers 20:22,True,,,,
+bible,Horeb,,14,0.7681,99168,Exodus 3:1,True,,,,
+bible,Hori,,3,0.2808,81781,Genesis 36:22,True,,,,
+bible,Horites,,3,0.0634,18354,Genesis 14:6,True,,,,
+bible,Hormah,,8,0.3855,45896,Numbers 14:45,True,,,,
+bible,Hoshea,,9,0.4407,126147,Deuteronomy 32:44,True,,,,
+bible,Hur,,9,0.6714,80223,Exodus 17:10,True,,,,
+bible,Hushai,,12,0.0443,11536,2 Samuel 15:32,True,,,,
+bible,Ibleam,,3,0.3658,99741,Joshua 17:11,True,,,,
+bible,Ira,,3,0.0089,2485,2 Samuel 20:26,True,,,,
+bible,Isaac,,96,0.9271,87965,Genesis 17:19,True,,,,
+bible,Isaiah,,13,0.0058,594,2 Kings 19:2,True,,,,
+bible,Ishbosheth,,11,0.0077,897,2 Samuel 2:8,True,,,,
+bible,Ishmael,,17,0.968,265595,Genesis 16:11,True,,,,
+bible,Ishmeelites,,4,0.0039,1052,Genesis 37:25,False,,,,
+bible,Israel,,1366,0.9145,4210,Genesis 32:28,True,,,,
+bible,Israelites,,15,0.7882,67570,Exodus 9:7,False,,,,
+bible,Issachar,,27,0.82,62675,Genesis 30:18,True,,,,
+bible,Ithamar,,12,0.2679,19340,Exodus 6:23,True,,,,
+bible,Ittai,,7,0.0282,5551,2 Samuel 15:19,True,,,,
+bible,Izhar,,3,0.2355,68630,Exodus 6:18,True,,,,
+bible,Jaalam,,3,0.0011,209,Genesis 36:5,True,,,,
+bible,Jabbok,,7,0.5573,92401,Genesis 32:22,True,,,,
+bible,Jabesh,,10,0.2624,58592,1 Samuel 11:1,True,,,,
+bible,Jabeshgilead,,11,0.1574,17535,Judges 21:8,False,,,,
+bible,Jabin,,6,0.0469,12966,Joshua 11:1,True,,,,
+bible,Jachin,,4,0.7382,130643,Genesis 46:10,True,,,,
+bible,Jacob,,198,0.9159,36117,Genesis 25:26,True,,,,
+bible,Jael,,6,0.0028,436,Judges 4:17,True,,,,
+bible,Jahaz,,3,0.2405,55120,Numbers 21:23,True,,,,
+bible,Jair,,6,0.4175,62514,Numbers 32:41,True,,,,
+bible,Jamin,,3,0.2904,77294,Genesis 46:10,True,,,,
+bible,Japheth,,9,0.0094,1338,Genesis 5:32,True,,,,
+bible,Japhia,,3,0.2128,55338,Joshua 10:3,True,,,,
+bible,Jared,,5,0.0002,33,Genesis 5:15,True,,,,
+bible,Jarmuth,,6,0.0291,3904,Joshua 10:3,True,,,,
+bible,Jattir,,3,0.1828,49823,Joshua 15:48,False,,,,
+bible,Jazer,,5,0.4044,69839,Numbers 32:1,True,,,,
+bible,Jebusite,,8,0.8138,98005,Genesis 10:16,False,,,,
+bible,Jebusites,,18,0.8399,52544,Genesis 15:21,False,,,,
+bible,Jehoahaz,,15,0.0411,9072,2 Kings 10:35,True,,,,
+bible,Jehoash,,16,0.0068,464,2 Kings 11:21,False,,,,
+bible,Jehoiachin,,5,0.0045,1036,2 Kings 24:6,True,,,,
+bible,Jehoiada,,23,0.1727,30699,2 Samuel 8:18,True,,,,
+bible,Jehoiakim,,7,0.0023,386,2 Kings 23:34,True,,,,
+bible,Jehoram,,9,0.0389,5459,1 Kings 22:50,True,,,,
+bible,Jehoshaphat,,33,0.1738,12365,2 Samuel 8:16,True,,,,
+bible,Jehu,,45,0.0723,11636,1 Kings 16:1,True,,,,
+bible,Jephthah,,25,0.0696,18822,Judges 11:1,True,,,,
+bible,Jephunneh,,13,0.2205,38036,Numbers 13:6,True,,,,
+bible,Jericho,,45,0.5985,53894,Numbers 22:1,True,,,,
+bible,Jeroboam,,71,0.1153,6201,1 Kings 11:26,True,,,,
+bible,Jerubbaal,,13,0.0845,20808,Judges 6:32,True,,,,
+bible,Jerusalem,,127,0.4345,19670,Joshua 10:1,True,,,,
+bible,Jeshimon,,6,0.3538,98388,Numbers 21:20,True,,,,
+bible,Jeshurun,,3,0.0056,1053,Deuteronomy 32:15,False,,,,
+bible,Jesse,,29,0.2025,21375,Ruth 4:17,True,,,,
+bible,Jether,,3,0.2165,62273,Judges 8:20,False,,,,
+bible,Jethro,,9,0.043,10927,Exodus 3:1,True,,,,
+bible,Jeush,,3,0.0011,209,Genesis 36:5,True,,,,
+bible,Jews,,4,0.0313,6459,2 Kings 16:6,True,,,,
+bible,Jezebel,,19,0.0533,9359,1 Kings 16:31,True,,,,
+bible,Jezreel,,26,0.3706,37817,Joshua 15:56,False,,,,
+bible,Jezreelite,,8,0.0368,10107,1 Kings 21:1,False,,,,
+bible,Jezreelitess,,4,0.0155,1956,1 Samuel 27:3,True,,,,
+bible,Joab,,98,0.1247,9224,1 Samuel 26:6,True,,,,
+bible,Joah,,3,0.0022,381,2 Kings 18:18,True,,,,
+bible,Joash,,24,0.3451,84108,Judges 6:11,True,,,,
+bible,Jobab,,4,0.5469,139181,Genesis 10:29,True,,,,
+bible,Jokneam,,4,0.2769,74694,Joshua 12:22,True,,,,
+bible,Joktan,,3,0.0002,28,Genesis 10:25,True,,,,
+bible,Jonadab,,4,0.0034,818,2 Samuel 13:3,True,,,,
+bible,Jonathan,,86,0.1817,14517,Judges 18:30,True,,,,
+bible,Joram,,17,0.1701,46763,2 Samuel 8:10,True,,,,
+bible,Jordan,,148,0.927,70583,Genesis 13:10,True,,,,
+bible,Joseph,,173,0.8045,61388,Genesis 30:24,True,,,,
+bible,Joshua,,186,0.8136,59465,Exodus 17:9,True,,,,
+bible,Josiah,,13,0.1121,30566,1 Kings 13:2,True,,,,
+bible,Jotham,,11,0.3385,96252,Judges 9:5,True,,,,
+bible,Judah,,253,0.9291,26927,Genesis 29:35,True,,,,
+bible,Kadesh,,14,0.6103,96628,Genesis 14:7,True,,,,
+bible,Kadeshbarnea,,10,0.148,28426,Numbers 32:8,True,,,,
+bible,Kanah,,3,0.0068,1616,Joshua 16:8,True,,,,
+bible,Kedemoth,,3,0.1446,36511,Deuteronomy 2:26,True,,,,
+bible,Kedesh,,9,0.3947,103084,Joshua 12:22,True,,,,
+bible,Keilah,,13,0.1625,47085,Joshua 15:44,True,,,,
+bible,Kenaz,,7,0.5211,142074,Genesis 36:11,True,,,,
+bible,Kenezite,,3,0.1473,42692,Numbers 32:12,True,,,,
+bible,Kenite,,5,0.2094,57680,Numbers 24:22,False,,,,
+bible,Kenites,,6,0.7321,109971,Genesis 15:19,False,,,,
+bible,Kibrothhattaavah,,5,0.101,18469,Numbers 11:34,True,,,,
+bible,Kidron,,6,0.1874,29111,2 Samuel 15:23,True,,,,
+bible,Kirjatharba,,5,0.557,154280,Genesis 23:2,True,,,,
+bible,Kirjathjearim,,9,0.1308,20557,Joshua 9:17,True,,,,
+bible,Kirjathsepher,,4,0.0265,7698,Joshua 15:15,True,,,,
+bible,Kish,,6,0.1284,32062,1 Samuel 9:1,True,,,,
+bible,Kishon,,5,0.3101,83448,Joshua 21:28,True,,,,
+bible,Kohath,,17,0.4725,56056,Genesis 46:11,True,,,,
+bible,Kohathites,,9,0.2529,51706,Numbers 3:27,True,,,,
+bible,Korah,,21,0.3257,68587,Genesis 36:5,True,,,,
+bible,Laban,,47,0.3897,93696,Genesis 24:29,True,,,,
+bible,Lachish,,14,0.4157,111901,Joshua 10:3,True,,,,
+bible,Laish,,6,0.1162,27299,Judges 18:7,True,,,,
+bible,Lamech,,9,0.0023,439,Genesis 4:18,True,,,,
+bible,Leah,,32,0.6078,159688,Genesis 29:16,True,,,,
+bible,Lebanon,,21,0.5384,64316,Deuteronomy 1:7,True,,,,
+bible,Lehi,,3,0.0012,180,Judges 15:9,False,,,,
+bible,Levi,,37,0.8112,84708,Genesis 29:34,True,,,,
+bible,Levite,,22,0.5217,98485,Exodus 4:14,True,,,,
+bible,Levites,,77,0.7155,32725,Exodus 6:25,True,,,,
+bible,Libnah,,13,0.5637,102884,Numbers 33:20,False,,,,
+bible,Lodebar,,3,0.0265,7716,2 Samuel 9:4,True,,,,
+bible,Lotan,,3,0.0005,109,Genesis 36:20,True,,,,
+bible,Luz,,7,0.5387,132786,Genesis 28:19,True,,,,
+bible,Maacah,,3,0.0166,4791,2 Samuel 3:3,True,,,,
+bible,Maachah,,5,0.8428,232499,Genesis 22:24,True,,,,
+bible,Maachathites,,3,0.0023,610,Joshua 12:5,True,,,,
+bible,Machir,,14,0.6792,81538,Genesis 50:23,True,,,,
+bible,Machpelah,,6,0.0826,21339,Genesis 23:9,False,,,,
+bible,Mahalaleel,,5,0.0002,32,Genesis 5:12,True,,,,
+bible,Mahanaim,,12,0.77,144427,Genesis 32:2,True,,,,
+bible,Mahlah,,4,0.1698,40804,Numbers 26:33,True,,,,
+bible,Mahlon,,4,0.0076,2105,Ruth 1:2,True,,,,
+bible,Makkedah,,8,0.0151,2205,Joshua 10:10,False,,,,
+bible,Mamre,,10,0.1041,11969,Genesis 13:18,True,,,,
+bible,Manasseh,,88,0.8888,57666,Genesis 41:51,True,,,,
+bible,Manassites,,3,0.496,91107,Deuteronomy 4:43,False,,,,
+bible,Manoah,,14,0.0109,2538,Judges 13:2,True,,,,
+bible,Maon,,4,0.1663,47637,Joshua 15:55,False,,,,
+bible,Marah,,3,0.2601,75862,Exodus 15:23,True,,,,
+bible,Massah,,4,0.3588,83160,Exodus 17:7,True,,,,
+bible,Medeba,,3,0.1752,50943,Numbers 21:30,False,,,,
+bible,Megiddo,,9,0.4219,67811,Joshua 12:21,True,,,,
+bible,Menahem,,8,0.0009,60,2 Kings 15:14,True,,,,
+bible,Mephibosheth,,13,0.0502,5866,2 Samuel 4:4,True,,,,
+bible,Merab,,3,0.0137,3912,1 Samuel 14:49,True,,,,
+bible,Merari,,18,0.4734,56029,Genesis 46:11,True,,,,
+bible,Meribah,,5,0.3588,63302,Exodus 17:7,True,,,,
+bible,Mesopotamia,,4,0.56,132405,Genesis 24:10,True,,,,
+bible,Methuselah,,5,0.0003,43,Genesis 5:21,True,,,,
+bible,Micah,,19,0.0048,270,Judges 17:1,True,,,,
+bible,Micaiah,,9,0.0021,282,1 Kings 22:8,True,,,,
+bible,Michal,,16,0.1093,12961,1 Samuel 14:49,True,,,,
+bible,Michmash,,7,0.0056,792,1 Samuel 13:2,True,,,,
+bible,Midian,,31,0.8199,71601,Genesis 25:2,True,,,,
+bible,Midianites,,23,0.5313,91703,Genesis 37:28,False,,,,
+bible,Midianitish,,3,0.0009,217,Numbers 25:6,True,,,,
+bible,Milcah,,10,0.5584,104326,Genesis 11:29,True,,,,
+bible,Milcom,,3,0.117,33338,1 Kings 11:5,False,,,,
+bible,Millo,,7,0.3287,42368,Judges 9:6,True,,,,
+bible,Miriam,,10,0.3354,57596,Exodus 15:20,True,,,,
+bible,Mizpah,,4,0.921,237136,Genesis 31:49,False,,,,
+bible,Mizpeh,,21,0.1702,14603,Joshua 11:3,True,,,,
+bible,Moab,,79,0.8862,65725,Genesis 19:37,True,,,,
+bible,Moabites,,16,0.9539,104458,Genesis 19:37,True,,,,
+bible,Moabitess,,5,0.0057,777,Ruth 1:22,True,,,,
+bible,Molech,,7,0.693,166966,Leviticus 18:21,True,,,,
+bible,Moreh,,3,0.5981,131920,Genesis 12:6,True,,,,
+bible,Moses,,659,0.8586,39396,Exodus 2:10,True,,,,
+bible,Naamah,,4,0.8801,166337,Genesis 4:22,True,,,,
+bible,Naaman,,12,0.8149,151695,Genesis 46:21,True,,,,
+bible,Nabal,,18,0.0236,1956,1 Samuel 25:3,True,,,,
+bible,Naboth,,18,0.037,10035,1 Kings 21:1,False,,,,
+bible,Nadab,,13,0.7466,138429,Exodus 6:23,True,,,,
+bible,Nahash,,6,0.1083,23302,1 Samuel 11:1,True,,,,
+bible,Nahor,,15,0.0561,7099,Genesis 11:22,True,,,,
+bible,Nahshon,,6,0.3483,91564,Numbers 1:7,True,,,,
+bible,Naioth,,5,0.0007,77,1 Samuel 19:18,False,,,,
+bible,Naomi,,20,0.0085,605,Ruth 1:2,True,,,,
+bible,Naphtali,,33,0.8956,65423,Genesis 30:8,True,,,,
+bible,Nathan,,24,0.0722,11306,2 Samuel 5:14,False,,,,
+bible,Nazarite,,9,0.3021,84957,Numbers 6:2,True,,,,
+bible,Nebajoth,,3,0.0322,6541,Genesis 25:13,True,,,,
+bible,Nebat,,21,0.1153,6201,1 Kings 11:26,True,,,,
+bible,Nebo,,5,0.1097,29458,Numbers 32:3,False,,,,
+bible,Nebuchadnezzar,,6,0.0043,446,2 Kings 24:1,True,,,,
+bible,Nebuzaradan,,3,0.0014,312,2 Kings 25:8,True,,,,
+bible,Ner,,12,0.1289,19658,1 Samuel 14:50,True,,,,
+bible,Nethaneel,,5,0.0346,5486,Numbers 1:8,True,,,,
+bible,Netophathite,,3,0.1675,48854,2 Samuel 23:28,False,,,,
+bible,Nimshi,,4,0.0421,11667,1 Kings 19:16,True,,,,
+bible,Nineveh,,3,0.962,280630,Genesis 10:11,True,,,,
+bible,Noah,,39,0.5703,113872,Genesis 5:29,True,,,,
+bible,Nob,,4,0.0039,798,1 Samuel 21:1,True,,,,
+bible,Nun,,28,0.674,84090,Exodus 33:11,True,,,,
+bible,Obadiah,,6,0.0012,251,1 Kings 18:3,True,,,,
+bible,Obed,,3,0.0002,59,Ruth 4:17,True,,,,
+bible,Obededom,,3,0.0002,29,2 Samuel 6:10,True,,,,
+bible,Oboth,,4,0.0372,10830,Numbers 21:10,True,,,,
+bible,Ocran,,5,0.0352,6045,Numbers 1:13,True,,,,
+bible,Og,,19,0.4509,80127,Numbers 21:33,True,,,,
+bible,Omri,,11,0.0502,14251,1 Kings 16:16,True,,,,
+bible,Onan,,5,0.3156,84828,Genesis 38:4,True,,,,
+bible,Ophir,,4,0.8977,248024,Genesis 10:29,True,,,,
+bible,Ophrah,,7,0.1232,23254,Joshua 18:23,False,,,,
+bible,Othniel,,4,0.032,7716,Joshua 15:17,True,,,,
+bible,Padanaram,,10,0.0629,9241,Genesis 25:20,True,,,,
+bible,Pagiel,,5,0.0352,6045,Numbers 1:13,True,,,,
+bible,Pallu,,3,0.2647,77173,Exodus 6:14,True,,,,
+bible,Paran,,9,0.8313,93144,Genesis 21:21,True,,,,
+bible,Pedahzur,,5,0.0351,5845,Numbers 1:10,True,,,,
+bible,Pekah,,9,0.0018,135,2 Kings 15:25,True,,,,
+bible,Pekahiah,,3,0.0004,102,2 Kings 15:22,True,,,,
+bible,Peleg,,5,0.0017,448,Genesis 10:25,True,,,,
+bible,Pelethites,,6,0.0551,5641,2 Samuel 8:18,True,,,,
+bible,Penuel,,5,0.7994,158812,Genesis 32:31,False,,,,
+bible,Peor,,4,0.1905,49787,Numbers 23:28,False,,,,
+bible,Perizzite,,5,0.5425,98005,Genesis 13:7,True,,,,
+bible,Perizzites,,15,0.84,78888,Genesis 15:20,False,,,,
+bible,Pharaoh,,200,0.9696,82774,Genesis 12:15,True,,,,
+bible,Pharaohnechoh,,4,0.0007,135,2 Kings 23:29,True,,,,
+bible,Pharez,,6,0.5802,84846,Genesis 38:29,True,,,,
+bible,Phichol,,3,0.0159,4431,Genesis 21:22,True,,,,
+bible,Philistine,,28,0.1038,25043,1 Samuel 17:8,True,,,,
+bible,Philistines,,171,0.9296,110560,Genesis 21:32,True,,,,
+bible,Phinehas,,17,0.5639,76538,Exodus 6:25,True,,,,
+bible,Pihahiroth,,4,0.2651,77126,Exodus 14:2,True,,,,
+bible,Pirathonite,,3,0.1903,55479,Judges 12:13,True,,,,
+bible,Pisgah,,5,0.1408,23499,Numbers 21:20,True,,,,
+bible,Potipherah,,3,0.0147,4162,Genesis 41:45,True,,,,
+bible,Rabbah,,7,0.2369,60594,Joshua 13:25,True,,,,
+bible,Rabshakeh,,8,0.0033,286,2 Kings 18:17,True,,,,
+bible,Rachel,,43,0.6317,160870,Genesis 29:6,True,,,,
+bible,Rahab,,5,0.0117,3037,Joshua 2:1,True,,,,
+bible,Ramah,,23,0.3591,39449,Joshua 18:25,False,,,,
+bible,Rameses,,4,0.3095,78281,Genesis 47:11,True,,,,
+bible,Ramoth,,5,0.4572,49398,Deuteronomy 4:43,True,,,,
+bible,Ramothgilead,,11,0.0974,19050,1 Kings 4:13,True,,,,
+bible,Rebekah,,29,0.082,12402,Genesis 22:23,True,,,,
+bible,Rechab,,6,0.1782,51454,2 Samuel 4:2,True,,,,
+bible,Rehob,,8,0.4145,62917,Numbers 13:21,True,,,,
+bible,Rehoboam,,17,0.0114,2061,1 Kings 11:43,True,,,,
+bible,Rehoboth,,3,0.0709,11628,Genesis 10:11,True,,,,
+bible,Rekem,,3,0.1614,43542,Numbers 31:8,True,,,,
+bible,Remaliah,,7,0.0018,135,2 Kings 15:25,True,,,,
+bible,Rephaim,,3,0.0539,15619,2 Samuel 5:18,True,,,,
+bible,Rephidim,,5,0.2563,73489,Exodus 17:1,True,,,,
+bible,Reu,,4,0.0001,17,Genesis 11:18,True,,,,
+bible,Reuben,,60,0.546,53739,Genesis 29:32,True,,,,
+bible,Reubenites,,10,0.5433,104811,Numbers 26:7,True,,,,
+bible,Reuel,,6,0.2457,58088,Genesis 36:4,True,,,,
+bible,Rezin,,4,0.001,162,2 Kings 15:37,True,,,,
+bible,Riblah,,5,0.5633,162938,Numbers 34:11,True,,,,
+bible,Rimmon,,8,0.3551,46590,Joshua 15:32,True,,,,
+bible,Rizpah,,4,0.0544,15738,2 Samuel 3:7,True,,,,
+bible,Ruth,,12,0.0079,482,Ruth 1:4,True,,,,
+bible,Salah,,5,0.0015,404,Genesis 10:24,True,,,,
+bible,Samaria,,61,0.1068,2750,1 Kings 13:32,True,,,,
+bible,Samson,,37,0.0083,242,Judges 13:24,True,,,,
+bible,Samuel,,110,0.0777,4100,1 Samuel 1:20,True,,,,
+bible,Sarah,,32,0.3794,82577,Genesis 17:15,True,,,,
+bible,Sarai,,13,0.0101,1630,Genesis 11:29,True,,,,
+bible,Saul,,300,0.7347,176605,Genesis 36:37,True,,,,
+bible,Seir,,25,0.5879,92333,Genesis 14:6,True,,,,
+bible,Sennacherib,,4,0.0067,1325,2 Kings 18:13,True,,,,
+bible,Sepharvaim,,4,0.0073,1407,2 Kings 17:24,True,,,,
+bible,Seraiah,,3,0.2152,62605,2 Samuel 8:17,True,,,,
+bible,Serug,,4,0.0001,17,Genesis 11:20,True,,,,
+bible,Seth,,7,0.0007,73,Genesis 4:25,True,,,,
+bible,Shallum,,5,0.024,6855,2 Kings 15:10,True,,,,
+bible,Shamir,,3,0.0549,15991,Joshua 15:48,False,,,,
+bible,Shammah,,7,0.7424,183647,Genesis 36:13,True,,,,
+bible,Shaphan,,7,0.0116,2997,2 Kings 22:3,True,,,,
+bible,Shaphat,,5,0.5675,155840,Numbers 13:5,True,,,,
+bible,Shaul,,3,0.2905,77322,Genesis 46:10,True,,,,
+bible,Sheba,,16,0.8526,154673,Genesis 10:7,True,,,,
+bible,Shebna,,4,0.0024,381,2 Kings 18:18,True,,,,
+bible,Shechem,,48,0.7978,92974,Genesis 33:18,True,,,,
+bible,Shedeur,,5,0.0349,5617,Numbers 1:5,True,,,,
+bible,Shelah,,6,0.3156,84846,Genesis 38:5,True,,,,
+bible,Shelumiel,,5,0.0349,5689,Numbers 1:6,True,,,,
+bible,Shem,,13,0.0109,1338,Genesis 5:32,True,,,,
+bible,Sheshai,,3,0.2327,60182,Numbers 13:22,True,,,,
+bible,Shiloh,,25,0.7584,132851,Genesis 49:10,True,,,,
+bible,Shilonite,,3,0.0152,3540,1 Kings 11:29,True,,,,
+bible,Shimeah,,3,0.0316,8340,2 Samuel 13:3,True,,,,
+bible,Shimei,,18,0.5117,136692,Numbers 3:18,True,,,,
+bible,Shimron,,4,0.4669,84906,Genesis 46:13,True,,,,
+bible,Shinar,,4,0.0074,1598,Genesis 10:10,True,,,,
+bible,Shobal,,3,0.0005,94,Genesis 36:20,True,,,,
+bible,Shuah,,3,0.0399,11401,Genesis 25:2,False,,,,
+bible,Shunammite,,8,0.0958,25157,1 Kings 1:3,True,,,,
+bible,Shunem,,3,0.3412,50352,Joshua 19:18,False,,,,
+bible,Shur,,6,0.7234,158589,Genesis 16:7,True,,,,
+bible,Siddim,,3,0.0006,99,Genesis 14:3,True,,,,
+bible,Sidonians,,5,0.4008,70470,Deuteronomy 3:9,False,,,,
+bible,Sihon,,30,0.4519,61618,Numbers 21:21,True,,,,
+bible,Simeon,,29,0.535,53734,Genesis 29:33,True,,,,
+bible,Sinai,,31,0.4426,29964,Exodus 16:1,True,,,,
+bible,Sisera,,16,0.0929,25693,Judges 4:2,True,,,,
+bible,Sodom,,22,0.5129,141283,Genesis 10:19,False,,,,
+bible,Solomon,,146,0.2221,28129,2 Samuel 5:14,False,,,,
+bible,Succoth,,13,0.7772,77374,Genesis 33:17,True,,,,
+bible,Syria,,42,0.3335,43272,Judges 10:6,False,,,,
+bible,Syrian,,7,0.92,126917,Genesis 25:20,True,,,,
+bible,Syrians,,39,0.2118,35135,2 Samuel 8:5,True,,,,
+bible,Taanach,,5,0.277,67811,Joshua 12:21,True,,,,
+bible,Tabor,,6,0.113,21343,Joshua 19:22,True,,,,
+bible,Talmai,,5,0.4257,60182,Numbers 13:22,True,,,,
+bible,Tamar,,18,0.7058,169269,Genesis 38:6,True,,,,
+bible,Tappuah,,4,0.0101,2147,Joshua 12:17,True,,,,
+bible,Tekoah,,3,0.0008,161,2 Samuel 14:2,True,,,,
+bible,Teman,,3,0.0021,530,Genesis 36:11,True,,,,
+bible,Terah,,8,0.5776,168332,Genesis 11:24,True,,,,
+bible,Tiglathpileser,,3,0.002,457,2 Kings 15:29,True,,,,
+bible,Timnah,,3,0.4885,141910,Genesis 36:40,True,,,,
+bible,Timnath,,6,0.5491,160003,Genesis 38:12,False,,,,
+bible,Tirzah,,16,0.5538,89428,Numbers 26:33,True,,,,
+bible,Tishbite,,6,0.0527,8409,1 Kings 17:1,True,,,,
+bible,Tola,,3,0.5145,84884,Genesis 46:13,True,,,,
+bible,Tyre,,8,0.2822,54964,Joshua 19:29,True,,,,
+bible,Ur,,3,0.0065,1829,Genesis 11:28,True,,,,
+bible,Uri,,4,0.6336,178607,Exodus 31:2,True,,,,
+bible,Uriah,,20,0.1018,16828,2 Samuel 11:3,True,,,,
+bible,Urijah,,4,0.0008,116,2 Kings 16:10,True,,,,
+bible,Urim,,5,0.5495,64140,Exodus 28:30,False,,,,
+bible,Uzzah,,4,0.0005,97,2 Samuel 6:3,True,,,,
+bible,Uzziah,,4,0.0022,528,2 Kings 15:13,True,,,,
+bible,Uzziel,,5,0.1932,35886,Exodus 6:18,True,,,,
+bible,Zabdi,,3,0.0021,576,Joshua 7:1,True,,,,
+bible,Zachariah,,4,0.0105,2764,2 Kings 14:29,True,,,,
+bible,Zadok,,25,0.1832,34645,2 Samuel 8:17,True,,,,
+bible,Zalmunna,,8,0.0016,90,Judges 8:5,True,,,,
+bible,Zarhites,,3,0.1449,42141,Numbers 26:13,True,,,,
+bible,Zebah,,8,0.0016,90,Judges 8:5,True,,,,
+bible,Zeboim,,3,0.6885,146951,Genesis 10:19,False,,,,
+bible,Zebul,,5,0.0013,177,Judges 9:28,True,,,,
+bible,Zebulun,,29,0.5694,57524,Genesis 30:20,True,,,,
+bible,Zedekiah,,7,0.0823,23323,1 Kings 22:11,True,,,,
+bible,Zelophehad,,8,0.1698,40804,Numbers 26:33,True,,,,
+bible,Zerah,,9,0.5068,93166,Genesis 36:13,True,,,,
+bible,Zeruiah,,18,0.091,4704,1 Samuel 26:6,True,,,,
+bible,Ziba,,13,0.0342,5889,2 Samuel 9:2,True,,,,
+bible,Zibeon,,5,0.002,255,Genesis 36:2,True,,,,
+bible,Zidon,,8,0.7687,128539,Genesis 49:13,False,,,,
+bible,Zidonians,,7,0.3562,64011,Judges 10:12,False,,,,
+bible,Ziklag,,8,0.1956,49122,Joshua 15:31,False,,,,
+bible,Zillah,,3,0.0003,61,Genesis 4:19,True,,,,
+bible,Zilpah,,7,0.0506,8352,Genesis 29:24,True,,,,
+bible,Zimri,,9,0.5397,141405,Numbers 25:14,True,,,,
+bible,Zin,,9,0.2049,29184,Numbers 13:21,True,,,,
+bible,Zion,,4,0.206,34818,2 Samuel 5:7,True,,,,
+bible,Ziph,,6,0.1721,47337,Joshua 15:24,False,,,,
+bible,Zippor,,7,0.2396,57401,Numbers 22:2,True,,,,
+bible,Zipporah,,3,0.0424,10750,Exodus 2:21,True,,,,
+bible,Zoar,,7,0.5122,145299,Genesis 13:10,True,,,,
+bible,Zobah,,7,0.162,19949,1 Samuel 14:47,True,,,,
+bible,Zohar,,4,0.097,18501,Genesis 23:8,True,,,,
+bible,Zorah,,7,0.0669,15578,Joshua 19:41,True,,,,
+bible,Zuar,,5,0.0346,5486,Numbers 1:8,True,,,,
+bible,Zur,,3,0.1648,43542,Numbers 25:15,True,,,,
+bible,Zurishaddai,,5,0.0349,5689,Numbers 1:6,True,,,,
