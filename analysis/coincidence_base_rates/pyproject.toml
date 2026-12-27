@@ -1,0 +1,15 @@
+[project]
+name = "coincidence-base-rates"
+version = "0"
+description = "Base rates for the Book of Mormon's name coincidences: Nahom, Jershon, and the Egyptian names"
+requires-python = ">=3.12"
+dependencies = ["matplotlib>=3.9"]
+
+[tool.uv]
+package = false
+exclude-newer = "2026-11-01T00:00:00Z"
+
+[tool.site]
+page = "content/documents/book_of_mormon/name_coincidence_base_rates.md"
+results = "static/documents/coincidence_base_rates"
+stats = ["stats.json"]

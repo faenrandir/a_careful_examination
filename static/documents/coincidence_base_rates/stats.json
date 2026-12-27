@@ -1,4 +1,11 @@
 {
+ "params": {
+  "near_km": 150,
+  "permutations": 2000,
+  "pseudo_names": 2000,
+  "random_skeletons": 20000,
+  "interval_percent": 95
+ },
  "book_of_mormon_names": 173,
  "nahom": {
   "names_with_three_consonants": 73,
@@ -1479,7 +1486,8 @@
     "p": 4.64e-05,
     "word": "H3423:inher",
     "verses_with_word": 6,
-    "verses": 20
+    "verses": 20,
+    "word_share_of_all_windows": 3.5
    },
    "jershon_rank": 2,
    "strongest_six": [
@@ -1534,7 +1542,8 @@
     "p": 4.64e-05,
     "word": "H3423:inher",
     "verses_with_word": 6,
-    "verses": 20
+    "verses": 20,
+    "word_share_of_all_windows": 3.5
    },
    "jershon_rank": 3,
    "strongest_six": [
@@ -1588,6 +1597,7 @@
    "book_of_mormon": {
     "names": 173,
     "one_edit_from_biblical": 57,
+    "share": 32.9,
     "by_length": {
      "3-4": {
       "names": 17,
@@ -1637,6 +1647,7 @@
    "oahspe": {
     "names": 372,
     "one_edit_from_biblical": 105,
+    "share": 28.2,
     "by_length": {
      "3-4": {
       "names": 143,
@@ -1668,7 +1679,8 @@
       "jehovah"
      ]
     }
-   }
+   },
+   "long_names_fisher_one_sided_p": 0.054
   }
  }
 }

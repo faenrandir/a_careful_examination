@@ -1,18 +1,11 @@
-# /// script
-# requires-python = ">=3.12"
-# dependencies = ["matplotlib>=3.9"]
-#
-# [tool.uv]
-# exclude-newer = "2026-11-01T00:00:00Z"
-# ///
 """Measure the base rates behind three name coincidences in the challenge (§V.42).
 
-    python3 analysis/coincidence_base_rates/fetch.py      # optional: refresh the extracts
-    uv run analysis/coincidence_base_rates/analyze.py
+    bash analysis/coincidence_base_rates/all.sh      # fetch.py, then this script
 
 Reads the extracts in static/documents/coincidence_base_rates/ (written by fetch.py) and writes,
-in the same folder, fig1_nahom.svg, fig2_jershon.svg, fig3_egyptian.svg, stats.json, and
-figures.sha256 (the SHA-256 of the inputs and of every output; the tests check it).
+in the same folder, fig1_nahom.svg, fig2_jershon.svg, fig3_egyptian.svg, stats.json,
+tables/summary.md (the page's summary table), and figures.sha256 (the SHA-256 of the inputs and
+of every output; the tests check it). Its packages are pinned in pyproject.toml and uv.lock.
 
 The three tests (the page states them):
 
@@ -71,6 +64,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "static" / "documents" / "coincidence_base_rates"
+from fetch import NEAR_KM  # noqa: E402  the radius around Nihm used to build geonames_tokens.tsv
 INPUTS = ["bom_names.csv", "bom_stem_verses.csv", "bom_windows.csv", "egyptian_names.csv",
           "geonames_tokens.tsv", "oahspe_names.csv", "strongs_roots.csv", "bom_verse_stems.csv",
           "bom_lands.csv", "kjv_names.csv"]
@@ -394,12 +388,12 @@ def best_puns(names: list[dict], wins: list[set[str]], threshold_stem: str) -> d
         out = {}
         for n, lst in words.items():
             vs = assign[n]
-            best = (1.0, "", 0, len(vs))
+            best = (1.0, "", 0, len(vs), 0.0)
             for label, hit, p0 in lst:
                 k = sum(hit[i] for i in vs)
                 p = binom_tail(k, len(vs), p0)
                 if p < best[0]:
-                    best = (p, label, k, len(vs))
+                    best = (p, label, k, len(vs), p0)
             out[n] = best
         return out
 
@@ -416,7 +410,8 @@ def best_puns(names: list[dict], wins: list[set[str]], threshold_stem: str) -> d
     return {
         "threshold_stem": threshold_stem,
         "jershon": {"p": float(f"{jp:.3g}"), "word": real["Jershon"][1],
-                    "verses_with_word": real["Jershon"][2], "verses": real["Jershon"][3]},
+                    "verses_with_word": real["Jershon"][2], "verses": real["Jershon"][3],
+                    "word_share_of_all_windows": pct(real["Jershon"][4])},
         "jershon_rank": 1 + sorted(v[0] for v in real.values()).index(jp),
         "strongest_six": [[n, float(f"{v[0]:.3g}"), v[1], v[2], v[3]] for n, v in top],
         "shuffles_whose_strongest_pun_is_at_least_as_strong": round(at_least / PERMUTATIONS, 3),
@@ -452,10 +447,23 @@ def biblical_neighbours(names: list[dict]) -> dict:
                 "names": len(band), "one_edit_from_biblical": k,
                 "share": pct(k / len(band)) if band else 0.0,
                 "first_letter_changed": sum(n in first for n in band)}
-        out[g] = {"names": len(ns), "one_edit_from_biblical": sum(bool(v) for v in near.values()),
+        k_all = sum(bool(v) for v in near.values())
+        out[g] = {"names": len(ns), "one_edit_from_biblical": k_all, "share": pct(k_all / len(ns)),
                   "by_length": rows,
                   "long_names_one_edit": {n: near[n] for n in ns if len(n) >= 7 and near[n]}}
+    b, o = out["book_of_mormon"]["by_length"]["7+"], out["oahspe"]["by_length"]["7+"]
+    out["long_names_fisher_one_sided_p"] = round(fisher_greater(
+        b["one_edit_from_biblical"], b["names"], o["one_edit_from_biblical"], o["names"]), 3)
     return out
+
+
+def fisher_greater(k1: int, n1: int, k2: int, n2: int) -> float:
+    """One-sided Fisher exact test: the chance, with the margins fixed, that the first group has
+    k1 or more successes (hypergeometric upper tail)."""
+    total, succ = n1 + n2, k1 + k2
+    denom = math.comb(total, n1)
+    return sum(math.comb(succ, k) * math.comb(total - succ, n1 - k)
+               for k in range(k1, min(succ, n1) + 1)) / denom
 
 
 def jershon_followup(names: list[dict]) -> dict:
@@ -642,16 +650,33 @@ def save_svg(fig, name: str, digest: str) -> None:
     path.write_text(text.replace("<svg ", f"<!-- input-sha256: {digest} -->\n<svg ", 1))
 
 
+def summary_table(st: dict) -> str:
+    n, j, e = st["nahom"], st["jershon"], st["egyptian"]
+    lo, hi = j["shuffled_95"]
+    return "\n".join([
+        "| Argument | Book of Mormon rate | Chance or control rate |", "|---|---|---|",
+        f"| A three-consonant name matches a place within {st['params']['near_km']} km of Nihm | {n['share_match_near_nihm']:.0f}% of names "
+        f"({n['match_near_nihm']} of {n['names_with_three_consonants']}) | {n['random_share_match_near_nihm']:.0f}% of random skeletons |",
+        f"| A name has a Hebrew-root pun in its surrounding verses | {j['share_with_pun']}% of names "
+        f"({j['names_with_pun']} of {j['names_tested']}) | {j['shuffled_mean_share']}% with verses shuffled (95% range {lo}–{hi}%) |",
+        f"| A name has the skeleton of an Egyptian person's name | {e['bom']['share_exact']}% ({e['bom']['exact']} of {e['bom']['tested']}) "
+        f"| {e['oahspe']['standardized_exact']}% Oahspe; {e['pseudo']['standardized_exact']}% generated names |"])
+
+
 def main() -> int:
     digest = input_digest()
     names = bom_names()
-    st = {"book_of_mormon_names": len(names), "nahom": nahom(names), "jershon": jershon(names),
+    st = {"params": {"near_km": NEAR_KM, "permutations": PERMUTATIONS, "pseudo_names": PSEUDO_NAMES,
+                     "random_skeletons": RANDOM_SKELETONS, "interval_percent": 95},
+          "book_of_mormon_names": len(names), "nahom": nahom(names), "jershon": jershon(names),
           "egyptian": egyptian(names), "jershon_followup": jershon_followup(names)}
     (DATA / "stats.json").write_text(json.dumps(st, indent=1, ensure_ascii=False) + "\n")
     fig_nahom(st["nahom"], digest)
     fig_jershon(st["jershon"], digest)
     fig_egyptian(st["egyptian"], digest)
-    outs = ["fig1_nahom.svg", "fig2_jershon.svg", "fig3_egyptian.svg", "stats.json"]
+    (DATA / "tables").mkdir(exist_ok=True)
+    (DATA / "tables" / "summary.md").write_text(summary_table(st) + "\n")
+    outs = ["fig1_nahom.svg", "fig2_jershon.svg", "fig3_egyptian.svg", "stats.json", "tables/summary.md"]
     lines = [f"input {digest}"] + [
         f"{hashlib.sha256((DATA / o).read_bytes()).hexdigest()}  {o}" for o in outs]
     (DATA / "figures.sha256").write_text("\n".join(lines) + "\n")

@@ -224,7 +224,7 @@ def scrub(text: str) -> str:
     text = re.sub(r"\(\s*[^()]*\*[^*()]+\*[^()]*\)", " ", text)          # citations with an italic title
     text = re.sub(r"\b(?:AD|BC|BCE|CE)\s+\d+|\b\d+\s+(?:AD|BC|BCE|CE)\b", " ", text)
     text = re.sub(r"\b1[0-9]{3}s?\b|\b20[0-9]{2}s?\b", " ", text)        # years
-    text = re.sub(r"\b(?:[Qq]uestions?|Q|[Ss]ections?|[Pp]arts?|[Cc]hapters?|[Vv]ol\.|[Nn]o\.|pp?\.|#)\s*\d+(?:\s*(?:,|and|–|-)\s*\d+)*", " ", text)
+    text = re.sub(r"\b(?:[Qq]uestions?|Q|[Ss]ections?|[Pp]arts?|[Cc]hapters?|[Vv]ol\.|[Nn]o\.|pp?\.|#)\s*\[?\d+\]?(?:\s*(?:,|and|to|–|-)\s*\[?\d+\]?)*", " ", text)
     text = re.sub(r"§\s*[\w.]+", " ", text)
     text = re.sub(r"^\s*\d+\.\s", " ", text, flags=re.M)                  # list markers
     text = re.sub(r"\b\d+(?:st|nd|rd|th)\b", " ", text)
