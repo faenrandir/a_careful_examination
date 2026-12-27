@@ -181,3 +181,12 @@ chose the referees, stances, blinding, and the measurement against Huston's crit
 forward references and the verses searched for them (question 25), `stats.json`, and
 `outputs.sha256`, written by `measure.py` (§I.18) on 2026-12-22 at the review's request (D-measure),
 and `q37_chiasm.json` with `q37_chiasm.sha256`, written by `chiasm.py` (D-chiasm).
+
+### D.17 — The proposed geographies extract
+
+`static/documents/bom_geographies/models.csv` holds one row per proposed Book of Mormon geography
+in FAIR's catalogue, with `model`, `year`, `scope`, `narrow_neck`, `land_north`, `land_south`,
+`cumorah`, `sidon`, `landing`, `religion`, `type`, and `source` (the FAIR page), written by
+`fetch.py` (§I.19) on 2026-12-26 at the maintainer's request; `stats.json` holds the counts the
+page quotes. A field FAIR marks "needs work" is empty.
+

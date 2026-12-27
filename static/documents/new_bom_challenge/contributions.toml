@@ -1142,7 +1142,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 22
-body_sha256 = "dcb48e8b9d1fa6d8d48882fe6d840924678699889fe4d797f104df1ab9803734"
+body_sha256 = "611672a3cffe55064305ea47435b53d12507e685471c0a95a88d590465a5ec40"
 estimated = "2026-12-26"
 reviewed = "2026-12-26"
 
@@ -1193,8 +1193,8 @@ evidence = "https://www.reddit.com/r/mormon/comments/zmdr0n/_/j0ho94x/"
 
 [[answer]]
 q = 23
-body_sha256 = "9193e619bac2d9e5ecbc54caf5a1450f69acd6eb339e9fc08922686261fea6ce"
-estimated = "2026-12-25"
+body_sha256 = "f1090bc9192ca385d134983ba9f360e472f3987542a35571067abcba6ebd041e"
+estimated = "2026-12-26"
 reviewed = "2026-12-26"
 
 [[answer.point]]

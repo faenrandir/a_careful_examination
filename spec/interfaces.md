@@ -128,3 +128,10 @@ reply. `uv run analysis/challenge_review/aggregate.py <phase>` writes the result
 
 `python3 analysis/challenge_measurements/measure.py` reads the cached texts (fetched by §I.16)
 and rewrites the §D.16 files; `chiasm.py` beside it rewrites the question 37 files.
+
+### I.19 — Proposed geographies command
+
+`python3 analysis/bom_geographies/fetch.py` downloads FAIR's model table and model pages to the
+git-ignored cache, rewrites the §D.17 files, and rewrites the table on
+/proposed-book-of-mormon-geographies/.
+
