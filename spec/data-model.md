@@ -54,9 +54,11 @@ Inputs, curated by hand: `sources.csv` (one row per work: bibliographic fields, 
 the facts the rubric scores: `credential`, `venue`, `stake`, `stake_level`, `aim`, optional
 overrides with a reason); `classifications.csv` (one row per work and group: `verdict`, `frame`,
 `basis`, verbatim `quote`, `locator`, `quote_url`, `verification`); `candidates.csv` (every work
-considered, with `found_via`, `decision`, and `reason`); `search_log.csv` (every query run).
-Outputs, written by `analysis/mormonism_classification/`: `results.csv`, `table.csv`, and
-`fig*.svg`. The allowed values of each coded column are the constants in `survey.py`.
+considered, with `found_via`, `decision`, `reason`, and for an excluded work a coded
+`exclusion`); `search_log.csv` (every query run). Outputs, written by
+`analysis/mormonism_classification/`: `results.csv`, `table.csv`, `stats.json` (the numbers the
+page quotes), `tables/flow.md`, `fig*.svg`, and `figures.sha256`. The allowed values of each coded
+column are the constants in `survey.py`.
 
 ### D.7 — Blinded reviews of Helen Mar Kimball's sealing
 

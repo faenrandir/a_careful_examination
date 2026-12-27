@@ -54,8 +54,10 @@ scripts/analysis_standard.py check` enforces it (§V.49–§V.56), and each rule
    six sentences without findings, then one numbered step per script naming the file it writes.
    Notes uses only these subheadings, in order: Choices that fix a result; Confounds and
    controls; Negative results and corrections; What this design cannot establish; Departures
-   from prior work; Amendments. Reason: a reader can check a result without accepting its
-   interpretation, and an open list of headings grows a new heading whenever a writer prefers one.
+   from prior work; Amendments. Only back matter may follow Reproducing: References,
+   Contributions, and appendices ("Appendix A. ..."). Reason: a reader can check a result without
+   accepting its interpretation, and an open list of headings grows a new heading whenever a
+   writer prefers one; a reference list or an appendix of data reports nothing new.
 5. **Reproducing opens with a stamp:** `> **Verified** YYYY-MM-DD · full run · <duration>` after
    someone runs `all.sh` end to end from an empty cache, or `> **Not verified** since YYYY-MM-DD
    · <what was not re-run>`. Reason: the stamp says whether the page's numbers have been

@@ -1,7 +1,7 @@
 +++
 title = "Are Mormons Christian? A Survey of How Scholarship Classifies Mormonism"
 path = "/are-mormons-christian-academic-survey/"
-updated = "2026-12-03"
+updated = "2026-12-27"
 description = "A documented survey of 34 sources that classify Mormonism relative to Christianity, each quoted verbatim and rated for academic standing and objectivity, with the answer reported for each combination of ratings."
 [taxonomies]
 categories = [
@@ -20,19 +20,31 @@ type = "analysis"
 featured = false
 importance = 5
 
+[extra.analysis]
+id = "2026-12-02-mormonism-classification"
+created = 2026-12-02
+status = "current"
+key_questions = "How do published sources classify Mormonism relative to Christianity, and does the answer change with the academic standing and the objectivity of the source?"
+key_results = "Of 32 sources in the primary analysis, 17 (53%) place Mormonism inside Christianity: 73% of sources rated high on both scales and 14% of those rated low on both. Sources that classify descriptively place it inside in 82% of cases, against 25% of sources that classify theologically."
+
 +++
 
-*Attribution: bwv549 conceived this study and set out its essential design: the question, a table of verbatim classifications from academic sources, ratings of each source's academic standing and objectivity, and an answer reported for each combination of ratings. Claude (Opus 5.5), an AI model made by Anthropic, refined that design, carried out the literature search, verified and coded the quotations, scored the sources, wrote the analysis code and figures, and drafted this report, working under bwv549's direction. The data and code are published with this page (Section 6) so that every quotation, code, and score can be checked.*
+*Attribution: bwv549 conceived this study and set out its essential design: the question, a table of verbatim classifications from academic sources, ratings of each source's academic standing and objectivity, and an answer reported for each combination of ratings. Claude (Opus 5.5), an AI model made by Anthropic, refined that design, carried out the literature search, verified and coded the quotations, scored the sources, wrote the analysis code and figures, and drafted this report, working under bwv549's direction. The data and code are published with this page (Section 6, Reproducing) so that every quotation, code, and score can be checked.*
 
-**Summary.** The question "Are Mormons Christian?" is often answered with a phrase such as "a non-trinitarian branch of restorationist Christianity." This survey tests that impression against 34 published sources that classify Mormonism, or the Church of Jesus Christ of Latter-day Saints (LDS Church), relative to Christianity. Each classification is quoted verbatim from a copy of the source retrieved for this survey, and each source is scored for academic standing and for objectivity by a published rubric applied to facts about the author and venue. Of the 32 sources in the primary analysis, 17 (53%; 95% interval 36–69%) place Mormonism inside Christianity, 13 place it outside, and 2 state that the answer depends on the definition. The share inside rises to 73% (11 of 15) among sources rated high on both scales and falls to 14% (1 of 7) among sources rated low on both. The definition in use separates the verdicts more sharply than either rating: 82% of sources that classify descriptively (by history, self-identification, or social classification) place Mormonism inside Christianity, against 25% of sources that classify theologically (by the historic creeds). The exact phrase "non-trinitarian restorationist" does not occur in any surveyed quotation; "restorationist" occurs in five, all of which place Mormonism inside Christianity. The data, scripts, and figures are published with this page so that every number can be checked and the survey extended.
+**In brief.** The question "Are Mormons Christian?" is often answered with a phrase such as "a non-trinitarian branch of restorationist Christianity." This survey tests that impression against 34 published sources that classify Mormonism, or the Church of Jesus Christ of Latter-day Saints (LDS Church), relative to Christianity. Each classification is quoted verbatim from a copy of the source retrieved for this survey, and each source is scored for academic standing and for objectivity by a published rubric applied to facts about the author and venue. Of the 32 sources in the primary analysis, 17 (53%; 95% interval 36–69%) place Mormonism inside Christianity, 13 place it outside, and 2 state that the answer depends on the definition. The share inside rises to 73% (11 of 15) among sources rated high on both scales and falls to 14% (1 of 7) among sources rated low on both. The definition in use separates the verdicts more sharply than either rating: 82% of sources that classify descriptively (by history, self-identification, or social classification) place Mormonism inside Christianity, against 25% of sources that classify theologically (by the historic creeds). The exact phrase "non-trinitarian restorationist" does not occur in any surveyed quotation; "restorationist" occurs in five, all of which place Mormonism inside Christianity. The data, scripts, and figures are published with this page so that every number can be checked and the survey extended.
 
-## 1. Introduction
+## 1. Question
 
 Whether Mormons are Christian is a definitional question as much as an empirical one. A historian or sociologist usually means that a group descends from the Christian tradition and identifies itself with Jesus Christ. A theologian often means that a group affirms the doctrines of the ecumenical creeds, especially the Trinity. A church body may mean that it recognizes the group's baptism. Jan Shipps, who studied the Latter-day Saints for more than thirty years as a Methodist, reported that she could not answer the question until she knew "both the substance of the question and its context."[^shipps1993]
 
 A survey of scholarship therefore cannot settle which definition is correct. It can measure how scholars use the category, and whether that usage changes with the scholar's training, independence, and frame of reference. That is the aim here. The survey asks three things: (1) how sources that classify Mormonism relative to Christianity are distributed across verdicts; (2) whether the distribution changes with the academic standing and the objectivity of the source; and (3) whether the remembered phrase "a non-trinitarian branch of restorationist Christianity" reflects scholarly usage.
 
 ## 2. Methods
+
+The survey collects published works that classify Mormonism relative to Christianity, quotes each classification verbatim from a retrieved copy of the source, and codes its verdict, its frame (descriptive or theological), and its basis. Each source receives an academic score and an objectivity score, both computed by a fixed rubric from recorded facts about the author and the venue. The verdicts are then tabulated over all sources, by the two ratings, by frame, stake, and stratum, and in several sensitivity analyses, with 95% Wilson intervals for each share. Two scripts produce every table, number, and figure from the four hand-curated input files.
+
+1. `analysis/mormonism_classification/survey.py` reads [`sources.csv`](/documents/mormonism_classification/sources.csv), [`classifications.csv`](/documents/mormonism_classification/classifications.csv), [`candidates.csv`](/documents/mormonism_classification/candidates.csv), and [`search_log.csv`](/documents/mormonism_classification/search_log.csv), checks every row against the codebook, computes both scores and every analysis, and writes [`results.csv`](/documents/mormonism_classification/results.csv), [`table.csv`](/documents/mormonism_classification/table.csv), [`stats.json`](/documents/mormonism_classification/stats.json), and `tables/flow.md`.
+2. `analysis/mormonism_classification/figures.py` draws the five figures (`fig1_map.svg` to `fig5_comparison.svg`) from the same computation and writes `figures.sha256`.
 
 ### 2.1 Unit of analysis
 
@@ -48,7 +60,9 @@ A work was included when it had an identifiable author or editorial body and mad
 
 Table 1 gives the flow of candidates.
 
-**Table 1.** Flow of candidate works through the survey. Counts are computed from `candidates.csv` and `search_log.csv`.
+**Table 1.** Flow of candidate works through the survey. Generated by `survey.py` from `candidates.csv` and `search_log.csv`; each excluded candidate carries one coded reason, and a candidate whose text could not be reached is counted as unreachable even when another reason also applies.
+
+<!-- BEGIN table:flow -->
 
 | Step | Count |
 |---|---|
@@ -62,6 +76,8 @@ Table 1 gives the flow of candidates.
 | Excluded: not in English | 1 |
 | Excluded: Wikipedia | 1 |
 | Included | 34 |
+
+<!-- END table:flow -->
 
 ### 2.3 Verification of quotations
 
@@ -123,9 +139,9 @@ Figure 3 extends the quadrants to every pair of minimum scores. Requiring an obj
 
 ### 3.3 The definition in use separates the verdicts more sharply than the ratings
 
-Sources that classify descriptively place Mormonism inside Christianity in 14 of 17 cases (82%; 59–94%). Sources that classify theologically do so in 3 of 12 cases (25%; 9–53%), and two of those three are Latter-day Saints defending their own church.[^jackson2011][^porter2008] The 57-point difference between frames exceeds the difference produced by either rating alone. Sources with an academic score of 4 or 5 place Mormonism inside in 15 of 23 cases (65%) against 2 of 9 (22%) for the rest, a difference of 43 points. Sources with an objectivity score of 4 or 5 do so in 12 of 17 cases (71%) against 5 of 15 (33%), a difference of 38 points. Only the two extreme quadrants together (73% against 14%, 59 points) match the frame difference. Frame and objectivity are confounded, however: theological sources are concentrated in the low-objectivity quadrants, because arguing for an answer lowers the objectivity score by rule (Table 2). The present data cannot separate the effect of frame from the effect of objectivity.
+Sources that classify descriptively place Mormonism inside Christianity in 14 of 17 cases (82%; 59–94%). Sources that classify theologically do so in 3 of 12 cases (25%; 9–53%), and two of those three are Latter-day Saints defending their own church.[^jackson2011][^porter2008] The 57-point difference between frames exceeds the difference produced by either rating alone. Sources with an academic score of 4 or 5 place Mormonism inside in 15 of 23 cases (65%) against 2 of 9 (22%) for the rest, a difference of 43 points. Sources with an objectivity score of 4 or 5 do so in 12 of 17 cases (71%) against 5 of 15 (33%), a difference of 37 points. Only the two extreme quadrants together (73% against 14%, 59 points) match the frame difference.
 
-The direction of a source's stake predicts its verdict as expected. Sources by Latter-day Saints place Mormonism inside in 8 of 9 cases, sources by traditional Christians in 4 of 16 cases, and sources with no known stake in 5 of 7 cases (Figure 4 and Table 4).
+By the direction of the author's stake, sources by Latter-day Saints place Mormonism inside in 8 of 9 cases, sources by traditional Christians in 4 of 16 cases, and sources with no known stake in 5 of 7 cases (Figure 4 and Table 4).
 
 <figure><img src="{{ get_url(path="/documents/mormonism_classification/fig4_frame_stake.svg") }}" alt="Stacked horizontal bars of verdict shares by frame (descriptive, theological, both) and by stake (none, Latter-day Saint, traditional Christian)."><figcaption><b>Figure 4.</b> Verdict shares by the frame of the classification (upper three bars) and by the direction of the author's stake (lower three bars). Labels give n and the share inside Christianity. Source data: rows <code>frame</code> and <code>stake</code> in <code>results.csv</code>.</figcaption></figure>
 
@@ -135,11 +151,11 @@ The direction of a source's stake predicts its verdict as expected. Sources by L
 
 ### 3.4 Among sources with no stake, classification schemes and individual scholars differ
 
-The 7 sources with no known stake divide by kind. Five place the LDS Church inside Christianity. Three are statistical classification schemes: the Pew Research Center counts Latter-day Saints within its Christian total,[^pew2025] the Australian Bureau of Statistics files them under its Christianity broad group,[^abs2024] and the 2020 U.S. Religion Census counts them among "354 Christian denominations".[^usrc2023] Two are general reference entries for students, one of which calls Latter-day Saints "members of the Christian sect".[^worldmark] These sources classify by the group's self-identification and descent. The two specialists with no known stake, the sociologist Rodney Stark and the literary historian William Handley, both describe Mormonism as distinct from Christianity in the way early Christianity was distinct from Judaism. Stark wrote that "the Mormons are a new religion."[^stark1984] With only two specialists, this contrast is consistent within the available data but is not established.
+The 7 sources with no known stake divide by kind. Five place the LDS Church inside Christianity. Three are statistical classification schemes: the Pew Research Center counts Latter-day Saints within its Christian total,[^pew2025] the Australian Bureau of Statistics files them under its Christianity broad group,[^abs2024] and the 2020 U.S. Religion Census counts them among "354 Christian denominations".[^usrc2023] Two are general reference entries for students, one of which calls Latter-day Saints "members of the Christian sect".[^worldmark] These sources classify by the group's self-identification and descent. The two specialists with no known stake, the sociologist Rodney Stark and the literary historian William Handley, both describe Mormonism as distinct from Christianity in the way early Christianity was distinct from Judaism. Stark wrote that "the Mormons are a new religion."[^stark1984]
 
 ### 3.5 The result depends on which stakeholders are counted
 
-Table 5 gives the sensitivity analyses. Restricting to one work per author leaves the share inside at 53%. Weighting each source by its two ratings raises it to 65%. Excluding Latter-day Saint authors lowers it to 39% (9 of 23), and excluding traditional Christian authors raises it to 81% (13 of 16). The overall share is therefore set largely by the balance of the two stakeholder groups in the sample, which reflects what was reachable rather than any population of scholars (Section 5).
+Table 5 gives the sensitivity analyses. Restricting to one work per author leaves the share inside at 53%. Weighting each source by its two ratings raises it to 65%. Excluding Latter-day Saint authors lowers it to 39% (9 of 23), and excluding traditional Christian authors raises it to 81% (13 of 16).
 
 **Table 5.** Sensitivity of the overall share inside Christianity. The weighted row holds weighted counts and has no interval. Generated from `results.csv`.
 
@@ -147,15 +163,15 @@ Table 5 gives the sensitivity analyses. Restricting to one work per author leave
 
 ### 3.6 "Restorationist" occurs in scholarly sources, but the full phrase does not
 
-No surveyed quotation describes Mormonism as "non-trinitarian" and "restorationist" together. Five quotations use "restorationist" or "Restorationist tradition," and all five place Mormonism inside Christianity: for example, "the largest of the churches in the Restorationist tradition".[^riess2000] A rejected Trinity appears only as one of the modifiers that a Latter-day Saint author concedes critics may add: "unorthodox, heretical, non-Nicene, different".[^porter2008] The phrase as remembered matches the lead of the English Wikipedia article on the LDS Church, which states that "the church's theology is restorationist and nontrinitarian" and that "it is a Christian denomination" (revision 1389338269, 3 December 2026), without a citation for that sentence. The data suggest that the phrase is a Wikipedia synthesis of two descriptive terms. The concepts are attested separately in the scholarly sources, but not the combined formula.
+No surveyed quotation describes Mormonism as "non-trinitarian" and "restorationist" together. Five quotations use "restorationist" or "Restorationist tradition," and all five place Mormonism inside Christianity: for example, "the largest of the churches in the Restorationist tradition".[^riess2000] A rejected Trinity appears only as one of the modifiers that a Latter-day Saint author concedes critics may add: "unorthodox, heretical, non-Nicene, different".[^porter2008] The phrase as remembered matches the lead of the English Wikipedia article on the LDS Church, which states that "the church's theology is restorationist and nontrinitarian" and that "it is a Christian denomination" (revision 1389338269, 3 December 2026), without a citation for that sentence.
 
 ### 3.7 Comparison groups are placed inside Christianity at least as often as the LDS Church
 
-Six works in the primary analysis also classify one or more comparison groups (Figure 5). The numbers are small and come mainly from classification schemes, so they indicate consistency within those schemes rather than a scholarly consensus. Within each work the classification of the comparison group agrees with the classification of the LDS Church in every case but one. The Australian scheme files the Latter-day Saints, Jehovah's Witnesses, Christian Science, and the United Pentecostal Church under Christianity, but files Unitarian Universalism under "other spiritual beliefs". The one work that places the LDS Church outside Christianity and also codes Jehovah's Witnesses, McDermott (2005), places both outside.[^mcdermott2005] Oneness Pentecostals, who also reject the doctrine of the Trinity, are placed inside Christianity by both works that classify them, which indicates that a rejected Trinity alone does not move a group out of Christianity in these schemes. Appendix B lists the comparison-group quotations.
+Six works in the primary analysis also classify one or more comparison groups (Figure 5). The numbers are small and come mainly from classification schemes. Within each work the classification of the comparison group agrees with the classification of the LDS Church in every case but one. The Australian scheme files the Latter-day Saints, Jehovah's Witnesses, Christian Science, and the United Pentecostal Church under Christianity, but files Unitarian Universalism under "other spiritual beliefs". The one work that places the LDS Church outside Christianity and also codes Jehovah's Witnesses, McDermott (2005), places both outside.[^mcdermott2005] Oneness Pentecostals, who also reject the doctrine of the Trinity, are placed inside Christianity by both works that classify them. Appendix B lists the comparison-group quotations.
 
 <figure><img src="{{ get_url(path="/documents/mormonism_classification/fig5_comparison.svg") }}" alt="Dot plot with interval lines: share of sources placing each group inside Christianity, for Latter-day Saints, Jehovah's Witnesses, Christian Science, Oneness Pentecostals, and Unitarians."><figcaption><b>Figure 5.</b> Share of sources placing each group inside Christianity, with 95% Wilson intervals. Comparison groups are coded only from works already included for the LDS Church, so n is small for each. Source data: rows <code>group</code> in <code>results.csv</code>.</figcaption></figure>
 
-## 4. Discussion
+## 4. Conclusions
 
 The survey indicates that the answer to "Are Mormons Christian?" in scholarly usage depends first on the definition and second on who is answering. Under the descriptive definition used by historians, sociologists, statistical agencies, and general reference works, Mormonism is placed inside Christianity in most cases, often with a qualifier: a "form of corporate Christianity,"[^shipps1993] a movement that moved "in a sharply heterodox direction relative to the Protestant heritage from which it had emerged,"[^mauss1998] or one of the churches "in the Restorationist tradition."[^riess2000] Under the theological definition, which tests a group against the historic creeds, most sources place it outside, as "an alternative religion rooted in Christianity"[^olson2015] or as "not Christianity by definition or description."[^mohler2007]
 
@@ -163,7 +179,23 @@ The impression that academic references describe Mormonism as Christian but not 
 
 Put another way, for the question as usually asked in public, the survey supports a qualified answer. By the descriptive standards of religious studies and social science, Mormonism is generally classed as a Christian tradition, distinctive enough that some independent scholars call it a new religion. By the creedal standards of Catholic, Orthodox, and evangelical theology, it is generally classed outside Christianity. Neither verdict is a finding about the other definition.
 
-## 5. Limitations
+The overall share inside Christianity is set largely by the balance of the two stakeholder groups in the sample (Section 3.5), and that balance reflects what was reachable rather than any population of scholars. The contrast between classification schemes and individual specialists among sources with no stake (Section 3.4) rests on two specialists, so it is consistent with the available data but not established. The remembered phrase appears to be a Wikipedia synthesis of two descriptive terms: the concepts are attested separately in the scholarly sources, but not the combined formula (Section 3.6). The comparison groups (Section 3.7) indicate consistency within the classification schemes that code them rather than a scholarly consensus, and the placement of Oneness Pentecostals inside Christianity indicates that a rejected Trinity alone does not move a group out of Christianity in these schemes.
+
+## 5. Notes
+
+### Choices that fix a result
+
+A score of 4 or 5 counts as high, and the quadrants and the contrasts in Section 3.3 depend on that threshold; Figure 3 shows the shares at every other threshold. An author whose affiliation is unknown is coded as having no stake. The words "new religion" or "new religious movement" alone are not treated as a verdict (Section 2.4). The popular stratum was defined in advance as the first 20 results of one web search, so that the low-rated cells would contain data.
+
+### Confounds and controls
+
+Frame and objectivity are confounded by construction. A normative aim lowers the objectivity score (Table 2), and theological classifications are usually normative, so theological sources are concentrated in the low-objectivity quadrants. The survey cannot decide whether a source places Mormonism outside Christianity because of its frame or because of its stake.
+
+### Negative results and corrections
+
+The snowball round added no includable work (Section 2.2). The difference in the share inside between sources of high and low objectivity was first reported as 38 points, computed from the rounded shares; computed from the counts it is 37 points.
+
+### What this design cannot establish
 
 1. **The sample is limited by access.** Thirty-four of 63 exclusions were works whose text could not be retrieved, including most monographs and handbooks from university presses: Shipps (1985), Davies (2003), Bushman (2008), Stark (2005), and the Oxford Handbook of Mormonism (2015), among others. Open-access venues are over-represented, and several of them belong to institutions with a stake in the answer: BYU Studies and the BYU Religious Studies Center (LDS), and First Things and Christianity Today (traditional Christian). The overall 53% is therefore a property of this sample, not an estimate for a defined population of scholars, and Section 3.5 shows that it moves by 30 or more percentage points with the balance of stakeholders.
 
@@ -173,21 +205,25 @@ Put another way, for the question as usually asked in public, the survey support
 
 4. **Author facts were not each re-verified.** Credentials, posts, and religious affiliations come from author notes in the sources and from standard biographical knowledge. An unknown affiliation is coded as no stake, which may overstate the objectivity of some sources.
 
-5. **Frame and objectivity are confounded by construction.** A normative aim lowers the objectivity score (Table 2), and theological classifications are usually normative. The survey cannot decide whether a source places Mormonism outside Christianity because of its frame or because of its stake.
+5. **The popular stratum depends on one search engine on one date** (2 December 2026), and 15 of its first 20 results were excluded. It populates the low-rated cells rather than representing popular opinion.
 
-6. **The popular stratum depends on one search engine on one date** (2 December 2026), and 15 of its first 20 results were excluded. It populates the low-rated cells rather than representing popular opinion.
+6. **English only.** Non-English scholarship was not searched.
 
-7. **English only.** Non-English scholarship was not searched.
+7. **A vote does not settle a definition.** The survey measures how sources use the category "Christian". It does not determine which definition of the category is correct.
 
-8. **A vote does not settle a definition.** The survey measures how sources use the category "Christian". It does not determine which definition of the category is correct.
+### Amendments
 
-## 6. Data and code
+27 December 2026: the page was reorganized under the site's analysis standard. The limitations moved to these notes, and interpretive sentences moved from the results to the conclusions. Table 1 is now generated from a coded reason for each excluded candidate, which reproduces its counts. The objectivity difference was corrected from 38 to 37 points. No other finding changed.
 
-All files are published beside this page under `/documents/mormonism_classification/` (for example, [`sources.csv`](/documents/mormonism_classification/sources.csv)) and are kept in `static/documents/mormonism_classification/` in the [repository](https://github.com/faenrandir/a_careful_examination). The hand-curated inputs are `sources.csv`, `classifications.csv`, `candidates.csv`, and `search_log.csv`. The generated outputs are `results.csv`, `table.csv`, and the five figures. The analysis is in `analysis/mormonism_classification/`:
+## 6. Reproducing
 
-- `python3 analysis/mormonism_classification/survey.py` validates the inputs, computes both scores and every analysis, and writes `results.csv` and `table.csv`. It uses the Python standard library only.
-- `uv run analysis/mormonism_classification/figures.py` draws the figures with matplotlib. Each figure records the SHA-256 hash of the inputs it was drawn from.
-- `python3 analysis/mormonism_classification/verify_quotes.py` re-fetches the web-hosted quotations and checks them verbatim.
+> **Verified** 2026-12-27 · full run · 2 s
+
+```bash
+bash analysis/mormonism_classification/all.sh
+```
+
+`all.sh` runs the two scripts with `uv run` in the analysis's own environment (`analysis/mormonism_classification/pyproject.toml` and `uv.lock`) and then copies Table 1 into this page. All files are published beside this page under `/documents/mormonism_classification/` (for example, [`sources.csv`](/documents/mormonism_classification/sources.csv)) and are kept in `static/documents/mormonism_classification/` in the [repository](https://github.com/faenrandir/a_careful_examination). The hand-curated inputs are `sources.csv`, `classifications.csv`, `candidates.csv`, and `search_log.csv`. The generated outputs are `results.csv`, `table.csv`, `stats.json`, `tables/flow.md`, the five figures, and `figures.sha256`. The analysis is in `analysis/mormonism_classification/`. `survey.py` uses the Python standard library only, and each figure records the SHA-256 hash of the inputs it was drawn from. `python3 analysis/mormonism_classification/verify_quotes.py`, which `all.sh` does not run, re-fetches the web-hosted quotations and checks them verbatim.
 
 The repository's tests check that every row is complete, that the outputs regenerate byte for byte from the inputs, and that every figure was drawn from the current inputs. A reader who disagrees with a code or a score can change the input row, or the rubric in `survey.py`, and regenerate every table and figure on this page.
 

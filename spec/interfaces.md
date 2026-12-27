@@ -41,10 +41,12 @@ reads it on load and rewrites it when a Sort link is clicked, so a sorted view c
 
 ### I.7 — Survey analysis commands
 
-`python3 analysis/mormonism_classification/survey.py` validates the survey inputs (§D.6), derives
-the academic and objectivity scores, and writes `results.csv` and `table.csv`; it exits 1 and
-names each bad row if validation fails. `uv run analysis/mormonism_classification/figures.py`
-then draws the figures from the same computation.
+`bash analysis/mormonism_classification/all.sh` runs `survey.py`, which validates the survey
+inputs (§D.6), derives the academic and objectivity scores, and writes `results.csv`, `table.csv`,
+`stats.json`, and `tables/flow.md`, exiting 1 and naming each bad row if validation fails; then
+`figures.py`, which draws the figures from the same computation and writes `figures.sha256`; then
+fills the page's Table 1. `python3 analysis/mormonism_classification/verify_quotes.py` re-fetches
+the web-hosted quotations and checks them verbatim.
 
 ### I.8 — Eternity-alone analysis commands
 

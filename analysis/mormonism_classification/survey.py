@@ -14,6 +14,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import io
+import json
 import math
 import sys
 from collections import Counter, defaultdict
@@ -22,7 +23,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = REPO_ROOT / "static" / "documents" / "mormonism_classification"
 INPUTS = ("sources.csv", "classifications.csv", "candidates.csv", "search_log.csv")
-OUTPUTS = ("results.csv", "table.csv")
+OUTPUTS = ("results.csv", "table.csv", "stats.json", "tables/flow.md")
 
 # --- codebook -----------------------------------------------------------------------------------
 
@@ -78,6 +79,17 @@ FRAMES = ("descriptive", "theological", "both")
 BASES = ("explicit", "placement")
 VERIFICATIONS = ("full-text", "preview", "snippet", "secondary")
 DECISIONS = ("included", "excluded")
+#: Why an excluded candidate was left out, in the order of the flow table, with its label. When a
+#: reason gives two grounds and one is that the text could not be reached, it is coded unreachable.
+EXCLUSIONS = {
+    "unreachable": "Excluded: full text not reachable (paywall or refused automated access)",
+    "no-classification": "Excluded: no classification relative to Christianity",
+    "duplicate": "Excluded: duplicate, or a second work by an included author",
+    "official": "Excluded: official LDS Church publication",
+    "anonymous": "Excluded: anonymous or pseudonymous author",
+    "language": "Excluded: not in English",
+    "wikipedia": "Excluded: Wikipedia",
+}
 
 #: A score of this or more counts as high in the quadrant analysis.
 HIGH = 4
@@ -114,7 +126,7 @@ CLASSIFICATION_COLUMNS = (
     "verification",
     "coding_note",
 )
-CANDIDATE_COLUMNS = ("candidate", "found_via", "decision", "reason", "source_id")
+CANDIDATE_COLUMNS = ("candidate", "found_via", "decision", "reason", "exclusion", "source_id")
 SEARCH_COLUMNS = ("query_id", "date", "database", "query", "screened", "note")
 
 OPTIONAL = {
@@ -124,6 +136,7 @@ OPTIONAL = {
     "coding_note",
     "source_id",  # in candidates.csv, empty when excluded
     "reason",  # in candidates.csv, empty when included
+    "exclusion",  # in candidates.csv, empty when included
     "note",
     "url",
 }
@@ -241,6 +254,10 @@ def validate(data: dict[str, list[dict[str, str]]]) -> list[str]:
             errors.append(f"{where}: included candidate names unknown source_id {c['source_id']!r}")
         if c["decision"] == "excluded" and not c["reason"]:
             errors.append(f"{where}: excluded candidate has no reason")
+        if c["decision"] == "excluded" and c["exclusion"] not in EXCLUSIONS:
+            errors.append(f"{where}: exclusion {c['exclusion']!r} is not one of {sorted(EXCLUSIONS)}")
+        if c["decision"] == "included" and c["exclusion"]:
+            errors.append(f"{where}: included candidate has an exclusion")
     included = Counter(c["source_id"] for c in candidates if c["decision"] == "included")
     for s in sources:
         if included[s["source_id"]] != 1:
@@ -521,7 +538,72 @@ def flow(data) -> dict[str, int]:
         "candidates": len(cands),
         "excluded": sum(c["decision"] == "excluded" for c in cands),
         "included": sum(c["decision"] == "included" for c in cands),
+        **{f"excluded_{k.replace('-', '_')}": sum(c["exclusion"] == k for c in cands) for k in EXCLUSIONS},
     }
+
+
+def flow_table(data) -> str:
+    """tables/flow.md: the flow of candidate works (the page's Table 1)."""
+    f = flow(data)
+    lines = ["| Step | Count |", "|---|---|", f"| Queries run | {f['queries']} |",
+             f"| Candidate works screened | {f['candidates']} |"]
+    lines += [f"| {label} | {f['excluded_' + k.replace('-', '_')]} |" for k, label in EXCLUSIONS.items()]
+    lines.append(f"| Included | {f['included']} |")
+    return "\n".join(lines) + "\n"
+
+
+def stats(data) -> dict:
+    """stats.json: every number the page quotes (§V.52). Shares are fractions."""
+    rows = joined(data)
+
+    def part(sub: list[dict]) -> dict:
+        n = len(sub)
+        inside = sum(r["collapsed"] == "inside" for r in sub)
+        return {"n": n, "inside": inside, "outside": sum(r["collapsed"] == "outside" for r in sub),
+                "share_inside": round(inside / n, 4) if n else None}
+
+    out: dict = {"flow": flow(data), "sources_included": flow(data)["included"]}
+    for r in compute(data):
+        cell = {k: float(v) for k, v in r.items() if k not in ("analysis", "subset", "flag") and v != ""}
+        out.setdefault(r["analysis"], {})[r["subset"]] = cell
+    hi_a = part([r for r in rows if r["academic"] >= HIGH])
+    lo_a = part([r for r in rows if r["academic"] < HIGH])
+    hi_o = part([r for r in rows if r["objectivity"] >= HIGH])
+    lo_o = part([r for r in rows if r["objectivity"] < HIGH])
+    desc = part([r for r in rows if r["frame"] == "descriptive"])
+    theo = part([r for r in rows if r["frame"] == "theological"])
+    hh = part([r for r in rows if quadrant(r) == "HH"])
+    ll = part([r for r in rows if quadrant(r) == "LL"])
+    o3 = [part([r for r in rows if r["academic"] >= a and r["objectivity"] >= 3])["share_inside"] for a in range(1, 6)]
+    hh_rows = [r for r in rows if quadrant(r) == "HH"]
+    none = [r for r in rows if r["stake"] == "none"]
+    out["contrasts"] = {
+        "academic_high": hi_a, "academic_low": lo_a, "objectivity_high": hi_o, "objectivity_low": lo_o,
+        "difference_frame": round(desc["share_inside"] - theo["share_inside"], 4),
+        "difference_academic": round(hi_a["share_inside"] - lo_a["share_inside"], 4),
+        "difference_objectivity": round(hi_o["share_inside"] - lo_o["share_inside"], 4),
+        "difference_extreme_quadrants": round(hh["share_inside"] - ll["share_inside"], 4),
+        "objectivity_3_share_min": min(o3), "objectivity_3_share_max": max(o3),
+        "theological_inside_by_lds": sum(r["frame"] == "theological" and r["collapsed"] == "inside"
+                                         and r["stake"] == "lds" for r in rows),
+        "high_high_descriptive": sum(r["frame"] == "descriptive" for r in hh_rows),
+        "high_high_qualified": sum(r["verdict"] == "christian-qualified" for r in hh_rows),
+    }
+    out["no_stake"] = {
+        "n": len(none), "inside": sum(r["collapsed"] == "inside" for r in none),
+        "classification_schemes": sum(r["stratum"] == "classification-scheme" for r in none),
+        "specialists": sum(r["credential"].startswith("doctorate") for r in none),
+        "other_reference_entries": sum(r["stratum"] != "classification-scheme"
+                                       and not r["credential"].startswith("doctorate") for r in none),
+    }
+    lds = {r["source_id"]: r["collapsed"] for r in rows}
+    comparators = [c for g in GROUPS[1:] for c in joined(data, group=g)]
+    works = {c["source_id"] for c in comparators}
+    out["comparison"] = {
+        "works": len(works),
+        "disagreements": sum(c["collapsed"] != lds.get(c["source_id"]) for c in comparators),
+    }
+    return out
 
 
 # --- output -------------------------------------------------------------------------------------
@@ -540,6 +622,8 @@ def outputs(data) -> dict[str, str]:
     return {
         "results.csv": to_csv(compute(data), RESULT_COLUMNS),
         "table.csv": to_csv(table(data), TABLE_COLUMNS),
+        "stats.json": json.dumps(stats(data), indent=1) + "\n",
+        "tables/flow.md": flow_table(data),
     }
 
 
@@ -551,6 +635,7 @@ def main() -> int:
         print(f"{len(errors)} validation errors", file=sys.stderr)
         return 1
     for name, text in outputs(data).items():
+        (DATA_DIR / name).parent.mkdir(parents=True, exist_ok=True)
         (DATA_DIR / name).write_text(text, encoding="utf-8")
     f = flow(data)
     print(

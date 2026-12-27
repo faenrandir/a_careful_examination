@@ -17,14 +17,15 @@ Test: tests/test_analysis_standard.py::test_standard[structure]
 ### V50 — The page has the fixed skeleton
 
 The page opens with an **In brief.** paragraph and has exactly the sections 1. Question,
-2. Methods, 3. Results, 4. Conclusions, 5. Notes, 6. Reproducing. Methods opens with a summary of
+2. Methods, 3. Results, 4. Conclusions, 5. Notes, 6. Reproducing, which only back matter may follow:
+References, Contributions, and appendices titled "Appendix" and a capital letter. Methods opens with a summary of
 three to six sentences, followed by a numbered list with one step per script that names the script
 and the file it writes, covering every script `all.sh` runs. Notes uses only the closed list of
 subheadings, in order, and includes "What this design cannot establish". Reproducing opens with a
 Verified or Not verified stamp carrying an ISO date and has a bash block that runs `all.sh`. Every
 table in Results is a generated block.
 
-Test: tests/test_analysis_standard.py::test_standard[page]
+Test: tests/test_analysis_standard.py::test_standard[page], test_back_matter
 
 ### V51 — The page's front matter identifies the analysis
 

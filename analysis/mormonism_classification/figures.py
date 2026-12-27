@@ -1,16 +1,11 @@
-# /// script
-# requires-python = ">=3.12"
-# dependencies = ["matplotlib>=3.9"]
-#
-# [tool.uv]
-# exclude-newer = "2026-11-01T00:00:00Z"
-# ///
 """Draw the survey figures from the same computation as survey.py (§I.7).
 
-    uv run analysis/mormonism_classification/figures.py
+    bash analysis/mormonism_classification/all.sh      # survey.py, then this script
 
-Each SVG carries the SHA-256 of the input CSVs it was drawn from (§V.15). The packages are
-pinned by the header above (§C.6); the tests never import this file.
+Each SVG carries the SHA-256 of the input CSVs it was drawn from (§V.15). Last, it writes
+figures.sha256: the SHA-256 of the inputs and of every output, which the tests check (§V.56).
+The packages are pinned by the analysis's pyproject.toml and uv.lock; the tests never import
+this file.
 """
 
 from __future__ import annotations
@@ -272,6 +267,9 @@ def fig_comparison(idx, digest):
     save(fig, "fig5_comparison.svg", digest)
 
 
+FIGURES = ("fig1_map", "fig2_quadrants", "fig3_thresholds", "fig4_frame_stake", "fig5_comparison")
+
+
 def main() -> int:
     data = survey.load()
     errors = survey.validate(data)
@@ -286,7 +284,11 @@ def main() -> int:
     fig_thresholds(idx, digest)
     fig_frame_stake(idx, digest)
     fig_comparison(idx, digest)
-    print(f"wrote 5 figures; input-sha256 {digest[:12]}…")
+    outs = [*survey.OUTPUTS, *(f"{fig}.svg" for fig in FIGURES)]
+    lines = [f"input {digest}"] + [
+        f"{hashlib.sha256((survey.DATA_DIR / o).read_bytes()).hexdigest()}  {o}" for o in outs]
+    (survey.DATA_DIR / "figures.sha256").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"wrote 5 figures and figures.sha256; input-sha256 {digest[:12]}…")
     return 0
 
 

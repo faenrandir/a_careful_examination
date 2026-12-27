@@ -161,19 +161,20 @@ page's promise to choose a prop-use position with the reasons it does not choose
 2026-12-21: both pages and their scripts are written; the maintainer has not yet reviewed them or
 the model page's new section.
 
-### T31 — Bring the Helen Mar Kimball and classification analyses under the standard
-
-**Status:** to do
-**Refs:** T28, §V.13, §V.16
-
-Apply §V.49–§V.56 to analysis/hmk_eternity_alone and analysis/mormonism_classification.
-
 ### T32 — Audit the links of the site essays the challenge response cites
 
 **Status:** to do
 **Refs:** T30
 
 Apply the T30 audit to the 103 site essays linked from the challenge pages.
+
+### T33 — Bring the Helen Mar Kimball analysis under the standard
+
+**Status:** to do
+**Refs:** T31, §V.16, §V.49
+
+Apply §V.49–§V.56 to analysis/hmk_eternity_alone. Deferred from T31 (D-hmkmap-c): its
+evidence sections mix observation and interpretation.
 
 ## Done
 
@@ -309,3 +310,10 @@ cited from questions 16, 22, and 25 in place of the reliance on Metcalfe's summa
 All 761 links on the challenge and analysis pages fetched, archived where possible, and their
 claims read; 15 corrections made. Verdicts in `static/documents/link_audit/`, method in the
 methods page.
+
+### T31 — Bring the classification survey under the standard
+
+**Status:** done
+**Refs:** T28, §V.13, §V.50
+
+The survey passes §V.49–§V.56; §V.50 allows back matter (D-backmatter-a). HMK moved to T33.

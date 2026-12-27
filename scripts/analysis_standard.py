@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 HEADINGS = ["1. Question", "2. Methods", "3. Results", "4. Conclusions", "5. Notes", "6. Reproducing"]
+BACK_MATTER = re.compile(r"^(?:References|Contributions|Appendix [A-Z]\b.*)$")
 NOTES = ["Choices that fix a result", "Confounds and controls", "Negative results and corrections",
          "What this design cannot establish", "Departures from prior work", "Amendments"]
 STATUSES = {"current", "in-progress", "partially-superseded", "superseded"}
@@ -121,6 +122,11 @@ def check_structure(a: Analysis) -> list[str]:
 
 # ---------------------------------------------------------------- §V.50 page skeleton
 
+def skeleton_ok(heads: list[str]) -> bool:
+    """The six numbered sections in order, then only back matter headings (§V.50)."""
+    return heads[:len(HEADINGS)] == HEADINGS and all(BACK_MATTER.match(h) for h in heads[len(HEADINGS):])
+
+
 def check_page(a: Analysis) -> list[str]:
     if not a.page.exists():
         return []
@@ -131,8 +137,9 @@ def check_page(a: Analysis) -> list[str]:
     if not brief(body).strip():
         errs.append(f"{a.name}: page must open with an **In brief.** paragraph")
     heads = [h for h, _ in sections(body)]
-    if heads != HEADINGS:
-        errs.append(f"{a.name}: page sections must be exactly {HEADINGS}, found {heads}")
+    if not skeleton_ok(heads):
+        errs.append(f"{a.name}: page sections must be exactly {HEADINGS}, optionally followed by "
+                    f"back matter (References, Contributions, Appendix X), found {heads}")
         return errs
     sec = dict(sections(body))
     # Methods: summary of 3-6 sentences, then one numbered step per script
@@ -230,6 +237,7 @@ def scrub(text: str) -> str:
     text = re.sub(r"\b(?:[Qq]uestions?|Q|[Ss]ections?|[Pp]arts?|[Cc]hapters?|[Vv]ol\.|[Nn]o\.|pp?\.|#)\s*\[?\d+\]?(?:\s*(?:,|and|to|–|-)\s*\[?\d+\]?)*", " ", text)
     text = re.sub(r"§\s*[\w.]+", " ", text)
     text = re.sub(r"^\s*\d+\.\s", " ", text, flags=re.M)                  # list markers
+    text = re.sub(r"^#+\s+\d+(?:\.\d+)*\.?\s", " ", text, flags=re.M)       # numbered headings
     text = re.sub(r"\b\d+(?:st|nd|rd|th)\b", " ", text)
     return text
 

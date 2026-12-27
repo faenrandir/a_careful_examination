@@ -42,7 +42,21 @@ def test_standard(gate):
     ("on 11 June 1829 and September 1827, nine months", [9]),
     ("ran from 22 to 24 December 2026 in 180 runs", [180]),
     ("in the Book of Mormon 39.2 percent, and Mormon 8 says", [39.2]),
+    ("### 3.2 The share rises\n\nin 11 of 15 cases (Section 3.5)", [11, 15]),
 ])
 def test_number_scrub(text, kept):
     """§V.52: references, dates, and links are removed before numbers are matched; results are kept."""
     assert [v for v, _ in std.numbers(text)] == kept
+
+
+@pytest.mark.parametrize("heads, ok", [
+    (std.HEADINGS, True),
+    (std.HEADINGS + ["Appendix A. Classifications", "Appendix B. Comparison groups", "References"], True),
+    (std.HEADINGS + ["Contributions", "References"], True),
+    (std.HEADINGS + ["Discussion"], False),
+    (std.HEADINGS[:5] + ["References", "6. Reproducing"], False),
+    (["References"] + std.HEADINGS, False),
+])
+def test_back_matter(heads, ok):
+    """§V.50: only References, Contributions, and appendices may follow 6. Reproducing."""
+    assert std.skeleton_ok(heads) is ok
