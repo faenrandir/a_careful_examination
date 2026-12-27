@@ -78,7 +78,7 @@ The weight of a stack of leaves is the volume of the stack, times the fraction o
 
 *Table 1. Calculated weight of the plates for each metal at two reported sizes, with metal filling 50 to 70 percent of the stack. One cubic inch is 16.387 cm³ and one pound is 453.6 g. Reported weights were 40 to 60 pounds.*
 
-Leaves of tinplate, brass, or copper at either reported size fall within the reported weights. Leaves of gold do not. Believing writers have long recognized this and propose tumbaga, an alloy of gold and copper, which Read H. Putnam estimated at about 53 pounds ([Putnam 1966](https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/putnam/2016-01-06/ie_69.09_read_h._putnam_were_the_golden_plates_made_of_tumbaga_september_1966_788-89_828-31.pdf)). The weights therefore exclude solid gold leaves of the stated size, and they do not distinguish tumbaga from tinplate, brass, or copper.
+Leaves of tinplate, brass, or copper at either reported size fall within the reported weights. Leaves of gold do not. Believing writers have long recognized this and propose tumbaga, an alloy of gold and copper, which Read H. Putnam estimated at between 53 and 86 pounds, depending on its gold content ([Putnam 1966](https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/putnam/2016-01-06/ie_69.09_read_h._putnam_were_the_golden_plates_made_of_tumbaga_september_1966_788-89_828-31.pdf)). The weights therefore exclude solid gold leaves of the stated size and the heavier tumbaga estimates, and they do not distinguish the lightest tumbaga from tinplate, brass, or copper.
 
 ## 6. A documented case: the Kinderhook plates, 1843
 

@@ -3,9 +3,12 @@
     python3 analysis/link_audit/sample.py
 
 Draws SAMPLE link occurrences at random (seed SEED) from links.csv, leaving out links read by hand
-for another reason (rows of hand.csv whose note does not begin "Sample #"), and prints each with its sentence, the source's title, and the passage of the fetched text
+for another reason (rows of hand.csv whose note begins neither "Sample #" nor "Full read:", the
+latter being the reading of every remaining link that followed the sample), and prints each with its sentence, the source's title, and the passage of the fetched text
 that shares the most words with the sentence, to help the reader find the relevant passage. The
-verdicts are entered in hand.csv by the reader. Standard library only.
+verdicts are entered in hand.csv by the reader. The sample of record was drawn from links.csv as
+committed in bf8ea6c79; a later extraction changes the pool and so the draw, which is why the drawn
+rows are kept in hand.csv. Standard library only.
 """
 from __future__ import annotations
 
@@ -29,7 +32,7 @@ def words(s: str) -> list[str]:
 def main() -> int:
     links = list(csv.DictReader(open(OUT / "links.csv", encoding="utf-8")))
     seen = {(h["page"], h["line"], h["url"]) for h in csv.DictReader(open(OUT / "hand.csv", encoding="utf-8"))
-            if not h["note"].startswith("Sample #")}
+            if not h["note"].startswith(("Sample #", "Full read:"))}
     pool = [r for r in links if (r["page"], r["line"], r["url"]) not in seen]
     fetched = {r["url"]: r for r in csv.DictReader(open(OUT / "fetch.csv", encoding="utf-8"))}
     for n, r in enumerate(random.Random(SEED).sample(pool, SAMPLE), 1):

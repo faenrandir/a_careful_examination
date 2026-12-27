@@ -35,10 +35,10 @@ Others raised in the faith have taken this road before me. All of them concluded
 * Fawn Brodie lost her faith as a graduate student at the University of Chicago and then researched the origins of the Book of Mormon for *No Man Knows My History* (1945) ([Fawn M. Brodie](https://en.wikipedia.org/wiki/Fawn_M._Brodie)).
 * Jerald and Sandra Tanner, both fifth-generation Latter-day Saints, resigned in 1960 and spent decades publishing early documents and studies of the Church's history ([Jerald and Sandra Tanner](https://en.wikipedia.org/wiki/Jerald_and_Sandra_Tanner)). Their books were among those that led my relative to leave.
 * Brent Metcalfe grew up in a devout family, served a mission, and edited *New Approaches to the Book of Mormon* (1993) ([Brent Lee Metcalfe](https://en.wikipedia.org/wiki/Brent_Lee_Metcalfe)).
-* Dan Vogel, a sixth-generation Latter-day Saint, began writing history while working through his own faith crisis, and wrote *Joseph Smith: The Making of a Prophet* (2004) ([interview with Dan Vogel](https://www.mormonstories.org/podcast/dan-vogel/)).
+* Dan Vogel, a sixth-generation Latter-day Saint, studied and wrote about Mormon history as a believer, lost his belief gradually, and wrote *Joseph Smith: The Making of a Prophet* (2004) ([interview with Dan Vogel](https://www.mormonstories.org/podcast/dan-vogel/)).
 * Lars Nielsen, who resigned in 2010, published *How the Book of Mormon Came to Pass* in 2024 ([an excerpt](https://religionunplugged.com/news/2024/4/16/book-excerpt-how-the-book-of-mormon-came-to-pass-the-second-greatest-show-on-earth)).
 
-Most of them take Joseph Smith to be the book's author. Nielsen is the exception: he argues that the view of Smith as sole author must be revised and proposes an earlier, unpublished source ([a critical review](https://interpreterfoundation.org/the-flimsiest-show-on-earth)).
+Most of them take Joseph Smith to be the book's author. Nielsen is the exception: he argues that the view of Smith as sole author must be revised and proposes an earlier, unpublished source ([a critical review](https://interpreterfoundation.org/journal/the-flimsiest-show-on-earth)).
 
 I do not claim that my path is unusual.
 
