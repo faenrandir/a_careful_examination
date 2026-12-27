@@ -9,7 +9,8 @@
    -400,
    500
   ],
-  "target": 34
+  "target": 34,
+  "label_within_years": 60
  },
  "mesoamerica": {
   "eruptions_in_span": 84,
@@ -87,7 +88,9 @@
     "country": "Costa Rica"
    }
   ],
+  "covering_target_count": 9,
   "largest_vei_covering_target": 6,
+  "largest_covering_years_before_target": 83,
   "share_of_years_with_at_least_that_vei": 0.065,
   "share_of_years_by_largest_vei": {
    "-1": 0.0,
@@ -214,7 +217,9 @@
     "country": "Mexico"
    }
   ],
+  "covering_target_count": 4,
   "largest_vei_covering_target": 4,
+  "largest_covering_years_before_target": -36,
   "share_of_years_with_at_least_that_vei": 0.124,
   "share_of_years_by_largest_vei": {
    "-1": 0.861,
@@ -277,6 +282,19 @@
   "largest_vei_covering_target": 6,
   "share_of_years_with_at_least_that_vei": 0.072
  },
+ "candidates": {
+  "volcanoes": 2,
+  "san_martin_eruptions_covering_target": 2,
+  "popocatepetl_geologists_latest_years_before_target": 83
+ },
+ "centuries": {
+  "first_century_ad": {
+   "eruptions": 5,
+   "vei4plus": 2
+  },
+  "other_centuries_with_at_least_as_many": 4,
+  "other_centuries_with_at_least_as_many_vei4plus": 3
+ },
  "evolv2k": {
   "events_ad25_45": [
    {
@@ -297,6 +315,35 @@
    "vssi": 48.0,
    "kind": "north",
    "location": "Okmok (Alaska)"
+  },
+  "greenland_events_between": [
+   "35 BC",
+   "AD 87"
+  ],
+  "largest_500bc_ad500": [
+   {
+    "year": -426,
+    "lat": 0.0,
+    "vssi": 59.33,
+    "kind": "tropical",
+    "location": "N/A"
+   },
+   {
+    "year": -43,
+    "lat": 53.5,
+    "vssi": 48.0,
+    "kind": "north",
+    "location": "Okmok (Alaska)"
+   }
+  ],
+  "quiet": {
+   "window_years": 41,
+   "record": [
+    "491 BC",
+    "AD 1890"
+   ],
+   "sulfur_in_window_around_target": 0.95,
+   "percent_of_windows_with_more_sulfur": 99.1
   }
  }
 }

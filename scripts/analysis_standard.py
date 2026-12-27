@@ -217,10 +217,13 @@ def check_front_matter(a: Analysis) -> list[str]:
 def scrub(text: str) -> str:
     """Remove what is not a result: links, code, scripture references, dates, years, citations."""
     text = re.sub(r"<!-- BEGIN table:[\w-]+ -->.*?<!-- END table:[\w-]+ -->", " ", text, flags=re.S)
+    text = re.sub(r"https?://[^\s()]+(?:\([^\s()]*\)[^\s()]*)*", " ", text)          # URLs, with parentheses in DOIs
     text = re.sub(r"\]\([^)]*\)", "]", text)
+    text = re.sub(r"\b\d+\s*(?:–|-|to)\s*\d+\s+(?:BC|AD|BCE|CE|B\.C\.|A\.D\.)|\b(?:AD|BC)\s+\d+\s*(?:–|-|to)\s*\d+", " ", text)
     text = re.sub(r"`[^`]*`", " ", text)
     text = re.sub(rf"\b(?:{BOOKS})\s+\d+(?::\d+(?:[–-]\d+)?)?(?:[–-]\d+(?::\d+)?)?(?:(?:,\s*|,?\s+and\s+)\d+:\d+(?:[–-]\d+)?)*", " ", text)
-    text = re.sub(rf"\b\d{{1,2}}\s+(?:{MONTHS})(?:\s+\d{{4}})?|\b(?:{MONTHS})\s+\d{{1,2}}(?:,\s*\d{{4}})?|\b(?:{MONTHS})\s+\d{{4}}", " ", text)
+    text = re.sub(rf"\b\d{{1,2}}\s+(?:{MONTHS})(?:\s+\d{{4}})?|\b(?:{MONTHS})\s+\d{{1,2}}(?!\d)(?:,\s*\d{{4}})?|\b(?:{MONTHS})\s+\d{{4}}", " ", text)
+    text = re.sub(r"\b\d+:\d+\b", " ", text)                          # volume:page and chapter:verse references
     text = re.sub(r"\(\s*[^()]*\*[^*()]+\*[^()]*\)", " ", text)          # citations with an italic title
     text = re.sub(r"\b(?:AD|BC|BCE|CE)\s+\d+|\b\d+\s+(?:AD|BC|BCE|CE)\b", " ", text)
     text = re.sub(r"\b1[0-9]{3}s?\b|\b20[0-9]{2}s?\b", " ", text)        # years

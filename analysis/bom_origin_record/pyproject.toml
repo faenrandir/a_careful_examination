@@ -1,0 +1,15 @@
+[project]
+name = "bom-origin-record"
+version = "0"
+description = "The documentary record of the Book of Mormon's origin, counted and compared"
+requires-python = ">=3.12"
+dependencies = ["matplotlib>=3.9"]
+
+[tool.uv]
+package = false
+exclude-newer = "2026-11-01T00:00:00Z"
+
+[tool.site]
+page = "content/documents/book_of_mormon/translation/documentary_record_of_book_of_mormon_origins.md"
+results = "static/documents/bom_origin_record"
+stats = ["stats.json"]

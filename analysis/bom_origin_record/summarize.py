@@ -1,14 +1,6 @@
-# /// script
-# requires-python = ">=3.12"
-# dependencies = ["matplotlib>=3.9"]
-#
-# [tool.uv]
-# exclude-newer = "2026-11-01T00:00:00Z"
-# ///
 """Count and draw the documentary record of the Book of Mormon's origin (§V.40).
 
-    python3 analysis/bom_origin_record/emd_toc.py      # optional: rebuild emd_documents.csv
-    uv run analysis/bom_origin_record/summarize.py
+    bash analysis/bom_origin_record/all.sh      # emd_toc.py, then this script
 
 Reads static/documents/bom_origin_record/:
 
@@ -144,11 +136,15 @@ def stats(emd, early, claims, topics) -> dict:
             "documents": len(emd), "records": sum(r["record"] for r in emd),
             "accounts": sum(not r["record"] for r in emd),
             "undated": sum(r["year"] is None for r in emd),
+            "dated": sum(r["year"] is not None for r in emd),
             "accounts_by_decade": {str(k): decades[k] for k in sorted(decades)},
             "accounts_written_by_1830": sum(r["year"] <= PUBLISHED for r in accounts),
             "accounts_written_1831_1839": sum(1831 <= r["year"] <= 1839 for r in accounts),
             "accounts_written_1870_or_later": sum(r["year"] >= 1870 for r in accounts),
             "median_account_year": statistics.median(r["year"] for r in accounts),
+            "median_account_years_after_publication": statistics.median(r["year"] for r in accounts) - PUBLISHED,
+            "accounts_by_five_years": {str(k): v for k, v in sorted(
+                Counter(5 * (r["year"] // 5) for r in accounts).items())},
             "accounts_1831_1839_by_collection": dict(Counter(
                 r["collection"] for r in accounts if 1831 <= r["year"] <= 1839).most_common(4)),
             "accounts_1870_or_later_by_collection": dict(Counter(
@@ -157,7 +153,9 @@ def stats(emd, early, claims, topics) -> dict:
         "early": {
             "documents": len(early),
             "describe_events": len(events),
+            "by_about": dict(sorted(Counter(r["about"] for r in early).items())),
             "describe_events_text_by_1830": sum(int(r["text_year"]) <= PUBLISHED for r in events),
+            "describe_events_text_after_1830": sum(int(r["text_year"]) > PUBLISHED for r in events),
             "events_by_kind": dict(sorted(Counter(r["kind"] for r in events).items())),
             "events_by_stance": dict(sorted(Counter(r["stance"] for r in events).items())),
             "events_text_by_1830_by_kind": dict(sorted(Counter(
@@ -175,6 +173,8 @@ def stats(emd, early, claims, topics) -> dict:
         "conflicting_pairs": sum(t["conflicting_pairs"] for t in tops),
         "conflict_types": sum(t["conflict_types"] for t in tops),
         "conflict_types_without_proposal": sum(t["conflict_types_without_proposal"] for t in tops),
+        "conflict_types_with_proposal": sum(t["conflict_types"] - t["conflict_types_without_proposal"] for t in tops),
+        "topics": len(topics),
         "pairs_with_proposal": sum(t["pairs_with_proposal"] for t in tops),
         "pairs_without_proposal": sum(t["pairs_without_proposal"] for t in tops),
         "same_speaker_pairs": sum(t["same_speaker_pairs"] for t in tops),
@@ -274,6 +274,37 @@ def fig_claims(claims, topics, digest):
     save_svg(fig, "fig2_claims.svg", digest)
 
 
+KIND_LABELS = [("newspaper", "Newspaper items"), ("letter", "Letters by outsiders"),
+               ("statement", "Statements in the book")]
+
+
+def table_surviving(early: list[dict]) -> str:
+    """The documents that describe the events and survive in a text made by the end of 1830."""
+    rows = [r for r in early if r["about"] == "events" and int(r["text_year"]) <= PUBLISHED]
+    groups: dict[str, list[str]] = {}
+    for r in rows:
+        label = next((lab for k, lab in KIND_LABELS if r["kind"] == k), "Other")
+        groups.setdefault(label, []).append(r["title"].replace("|", "/"))
+    order = [lab for _, lab in KIND_LABELS] + ["Other"]
+    lines = ["| Kind | Documents |", "|---|---|"]
+    lines += [f"| {lab} ({len(groups[lab])}) | {'; '.join(groups[lab])} |" for lab in order if lab in groups]
+    return "\n".join(lines)
+
+
+def table_topics(st: dict) -> str:
+    lines = ["| Event | Accounts (first-hand) | Claims | Kinds of contradiction | Without a proposed reconciliation |",
+             "|---|---|---|---|---|"]
+    for t in st["topics"].values():
+        lines.append(f"| {t['title']} | {t['accounts']} ({t['first_hand']}) | {t['claims']} | {t['conflict_types']} | "
+                     f"{t['conflict_types_without_proposal']} |")
+    tot = st["totals"]
+    first_hand = sum(t["first_hand"] for t in st["topics"].values())
+    claims = sum(t["claims"] for t in st["topics"].values())
+    lines.append(f"| **All {tot['topics']}** | **{tot['accounts']} ({first_hand})** | **{claims}** | "
+                 f"**{tot['conflict_types']}** | **{tot['conflict_types_without_proposal']}** |")
+    return "\n".join(lines)
+
+
 def main() -> int:
     digest = input_digest()
     emd = emd_rows()
@@ -284,7 +315,10 @@ def main() -> int:
     (DATA / "stats.json").write_text(json.dumps(st, indent=1, ensure_ascii=False) + "\n")
     fig_record(emd, digest)
     fig_claims(claims, topics, digest)
-    outs = ["fig1_record_by_year.svg", "fig2_claims.svg", "stats.json"]
+    (DATA / "tables").mkdir(exist_ok=True)
+    (DATA / "tables" / "surviving_by_1830.md").write_text(table_surviving(early) + "\n")
+    (DATA / "tables" / "topics.md").write_text(table_topics(st) + "\n")
+    outs = ["fig1_record_by_year.svg", "fig2_claims.svg", "stats.json", "tables/surviving_by_1830.md", "tables/topics.md"]
     lines = [f"input {digest}"] + [
         f"{hashlib.sha256((DATA / o).read_bytes()).hexdigest()}  {o}" for o in outs]
     (DATA / "figures.sha256").write_text("\n".join(lines) + "\n")

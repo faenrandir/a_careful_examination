@@ -1,14 +1,6 @@
-# /// script
-# requires-python = ">=3.12"
-# dependencies = ["matplotlib>=3.9", "pillow>=10"]
-#
-# [tool.uv]
-# exclude-newer = "2026-11-01T00:00:00Z"
-# ///
 """Draw the Mesoamerican eruption figures from the committed extracts (§V.38).
 
-    python3 analysis/mesoamerican_eruptions/fetch.py      # optional: refresh the extracts
-    uv run analysis/mesoamerican_eruptions/figures.py
+    bash analysis/mesoamerican_eruptions/all.sh      # fetch.py, then this script
 
 Reads static/documents/mesoamerican_eruptions/ (written by fetch.py, plus the hand-curated
 candidates.csv) and writes, in the same folder:
@@ -60,6 +52,8 @@ TARGET = 34                      # 3 Nephi 8:5, "the thirty and fourth year"
 SPAN = (-3000, 421)              # Jaredite and Nephite periods (decision D-window-a)
 WINDOW = (-400, 500)             # the animated window (decision D-window-a)
 MIN_UNC = 50
+LABEL_YEARS = 60                 # eruptions dated this close to TARGET are named on the maps
+QUIET_HALF = 20                  # half-width, in years, of the sulfur windows compared with AD 34
 EXTENT = (-106.0, -82.5, 8.0, 23.0)
 
 # Sorenson's correlation, drawn approximately for this analysis (decision D-region-a): the land
@@ -162,6 +156,11 @@ def evolv2k() -> list[dict]:
     return out
 
 
+def years_before_target(y: int) -> int:
+    """Years from y to TARGET. Years count historically (-50 is 50 BC) and there is no year zero."""
+    return TARGET - y - (1 if y < 0 < TARGET else 0)
+
+
 def year_label(y: float) -> str:
     y = int(round(y))
     return f"{-y} BC" if y < 0 else f"AD {y}"
@@ -186,7 +185,7 @@ def coverage(rows: list[dict], lo: int, hi: int) -> dict[int, int]:
 
 def stats(rows: list[dict], cands: list[dict], sulfur: list[dict]) -> dict:
     out = {"rules": {"min_uncertainty_years": MIN_UNC, "span": SPAN, "window": WINDOW,
-                     "target": TARGET}}
+                     "target": TARGET, "label_within_years": LABEL_YEARS}}
     for region, sel in (("mesoamerica", rows), ("model_area", [e for e in rows if e["model"]])):
         span = [e for e in sel if SPAN[0] <= e["year"] <= SPAN[1]]
         cov = coverage(sel, *SPAN)
@@ -205,7 +204,10 @@ def stats(rows: list[dict], cands: list[dict], sulfur: list[dict]) -> dict:
             "covering_target": [
                 {"volcano": e["volcano"], "year": e["year"], "unc": e["unc"], "vei": e["vei"],
                  "country": e["country"]} for e in covering],
+            "covering_target_count": len(covering),
             "largest_vei_covering_target": t,
+            "largest_covering_years_before_target": years_before_target(max(
+                (e for e in covering if e["vei"] is not None), key=lambda e: e["vei"])["year"]),
             "share_of_years_with_at_least_that_vei": round(
                 sum(1 for v in cov.values() if v >= t) / years, 3),
             "share_of_years_by_largest_vei": {
@@ -228,6 +230,27 @@ def stats(rows: list[dict], cands: list[dict], sulfur: list[dict]) -> dict:
         "share_of_years_with_at_least_that_vei": round(
             sum(1 for v in cov.values() if v >= cov[TARGET]) / len(cov), 3),
     }
+    smt = [c for c in cands if c["volcano"] == "San Martín Tuxtla"]
+    geo = next(c for c in cands if c["id"] == "popo_geo")
+    out["candidates"] = {
+        "volcanoes": len({c["volcano"] for c in cands}),
+        "san_martin_eruptions_covering_target": sum(c["year_from"] <= TARGET <= c["year_to"] for c in smt),
+        "popocatepetl_geologists_latest_years_before_target": years_before_target(geo["year_to"]),
+    }
+    def century(y: int) -> int:
+        return (y - 1) // 100 if y > 0 else y // 100
+    span_rows = [e for e in rows if SPAN[0] <= e["year"] <= SPAN[1]]
+    per = {}
+    for e in span_rows:
+        c = per.setdefault(century(e["year"]), [0, 0])
+        c[0] += 1
+        c[1] += (e["vei"] or 0) >= 4
+    first = per.get(0, [0, 0])
+    out["centuries"] = {
+        "first_century_ad": {"eruptions": first[0], "vei4plus": first[1]},
+        "other_centuries_with_at_least_as_many": sum(v[0] >= first[0] for k, v in per.items() if k != 0),
+        "other_centuries_with_at_least_as_many_vei4plus": sum(v[1] >= first[1] for k, v in per.items() if k != 0),
+    }
     near = [s for s in sulfur if -100 <= s["year"] <= 170]
     out["evolv2k"] = {
         "events_ad25_45": [s for s in sulfur if 25 <= s["year"] <= 45],
@@ -236,6 +259,22 @@ def stats(rows: list[dict], cands: list[dict], sulfur: list[dict]) -> dict:
             year_label(min(s["year"] for s in sulfur if s["kind"] == "tropical" and s["year"] > TARGET)),
         ],
         "largest_100bc_ad170": max(near, key=lambda s: s["vssi"]),
+        "greenland_events_between": [
+            year_label(max(s["year"] for s in sulfur if s["kind"] != "south" and s["year"] < TARGET)),
+            year_label(min(s["year"] for s in sulfur if s["kind"] != "south" and s["year"] > TARGET)),
+        ],
+        "largest_500bc_ad500": sorted(
+            (s for s in sulfur if -500 <= s["year"] <= 500), key=lambda s: -s["vssi"])[:2],
+    }
+    first_year, last_year = min(s["year"] for s in sulfur), max(s["year"] for s in sulfur)
+    def load(y: int) -> float:
+        return sum(s["vssi"] for s in sulfur if abs(s["year"] - y) <= QUIET_HALF)
+    centers = range(first_year + QUIET_HALF, last_year - QUIET_HALF + 1)
+    here = load(TARGET)
+    out["evolv2k"]["quiet"] = {
+        "window_years": 2 * QUIET_HALF + 1, "record": [year_label(first_year), year_label(last_year)],
+        "sulfur_in_window_around_target": round(here, 2),
+        "percent_of_windows_with_more_sulfur": round(100 * sum(load(y) > here for y in centers) / len(centers), 1),
     }
     return out
 
@@ -292,7 +331,7 @@ def fig_timeline(rows, cands, digest):
         ax.plot(e["year"], e["_y"], marker="o" if e["model"] else "D",
                 ms=7 if e["model"] else 6, color=vei_color(e["vei"]),
                 mec=PAPER, mew=1.2, ls="none", zorder=3)
-        if (e["vei"] or 0) >= 5 or abs(e["year"] - TARGET) <= 60:
+        if (e["vei"] or 0) >= 5 or abs(e["year"] - TARGET) <= LABEL_YEARS:
             dx, dy = TIMELINE_OFFSETS.get((e["volcano"], e["year"]), (5, 5))
             ax.annotate(e["volcano"], (e["year"], e["_y"]), xytext=(dx, dy),
                         textcoords="offset points", fontsize=7.5, color=INK,
@@ -451,7 +490,7 @@ def fig_map(rows, digest):
                 color=vei_color(e["vei"]), alpha=0.8, mec=PAPER, mew=1, zorder=3)
     named = {}
     for e in sel:
-        if ((e["vei"] or 0) >= 5 or abs(e["year"] - TARGET) <= 60
+        if ((e["vei"] or 0) >= 5 or abs(e["year"] - TARGET) <= LABEL_YEARS
                 or e["volcano"] == "San Martín Tuxtla"):
             named.setdefault(e["volcano"], []).append(e["year"])
     for e in sel:

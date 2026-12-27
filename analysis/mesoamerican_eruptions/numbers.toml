@@ -1,0 +1,16 @@
+# Numbers the page may quote that are not results of this analysis (§V.52).
+[[allow]]
+text = "with two public records"
+why = "the number of records the page compares, not a result"
+[[allow]]
+text = "2100 radiocarbon years"
+why = "Panfil, Gardner, and Hirth's radiocarbon age, quoted"
+[[allow]]
+text = "14 radiocarbon dates"
+why = "the number of dates Plunket and Uruñuela report, quoted from KnoWhy 530"
+[[allow]]
+text = "KnoWhy 530"
+why = "the title of a cited article"
+[[allow]]
+text = "55–70% below its long-term mean"
+why = "Sigl and Toohey's figure for the Roman Quiet Period, quoted"

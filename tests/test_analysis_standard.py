@@ -31,3 +31,16 @@ def test_standard(gate):
     assert found, "no analysis holds a pyproject.toml"
     errors = [e for a in found for e in GATES[gate](a)]
     assert not errors, "\n".join(errors)
+
+
+@pytest.mark.parametrize("text, kept", [
+    ("published in March 1830, and 32 of them", [32]),
+    ("([EMD 2:221](https://x), [2:272](https://y)) said 18", [18]),
+    ("dated cal 350–50 B.C. by 14 dates", [14]),
+    ("the 41 years centred on AD 34 carry less than 99.1%", [41, 99.1]),
+    ("([Panfil 1999](https://doi.org/10.1130/0016-7606(1999)111%3C0204:LHSOTT%3E2.3.CO;2)) and 7", [7]),
+    ("on 11 June 1829 and September 1827, nine months", [9]),
+])
+def test_number_scrub(text, kept):
+    """§V.52: references, dates, and links are removed before numbers are matched; results are kept."""
+    assert [v for v, _ in std.numbers(text)] == kept
