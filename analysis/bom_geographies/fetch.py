@@ -110,7 +110,10 @@ def collect() -> list[dict]:
             print(f"no model table on {title}", file=sys.stderr)
             continue
         cells = found[0]
-        models[key(cells[0])] = dict(zip(FIELDS, cells + [canon[0] if canon else BASE + slug]))
+        # A title such as "Laytons 1940?" keeps its "?" in the canonical link; encode it so that it is
+        # part of the path and not the start of a query string.
+        url = (canon[0] if canon else BASE + slug).replace("?", "%3F")
+        models[key(cells[0])] = dict(zip(FIELDS, cells + [url]))
     return sorted(models.values(), key=lambda m: (m["year"][:4], m["model"]))
 
 

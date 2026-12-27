@@ -92,17 +92,17 @@ FAIR keeps a wiki page for each proposed geography and a table of all of them by
 | [Reynolds 1880](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Hemispheric/Reynolds_1880) | 1880 | HGT | Panama | New York | LDS | External |
 | [Plain Facts 1887](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Hemispheric/Plain_Facts_1887) | 1887 | HGT | Panama | New York? | LDS | Minimal external |
 | [Roberts 1888](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Hemispheric/Roberts_1888) | 1888 | HGT | Panama | New York | LDS | External |
-| [RLDS/Wes 1900?](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography:Models:RLDS/Wes_1900?) | 1900 | HGT | Panama | New York | RLDS | External |
+| [RLDS/Wes 1900?](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography:Models:RLDS/Wes_1900%3F) | 1900 | HGT | Panama | New York | RLDS | External |
 | [Ricks 1904](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Hemispheric/Ricks_1904) | 1904 | HGT | Panama | Unclear | LDS | External |
 | [Hills 1917](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Limited/Hills_1917) | 1917 | LGT | Tehuantepec | Central Mexico | RLDS | External |
-| [Young pre-1920?](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography:Models:Young_pre-1920?) | 1920 | LGT | Other | Guatemala | LDS | External |
+| [Young pre-1920?](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography:Models:Young_pre-1920%3F) | 1920 | LGT | Other | Guatemala | LDS | External |
 | [Gunsolley 1922](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Limited/Gunsolley_1922) | 1922 | LGT | Panama | Central Mexico | RLDS | Minimal external |
 | [Driggs 1925](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Hemispheric/Driggs_1925) | 1925 | HGT | Honduras Bay | Guatemala | LDS | External |
 | [Bagley 1927](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Hemispheric/Bagley_1927) | 1927 | HGT | Belize-Yucatan base | New York | LDS | External |
 | [Sjodhal 1927](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Hemispheric/Sjodhal_1927) | 1927 | HGT | Tehuantepec | New York | LDS | External |
 | [Washburn 1939](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Internal/Washburn-Washburn_1939) | 1939 | N/A | N/A | N/A | LDS | Internal |
 | [Jakeman 1940s](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Limited/Jakeman_1940s) | 1940 | LGT | Tehuantepec | Central Mexico | LDS | External |
-| [Laytons 1940?](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography:Models:Laytons_1940?) | 1940 | HGT | Tehuantepec | New York | LDS | Internal and Minimal External |
+| [Laytons 1940?](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography:Models:Laytons_1940%3F) | 1940 | HGT | Tehuantepec | New York | LDS | Internal and Minimal External |
 | [Ferguson 1947](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Internal/Ferguson_1947) | 1947 | N/A | N/A | N/A | LDS | Internal |
 | [Wilde 1947](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Hemispheric/Wilde_1947) | 1947 | HGT | Panama | New York | LDS | External |
 | [Birrell 1948](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Limited/Birrell_1948) | 1948 | LGT | Other | In South America | LDS | External |
@@ -116,7 +116,7 @@ FAIR keeps a wiki page for each proposed geography and a table of all of them by
 | [Hammond 1959](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Limited/Hammond_1959) | 1959 | LGT | Tehuantepec? | Central Mexico? | LDS | Internal and Minimal External |
 | [Lowe 1960a](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Limited/Lowe_1960a) | 1960 | LGT | Honduras Bay | Guatemala | LDS | External |
 | [Lowe 1960b](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Limited/Lowe_1960b) | 1960 | LGT | Other | Southern Veracruz? | LDS | External |
-| [Vincent 1960?](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography:Models:Vincent_1960?) | 1960 | LGT | Tehuantepec | Central Mexico | LDS | External |
+| [Vincent 1960?](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography:Models:Vincent_1960%3F) | 1960 | LGT | Tehuantepec | Central Mexico | LDS | External |
 | [Warren 1960](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Limited/Warren_1960) | 1960 | LGT | Tehuantepec? | Central Mexico | LDS | External |
 | [Warren 1961](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Limited/Warren_1961) | 1961 | LGT | Unclear | Southern Veracruz | LDS | External |
 | [Ludlow 1964](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography/Models/Internal/Ludlow_1964) | 1964 | N/A | N/A | N/A | LDS | Internal |
@@ -189,6 +189,10 @@ Many proposals do not by themselves rule out that one of them is right. They do 
 ### Departures from prior work
 
 Sorenson summarized seventy models, nine of them purely internal (*Source Book*, 8). FAIR's catalogue adds models published after his source book, such as Olsen's and the Rosenvalls', and splits or renames some of his.
+
+### Amendments
+
+* 2026-12-27: the links to four models whose FAIR titles end in a question mark (Young pre-1920?, RLDS/Wes 1900?, Laytons 1940?, Vincent 1960?) stopped at the question mark and did not reach the model's page. `fetch.py` now encodes the question mark; no value in the table changed.
 
 ## 6. Reproducing
 

@@ -18,3 +18,4 @@ analysis/coincidence_base_rates/cache/
 analysis/bom_geographies/cache/
 analysis/*/.venv/
 static/documents/challenge_review/*/.run_log.lock
+analysis/link_audit/cache/

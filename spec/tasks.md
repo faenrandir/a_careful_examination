@@ -163,12 +163,16 @@ the model page's new section.
 
 ### T30 — Inline links and link verification for the challenge response
 
-**Status:** to do
-**Refs:** T28, §V.33
+**Status:** in progress
+**Refs:** T28, §V.33, §I.12
 
 Give every claim a source would substantiate an inline link on the 62 challenge pages and the
 analysis and resource pages they rely on; check that every link resolves and supports its claim,
 and record the verdicts.
+
+Done 2026-12-27 (`analysis/link_audit/`, records in `static/documents/link_audit/`): Sources
+works linked; every link fetched and its quotations searched; misses and a 40-link sample read by
+hand; all URLs archived. Remaining: read the other ~690 claims, or accept the sample.
 
 ### T31 — Bring the Helen Mar Kimball and classification analyses under the standard
 

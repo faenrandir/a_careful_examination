@@ -43,15 +43,15 @@ description = "a count, comparison, or argument the AI made while drafting"
 [[page]]
 slug = "model"
 file = "bom_challenge_questions/model.md"
-body_sha256 = "8a4373c92b47b9f9357fea38a0e6ac3bb82244cdd6417e22c2c61ad2d82b8b7c"
-estimated = "2026-12-26"
+body_sha256 = "279b397d85c76701ec78feca765487c5ca7f66fb15e7222f55d453c7ab7cdd04"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[page]]
 slug = "methods"
 file = "bom_challenge_questions/methods.md"
-body_sha256 = "4677d5794cd2fb1b34150311045e7d2f17d710505417ba25dfa7fafa9a141011"
-estimated = "2026-12-26"
+body_sha256 = "689ba4960a7ff4a8730f5b3f2e1d4584d2c4fff724cb2e52d707e94cee245b36"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[page]]
@@ -64,8 +64,8 @@ reviewed = "2026-12-21"
 [[page]]
 slug = "witnesses"
 file = "bom_challenge_questions/witnesses.md"
-body_sha256 = "f8df883efdcbecd27f6854285dddecbf01417e2d9d00c48c4a037e1844e7eea8"
-estimated = "2026-12-26"
+body_sha256 = "421166d687b129353e7d1e380b447d63441cdd77559b00f53af764f4323ae540"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[page]]
@@ -121,8 +121,8 @@ reviewed = "2026-12-21"
 
 [[answer]]
 q = 1
-body_sha256 = "9a426112793ca5f8f2dfae6f4c0c66ae1867acfddd3eb50c2457aee8dd8eb89c"
-estimated = "2026-12-26"
+body_sha256 = "92aa07f65ba8f28d226d3d35b30893cee6892055d263163f2677df19976d9431"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -167,8 +167,8 @@ evidence = "https://en.wikipedia.org/wiki/Voree_plates"
 
 [[answer]]
 q = 2
-body_sha256 = "01a875cd01d9dee34334992150530be4a3e002c7a55d4eca8be54b7d8a3a3cae"
-estimated = "2026-12-25"
+body_sha256 = "cf7e862cdda6704fde4eb59ba5033c5a4cc11b11a1164552fce6373537a43f96"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -208,8 +208,8 @@ evidence = "/how-could-joseph-smith-composed-bom/"
 
 [[answer]]
 q = 3
-body_sha256 = "71752bc020bc8a076a0c367bafa0f1cb765fbc3b030af042ff9fe8a71cf4671c"
-estimated = "2026-12-25"
+body_sha256 = "f6bd2ad5c4867df742575750a54c3f7b1f157eeeb6a54044040f344ebc9bd4a4"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -279,8 +279,8 @@ evidence = "/bushman-on-19th-century-phrasing-and-theology-in-the-book-of-mormon
 
 [[answer]]
 q = 4
-body_sha256 = "e7771b64ab51d9b7ae3e87516507d84984fedf295b3fa7416e618033a3de097b"
-estimated = "2026-12-25"
+body_sha256 = "3b980e74eb8a5005ca90e769cb3d1d37c3fbb75d9b3eac73140b2e4ee55ee568"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -335,8 +335,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 5
-body_sha256 = "960c06abdf47c363bf35e956e36816f66107753b8f2d4649c5965bd06ddc91f9"
-estimated = "2026-12-25"
+body_sha256 = "b25bca39b3bec99ce03b366f40eedcd43c286e8610ab00288e78df10c5f57dd2"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -417,8 +417,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 7
-body_sha256 = "f91e9cfa2a2bcddd1006a13f5ac55b98c8b90945e537a2b182047f92abc4e5f2"
-estimated = "2026-12-25"
+body_sha256 = "03564438e17cc8fbe02c7e89764f0afb123b3ad921a7cc05ef78087f153cf34e"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -463,8 +463,8 @@ evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc
 
 [[answer]]
 q = 8
-body_sha256 = "7586786086261ca2b5a485f9eb06326b2c84fc3e1b3276d0d106350be02e1529"
-estimated = "2026-12-26"
+body_sha256 = "148e435cdde9800852082bbc91c0598dcb7648c0633f68a98bf3251ca46faf75"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -524,8 +524,8 @@ evidence = "/townsend-third-isaiah-in-bom-2022/"
 
 [[answer]]
 q = 9
-body_sha256 = "2fc48278b489a443382f521f9df7c6b877ea5dc0076edeca4859b9a1a1cd7f57"
-estimated = "2026-12-25"
+body_sha256 = "3d1809eb077119bbaf65d0d1f1629ca015bc18e6606122bde4aaeb1a7052d95f"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -595,8 +595,8 @@ evidence = "https://rsc.byu.edu/book-mormon-jacob-through-words-mormon-learn-joy
 
 [[answer]]
 q = 10
-body_sha256 = "9380da864ea487fde6b0d10d4d2d2a3394cdfdb3b879b93a05535480da6ce2d4"
-estimated = "2026-12-25"
+body_sha256 = "eee2909931abfc3d571c73de29ca4f39e29670d968487cd63c5e80d0b786ccab"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -631,8 +631,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 11
-body_sha256 = "ff18e51219b5f824833f1389630b95bd07b7a56e5bb7a2c5884aacc0520be533"
-estimated = "2026-12-25"
+body_sha256 = "e3fcac79b102244f0418f9ecc7b3e8e5574df2464fb0702772a98ceeecf62200"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -662,8 +662,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 12
-body_sha256 = "296596ee628850e7f32cf16960fec5c1fd5d26bfb5878bd50430dacb9af58a4a"
-estimated = "2026-12-26"
+body_sha256 = "9a0f014c5be65d28a169129562864abfd9d104bd628131f042a9e68f191e67f7"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -703,8 +703,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 13
-body_sha256 = "3e1cc1ceac747476a3cc711f82b83e62164ee067057d339db52e84d582571aa1"
-estimated = "2026-12-26"
+body_sha256 = "ba05db9c21bbf66af525e168a1ede57289b0168d1999b41c25b035c5fdf2a8b1"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -749,8 +749,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 14
-body_sha256 = "2c4e301f6f400e35f1c03547f4013a055dd9082ba1843853ca80d088edc0ec49"
-estimated = "2026-12-25"
+body_sha256 = "9b4ebb23eb4e917ebcbe415658d49c473387ca850f4341b143afae2cc8afe618"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -805,8 +805,8 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 15
-body_sha256 = "e8ad0b4c07205dad072a577166a99dda34da64cb0bc13b2cd14c7aa86b4e5afc"
-estimated = "2026-12-25"
+body_sha256 = "a1e7e1f82c3580af37ed86a469ce035abd5d33fbfd7fa71cbc2358fd301114dc"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -851,7 +851,7 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 16
-body_sha256 = "ab94b2feef4529c4e4e50d2da84e4f77bc6f8edb3281bb4e67b964e49817cb76"
+body_sha256 = "d2797956d3ab0578b7909a4621bae0fce7f12fd8314d58ba7e4e8b2c13e7ad5c"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -897,8 +897,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 17
-body_sha256 = "64cb9518ef8e1c5027c1a39b3bead2879dc46acffa9c32b6d0673278ab87cbca"
-estimated = "2026-12-25"
+body_sha256 = "7a73a61eb6171173bcae78fed287f754a93a2760bce21b4c2cd1caeb1cac04a7"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -948,8 +948,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 18
-body_sha256 = "d898492ee8ab7aa99d3a04ba187c6ada8e58bb7cea71a9789cc5d27cdc95bb63"
-estimated = "2026-12-26"
+body_sha256 = "44b5b5e7ebd646eb305ccebf3a4a94795e5e848d673c7c9d582f0b3ccbd6d4ed"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1029,8 +1029,8 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 19
-body_sha256 = "33cb4d103850400f3c0a99604d45df77f1fc657bd0af691568ceb97f2c83dbbf"
-estimated = "2026-12-25"
+body_sha256 = "29fbbc6740b12397c2398b2bfad8b17117e949ac1c26944fe4ba8224fc2b4f81"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1070,8 +1070,8 @@ evidence = "/reasons-to-discount-emmas-bom-testimony/"
 
 [[answer]]
 q = 20
-body_sha256 = "9089283ae4071f8814ec115a20b205baa76b3f523ee749448d2830807229c9b1"
-estimated = "2026-12-26"
+body_sha256 = "37f69efc8bfe426b2bc0179e9c7edf5464f4de4317b98a3b789c62a99bd59d37"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1106,8 +1106,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 21
-body_sha256 = "b35f05b164d472105537d949bef767b83e7f4b280948c7b2435129d7d9f6fdd7"
-estimated = "2026-12-25"
+body_sha256 = "2fb26866639299312993fabf27a3d061b6e0eb5bb016490c4b3ad84d3fdd4773"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1142,7 +1142,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 22
-body_sha256 = "4673856a1d7bbe7b7dcef80d60c8f96af05df6a85262fdd4c307c262fc35e31f"
+body_sha256 = "2a9963f742ac496b88503801a810e52b7d63d27fdb6306ad434fbede33551cb8"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -1193,8 +1193,8 @@ evidence = "https://www.reddit.com/r/mormon/comments/zmdr0n/_/j0ho94x/"
 
 [[answer]]
 q = 23
-body_sha256 = "f1090bc9192ca385d134983ba9f360e472f3987542a35571067abcba6ebd041e"
-estimated = "2026-12-26"
+body_sha256 = "6603539c2af8b1677a59d4f6420d68601f0b5353de7b85971a983f18313b1e2a"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1229,7 +1229,7 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 24
-body_sha256 = "9176324c42959d1ebb0c24c1b292e2c6b438a377dd3b890d97abcf2f7679f9a3"
+body_sha256 = "ba47678815c426dfb6b9d87f0abd3514afabd1a921b905b2ace80d02b7ba0e8f"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -1265,7 +1265,7 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 25
-body_sha256 = "b27ba37c2b47b8f5264e8dc75454e6420c3a45a10f9e09b0dd561c786283db88"
+body_sha256 = "c91dadd0ac7049c8beee8a4d44974290f3a113302111b289753f02e2c13a54de"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -1301,8 +1301,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 26
-body_sha256 = "4aca10d148085a65dd3b3d8900654ff6df27e27db6a130c85919ea87cf0ee648"
-estimated = "2026-12-26"
+body_sha256 = "7c98ac88ad47e17286072957a15b8278e4ec29bad06632a71fedbaf0efb6e935"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1357,8 +1357,8 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 27
-body_sha256 = "bc365e4db7fa7653b1252dbee42b12ac06882b1e736d8d8080758cbf48be0299"
-estimated = "2026-12-25"
+body_sha256 = "3be33b610ac911dc923cdc4fe2f86f6967c13a0b60d057de4f96a186641e3313"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1398,8 +1398,8 @@ evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
 
 [[answer]]
 q = 28
-body_sha256 = "041afd3ab0d340b3ed9d6fe01aa3be591730c8a04bb1243a90edb6d12c9d90fe"
-estimated = "2026-12-26"
+body_sha256 = "4840ee1557a6ed22368caf38572b5f7d9018abadfa21157c6dc3535964a4df6d"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1429,8 +1429,8 @@ evidence = "/new-bom-challenge/witnesses/#statements-that-hold-both"
 
 [[answer]]
 q = 29
-body_sha256 = "7afa46687674b889bcbc803a7ff22c7a49d3984ecf3b9b053d44c2c1def86796"
-estimated = "2026-12-26"
+body_sha256 = "40660ceca66f2d0f754995f1d047331e99986a136e4d220e549ea6e12c70357e"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1505,8 +1505,8 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 30
-body_sha256 = "f7f0d8ee46f4ab53011d247b15ba86fc4ecb4941799df61e1c6da779ab6e388f"
-estimated = "2026-12-25"
+body_sha256 = "8c74c4683a0ddf071242ea1fb2e13ad011b24e1486e4c41a804c08d7ad20b094"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1541,8 +1541,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 31
-body_sha256 = "8bda42c75db541218df8e3416d60603db693f945d2e7e114b55890c450c22cea"
-estimated = "2026-12-25"
+body_sha256 = "e95d5eac18d4a0986437e0ee9d12ae60ce471fea63d8d24aa54f9d7bf7158d6e"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1577,8 +1577,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 32
-body_sha256 = "581d3624eff0e8a170fd78ec29b8c8aa1858a099497434b71680699a156ae213"
-estimated = "2026-12-25"
+body_sha256 = "a64c00123a579e920274bb054077e5a1ed3d927669862d3a6eb1eb5e85ed15d9"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1613,8 +1613,8 @@ evidence = "/new-bom-challenge/coincidences/"
 
 [[answer]]
 q = 33
-body_sha256 = "b3304b7ae161d432b2979024238b6f6db5c1560a6787a5cfa3da7f3390387da3"
-estimated = "2026-12-25"
+body_sha256 = "cb37d54bef8707143f51820b3665e55aba479cffe4a957e243b7356f3675ee0d"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1649,7 +1649,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 34
-body_sha256 = "a214d5361789be96e4f4b74f3c77264b450b3ab54dc69a6a49d6e4177f56ce65"
+body_sha256 = "b0b21f851b70560c78c71024463bfe55d049bed33b8867a99a83b56912c961b6"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -1700,7 +1700,7 @@ evidence = "/base-rates-for-book-of-mormon-name-coincidences/#egyptian-names"
 
 [[answer]]
 q = 35
-body_sha256 = "f09a5672a81797fb4cf11e542a55400e02abb603c842dc132b68604bfa150a24"
+body_sha256 = "38c9a345ddd87774b41fc7392dd0acfba4eab47b8249e5e6e4281ea8730ca7ba"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -1782,8 +1782,8 @@ evidence = "/base-rates-for-book-of-mormon-name-coincidences/#jershon"
 
 [[answer]]
 q = 37
-body_sha256 = "94df11bb11cb93cad8bc3de75da7aa285430977c8be7f3a31e927dce03168b0c"
-estimated = "2026-12-25"
+body_sha256 = "1fdf0107dc8d76ecedef718f364a6dc2d38d693b169014435e8760c54baf20f7"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1818,8 +1818,8 @@ evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
 
 [[answer]]
 q = 38
-body_sha256 = "08e24bfa95b676fe9576e2cf7ce502396c662088b9f6cec534425706e7f17f6f"
-estimated = "2026-12-25"
+body_sha256 = "84e9166a89ea2ac632d1eb0afb673cee0f7324dc00a917f6865bf94703c6fc87"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1864,8 +1864,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 39
-body_sha256 = "e0244112ce26fe897d0816a157790e2dd25710e0be21683e6b4a14f1a46001c6"
-estimated = "2026-12-25"
+body_sha256 = "2bda70f6a9883745cb1fd4b6a559a7e04b69604d07d4360d1acd77de0c3abab2"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1900,8 +1900,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 40
-body_sha256 = "996b0d1d035c85f466ffdf94c3f23eec3b7b76022fafd63a6c90da4550983967"
-estimated = "2026-12-25"
+body_sha256 = "47aed25c5fe8cd9e3072c3c0197912fe72192b3b0c3ac7ceb488f9f354d32b03"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1936,8 +1936,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 41
-body_sha256 = "573ae5ff12e00ac8f7b14541222a825eee6ee4a18aaf6e9331ecb668d1899336"
-estimated = "2026-12-25"
+body_sha256 = "884296f2ffd0ec04c78904a6438011ccb97df9460b8671ea3737ae8af9242c26"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -2167,8 +2167,8 @@ evidence = "#the-premise"
 
 [[answer]]
 q = 47
-body_sha256 = "81c0d2291ebc31ee43f379b9d6683b178446566f5c31bb628664173839a7f0da"
-estimated = "2026-12-25"
+body_sha256 = "0a748932fc726124aae34d7fd25b111e385239b752b909c43269309a62ca37d2"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -2198,8 +2198,8 @@ evidence = "https://www.reddit.com/r/mormon/comments/z7hyz7/_/iy75pyp/"
 
 [[answer]]
 q = 48
-body_sha256 = "1a047a4d94d9df72cb9847c7d0639f4f3a3f8b8c903d58a2c57cad7191daf5e1"
-estimated = "2026-12-25"
+body_sha256 = "f74cdbfa5496033c42f1bace4c1840f5a17ec55f71670920fe6bcd8f531af7dc"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -2229,8 +2229,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 49
-body_sha256 = "86b14fa95b94a1916184bf7417bd77ffeae49797098cf83b932d30c4f6b25178"
-estimated = "2026-12-25"
+body_sha256 = "bd1d3df3dc0b5eea4ecff1178764aabe95a24b921cfa1366938dc4c6737ba63f"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -2265,8 +2265,8 @@ evidence = "/testimony-spiritual-experiences-truth/#witnesses-of-divergent-belie
 
 [[answer]]
 q = 50
-body_sha256 = "13bb27eeb6491d902267545675945868593a5e73f0dd9ea0dd0f47ebe0c961c0"
-estimated = "2026-12-25"
+body_sha256 = "2f280b6a6378e5980a2e0400c25e5794a90a5023d0a21fcaf6a1fc5165fc76bf"
+estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
 [[answer.point]]
