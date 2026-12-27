@@ -19,41 +19,35 @@ type = "analysis"
 featured = false
 importance = 4
 
+[extra.analysis]
+id = "2026-12-26-proposed-geographies"
+created = 2026-12-26
+status = "current"
+key_questions = "How many real-world settings have believing writers proposed for the Book of Mormon, and where do they put its narrow neck of land and its hill Cumorah?"
+key_results = "FAIR catalogues 75 proposed geographies, 66 of them placed on a real map. Those 66 put the narrow neck in at least 8 named places, from the Isthmus of Tehuantepec (22 models) to the Malay Peninsula (1)."
+
 +++
 
-**In brief.** FAIR, a believing apologetics organization, catalogues 75 proposed geographies for the Book of Mormon, dated from the 1830s to 2013. Nine are maps of the text alone. The other 66 place its lands on a real map, and they put the "narrow neck of land" in at least eight places: the Isthmus of Tehuantepec (22 models), Panama (13), the Niagara Peninsula (6), the base of the Yucatán Peninsula (4), the Bay of Honduras (2), a river crossing in Guatemala, Baja California, and the Malay Peninsula in Southeast Asia (1 each). In 16 models the neck is somewhere else, or the catalogue does not say where. The hill Cumorah is placed in New York in 21 models, in Veracruz in 16, elsewhere in Mexico in 8, in Guatemala in 7, in South America in 3, and in Baja California in 1. John Sorenson, the leading believing geographer, reviewed seventy models in a source book published in 1990 and revised in 1992. He judged that "every single model has failed to deal successfully with certain geographical data in the scripture."
+**In brief.** FAIR, a believing apologetics organization, catalogues 75 proposed geographies for the Book of Mormon, dated from the 1830s to 2013. Nine are maps of the text alone. The other 66 place its lands on a real map, and they put the "narrow neck of land" in at least eight named places: the Isthmus of Tehuantepec (22 models), Panama (13), the Niagara Peninsula (6), the base of the Yucatán Peninsula (4), the Bay of Honduras (2), a river crossing in Guatemala, Baja California, and the Malay Peninsula in Southeast Asia (1 each). In 16 models the neck is somewhere else, or the catalogue does not say where. The hill Cumorah is placed in New York in 21 models, in Veracruz in 16, elsewhere in Mexico in 8, in Guatemala in 7, in South America in 3, and in Baja California in 1. John Sorenson, the leading believing geographer, reviewed seventy models in a source book published in 1990 and revised in 1992. He judged that "every single model has failed to deal successfully with certain geographical data in the scripture."
 
-## 1. The question
+## 1. Question
 
-The Book of Mormon's map has a land southward and a land northward joined by "a small neck of land," with seas on the east and west, a strip of wilderness, and a river. Its directions are relative, and it gives few distances ([question 23](/new-bom-challenge/q23/); [question 22](/new-bom-challenge/q22/)). The New Book of Mormon Challenge asks how Smith produced a map that can be matched to real settings. This page records how many real settings have been proposed, and where.
+The Book of Mormon's map has a land southward and a land northward joined by "a small neck of land," with seas on the east and west, a strip of wilderness, and a river. Its directions are relative, and it gives few distances ([question 23](/new-bom-challenge/q23/); [question 22](/new-bom-challenge/q22/)). The New Book of Mormon Challenge asks how Smith produced a map that can be matched to real settings. This page asks how many real settings have been proposed, and where they put the narrow neck and Cumorah.
 
-## 2. Data and method
+## 2. Methods
 
-**The catalogue.** FAIR keeps a wiki page for each proposed geography, with fields for:
-- the year proposed;
-- the scope, hemispheric (HGT) or limited (LGT);
-- the narrow neck, the land northward and the land southward;
-- Cumorah, the river Sidon and Nephi's landing;
-- the proponent's church;
-- the type of model, external (placed on a real map) or internal (a map of the text alone).
+FAIR keeps a wiki page for each proposed geography and a table of all of them by name ([the table](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon/Geography/All_models_by_name_table)). Each entry records the year proposed, the scope (hemispheric, HGT, or limited, LGT), the narrow neck, the lands northward and southward, Cumorah, the river Sidon, Nephi's landing, the proponent's church, and the type of model: external (placed on a real map) or internal (a map of the text alone). The catalogue grew out of John Sorenson's *The Geography of Book of Mormon Events: A Source Book* (FARMS, 1990; revised 1992, the edition cited here), which summarizes seventy models and dates each from its earliest known statement ([the source book, PDF](https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/sorenson/2020-01-24/john_l._sorenson_the_geography_of_book_of_mormon_events_a_source_book_1990.pdf), 8). One script downloads the catalogue into a table with one row per model, and a second counts the models and writes the tables below. The narrow necks and Cumorahs are grouped by the place names in FAIR's fields.
 
-FAIR also keeps a table of all the models by name ([the table](https://www.fairlatterdaysaints.org/answers/Book_of_Mormon/Geography/All_models_by_name_table)). The catalogue grew out of John Sorenson's *The Geography of Book of Mormon Events: A Source Book* (FARMS, 1990; revised 1992, the edition cited here). Sorenson summarizes 70 models there, nine of them purely internal, and dates each model from its earliest known statement ([the source book, PDF](https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/sorenson/2020-01-24/john_l._sorenson_the_geography_of_book_of_mormon_events_a_source_book_1990.pdf), 8).
-
-**The extraction.** `analysis/bom_geographies/fetch.py` downloads FAIR's table and every page whose title begins "Book of Mormon geography:Models:". It writes one row per model to [`models.csv`](/documents/bom_geographies/models.csv) and computes the counts on this page into [`stats.json`](/documents/bom_geographies/stats.json).
-- Where a model has both its own page and a row in the table, the page is used.
-- A field FAIR marks "needs work" is left empty.
-- A model counts as placed on a real map unless FAIR types it internal only.
-- Narrow necks and Cumorahs are grouped by the place names in FAIR's field, for example any value naming Tehuantepec. A value that is blank, "N/A", "Unclear", or "Other" counts as unstated or other.
+1. `analysis/bom_geographies/fetch.py` downloads FAIR's table and every page whose title begins "Book of Mormon geography:Models:" into a cache that is not committed, and writes one row per model to [`models.csv`](/documents/bom_geographies/models.csv).
+2. `analysis/bom_geographies/summarize.py` reads `models.csv` and writes the counts to [`stats.json`](/documents/bom_geographies/stats.json), the three tables of Section 3 to `tables/models.md`, `tables/narrow_neck.md`, and `tables/cumorah.md`, and the SHA-256 of each file to `outputs.sha256`.
 
 ## 3. Results
 
-**Models.** The catalogue has 75 models. Nine are internal only, and 66 are placed on a real map. Of those 66:
-- 18 are hemispheric;
-- 46 are limited to a smaller region;
-- one, Ralph Olsen's (2004), lies outside the Western Hemisphere, on the Malay Peninsula;
-- one has no scope recorded.
+**Models.** The catalogue has 75 models. Nine are internal only, and 66 are placed on a real map. Of those 66, 18 are hemispheric and 46 are limited to a smaller region. One, Ralph Olsen's (2004), lies outside the Western Hemisphere, on the Malay Peninsula, and 1 has no scope recorded.
 
 **The narrow neck**, in the 66 models placed on a real map:
+
+<!-- BEGIN table:narrow_neck -->
 
 | Narrow neck | Models |
 |---|---|
@@ -67,7 +61,11 @@ FAIR also keeps a table of all the models by name ([the table](https://www.fairl
 | Malay Peninsula | 1 |
 | Other, or not stated | 16 |
 
+<!-- END table:narrow_neck -->
+
 **Cumorah**, in the same 66 models:
+
+<!-- BEGIN table:cumorah -->
 
 | Cumorah | Models |
 |---|---|
@@ -78,6 +76,8 @@ FAIR also keeps a table of all the models by name ([the table](https://www.fairl
 | South America | 3 |
 | Baja California | 1 |
 | Other, or not stated | 10 |
+
+<!-- END table:cumorah -->
 
 **All the models**, as FAIR records them (each name links to its FAIR page):
 
@@ -163,29 +163,41 @@ FAIR also keeps a table of all the models by name ([the table](https://www.fairl
 
 <!-- END table:models -->
 
-## 4. What the catalogue shows
+## 4. Conclusions
 
-The text's map is general enough that believing writers have fitted it to places thousands of miles apart. Examples include upstate New York and Ontario, southern Mexico, Central America, South America, Baja California, and Southeast Asia.
+The text's map is general enough that believing writers have fitted it to places thousands of miles apart, in upstate New York and Ontario, southern Mexico, Central America, South America, Baja California, and Southeast Asia.
 
-The fits are loose, and their makers say so. Sorenson's survey concluded that "every single model has failed to deal successfully with certain geographical data in the scripture." Most model makers, he wrote, had failed to show "that the model maker understands such things as actual rates of travel over several types of ancient American terrain" (*Source Book*, 209). He also described "the multiplicity of discordant maps" (34).
+The fits are loose, and their makers say so. Sorenson's survey concluded that "every single model has failed to deal successfully with certain geographical data in the scripture." Most model makers, he wrote, had failed to show "that the model maker understands such things as actual rates of travel over several types of ancient American terrain" (*Source Book*, 209). He also described "the multiplicity of discordant maps" (*Source Book*, 34).
 
 Many proposals do not by themselves rule out that one of them is right. They do show that the text's map does not pick out one region, which is the point at issue in [question 23](/new-bom-challenge/q23/).
 
-## 5. Limits
+## 5. Notes
+
+### Choices that fix a result
+
+- Where a model has both its own FAIR page and a row in FAIR's table, the page is used.
+- A field FAIR marks "needs work" is left empty.
+- A model counts as placed on a real map unless FAIR types it internal only.
+- Narrow necks and Cumorahs are grouped by place name: for example, any value naming Tehuantepec counts as the Isthmus of Tehuantepec, and the "very narrow area of Buffalo, NY" counts as the Niagara Peninsula. A value that is blank, "N/A", "Unclear", or "Other" counts as other or not stated. A different grouping would change the smaller counts but not the number of distinct regions.
+
+### What this design cannot establish
 
 - The catalogue is FAIR's, and it is incomplete. Its newest entry is from 2013, and proposals made since then are not in it. Some entries leave fields marked "needs work", Ainsworth (2000) among them.
 - Some models are variants of others. Sorenson noted that grouping similar models into families would reduce the count (*Source Book*, 3).
-- The grouping of narrow necks and Cumorahs is by place name in FAIR's fields. A different grouping would change the smaller counts but not the number of distinct regions.
 - The counts measure how many settings have been proposed, not how well any of them fits.
 
-## 6. How to reproduce
+### Departures from prior work
 
-The data are in [`static/documents/bom_geographies/`](https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/bom_geographies), and the script in [`analysis/bom_geographies/`](https://github.com/faenrandir/a_careful_examination/tree/main/analysis/bom_geographies).
+Sorenson summarized seventy models, nine of them purely internal (*Source Book*, 8). FAIR's catalogue adds models published after his source book, such as Olsen's and the Rosenvalls', and splits or renames some of his.
 
+## 6. Reproducing
+
+> **Verified** 2026-12-27 · full run from an empty cache · 85 s
+
+```bash
+bash analysis/bom_geographies/all.sh
 ```
-python3 analysis/bom_geographies/fetch.py
-```
 
-The script uses the Python standard library only. It caches the downloaded pages in `analysis/bom_geographies/cache/`, which is not committed. It rewrites `static/documents/bom_geographies/models.csv`, `stats.json`, and the table on this page.
+`all.sh` runs the two scripts with `uv run` in the analysis's own environment (`analysis/bom_geographies/pyproject.toml` and `uv.lock`), and then copies the generated tables into this page. The first step downloads the catalogue from FAIR. The scripts use the Python standard library only. The data are in [`static/documents/bom_geographies/`](https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/bom_geographies), and the scripts in [`analysis/bom_geographies/`](https://github.com/faenrandir/a_careful_examination/tree/main/analysis/bom_geographies).
 
-The data were retrieved from FAIR on 26 December 2026. This page was drafted by an AI model (Claude, Anthropic) at my request on 26 December 2026, which also wrote the script.
+The data were retrieved from FAIR on 26 December 2026. This page was drafted by an AI model (Claude, Anthropic) at my request on 26 December 2026, which also wrote the scripts.

@@ -1,0 +1,2 @@
+static/documents/coincidence_base_rates/geonames_tokens.tsv  # every GeoNames place-name word for three countries, the Nahom test's input; it compresses poorly and splitting it would only add files
+static/documents/challenge_review/phase3/flags.csv  # every flag the phase 3 reviewers raised, the input to the triage; it is the record the review cites

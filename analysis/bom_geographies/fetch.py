@@ -1,6 +1,6 @@
 """Extract the proposed Book of Mormon geographies catalogued by FAIR (§V.47).
 
-    python3 analysis/bom_geographies/fetch.py
+    bash analysis/bom_geographies/all.sh      # this script, then summarize.py
 
 FAIR, a believing apologetics organization, keeps a wiki page for each proposed geography and a
 table of all of them by name. This script downloads the table page and every page whose title
@@ -13,12 +13,8 @@ models.csv     one row per model: FAIR's name for it, the year proposed, scope (
                type of model (external, a real-world placement; internal, a map of the text
                alone), and the FAIR page it came from. A field FAIR marks "needs work" is left
                empty. Where a model has its own page and a row in the table, the page is used.
-stats.json     the counts the pages quote, each computed from models.csv by the rules in
-               summarize() below.
 
-It also rewrites the table between the markers <!-- BEGIN table:models --> and
-<!-- END table:models --> in content/documents/book_of_mormon/proposed_geographies.md, so that
-the page's table is always the committed extract.
+summarize.py, beside this script, computes the page's counts and tables from models.csv.
 
 Standard library only.
 """
@@ -33,7 +29,6 @@ import sys
 import time
 import urllib.parse
 import urllib.request
-from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -119,80 +114,6 @@ def collect() -> list[dict]:
     return sorted(models.values(), key=lambda m: (m["year"][:4], m["model"]))
 
 
-def summarize(models: list[dict]) -> dict:
-    """Counts for the pages. A model is placed in the real world unless FAIR types it internal
-    only; a narrow neck or Cumorah left blank, 'N/A', 'Unclear', or 'Other' counts as unstated."""
-    external = [m for m in models if not m["type"].lower().startswith("internal")
-                or "external" in m["type"].lower()]
-    internal = [m for m in models if m not in external]
-
-    def bucket(value: str) -> str:
-        v = value.lower()
-        if not v or v in {"n/a", "unclear", "other"}:
-            return "unstated or other"
-        for name in ["tehuantepec", "panama", "niagara", "belize", "honduras", "baja", "malay",
-                     "buffalo", "samalá"]:
-            if name in v:
-                return {"belize": "Belize–Yucatán base", "niagara": "Niagara Peninsula",
-                        "buffalo": "Niagara Peninsula", "samalá": "Guatemala (Samalá River)",
-                        "honduras": "Bay of Honduras", "baja": "Baja California",
-                        "malay": "Malay Peninsula", "tehuantepec": "Isthmus of Tehuantepec",
-                        "panama": "Panama"}[name]
-        return value
-
-    def region(value: str) -> str:
-        v = value.lower()
-        if not v or v in {"n/a", "unclear", "other"}:
-            return "unstated or other"
-        for name, label in [("new york", "New York"), ("rochester", "New York"),
-                            ("veracruz", "Veracruz, Mexico"), ("tepetzintla", "Veracruz, Mexico"),
-                            ("central mexico", "central Mexico"), ("guatemala", "Guatemala"),
-                            ("south america", "South America"), ("el marmol", "Baja California"),
-                            ("kelantan", "Malaysia")]:
-            if name in v:
-                return label
-        return value
-
-    return {
-        "models": len(models),
-        "internal_only": len(internal),
-        "real_world": len(external),
-        "real_world_hemispheric": sum(1 for m in external if m["scope"].upper().startswith("HGT")),
-        "real_world_limited": sum(1 for m in external if m["scope"].upper().startswith("LGT")),
-        "outside_western_hemisphere": [m["model"] for m in external if "non-western" in m["scope"].lower()],
-        "narrow_neck": dict(Counter(bucket(m["narrow_neck"]) for m in external).most_common()),
-        "cumorah": dict(Counter(region(m["cumorah"]) for m in external).most_common()),
-        "years": [min(m["year"][:4] for m in models if m["year"][:4].isdigit()),
-                  max(m["year"][:4] for m in models if m["year"][:4].isdigit())],
-    }
-
-
-PAGE = ROOT / "content" / "documents" / "book_of_mormon" / "proposed_geographies.md"
-
-
-def render(models: list[dict]) -> str:
-    def cell(v: str) -> str:
-        return (v or "not stated").replace("|", "/")
-    lines = ["| Model (FAIR's name) | Year | Scope | Narrow neck | Cumorah | Proponent's church | Type |",
-             "|---|---|---|---|---|---|---|"]
-    for m in models:
-        lines.append(f"| [{cell(m['model'])}]({m['source']}) | {cell(m['year'])} | {cell(m['scope'])} | "
-                     f"{cell(m['narrow_neck'])} | {cell(m['cumorah'])} | {cell(m['religion'])} | {cell(m['type'])} |")
-    return "\n".join(lines)
-
-
-def write_table(models: list[dict]) -> None:
-    if not PAGE.exists():
-        return
-    page = PAGE.read_text(encoding="utf-8")
-    begin, end = "<!-- BEGIN table:models -->", "<!-- END table:models -->"
-    if begin not in page:
-        return
-    head, rest = page.split(begin, 1)
-    _, tail = rest.split(end, 1)
-    PAGE.write_text(head + begin + "\n\n" + render(models) + "\n\n" + end + tail, encoding="utf-8")
-
-
 def main() -> None:
     models = collect()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -200,10 +121,7 @@ def main() -> None:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
         w.writerows(models)
-    write_table(models)
-    stats = summarize(models)
-    (OUT / "stats.json").write_text(json.dumps(stats, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(json.dumps(stats, indent=1, ensure_ascii=False))
+    print(f"{len(models)} models written to {(OUT / 'models.csv').relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

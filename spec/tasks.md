@@ -161,6 +161,48 @@ page's promise to choose a prop-use position with the reasons it does not choose
 2026-12-21: both pages and their scripts are written; the maintainer has not yet reviewed them or
 the model page's new section.
 
+### T28 — Write and apply the analysis standard
+
+**Status:** in progress
+**Refs:** §V.49, §V.50, §V.51, §V.52, §V.53, §V.54, §V.55, §V.56
+
+Write the standard (AGENTS.md "Analyses", `scripts/analysis_standard.py`) and apply it to the
+proposed geographies and to the challenge's own analyses: challenge_measurements,
+coincidence_base_rates, mesoamerican_eruptions, bom_origin_record, and challenge_review.
+
+### T29 — Measure the narrative modularity of the Book of Mormon
+
+**Status:** to do
+**Refs:** T28
+
+Label characters, places, themes, and doctrines across the text, and measure in print and
+dictation order how often each recurs after its introduction, how far apart its mentions are, and
+which are introduced without preparation, against a shuffled baseline. Built under the standard;
+cited from questions 16, 22, and 25 in place of the reliance on Metcalfe's summary.
+
+### T30 — Inline links and link verification for the challenge response
+
+**Status:** to do
+**Refs:** T28, §V.33
+
+Give every claim a source would substantiate an inline link on the 62 challenge pages and the
+analysis and resource pages they rely on; check that every link resolves and supports its claim,
+and record the verdicts.
+
+### T31 — Bring the Helen Mar Kimball and classification analyses under the standard
+
+**Status:** to do
+**Refs:** T28, §V.13, §V.16
+
+Apply §V.49–§V.56 to analysis/hmk_eternity_alone and analysis/mormonism_classification.
+
+### T32 — Audit the links of the site essays the challenge response cites
+
+**Status:** to do
+**Refs:** T30
+
+Apply the T30 audit to the 103 site essays linked from the challenge pages.
+
 ## Done
 
 ### T1 — Fix the taxonomy index pages

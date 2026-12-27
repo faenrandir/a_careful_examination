@@ -129,9 +129,16 @@ reply. `uv run analysis/challenge_review/aggregate.py <phase>` writes the result
 `python3 analysis/challenge_measurements/measure.py` reads the cached texts (fetched by §I.16)
 and rewrites the §D.16 files; `chiasm.py` beside it rewrites the question 37 files.
 
-### I.19 — Proposed geographies command
+### I.19 — Proposed geographies commands
 
-`python3 analysis/bom_geographies/fetch.py` downloads FAIR's model table and model pages to the
-git-ignored cache, rewrites the §D.17 files, and rewrites the table on
-/proposed-book-of-mormon-geographies/.
+`bash analysis/bom_geographies/all.sh` runs `fetch.py` (downloads FAIR's model table and pages to
+the git-ignored cache and rewrites `models.csv`) and `summarize.py` (rewrites the other §D.17
+files), then fills the page's tables.
 
+### I.20 — Analysis standard commands
+
+`python3 scripts/analysis_standard.py check [name ...]` runs the §V.49–§V.56 gates over every
+analysis, or the named ones, prints one line per failure with its fix, and exits 1 on any failure.
+`python3 scripts/analysis_standard.py fill-tables [name ...]` copies each `tables/<name>.md` into
+the page's generated block. `bash analysis/<name>/all.sh` reproduces an analysis from the
+repository root, running each script with `uv run --project analysis/<name>`.

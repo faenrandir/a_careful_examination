@@ -187,6 +187,17 @@ and `q37_chiasm.json` with `q37_chiasm.sha256`, written by `chiasm.py` (D-chiasm
 `static/documents/bom_geographies/models.csv` holds one row per proposed Book of Mormon geography
 in FAIR's catalogue, with `model`, `year`, `scope`, `narrow_neck`, `land_north`, `land_south`,
 `cumorah`, `sidon`, `landing`, `religion`, `type`, and `source` (the FAIR page), written by
-`fetch.py` (§I.19) on 2026-12-26 at the maintainer's request; `stats.json` holds the counts the
-page quotes. A field FAIR marks "needs work" is empty.
+`fetch.py` (§I.19) on 2026-12-26 at the maintainer's request. `summarize.py` writes `stats.json`
+(the counts the page quotes), `tables/*.md`, and `outputs.sha256`. A field FAIR marks "needs
+work" is empty.
 
+### D.18 — An analysis under the standard
+
+An analysis directory `analysis/<name>/` with a `pyproject.toml` holds its scripts, `uv.lock`,
+`all.sh`, and optionally `numbers.toml` (`[[allow]]` entries with `text`, the phrase whose number
+is not a result, and `why`). `[tool.site]` in `pyproject.toml` has `page` (the content file),
+`results` (default `static/documents/<name>`), and `stats` (results files, relative to `results`,
+whose values the page may quote; default `stats.json`). The results folder holds what the
+scripts write, the tables as `tables/<name>.md`, and `*.sha256` manifests of lines
+`<sha256>  <relative path>`. The page's `[extra.analysis]` table is described in §V.51.
+`.largefiles-allow` at the root lists files over 1 MB, one per line, each followed by `# reason`.

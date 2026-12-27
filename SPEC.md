@@ -17,10 +17,11 @@ The contract for this site, in plain English. The goal and constraints (C1–C8)
 | `spec/invariants/name_rates.md` | the name base-rate analysis's extracts and figures | V41–V42 |
 | `spec/invariants/challenge_review.md` | the blind AI review of the challenge response and its text measurements | V43–V46 |
 | `spec/invariants/geographies.md` | the catalogue of proposed Book of Mormon geographies | V47–V48 |
-| `spec/data-model.md` | front matter, categories, generated and static JSON, survey, analysis, and statement data, and the challenge exchange log, registry, and contributions, the eruption extracts, the documentary record, the name extracts, the blind review, the text measurements, and the proposed geographies | D.1–D.17 |
-| `spec/interfaces.md` | scripts, URL scheme, sort parameters, survey, analysis, export, exchange, link-archive, contributions, eruption-analysis, record, base-rate, review, measurement, and geography commands | I.1–I.19 |
-| `spec/tasks.md` | build order | T1–T26 |
+| `spec/invariants/analyses.md` | the standard every reproducible analysis follows: project, page skeleton, numbers, tables, figures, sizes, manifests | V49–V56 |
+| `spec/data-model.md` | front matter, categories, generated and static JSON, survey, analysis, and statement data, and the challenge exchange log, registry, and contributions, the eruption extracts, the documentary record, the name extracts, the blind review, the text measurements, the proposed geographies, and an analysis under the standard | D.1–D.18 |
+| `spec/interfaces.md` | scripts, URL scheme, sort parameters, survey, analysis, export, exchange, link-archive, contributions, eruption-analysis, record, base-rate, review, measurement, geography, and analysis-standard commands | I.1–I.20 |
+| `spec/tasks.md` | build order | T1–T32 |
 | `spec/open-questions.md` | decisions awaiting the maintainer | O1–O6 |
 | `spec/bugs.md` | bug log | B1–B13 |
 
-Next free ids: V49, D.18, I.20, T28, O7, B14, C9.
+Next free ids: V57, D.19, I.21, T33, O7, B14, C9.

@@ -5,49 +5,35 @@ from __future__ import annotations
 import csv
 import importlib.util
 import json
-import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "static" / "documents" / "bom_geographies"
-PAGE = ROOT / "content" / "documents" / "book_of_mormon" / "proposed_geographies.md"
 
 
-def fetch_module():
-    spec = importlib.util.spec_from_file_location("geo_fetch", ROOT / "analysis" / "bom_geographies" / "fetch.py")
+def load(path: Path, name: str):
+    spec = importlib.util.spec_from_file_location(name, path)
     mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
     spec.loader.exec_module(mod)
     return mod
 
 
-def models() -> list[dict]:
+def test_stats_and_tables_match_extract():
+    """§V.47: stats.json and the tables are what summarize.py derives from models.csv."""
+    mod = load(ROOT / "analysis" / "bom_geographies" / "summarize.py", "geo_summarize")
     with open(DATA / "models.csv", newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        rows = list(csv.DictReader(f))
+    stats = mod.summarize(rows)
+    assert json.loads((DATA / "stats.json").read_text()) == json.loads(json.dumps(stats))
+    assert (DATA / "tables" / "models.md").read_text().strip() == mod.render_models(rows).strip()
+    assert (DATA / "tables" / "narrow_neck.md").read_text().strip() == mod.render_counts("Narrow neck", stats["narrow_neck"]).strip()
 
 
-def test_page_and_stats_match_extract():
-    """§V.47: the page's model table and stats.json are what fetch.py derives from models.csv."""
-    mod = fetch_module()
-    rows = models()
-    page = PAGE.read_text(encoding="utf-8")
-    table = page.split("<!-- BEGIN table:models -->", 1)[1].split("<!-- END table:models -->", 1)[0]
-    assert table.strip() == mod.render(rows).strip(), "rerun analysis/bom_geographies/fetch.py"
-    assert json.loads((DATA / "stats.json").read_text()) == json.loads(json.dumps(mod.summarize(rows)))
-
-
-def test_page_counts_come_from_stats():
-    """§V.48: every count in the page's brief and results appears in stats.json."""
-    stats = json.loads((DATA / "stats.json").read_text())
-    allowed = {stats["models"], stats["internal_only"], stats["real_world"],
-               stats["real_world_hemispheric"], stats["real_world_limited"]}
-    allowed |= set(stats["narrow_neck"].values()) | set(stats["cumorah"].values())
-    allowed |= {int(y) for y in stats["years"]}
-    allowed |= {len(stats["outside_western_hemisphere"])}
-    page = PAGE.read_text(encoding="utf-8")
-    body = page.split("<!-- BEGIN table:models -->", 1)[0]
-    brief = body.split("**In brief.**", 1)[1].split("## 1.", 1)[0]
-    results = body.split("## 3. Results", 1)[1]
-    for section in (brief, results):
-        section = re.sub(r"\(\[[^]]*\]\([^)]*\)[^)]*\)|\(\d{4}\)|\d{4}s?|\*Source Book\*, \d+", "", section)
-        for n in re.findall(r"(?<![\w.])(\d+)(?![\w.])", section):
-            assert int(n) in allowed, f"{n} is not a count in stats.json"
+def test_page_meets_standard():
+    """§V.48: the geographies analysis passes every gate of the analysis standard."""
+    std = load(ROOT / "scripts" / "analysis_standard.py", "analysis_standard")
+    (a,) = std.analyses(["bom_geographies"])
+    errors = [e for check in std.CHECKS for e in check(a)]
+    assert not errors, "\n".join(errors)

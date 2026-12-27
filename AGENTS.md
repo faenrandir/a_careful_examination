@@ -17,13 +17,57 @@ claims of The Church of Jesus Christ of Latter-day Saints, published as a static
 - C4: Reading works without JavaScript. Scripts only add search, sorting, and lists.
 - C5: Every color and size comes from `sass/_tokens.scss`. The site has a light theme only.
 - C6: Scripts target Python 3.12 and the standard library. `scripts/serve.py` may also use
-  `livereload`, and the tests use `pytest`. Figure scripts under `analysis/` may also use the
-  packages pinned in their PEP 723 header and run with `uv run`; the tests never import them.
+  `livereload`, and the tests use `pytest`. An analysis under the standard (below) declares any
+  other package in its own `pyproject.toml` and `uv.lock`; the older figure scripts under
+  `analysis/` that have no `pyproject.toml` beside them may use the packages pinned in their
+  PEP 723 header. The tests never import a script that needs a package outside the standard
+  library.
 - C7: Code is under the MIT license. Content written by faenrandir is CC0. Copies of others'
   content remain theirs.
 - C8: Others' Reddit and YouTube comments are quoted only briefly (60 words or fewer) and only
   from comments still live when checked. Raw downloads stay in the gitignored
   `analysis/new_bom_challenge/cache/` and are never committed.
+
+## Analyses
+
+An analysis answers one question with its own scripts, results, and page. The standard below
+adapts the conventions of the receipts analyses repositories to this site. `python3
+scripts/analysis_standard.py check` enforces it (§V.49–§V.56), and each rule gives its reason.
+
+1. **A directory under `analysis/` that holds a `pyproject.toml` is an analysis.** It is its own
+   uv project, with `[tool.uv] package = false`, its own `uv.lock`, and an `all.sh` that runs
+   every step from the repository root with `uv run --project analysis/<name>`. Reason: each
+   analysis keeps the environment it was run with, and one command reproduces it. Scripts stay
+   flat in the directory; raw downloads go to its git-ignored `cache/`.
+2. **Results are published in `static/documents/<name>/`,** so that a reader can download what
+   the page reports. `[tool.site]` in `pyproject.toml` names the page and the results files
+   whose numbers the page may quote.
+3. **No number reaches the page except as the output of a committed script.** Exploration may be
+   informal, but reporting may not. Scripts write the counts, and the parameters the page
+   restates, to the results files; tables are written to `tables/<name>.md` and copied into the
+   page's generated blocks by `fill-tables`. A number that is not a result, such as a figure
+   quoted from a source, is listed with its reason in `numbers.toml`. Reason: a number typed by
+   hand, by a person or a model, can drift from the data without anyone noticing.
+4. **The page separates what was found from what it means.** Its sections are fixed: In brief,
+   1. Question, 2. Methods, 3. Results, 4. Conclusions, 5. Notes, 6. Reproducing. Results report
+   observations only; interpretation goes in Conclusions. Methods opens with a summary of three to
+   six sentences without findings, then one numbered step per script naming the file it writes.
+   Notes uses only these subheadings, in order: Choices that fix a result; Confounds and
+   controls; Negative results and corrections; What this design cannot establish; Departures
+   from prior work; Amendments. Reason: a reader can check a result without accepting its
+   interpretation, and an open list of headings grows a new heading whenever a writer prefers one.
+5. **Reproducing opens with a stamp:** `> **Verified** YYYY-MM-DD · full run · <duration>` after
+   someone runs `all.sh` end to end from an empty cache, or `> **Not verified** since YYYY-MM-DD
+   · <what was not re-run>`. Reason: the stamp says whether the page's numbers have been
+   regenerated from the data, not only whether the scripts exist.
+6. **Figures are drawn by scripts and cited.** Every figure in the results folder is cited on the
+   page, and the scripts record the SHA-256 of every output in a `*.sha256` manifest, which the
+   tests check. Reason: a figure or result edited by hand no longer matches its manifest.
+7. **Identity.** `[extra.analysis]` carries `id` (`YYYY-MM-DD-<slug>`, written once), `created`,
+   `status`, `key_questions`, and `key_results`. The page's `updated` date changes only when a
+   finding, a number, or a conclusion changes.
+8. **The repository stays small.** No file over 1 MB is committed unless `.largefiles-allow` names
+   it with a reason.
 
 ## The spec
 
@@ -46,6 +90,7 @@ Read what the task touches:
 | `analysis/new_bom_challenge/`, `static/documents/new_bom_challenge/`, `content/bom_challenge_questions/`, `scripts/archive_links.py` | `spec/invariants/challenge.md`, `spec/data-model.md`, `spec/interfaces.md` |
 | `analysis/mesoamerican_eruptions/`, `static/documents/mesoamerican_eruptions/` | `spec/invariants/eruptions.md`, `spec/data-model.md`, `spec/interfaces.md` |
 | `analysis/bom_geographies/`, `static/documents/bom_geographies/` | `spec/invariants/geographies.md`, `spec/data-model.md`, `spec/interfaces.md` |
+| any `analysis/<name>/` with a `pyproject.toml`, its results folder, or its page | `spec/invariants/analyses.md`, `spec/data-model.md` (§D.18), the Analyses section below |
 | choosing what to work on | `spec/tasks.md` (open first), `spec/open-questions.md` |
 
 Rules:

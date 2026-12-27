@@ -3,17 +3,15 @@
 Covers the catalogue of proposed Book of Mormon geographies: its extract (§D.17), its command
 (§I.19), and its page /proposed-book-of-mormon-geographies/.
 
-### V47 — The geographies page restates the committed extract
+### V47 — The geographies counts restate the committed extract
 
-The table between the `table:models` markers on the page equals the table `fetch.py` renders from
-`static/documents/bom_geographies/models.csv`, and `stats.json` equals the counts `fetch.py`
-computes from that file.
+`stats.json` and the three generated tables equal what `summarize.py` computes from
+`static/documents/bom_geographies/models.csv`.
 
-Test: tests/test_bom_geographies.py::test_page_and_stats_match_extract
+Test: tests/test_bom_geographies.py::test_stats_and_tables_match_extract
 
-### V48 — The geographies page quotes only counts in stats.json
+### V48 — The geographies page meets the analysis standard
 
-Every count the page's brief and results sections give for the models, narrow necks, and
-Cumorahs appears in `stats.json`.
+The page and its analysis pass every gate of §V.49–§V.56.
 
-Test: tests/test_bom_geographies.py::test_page_counts_come_from_stats
+Test: tests/test_bom_geographies.py::test_page_meets_standard

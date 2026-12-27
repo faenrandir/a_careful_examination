@@ -1,0 +1,14 @@
+[project]
+name = "bom-geographies"
+version = "0"
+description = "Proposed Book of Mormon geographies, counted from FAIR's catalogue"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[tool.site]
+page = "content/documents/book_of_mormon/proposed_geographies.md"
+results = "static/documents/bom_geographies"
+stats = ["stats.json"]
