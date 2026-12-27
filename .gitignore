@@ -17,3 +17,4 @@ analysis/bom_origin_record/cache/
 analysis/coincidence_base_rates/cache/
 analysis/bom_geographies/cache/
 analysis/*/.venv/
+static/documents/challenge_review/*/.run_log.lock

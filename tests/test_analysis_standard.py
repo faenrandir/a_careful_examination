@@ -40,6 +40,7 @@ def test_standard(gate):
     ("the 41 years centred on AD 34 carry less than 99.1%", [41, 99.1]),
     ("([Panfil 1999](https://doi.org/10.1130/0016-7606(1999)111%3C0204:LHSOTT%3E2.3.CO;2)) and 7", [7]),
     ("on 11 June 1829 and September 1827, nine months", [9]),
+    ("ran from 22 to 24 December 2026 in 180 runs", [180]),
 ])
 def test_number_scrub(text, kept):
     """§V.52: references, dates, and links are removed before numbers are matched; results are kept."""

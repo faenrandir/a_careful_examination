@@ -1,0 +1,225 @@
+{
+ "phase1": {
+  "runs_by_model": {
+   "glm": 1,
+   "nemotron": 30,
+   "opus": 30
+  },
+  "questions_median_below_site": 12,
+  "triage": {
+   "confirmed": 55
+  },
+  "triage_findings": 55,
+  "ratings_lowered_strong_to_adequate": 5,
+  "lowered_questions": [
+   20,
+   28,
+   31,
+   36,
+   37
+  ]
+ },
+ "phase3": {
+  "models": 3,
+  "runs_per_question": 18,
+  "questions_median_equal_site": 46,
+  "general_share": {
+   "comprehensive_partly": 0.161,
+   "comprehensive_yes": 0.839,
+   "consistent_partly": 0.15,
+   "consistent_yes": 0.85
+  },
+  "split_questions": {
+   "7": {
+    "strong": 9,
+    "adequate": 9
+   },
+   "34": {
+    "strong": 9,
+    "adequate": 9
+   }
+  },
+  "q18_by_model": {
+   "glm": {
+    "partial": 5,
+    "adequate": 1
+   },
+   "nemotron": {
+    "strong": 6
+   },
+   "opus": {
+    "partial": 5,
+    "adequate": 1
+   }
+  },
+  "q18_opus_glm_partial": 10,
+  "q18_opus_glm_runs": 12
+ },
+ "triage": {
+  "facts": {
+   "flags": 644,
+   "findings": 330,
+   "confirmed": 248,
+   "already addressed": 0,
+   "not adopted": 3,
+   "rejected": 75,
+   "not verified": 4,
+   "deferred": 0,
+   "no bias found": 0
+  },
+  "overstated": {
+   "flags": 745,
+   "findings": 286,
+   "confirmed": 218,
+   "already addressed": 34,
+   "not adopted": 0,
+   "rejected": 29,
+   "not verified": 3,
+   "deferred": 2,
+   "no bias found": 0
+  },
+  "understated": {
+   "flags": 755,
+   "findings": 281,
+   "confirmed": 113,
+   "already addressed": 87,
+   "not adopted": 40,
+   "rejected": 9,
+   "not verified": 30,
+   "deferred": 2,
+   "no bias found": 0
+  },
+  "bias": {
+   "flags": 616,
+   "findings": 210,
+   "confirmed": 68,
+   "already addressed": 79,
+   "not adopted": 44,
+   "rejected": 11,
+   "not verified": 1,
+   "deferred": 0,
+   "no bias found": 7,
+   "flags_beginning_none": 164
+  },
+  "other": {
+   "flags": 673,
+   "findings": 125,
+   "confirmed": 44,
+   "already addressed": 56,
+   "not adopted": 10,
+   "rejected": 14,
+   "not verified": 0,
+   "deferred": 1,
+   "no bias found": 0
+  },
+  "path_to_strong": {
+   "flags": 327,
+   "findings": 50,
+   "confirmed": 7,
+   "already addressed": 28,
+   "not adopted": 11,
+   "rejected": 0,
+   "not verified": 0,
+   "deferred": 4,
+   "no bias found": 0
+  }
+ },
+ "q18": {
+  "rounds": [
+   {
+    "round": "phase3",
+    "runs": 6,
+    "partial": 5,
+    "adequate": 1,
+    "other": 0,
+    "mean": 2.17,
+    "median": 2.0,
+    "median_label": "partial"
+   },
+   {
+    "round": "recheck1",
+    "runs": 6,
+    "partial": 3,
+    "adequate": 3,
+    "other": 0,
+    "mean": 2.5,
+    "median": 2.5,
+    "median_label": "between"
+   },
+   {
+    "round": "recheck2",
+    "runs": 6,
+    "partial": 2,
+    "adequate": 4,
+    "other": 0,
+    "mean": 2.67,
+    "median": 3.0,
+    "median_label": "adequate"
+   },
+   {
+    "round": "recheck3",
+    "runs": 6,
+    "partial": 2,
+    "adequate": 4,
+    "other": 0,
+    "mean": 2.67,
+    "median": 3.0,
+    "median_label": "adequate"
+   },
+   {
+    "round": "recheck4",
+    "runs": 6,
+    "partial": 4,
+    "adequate": 2,
+    "other": 0,
+    "mean": 2.33,
+    "median": 2.0,
+    "median_label": "partial"
+   },
+   {
+    "round": "recheck5",
+    "runs": 6,
+    "partial": 3,
+    "adequate": 3,
+    "other": 0,
+    "mean": 2.5,
+    "median": 2.5,
+    "median_label": "between"
+   },
+   {
+    "round": "recheck6",
+    "runs": 12,
+    "partial": 3,
+    "adequate": 9,
+    "other": 0,
+    "mean": 2.75,
+    "median": 3.0,
+    "median_label": "adequate"
+   }
+  ],
+  "first_five_partial": 14,
+  "first_five_runs": 30,
+  "first_five_median_below_adequate": 3,
+  "first_five_mean_range": [
+   2.33,
+   2.67
+  ],
+  "recheck6_runs": 24,
+  "recheck6_median": 3.0,
+  "recheck6_by_model": {
+   "nemosuper": {
+    "adequate": 10,
+    "partial": 1,
+    "strong": 1,
+    "mean": 3
+   },
+   "opus": {
+    "partial": 3,
+    "adequate": 9,
+    "mean": 2.75
+   }
+  },
+  "recheck6_opus_believing_partial": 3,
+  "recheck6_opus_believing_runs": 4
+ }
+}

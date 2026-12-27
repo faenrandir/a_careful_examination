@@ -1,13 +1,6 @@
-# /// script
-# requires-python = ">=3.12"
-# dependencies = ["matplotlib>=3.9"]
-#
-# [tool.uv]
-# exclude-newer = "2026-11-01T00:00:00Z"
-# ///
 """Aggregate the blind review (protocol §7; §V.45, §I.17).
 
-    uv run analysis/challenge_review/aggregate.py phase1
+    uv run --project analysis/challenge_review python analysis/challenge_review/aggregate.py phase1
 
 Reads the valid replies in static/documents/challenge_review/<phase>/responses/ and the site's
 ratings in challenge.toml, and writes to <phase>/: results.csv (one row per question), flags.csv
