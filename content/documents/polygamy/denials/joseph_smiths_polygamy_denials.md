@@ -83,7 +83,7 @@ A few notes:
 
 #### [February 1, 1844, Times and Seasons](/times-and-seasons-feb1-1844-notice/)---OWN WORDS
 
-*Joseph Smith had at least 30 wives by this time.  Hyrum Smith had [3](https://en.wikipedia.org/wiki/Hyrum_Smith) or [4](http://signaturebookslibrary.org/joseph-smith/) wives at this time.  Brown _was_ later excommunicated for preaching polygamy.*
+*Joseph Smith had at least 30 wives by this time.  Hyrum Smith had [3](https://en.wikipedia.org/wiki/Hyrum_Smith) or [4](https://web.archive.org/web/20211208122018/http://signaturebookslibrary.org/joseph-smith/) wives at this time.  Brown _was_ later excommunicated for preaching polygamy.*
 
 > ...an Elder of the Church of Jesus Christ, of Latter-day Saints, by the name of Hiram Brown, has been preaching Polygamy...he has been cut off from the church, for his iniquity
 
@@ -109,7 +109,7 @@ A few notes:
 
 #### [March 15, 1843, Times and Seasons](/letter-to-ed-from-hr-times-and-seasons-1843/)---POSSIBLY AWARE OF
 
-*John Taylor was [editor of the Times and Seasons](http://contentdm.lib.byu.edu/cdm/ref/collection/NCMP1820-1846/id/9200), was in [Joseph's inner circle](https://en.wikipedia.org/wiki/Anointed_Quorum), and [had likely been taught about polygamy by this time](http://www.lds-mormon.com/quinn_dialogue.shtml). Taylor would take a plural wife [before the end of 1843](https://restorationbookstore.org/articles/nopoligamy/jsfp-vol2/2chp17.htm).  Joseph lived in Nauvoo when this statement was published in Nauvoo.  He had at least 17 wives at this time.*
+*John Taylor was [editor of the Times and Seasons](http://contentdm.lib.byu.edu/cdm/ref/collection/NCMP1820-1846/id/9200), was in [Joseph's inner circle](https://en.wikipedia.org/wiki/Anointed_Quorum), and [had likely been taught about polygamy by this time](http://www.lds-mormon.com/quinn_dialogue.shtml). Taylor would take a plural wife [before the end of 1843](https://web.archive.org/web/20170719071137/http://restorationbookstore.org:80/articles/nopoligamy/jsfp-vol2/2chp17.htm).  Joseph lived in Nauvoo when this statement was published in Nauvoo.  He had at least 17 wives at this time.*
 
 > *We are charged with advocating a plurality of wives*, and common property. *Now this is as false as the many other ridiculous charges which are brought against us*. No sect have a greater reverence for the laws of matrimony, or the rights of private property, and *we do what others do not, practice what we preach* ... I remain, sir, your obliged servant, H. R.
 
@@ -127,7 +127,7 @@ While never directly denying Bennett's charges, Joseph Smith goes on to state, "
 
 ### Appendix-C Denials discussed in lds.org essay
 
-The [Plural Marriage in Kirtland and Nauvoo](https://www.churchofjesuschrist.org/topics/plural-marriage-in-kirtland-and-nauvoo?lang=eng) essay on lds.org states the following about the denials (as of 2017-05-07):
+The [Plural Marriage in Kirtland and Nauvoo](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/plural-marriage-in-kirtland-and-nauvoo?lang=eng) essay on lds.org states the following about the denials (as of 2017-05-07):
 
 > The rumors prompted members and leaders to issue carefully worded denials that denounced spiritual wifery and polygamy but were silent about what Joseph Smith and others saw as divinely mandated “celestial” plural marriage.\[22\]  The statements emphasized that the Church practiced no marital law other than monogamy while implicitly leaving open the possibility that individuals, under direction of God’s living prophet, might do so.\[23\]
 
@@ -148,7 +148,7 @@ Did Joseph Smith and other leaders lie or deceive?
 
 ### Appendix-E Official and Apologetic explanations
 
-* [Plural Marriage in Kirtland and Nauvoo](https://www.churchofjesuschrist.org/topics/plural-marriage-in-kirtland-and-nauvoo?lang=eng&old=true) (lds.org)
+* [Plural Marriage in Kirtland and Nauvoo](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/plural-marriage-in-kirtland-and-nauvoo?lang=eng) (lds.org)
 * [“Denying the Undeniable”: Examining Early Mormon Polygamy Renunciations](https://mormonpolygamydocuments.org/wp-content/uploads/2020/10/Hales-JMH-7-2018-Denying-the-Undeniable.pdf) (Brian Hales in Journal of Mormon History, 44:3, p. 23-44, 2018)
 * ["Thou Shalt not Lie" and Denials of Polygamy](http://josephsmithspolygamy.org/common-questions/polygamy-denials/) (Joseph Smith's Polygamy site)
 * [Joseph hid polygamy from the general Church membership](http://en.fairmormon.org/Joseph_Smith/Polygamy/Hiding_the_truth) (FairMormon)

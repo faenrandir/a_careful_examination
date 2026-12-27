@@ -30,7 +30,7 @@ LDS scholars have been presenting research or observations over the past decade 
 
 ## LDS Scholar observations
 
-1. Nick Frederick, [BYU Religion Professor](https://religion.byu.edu/nick_frederick) --- The Book of Mormon [contains at least 650 phrases that can convincingly be shown to be from the New Testament](/nt-in-bom-lhales-interview-frederick/) (i.e., not accidental).  Language and themes from the New Testament are deliberately used in the Book of Mormon.
+1. Nick Frederick, [BYU Religion Professor](https://web.archive.org/web/20210116191150/https://religion.byu.edu/nick_frederick) --- The Book of Mormon [contains at least 650 phrases that can convincingly be shown to be from the New Testament](/nt-in-bom-lhales-interview-frederick/) (i.e., not accidental).  Language and themes from the New Testament are deliberately used in the Book of Mormon.
 
     > what we have here is **a conscious attempt to bring the language of the Book of Revelation into the Book of Mormon**.
 
@@ -52,7 +52,7 @@ LDS scholars have been presenting research or observations over the past decade 
 
     **Significance**: We do not expect KJV Isaiah (even in its slightly modified form) to be in the Book of Mormon as it is represented were it a representation of an ancient text.
 
-1. Lincoln Blummell, [BYU Religion Professor](https://religion.byu.edu/lincoln_blumell) --- notes that the end of Mark, which is quoted in the Book of Mormon by Moroni, [is of dubious origin](https://publications.mi.byu.edu/fullscreen/?pub=1471&index=5).
+1. Lincoln Blummell, [BYU Religion Professor](https://web.archive.org/web/20210414073958/https://religion.byu.edu/lincoln_blumell) --- notes that the end of Mark, which is quoted in the Book of Mormon by Moroni, [is of dubious origin](https://web.archive.org/web/20180923143548/https://publications.mi.byu.edu/fullscreen/?pub=1471&index=5).
 
     > Mark 16:8 is currently the earliest attested ending for Mark’s gospel (appearing in Codex Sinaiticus [א] and Codex Vaticanus [B] [the earliest complete manuscripts of Mark]), its abruptness is problematic ...
 
@@ -70,11 +70,11 @@ LDS scholars have been presenting research or observations over the past decade 
 
     > If the Book of Mormon’s rendering of Isaiah 6 and 7 constituted a more accurate translation than the KJV, it would be expected to differ from the KJV in ways that parallel at least some of these revisions. **It does not. In every case it more closely follows the KJV**. (emphasis added)
 
-1. Royal Skousen, [BYU linguistics and English Professor](https://humanities.byu.edu/person/royal-j-skousen-2/) --- the BoM grapples with [nuances in late 1600s theology](https://web.archive.org/web/20220813082355/https://journal.interpreterfoundation.org/tyndale-versus-more-in-the-book-of-mormon/).
+1. Royal Skousen, [BYU linguistics and English Professor](https://web.archive.org/web/20200630065326/https://humanities.byu.edu/person/royal-j-skousen-2/) --- the BoM grapples with [nuances in late 1600s theology](https://web.archive.org/web/20220813082355/https://journal.interpreterfoundation.org/tyndale-versus-more-in-the-book-of-mormon/).
 
     > there is considerable evidence that the issues and the cultural milieu of the text date more from the late 1600s than the early 1800s
 
-    And from [The Language of the Original Text of the Book of Mormon](https://byustudies.byu.edu/content/language-original-text-book-mormon):
+    And from [The Language of the Original Text of the Book of Mormon](https://web.archive.org/web/20201111225433/https://byustudies.byu.edu/content/language-original-text-book-mormon):
 
     > there are numerous issues which show that the Book of Mormon is concerned with what the Protestants dealt with and argued over during the 1500s and 1600s
 
@@ -86,7 +86,7 @@ LDS scholars have been presenting research or observations over the past decade 
 
 ### Conclusion
 
-Most of the above scholars seem unaware of [the vast body of evidence suggesting a modern origin](/bom-parallels-to-1800s-thought/) and are likely to explain their observations using other models (for example, [an expansionist model](https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V20N01_68.pdf) or [to expect anachronisms](http://www.churchistrue.com/blog/samuel-brown-mormon-scholar/)); still, many of their honest observations lend significant credence to the possibility that the Book of Mormon was not produced by ancient minds.
+Most of the above scholars seem unaware of [the vast body of evidence suggesting a modern origin](/bom-parallels-to-1800s-thought/) and are likely to explain their observations using other models (for example, [an expansionist model](https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V20N01_68.pdf) or [to expect anachronisms](https://web.archive.org/web/20250125183736/http://www.churchistrue.com/blog/samuel-brown-mormon-scholar/)); still, many of their honest observations lend significant credence to the possibility that the Book of Mormon was not produced by ancient minds.
 
 Regardless, anyone who parses the early 1800s literature will observe that many, if not all, theological doctrines and themes advanced in the Book of Mormon had [close precursors, variants, or a deep foundation in](/bom-parallels-to-1800s-thought/), the [theology and thought of the early 1800s](/documents/book_of_mormon/echoes/echoes_of_1800s.pdf).
 
@@ -96,7 +96,7 @@ Regardless, anyone who parses the early 1800s literature will observe that many,
 
 *posted [here](https://www.reddit.com/r/exmormon/comments/9gm1vt/recent_lds_scholar_observations_favoring_a_modern/) and [here](https://www.reddit.com/r/mormon/comments/9gm3ho/recent_lds_scholar_observations_favoring_a_modern/)*
 
-[^nonldsresearchers]: Consider the analyses found in [New Approaches to the Book of Mormon](http://signaturebookslibrary.org/new-approaches-to-the-book-of-mormon/) and the comparative literary studies by Colby Townsend:
+[^nonldsresearchers]: Consider the analyses found in [New Approaches to the Book of Mormon](https://web.archive.org/web/20220628204142/http://signaturebookslibrary.org/new-approaches-to-the-book-of-mormon/) and the comparative literary studies by Colby Townsend:
     * [Appropriation and Adaptation of J Material in The Book of Mormon](https://archive.bookofmormoncentral.org/content/appropriation-and-adaptation-j-material-book-mormon) (Honors Thesis)
     * [Malachi in the Book of Mormon](https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V51N02_14.pdf) (Dialogue 2018)
     * [Rewriting Eden with the Book of Mormon](https://digitalcommons.usu.edu/etd/7681/) (MA Thesis)

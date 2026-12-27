@@ -64,9 +64,9 @@ W.W. Phelps to Oliver Cowdery ('Letter No. 12') in The Latter-day Saints' [Messe
 
 Apostle James E. Talmage, [Articles of Faith, chapter 14, pg 262](https://archive.org/stream/articlesfaithas00talmgoog#page/n276/mode/2up/search/is+situated+near+Palmyra):
 
-> The hill, which was known by one division of the ancient peoples as Cumorah, by another as Ramah, is situated near Palmyra in the State of New York.
+> The hill, which was known by one division of the ancient peoples as Cumorah, by another as Ramah, is situated near Palmyra in the county of Wayne, State of New York.
 
-Joseph Fielding Smith, [Doctrines of Salvation , Vol.3, Bookcraft, 1956, p.232-43](https://archive.org/stream/Doctrines-of-Salvation-volume-1-2-3-joseph-fielding-smith/JFSDoctrinesofSalvationvFULL#page/n591/mode/2up/search/Hill+Cumorah+where+the+Nephites+were+destroyed):
+Joseph Fielding Smith, [Doctrines of Salvation , Vol.3, Bookcraft, 1956, p.232-43](https://archive.org/details/JFSDoctrinesOfSalvation/page/n591/mode/2up?q=%22where+the+Nephites+were+destroyed%22):
 
 > It is known that the Hill Cumorah where the Nephites were destroyed is the hill where the Jaredites were also destroyed.  This hill was known to the Jaredites as Rama. It was approximately near to the waters of Ripliancum, which the Book of Ether says, "by interpretation, is large, or to exceed all."  Mormon adds: "And it came to pass that we did march forth to the land of Cumorah, and we did pitch our tents round about the hill Cumorah; and it was in a land of many waters, rivers, and fountains; and here we had hope to gain advantage over the Lamanites.
 
@@ -86,7 +86,7 @@ Marion G. Romney bore testimony of the events of the Book of Mormon in relation 
 
 Elder LeGrand Richards states in chapter 7 of "A Marvelous Work and a Wonder" that Cumorah is in New York.
 
-Elder Bruce R. McConkie, [Mormon Doctrine, "Cumorah"](https://archive.org/stream/MormonDoctrine/mormon_doctrine#page/n63/mode/2up/search/hill+is+located+between+Palmyra):
+Elder Bruce R. McConkie, [Mormon Doctrine, "Cumorah"](https://archive.org/details/mormondoctrine00mcco):
 
 > Both the Nephite and Jaredite civilizations fought their final great wars of extinction at and near the Hill Cumorah (or Ramah as the Jaredites termed it), which hill is located between Palmyra and Manchester in the western part of the State of New York.  Joseph Smith, Oliver Cowdery and many of the early brethren, who were familiar with all the circumstances attending the coming forth of the Book of Mormon in this dispensation, have left us a pointed testimony as to the identity and location of Cumorah or Ramah.
 

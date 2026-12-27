@@ -39,7 +39,6 @@ KNOWN_BROKEN_ANCHORS: dict[str, str] = {
     f"{BASE}/hermetically-sealed-systems-in-lds-thought/#4-moronis-promise": "B15",
     f"{BASE}/joseph-smith-capable-of-authoring-the-book-of-mormon/#own-statements": "B15",
     f"{BASE}/questions-to-ask/#fn:hales_no_sealing": "B15",
-    f"{BASE}/reasons-to-discount-emmas-bom-testimony/#fn:losingtrack/": "B15",
     f"{BASE}/response-to-callister-bom-manmade-or-godgiven/#fn:mcmurrinsuppress": "B15",
     f"{BASE}/testimony-spiritual-experiences-truth/#fn:jensendaughter": "B15",
 }

@@ -32,7 +32,7 @@ Halfway through the parable, the Jacob 5 author shifts from a focus on *the oliv
 
 ### Possible Old Testament Influences
 
-The allegory may be seen as an extension of [a number of old testament passages](http://web.archive.org/web/20171113214147/https://publications.mi.byu.edu/fullscreen/?pub=1140&index=15).  Some focus on the positive aspects of the Lord caring for his tree (lists compiled from [here](https://knowhy.bookofmormoncentral.org/content/is-anything-known-of-the-prophet-zenos-outside-of-the-book-of-mormon)):
+The allegory may be seen as an extension of [a number of old testament passages](http://web.archive.org/web/20171113214147/https://publications.mi.byu.edu/fullscreen/?pub=1140&index=15).  Some focus on the positive aspects of the Lord caring for his tree (lists compiled from [here](https://scripturecentral.org/knowhy/is-anything-known-of-the-prophet-zenos-outside-of-the-book-of-mormon)):
 
 * [Exodus 15:17](https://www.biblegateway.com/passage/?search=Exodus+15%3A17&version=KJV) "Thou shalt bring them in, and plant them in the mountain of thine inheritance, in the place, O Lord, which thou hast made for thee to dwell in, in the Sanctuary, O Lord, which thy hands have established."
 * [2 Samuel 7:10](https://www.biblegateway.com/passage/?search=2+Samuel+7%3A10&version=KJV) "Moreover I will appoint a place for my people Israel, and will plant them, that they may dwell in a place of their own, and move no more; neither shall the children of wickedness afflict them any more, as beforetime,"
@@ -53,14 +53,14 @@ And other Old Testament passages [on destruction](http://web.archive.org/web/201
 
 In terms of direct quotation, Jacob 5 tends to most closely quote the New Testament (as is [common throughout the Book of Mormon](/nt-in-bom-lhales-interview-frederick/)).
 
-Consider [these verses](https://www.bookofmormonorigins.com/content/jacob/chapter_05.html):
+Consider [these verses](https://web.archive.org/web/20210805135410/https://www.bookofmormonorigins.com/content/jacob/chapter_05.html):
 
-1. [Matthew 19:30](https://www.biblegateway.com/passage/?search=Matthew+19%3A30&version=KJV) "...first shall be last; and the last shall be first". Compare [Jacob 5:63](https://www.churchofjesuschrist.org/languages/eng/content/scriptures/bofm/jacob/5.63)
+1. [Matthew 19:30](https://www.biblegateway.com/passage/?search=Matthew+19%3A30&version=KJV) "...first shall be last; and the last shall be first". Compare [Jacob 5:63](https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/5?lang=eng&id=p63#p63)
 1. [Matthew 3:10](https://www.biblegateway.com/passage/?search=Matthew+3%3A10&version=KJV) "Therefore every tree which bringeth not forth good fruit is hewn down, and cast into the fire." Compare to Jacob 5:42, 46, 49, and 6:7.
 1. [Luke 13:7](https://www.biblegateway.com/passage/?search=Luke+13%3A7&version=KJV) "Why cumbereth it the ground?" Compare Jacob 5:49, 66
 1. [Luke 13:8](https://www.biblegateway.com/passage/?search=Luke+13%3A8&version=KJV) "I shall dig about it, and dung it." Compare to Jacob 5:47, 64, 76.
 
-In addition, Nephi's commentary on the allegory [is rich in New Testament allusion](https://www.bookofmormonorigins.com/content/jacob/chapter_06.html), including:
+In addition, Nephi's commentary on the allegory [is rich in New Testament allusion](https://web.archive.org/web/20210805135722/https://www.bookofmormonorigins.com/content/jacob/chapter_06.html), including:
 
 * [Romans 10:21](https://www.biblegateway.com/passage/?search=Romans+10%3A21&version=KJV) "…All day long I have stretched forth my hands unto a disobedient and gainsaying people." Compare Jacob 6:4 "...he stretches forth his hands unto them all the day long. And they are a stiffnecked and a gainsaying people..."
 * [Hebrews 3:7-8](https://www.biblegateway.com/passage/?search=Hebrews+3%3A7-8&version=KJV) "…To day if ye will hear his voice, Harden not your hearts…"

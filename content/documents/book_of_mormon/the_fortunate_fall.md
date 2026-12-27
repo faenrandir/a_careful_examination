@@ -105,8 +105,8 @@ Lastly, the idea of a fortunate fall was present in less religious works such as
 > Or that his now important rank,<br/>
 > Were not an everlasting blank?<br/>
 
-[^htchurchistrue]: h/t [churchistrue](http://www.churchistrue.com/blog/tad-callister-byu-devotional-on-book-of-mormon-historicity/)
+[^htchurchistrue]: h/t [churchistrue](https://web.archive.org/web/20250820224119/http://www.churchistrue.com/blog/tad-callister-byu-devotional-on-book-of-mormon-historicity/)
 
-[^grunder]: Hitchcock's poetry was first brought to my attention [by Rick Grunder](http://www.rickgrunder.com/parallels.htm)
+[^grunder]: Hitchcock's poetry was first brought to my attention [by Rick Grunder](https://web.archive.org/web/20231003131100/http://www.rickgrunder.com/parallels.htm)
 
 [^ht_tompainsbones]: h/t tompainesbones [here](https://www.reddit.com/r/mormon/comments/u6vv3w/in_what_sense_is_the_fortunate_fall_a_distinct/)

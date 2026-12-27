@@ -49,7 +49,7 @@ These diagrams say nothing (directly) about how well these systems of thought co
 
 **Figure 1: Do not seek revelation on that which contradicts the Brethren.**
 
-Assumption derived from Foundations of the Restoration Teacher Manual (Religion 225) [lesson 20](https://www.churchofjesuschrist.org/study/manual/foundations-of-the-restoration-teacher-manual/lesson-20-plural-marriage?lang=eng#p36):
+Assumption derived from Foundations of the Restoration Teacher Manual (Religion 225) [lesson 20](https://web.archive.org/web/20260903201911/https://www.churchofjesuschrist.org/study/manual/foundations-of-the-restoration-teacher-manual/lesson-20-plural-marriage?lang=eng#p36):
 
 > We should not seek to receive revelation that is contrary to what the Lord has revealed through His prophets.
 
@@ -77,7 +77,7 @@ Assumption derived from a [1913 First Presidency Statement](/1913-first-presiden
 
 **Figure 3: All answers to prayer are ultimately correct.**
 
-Assumption derived from Jeffrey R. Holland's [Wrong Roads](https://www.churchofjesuschrist.org/comeuntochrist/video/wrong-roads) (Inspirational Message):
+Assumption derived from Jeffrey R. Holland's [Wrong Roads](https://web.archive.org/web/20250806185429/https://www.churchofjesuschrist.org/comeuntochrist/video/wrong-roads) (Inspirational Message):
 
 > Somewhere along the way Matt said, "Dad, why did we feel, after praying about it, that the right road was the proper one to take, the correct one to take, and it wasn't?" I think that the Lord, his wish for us there, and his answer to our prayer, was to get us on the right road as quickly as possible with some reassurance, with some understanding that we were on the right road and we didn't have to worry about it.
 
@@ -365,7 +365,7 @@ Or,
 
 #### Don't ever accept no for an answer...Ask 3 or 4 times in different ways.
 
-[Utah Areas Annual Mission Presidents Seminar](https://mormonleaks.io/wiki/index.php?title=File:Utah_Areas_Annual_Mission_Presidents_Seminar-2015-09-09.pdf). Sep 2015.
+[Utah Areas Annual Mission Presidents Seminar](https://web.archive.org/web/20240414064439/https://mormonleaks.io/wiki/index.php?title=File:Utah_Areas_Annual_Mission_Presidents_Seminar-2015-09-09.pdf). Sep 2015.
 
 > \[Depicts the general attitude of missionaries to negative responses
 > to any part of their message or invitations to make the next
@@ -419,7 +419,7 @@ Or,
 
 #### Ask the right kind of questions.
 
-"[Will You Engage in the Wrestle?](http://www.byui.edu/devotionals/sheri-dew)". Sheri Dew. BYU Idaho Devotional.
+"[Will You Engage in the Wrestle?](https://web.archive.org/web/20231002171257/https://www.byui.edu/devotionals/sheri-dew)". Sheri Dew. BYU Idaho Devotional.
 
 > As seekers of truth, our safety lies in asking the right
 > questions, in faith, and of the right sources---meaning those who only
@@ -565,7 +565,7 @@ Regardless, exploration of hermetically sealed systems of thought seems to be at
 * [Recovering Agency: Lifting the Veil of Mormon Mind Control](https://www.worldcat.org/title/1039888665) (Luna Lindsey)
 
 
-[^hermetically_sealed]: As indicated, a hermetic seal was originally used to describe a physical phenomenon. The term "hermetically sealed" appears to have been used somewhat abstractly at least by the early 1800s (e.g., [pg 4 of this 1808 book](https://www.google.com/books/edition/Prison_Lucubrations_or_Letters_from_that/zHpjAAAAcAAJ?hl=en&gbpv=1&dq=%22hermetically+sealed%22&pg=PA4&printsec=frontcover) or [criticized in this 1816 Irish publication](https://www.google.com/books/edition/No_III/o55KAQAAMAAJ?hl=en&gbpv=1&dq=%22hermetically+sealed%22&pg=PA73&printsec=frontcover). In more modern times, it is commonly used in the same fashion as I have used it here (e.g., [Keesing](https://twren.sites.luc.edu/phil389&elps423/keesing.htm), "Their cultures are hermetically sealed, beyond the reaches of time and the world system."; Or in [this 2017 abstract](https://pubmed.ncbi.nlm.nih.gov/29124696/), "The ... medical approach represents a paradigm shift from a strictly biomedical view of health and disease taken as hermetically sealed compartments to a more interdisciplinary one.")
+[^hermetically_sealed]: As indicated, a hermetic seal was originally used to describe a physical phenomenon. The term "hermetically sealed" appears to have been used somewhat abstractly at least by the early 1800s (e.g., [pg 4 of this 1808 book](https://www.google.com/books/edition/Prison_Lucubrations_or_Letters_from_that/zHpjAAAAcAAJ?hl=en&gbpv=1&dq=%22hermetically+sealed%22&pg=PA4&printsec=frontcover) or [criticized in this 1816 Irish publication](https://www.google.com/books/edition/No_III/o55KAQAAMAAJ?hl=en&gbpv=1&dq=%22hermetically+sealed%22&pg=PA73&printsec=frontcover). In more modern times, it is commonly used in the same fashion as I have used it here (e.g., [Keesing](https://web.archive.org/web/20250715201020/https://twren.sites.luc.edu/phil389&elps423/keesing.htm), "Their cultures are hermetically sealed, beyond the reaches of time and the world system."; Or in [this 2017 abstract](https://pubmed.ncbi.nlm.nih.gov/29124696/), "The ... medical approach represents a paradigm shift from a strictly biomedical view of health and disease taken as hermetically sealed compartments to a more interdisciplinary one.")
 
 [^riskas]: Thomas Riskas in [Deconstructing Mormonism: An Analysis and Assessment of the Mormon Faith](https://www.worldcat.org/title/666406342) examines various circularities and deficiencies within LDS theology and practice from a more philosophical perspective, likening believers to being trapped in a box with instructions for exit on the outside.  A full review of Riskas's work is outside the scope of this short essay, but [in his review of Riskas](https://journal.interpreterfoundation.org/sophic-box-and-mantic-vista-a-review-of-deconstructing-mormonism/), Kevin Christensen basically argues that Riskas is guilty of leaning too heavily on logical positivism without acknowledging its inherent circularities.  I have tried to steer clear of insinuating the supremacy of alternative systems of thought and freely acknowledge intrinsic limitations of all frames of reference.
 

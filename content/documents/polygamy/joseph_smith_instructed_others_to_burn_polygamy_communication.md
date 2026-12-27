@@ -136,7 +136,7 @@ he relays is still considered to be accurate. See The History of the Saints, [Pa
 
 ## Whitney Clayton
 
-Aware of the plot on his and Hyrum's life, Joseph urged William Clayton to send the records of the Kingdom of God (aka, council of Fifty) away with someone faithful, burn them, or bury them.  From [the Tanner's summary of Ehat's notes](http://boap.org/LDS/Early-Saints/clayton-diaries)[^william_clayton_diaries_context]:
+Aware of the plot on his and Hyrum's life, Joseph urged William Clayton to send the records of the Kingdom of God (aka, council of Fifty) away with someone faithful, burn them, or bury them.  From [the Tanner's summary of Ehat's notes](https://web.archive.org/web/20230816005205/http://boap.org/LDS/Early-Saints/clayton-diaries)[^william_clayton_diaries_context]:
 
 > Saturday June 22. Joseph whispered and told me either to put the r. of K. into the hands of some faithful man and send them away, or burn them, or bury them. I concluded to bury them, which I did immediately on my return home.
 

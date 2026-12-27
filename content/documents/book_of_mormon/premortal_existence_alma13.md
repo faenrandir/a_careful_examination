@@ -39,7 +39,7 @@ And here is Jacob Wood from [a sermon delivered in Massachusetts in 1828](https:
 
 ### Dozens, perhaps hundreds, have taught the idea
 
-Terryl Givens recently wrote a book on the topic of the premortal existence in various thought across time (When Souls Had Wings).  He [recently commented](http://www.deseretnews.com/article/705380211/Terryl-Givens-Pre-mortal-existence-not-a-new-concept.html?pg=all):
+Terryl Givens recently wrote a book on the topic of the premortal existence in various thought across time (When Souls Had Wings).  He [recently commented](https://web.archive.org/web/20180924174754/https://www.deseretnews.com/article/705380211/Terryl-Givens-Pre-mortal-existence-not-a-new-concept.html):
 
 > The LDS faith is the only significant Christian denomination teaching this doctrine today.  But it turns out, **literally dozens—perhaps hundreds—of poets, mystics, philosophers, theologians and pastors have taught this same principle across the centuries**. (emphasis added)
 

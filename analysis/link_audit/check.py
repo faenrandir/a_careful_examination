@@ -39,7 +39,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "static" / "documents" / "link_audit"
+from scope import OUT, SCOPE, linked_essays  # noqa: E402  (LINK_AUDIT_SCOPE)
 CACHE = ROOT / "analysis" / "link_audit" / "cache"
 UA = "a-careful-examination/1.0 (research script)"
 WORKERS = 5
@@ -60,7 +60,7 @@ def polite(host: str, gap: float) -> None:
 
 def get(url: str) -> tuple[int, str, bytes]:
     host = urllib.parse.urlparse(url).netloc
-    polite(host, 4.0 if host.endswith(("pullpush.io", "openlibrary.org")) else 1.0)
+    polite(host, 4.0 if host.endswith(("pullpush.io", "openlibrary.org", "web.archive.org")) else 1.0)
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
     try:
         with urllib.request.urlopen(req, timeout=45) as r:

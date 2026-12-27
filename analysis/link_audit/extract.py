@@ -1,4 +1,5 @@
-"""List every external link in the challenge response and the analysis pages it relies on (§T.30).
+"""List every external link in the challenge response and the analysis pages it relies on (§T.30),
+or, with LINK_AUDIT_SCOPE=essays, in the site essays the challenge pages link to (§T.32; scope.py).
 
     python3 analysis/link_audit/extract.py
 
@@ -16,7 +17,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "static" / "documents" / "link_audit"
+from scope import OUT, SCOPE, linked_essays  # noqa: E402  (LINK_AUDIT_SCOPE)
 SUPPORT = [
     "content/documents/book_of_mormon/how_could_joseph_smith_have_created_the_plates.md",
     "content/documents/book_of_mormon/internal_repeats_and_forward_references.md",
@@ -28,12 +29,17 @@ SUPPORT = [
 LINK = re.compile(r"\[((?:[^\[\]]|\[[^\]]*\])*)\]\((https?://[^\s()]+(?:\([^\s()]*\)[^\s()]*)*)\)")
 
 
-def pages() -> list[Path]:
+def challenge_pages() -> list[Path]:
     base = sorted((ROOT / "content" / "bom_challenge_questions").glob("*.md"))
     extra = [ROOT / p for p in SUPPORT]
     extra += [p for p in (ROOT / "content").rglob("*.md")
               if "base-rates-for-book-of-mormon-name-coincidences" in p.read_text(encoding="utf-8")[:400]]
     return base + [p for p in extra if p.exists() and p not in base]
+
+
+def pages() -> list[Path]:
+    """The pages of the scope (scope.py): the challenge pages, or the essays they link to."""
+    return challenge_pages() if SCOPE == "challenge" else linked_essays(challenge_pages())
 
 
 def plain(s: str) -> str:

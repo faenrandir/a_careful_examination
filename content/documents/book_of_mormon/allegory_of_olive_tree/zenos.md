@@ -21,7 +21,7 @@ importance = 5
 
 +++
 
-An interesting apologetic argument for Zenos [documented at Book of Mormon central](https://knowhy.bookofmormoncentral.org/content/is-anything-known-of-the-prophet-zenos-outside-of-the-book-of-mormon).
+An interesting apologetic argument for Zenos [documented at Book of Mormon central](https://scripturecentral.org/knowhy/is-anything-known-of-the-prophet-zenos-outside-of-the-book-of-mormon).
 
 A few notes in counter:
 

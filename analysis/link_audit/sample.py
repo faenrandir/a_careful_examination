@@ -19,7 +19,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "static" / "documents" / "link_audit"
+from scope import OUT, SCOPE, linked_essays  # noqa: E402  (LINK_AUDIT_SCOPE)
 CACHE = ROOT / "analysis" / "link_audit" / "cache"
 SAMPLE, SEED, WINDOW = 40, 20261227, 400
 STOP = set("the a an and of to in that is was for on as by with it its his her their this from at be or are were not but which who he she they".split())

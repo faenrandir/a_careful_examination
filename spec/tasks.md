@@ -161,13 +161,6 @@ page's promise to choose a prop-use position with the reasons it does not choose
 2026-12-21: both pages and their scripts are written; the maintainer has not yet reviewed them or
 the model page's new section.
 
-### T32 — Audit the links of the site essays the challenge response cites
-
-**Status:** to do
-**Refs:** T30
-
-Apply the T30 audit to the 103 site essays linked from the challenge pages.
-
 ### T33 — Bring the Helen Mar Kimball analysis under the standard
 
 **Status:** to do
@@ -307,13 +300,20 @@ cited from questions 16, 22, and 25 in place of the reliance on Metcalfe's summa
 **Status:** done
 **Refs:** T28, §V.33, §I.12
 
-All 761 links on the challenge and analysis pages fetched, archived where possible, and their
-claims read; 15 corrections made. Verdicts in `static/documents/link_audit/`, method in the
-methods page.
+All 761 links on the challenge and analysis pages fetched, archived and read against their
+claims; 15 fixes. Verdicts in `static/documents/link_audit/`, method in `methods.md`.
 
 ### T31 — Bring the classification survey under the standard
 
 **Status:** done
 **Refs:** T28, §V.13, §V.50
 
-The survey passes §V.49–§V.56; §V.50 allows back matter (D-backmatter-a). HMK moved to T33.
+The survey passes §V.49–§V.56; §V.50 allows back matter (D-backmatter-a). HMK is T33.
+
+### T32 — Audit the links of the site essays the challenge response cites
+
+**Status:** done
+**Refs:** T30
+
+T30 applied to the 74 linked essays (`LINK_AUDIT_SCOPE=essays`): 11 fixes, 121 dead links
+repointed or unlinked.

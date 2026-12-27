@@ -22,7 +22,7 @@ importance = 5
 
 Validation of the transcript may be found by buying Gentry's 1965 dissertation, but the introduction is quoted in his BYU Studies article. The below transcript is copied from the transcript produced by "Joseph Smith's History Vault".
 
-* Scholarly transcript in [Leland Gentry's 1965 dissertation](https://byustudies.byu.edu/content/history-latter-day-saints-northern-missouri-from-1836-1839-0)
+* Scholarly transcript in [Leland Gentry's 1965 dissertation](https://web.archive.org/web/20201113062951/https://byustudies.byu.edu/content/history-latter-day-saints-northern-missouri-from-1836-1839-0)
 * Gentry quotes from the first paragraph of the document in his BYU Studies article, [The Danite Band of 1838](https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=1686&context=byusq)
 * Wikisource ["Danite Manifesto"](https://en.wikisource.org/wiki/Danite_Manifesto) (transcription?)
 * [Joseph Smith's History Vault](http://www.olivercowdery.com/smithhome/1838Sent.htm#pg06b) (transcription)

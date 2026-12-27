@@ -45,12 +45,12 @@ In many ways, at least, the theological debates, doctrines, and themes advanced 
 1. [Echoes](https://faenrandir.github.io/a_careful_examination/documents/book_of_mormon/echoes/echoes_of_1800s.pdf) (pdf)
 1. [Of The State of the Dead Chapter III compared to selected verses from Alma 40](https://web.archive.org/web/20241128154344/https://www.churchistrue.com/wp-content/uploads/2019/04/state-of-souls.jpg) ([relevant text](https://www.reddit.com/r/mormon/comments/5dgo1o/okay_assuming_the_book_of_mormon_is_just_derived/da4efgf/)) (churchistrue)
 1. [19th Century Protestant Phrases in the Book of Mormon](https://wheatandtares.org/2017/11/08/19th-century-protestant-phrases-in-the-book-of-mormon/) (churchistrue)
-1. [Anachronistic Christian Doctrine](http://www.churchistrue.com/blog/anachronistic-christian-doctrine-in-book-of-mormon/) (churchistrue)
+1. [Anachronistic Christian Doctrine](https://web.archive.org/web/20250701115139/https://www.churchistrue.com/blog/anachronistic-christian-doctrine-in-book-of-mormon/) (churchistrue)
 1. Similarities with Jonathan Edwards Sr/Jr sermons
     * [short table](https://imgur.com/a/q2AcO)
     * [intertextuality](https://www.mobom.org/jonathan-edwards) (Jonathan Neville, author of Infinite Goodness)
 1. [Moroni quotes sections of Mark that are of dubious origin](/moroni-quotes-sections-of-mark-dubious-origin/) (bwv549)
-1. [The Book of Ether and A Key to the Chronology of the Hindus](https://atoponce.keybase.pub/Book%20of%20Mormon%20Sources%20Project_%20Jaredites.pdf) (Keri Toponce)
+1. [The Book of Ether and A Key to the Chronology of the Hindus](https://web.archive.org/web/20220601084426/https://atoponce.keybase.pub/Book%20of%20Mormon%20Sources%20Project_%20Jaredites.pdf) (Keri Toponce)
 1. [650 phrases from the New Testament in the BoM](/nt-in-bom-lhales-interview-frederick/) (BYU Professor Nick Frederick)
 1. [Creation of the Book of Mormon](http://www.mormonorigins.com/HowTheBookOfMormonWasCreated.html) (mormonorigins.com)
 
@@ -61,8 +61,8 @@ In many ways, at least, the theological debates, doctrines, and themes advanced 
 1. [The Book of Mormon's dependence on the KJV](https://www.reddit.com/r/mormon/comments/e5lhqd/the_book_of_mormons_dependence_on_the_kjv_an/) (ImTheMarmotKing)
 1. [Similarities with late war](https://wordtreefoundation.github.io/thelatewar/) and [analysis](http://www.patheos.com/blogs/faithpromotingrumor/2013/10/the-book-of-mormon-and-the-late-war-direct-literary-dependence/)
 1. [Historical Influences](http://www.mormonthink.com/influences.htm#part2) and [Religious Influences](http://www.mormonthink.com/influences.htm#part3) (Thomas Donofrio)
-1. [Indian Origins and the Book of Mormon](http://signaturebookslibrary.org/scripture-test/) (Dan Vogel)
-1. [New Approaches to the Book of Mormon](http://signaturebookslibrary.org/new-approaches-to-the-book-of-mormon/)
+1. [Indian Origins and the Book of Mormon](https://web.archive.org/web/20220930054407/http://signaturebookslibrary.org/scripture-test/) (Dan Vogel)
+1. [New Approaches to the Book of Mormon](https://web.archive.org/web/20220628204142/http://signaturebookslibrary.org/new-approaches-to-the-book-of-mormon/)
 1. Comparative literature studies by Colby Townsend:
     * [Appropriation and Adaptation of J Material in The Book of Mormon](https://archive.bookofmormoncentral.org/content/appropriation-and-adaptation-j-material-book-mormon) (Honors Thesis)
     * [Malachi in the Book of Mormon](https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V51N02_14.pdf) (Dialogue 2018)
@@ -72,11 +72,11 @@ In many ways, at least, the theological debates, doctrines, and themes advanced 
 
 1. [The Book of Mormon: Likely Sources](http://www.bomsource.com/Symbols%20and%20Explanations%20-%20TBOMLS/) (Dan Wees)
 1. [The Book of Mormon: A Voice from 19th Century Dust](http://www.exmormonfoundation.org/files/BookofMormon07.PDF) (Ray Anderson)
-1. [Mormon Parallels](http://www.rickgrunder.com/parallels.htm) (Rick Grunder)
+1. [Mormon Parallels](https://web.archive.org/web/20231003131100/http://www.rickgrunder.com/parallels.htm) (Rick Grunder)
 1. [King James Verses in the Book of Mormon](https://web.archive.org/web/20180816212337/http://bookofmormondepot.com/kjv-verses/)
-1. [Book of Mormon Origins project](https://www.bookofmormonorigins.com/)
+1. [Book of Mormon Origins project](https://web.archive.org/web/20220520051442/https://www.bookofmormonorigins.com/)
 1. [Anti-universalist Rhetoric in the Book of Mormon](https://www.youtube.com/watch?v=wm7t7pNUWAM) (Dan Vogel)
-1. [Digging in Cumorah](http://signaturebookslibrary.org/digging-in-cumorah/) (Mark D. Thomas) ([review](https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=1460&context=msr) by Grant Hardy)
+1. [Digging in Cumorah](https://web.archive.org/web/20220628223928/http://signaturebookslibrary.org/digging-in-cumorah/) (Mark D. Thomas) ([review](https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=1460&context=msr) by Grant Hardy)
 
 ### See also
 

@@ -129,7 +129,7 @@ An insider to Nauvoo polygamy wrote two exposés on Joseph Smith's polygamy in t
     * [part 7](https://gospeltangents.com/2022/03/kirtland-era-polygamy-evidence/) (episode 625)
     * [part 8](https://gospeltangents.com/2022/03/few-children-of-polygamy/) (episode 626)
     * [part 9] (link broken) [apple podcast link](https://podcasts.apple.com/us/podcast/is-d-c-132-a-forged-revelation-part-9-of-10/id1203894370?i=1000553708280) (episode 627)
-    * [part 10](https://gospeltangents.com/2022/03/get-peer-reviewed/) (episode 628)
+    * [part 10](https://web.archive.org/web/20230402080809/https://gospeltangents.com/2022/03/get-peer-reviewed/) (episode 628)
 
 * [Joseph Smith and Polygamy](https://www.youtube.com/watch?v=cM6O0md1Dfg) (John Hamer walks through the evidence that Joseph Smith practiced polygamy)
 
@@ -166,6 +166,6 @@ Some sources first h/t [this discussion](http://www.mormondialogue.org/topic/611
 [^hales_uses_brotherton]: Brian Hales [uses Brotherton's account](https://web.archive.org/web/20170312145923/http://josephsmithspolygamy.org:80/history/changes-in-february-1842/), with some caution, to discuss how polygamy proposals likely occurred.
 
 [^examples_of_polygamy_deniers]: A few notable examples of those suggesting that Joseph either did not practice polygamy or only very reluctantly practiced it, which typically involves a conspiracy theory led by Brigham Young and the Brighamite branch of the Church:
-    * Beyond the Mormon Binary published a four part essay ([part 1](https://www.cesanswers.info/post/polygamy1), [part 2](https://www.cesanswers.info/post/polygamy2), [part 3](https://www.cesanswers.info/post/polygamy3), [part 4](https://www.cesanswers.info/post/polygamy4))
+    * Beyond the Mormon Binary published a four part essay ([part 1](https://web.archive.org/web/20230330211900/https://www.cesanswers.info/post/polygamy1), [part 2](https://web.archive.org/web/20230330212238/https://www.cesanswers.info/post/polygamy2), [part 3](https://web.archive.org/web/20230330212605/https://www.cesanswers.info/post/polygamy3), [part 4](https://web.archive.org/web/20230330212855/https://www.cesanswers.info/post/polygamy4))
     * The Price's, RLDS researchers, published several volumes arguing that JS fought polygamy (e.g., [volume 2](https://web.archive.org/web/20170719175327/http://restorationbookstore.org:80/articles/nopoligamy/jsfp-vol2/2chp1.htm))
     * The site [Hemlock Knots](https://hemlockknots.com/) contains [a detailed timeline of polygamy documents](https://hemlockknots.com/monogamy-polygamy-timeline/) and is meant to allow visitors to weigh the raw, historical data as to whether JS practiced polygamy.

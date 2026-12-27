@@ -209,4 +209,4 @@ heart?</td>
 </table>
 
 
-[^tompainesbones]: The analysis of [Mosiah 2:17](https://abn.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2.17?lang=eng) is modified from reddit user `tompainesbones`'s [post](https://www.reddit.com/r/mormon/comments/tj2d5f/cross_referencing_service_of_your_fellow_beings/) and the analysis of [Mosiah 3:19](https://abn.churchofjesuschrist.org/study/scriptures/bofm/mosiah/3.19?lang=eng) is modified from their post [here](https://www.reddit.com/r/mormon/comments/tgbl59/cross_referencing_the_natural_man_in_mosiah_319/). Used with their permission.
+[^tompainesbones]: The analysis of [Mosiah 2:17](https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2?lang=eng&id=p17#p17) is modified from reddit user `tompainesbones`'s [post](https://www.reddit.com/r/mormon/comments/tj2d5f/cross_referencing_service_of_your_fellow_beings/) and the analysis of [Mosiah 3:19](https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/3?lang=eng&id=p19#p19) is modified from their post [here](https://www.reddit.com/r/mormon/comments/tgbl59/cross_referencing_the_natural_man_in_mosiah_319/). Used with their permission.

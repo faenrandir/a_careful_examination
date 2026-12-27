@@ -1,0 +1,28 @@
+{
+ "links": 1257,
+ "urls": 1020,
+ "pages": 74,
+ "live": {
+  "ok": 1136,
+  "refused": 119,
+  "broken": 2
+ },
+ "quote": {
+  "none": 1121,
+  "missing": 18,
+  "found": 84,
+  "found by hand": 21,
+  "near": 13
+ },
+ "claim": {
+  "supported": 963,
+  "not checked": 259,
+  "catalogue": 34,
+  "partial": 1
+ },
+ "archived": {
+  "no": 534,
+  "exempt": 231,
+  "yes": 492
+ }
+}

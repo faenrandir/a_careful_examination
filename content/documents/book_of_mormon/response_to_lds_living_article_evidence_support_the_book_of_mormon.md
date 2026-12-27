@@ -42,7 +42,7 @@ University---[recently observed](/bushman-on-19th-century-phrasing-and-theology-
 
 > … there is phrasing everywhere–long phrases that if you google them you will find them in 19th century writings. The theology of the Book of Mormon is very much 19th century theology, and it reads like a 19th century understanding of the Hebrew Bible as an Old Testament …
 
-I will address each of the evidences that Gordon presented and show how Joseph Smith may have been able to glean such ideas from his environment (most often the Bible, with which [Joseph was arguably very familiar](https://mit.irr.org/files/did_young_joseph_smith_study_the_bible.pdf)).  Finally, I'll wrap up by pointing to some of the parallels between the Book of Mormon and other ideas common to the early 1800s.
+I will address each of the evidences that Gordon presented and show how Joseph Smith may have been able to glean such ideas from his environment (most often the Bible, with which [Joseph was arguably very familiar](https://web.archive.org/web/20130325214239/http://mit.irr.org/files/did_young_joseph_smith_study_the_bible.pdf)).  Finally, I'll wrap up by pointing to some of the parallels between the Book of Mormon and other ideas common to the early 1800s.
 
 ## Olives, Steel, and Horses
 
@@ -111,7 +111,7 @@ the Book of Mormon (i.e., to escort people and chariots around):
 > Alma 20:6 - Now when Lamoni had heard this he caused that his servants should make ready his horses and his chariots.
 
 For a "best case" comprehensive treatment of the topic, see Daniel Johnson's
-BYU Studies article ["'Hard' Evidence of Ancient American Horses"](https://byustudies.byu.edu/content/hard-evidence-ancient-american-horses).  Johnson admits:
+BYU Studies article ["'Hard' Evidence of Ancient American Horses"](https://web.archive.org/web/20201111192204/https://byustudies.byu.edu/content/hard-evidence-ancient-american-horses).  Johnson admits:
 
 > so far no incontrovertible proof of Book of Mormon horses exists---that is to say, physical remains conclusively dated to around 500 BC (and earlier) from supposed Book of Mormon lands in Mesoamerica are yet to be found.
 
@@ -237,7 +237,7 @@ Even though Moroni's promise is viewed by members as a silver bullet, there are 
 
 The Book of Mormon contains an immense number of ideas and phrases common to the early nineteenth century (see [Book of Mormon parallels to 1800s thought](/bom-parallels-to-1800s-thought/) for a comprehensive list).  For instance there are *many* similarities with [the sermons of Jonathon Edwards Jr. and Sr.](https://imgur.com/a/q2AcO) (the father/son duo were well-known preachers during and directly preceding Joseph Smith's day).  Also, ["The Late War"](https://wordtreefoundation.github.io/thelatewar/), by Gilbert Hunt, contains many similar ideas (and phraseology).  Like the Book of Mormon, it also contains [extensive chiastic structures](https://wordtreefoundation.github.io/thelatewar/chiasmus_the_late_war.png), and many [similar "Hebraisms"](https://wordtreefoundation.github.io/thelatewar/#hebraisms).
 
-[The Mormon Challenge](http://www.themormonchallenge.com/) presents many additional religious influences, and Thomas Donofrio has written extensively on modern [historical](http://mormonthink.com/influences.htm#part2) and [religious influences](http://mormonthink.com/influences.htm#part3) on the Book of Mormon.
+[The Mormon Challenge](https://web.archive.org/web/20250520133425/http://www.themormonchallenge.com/) presents many additional religious influences, and Thomas Donofrio has written extensively on modern [historical](http://mormonthink.com/influences.htm#part2) and [religious influences](http://mormonthink.com/influences.htm#part3) on the Book of Mormon.
 
 ## Conclusion
 

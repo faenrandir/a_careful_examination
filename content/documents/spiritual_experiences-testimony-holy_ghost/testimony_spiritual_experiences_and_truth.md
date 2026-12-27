@@ -111,7 +111,7 @@ Audio/video recordings of other adherents [sharing their spiritual witnesses](ht
 
 ### God's will on gay marriage
 
-Another poll asked people to pray to ascertain God's will on the subject of gay marriage.  Of the 68% of the participants who believed that they were able to assess the will of God, *every single person* found that God agreed with their prior stance on same sex marriage---even though the stances were evenly divided and diametrically opposed among the collection of participants ([design](http://www.religioustolerance.org/god_pra2.htm), [summary of results](http://www.religioustolerance.org/god_pra6.htm), and additional [details](http://www.religioustolerance.org/god_pra1.htm)).
+Another poll asked people to pray to ascertain God's will on the subject of gay marriage.  Of the 68% of the participants who believed that they were able to assess the will of God, *every single person* found that God agreed with their prior stance on same sex marriage---even though the stances were evenly divided and diametrically opposed among the collection of participants ([design](https://web.archive.org/web/20220118020205/http://www.religioustolerance.org/god_pra2.htm), [summary of results](https://web.archive.org/web/20220126212745/http://www.religioustolerance.org/god_pra6.htm), and additional [details](https://web.archive.org/web/20221002165647/http://www.religioustolerance.org/god_pra1.htm)).
 
 ## Confirmation of falsehoods
 
@@ -160,7 +160,7 @@ kind of feeling for a given product.[^heartsell]
 
 ## Inner speech, inner experience, and/or self-realization
 
-A spiritual experience, in LDS thought, is also accompanied by the flow of "pure intelligence" [as taught by Joseph Smith](https://www.churchofjesuschrist.org/manual/teachings-joseph-smith/chapter-10).  The exact mapping onto psychology and brain physiology is unclear, but it likely involves some combination of these:
+A spiritual experience, in LDS thought, is also accompanied by the flow of "pure intelligence" [as taught by Joseph Smith](https://www.churchofjesuschrist.org/study/manual/teachings-joseph-smith/chapter-10?lang=eng).  The exact mapping onto psychology and brain physiology is unclear, but it likely involves some combination of these:
 
 1. [Inner speech](http://www.psychologicalscience.org/index.php/news/releases/internal-speech-is-driven-by-predictive-brain-signal.html)
 2. [Inner Experience](https://faculty.unlv.edu/hurlburt/sampling.html) (semi-inarticulated thought)
@@ -323,15 +323,15 @@ The reward for such investigation is likely worth the discomfort---the more accu
 [^hypothetical_conversation]: Were spiritual promptings fully trusted one might imagine this kind of conversation: "The Spirit confirmed this to me, hence I know it is correct and we can move forward."
 [^stewardship]:  Dallin H. Oaks taught:
 
-    > ... when one person purports to receive revelation for another person outside his or her own area of responsibility---such as a Church member who claims to have revelation to guide the entire Church or a person who claims to have a revelation to guide another person over whom he or she has no presiding authority according to the order of the Church---you can be sure that such revelations are not from the Lord. (Gospel Doctrine Teacher's Manual [Lesson 6: "I Will Tell You in Your Mind and in Your Heart, by the Holy Ghost"](https://www.churchofjesuschrist.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine-teachers-manual/lesson-6-i-will-tell-you-in-your-mind-and-in-your-heart-by-the-holy-ghost?lang=eng))
+    > ... when one person purports to receive revelation for another person outside his or her own area of responsibility---such as a Church member who claims to have revelation to guide the entire Church or a person who claims to have a revelation to guide another person over whom he or she has no presiding authority according to the order of the Church---you can be sure that such revelations are not from the Lord. (Gospel Doctrine Teacher's Manual [Lesson 6: "I Will Tell You in Your Mind and in Your Heart, by the Holy Ghost"](https://web.archive.org/web/20240205031852/https://www.churchofjesuschrist.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine-teachers-manual/lesson-6-i-will-tell-you-in-your-mind-and-in-your-heart-by-the-holy-ghost?lang=eng))
 
 [^larsen_exchange]: A [First Presidency Statement from 1913](/1913-first-presidency-statement-a-warning-voice/) canonized *a priori* rejection of spiritual communication not in harmony with accepted Church doctrine:
 
-    > When ... inspiration conveys something out of harmony with the accepted revelations of the Church or contrary to the decisions of its constituted authorities, Latter-day Saints may know that it is not of God, no matter how plausible it may appear. (Gospel Doctrine Teacher's Manual [Lesson 6: "I Will Tell You in Your Mind and in Your Heart, by the Holy Ghost"](https://www.churchofjesuschrist.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine-teachers-manual/lesson-6-i-will-tell-you-in-your-mind-and-in-your-heart-by-the-holy-ghost?lang=eng))
+    > When ... inspiration conveys something out of harmony with the accepted revelations of the Church or contrary to the decisions of its constituted authorities, Latter-day Saints may know that it is not of God, no matter how plausible it may appear. (Gospel Doctrine Teacher's Manual [Lesson 6: "I Will Tell You in Your Mind and in Your Heart, by the Holy Ghost"](https://web.archive.org/web/20240205031852/https://www.churchofjesuschrist.org/manual/doctrine-and-covenants-and-church-history-gospel-doctrine-teachers-manual/lesson-6-i-will-tell-you-in-your-mind-and-in-your-heart-by-the-holy-ghost?lang=eng))
 
     This idea holds in practice.  Brent Larsen recorded his excommunication appeal, which entailed a conversation with a General Authority.  When Larsen insisted that he is "supposed to follow the Holy Ghost", the Seventy responded:
 
-    > Nobody asked you to surrender blind obedience, okay? But without a prophet we would be---you want to have the women in here that believe they hold the priesthood, so they're gonna say it just like you. They’re gonna talk just like you...So you’re gonna tell me they're all three right because they're all gonna testify that that holy ghost that told you to do it that way is the same holy ghost that tell them to do it that way... ([source](http://www.nearingkolob.com/interesting-conversation-brent-larsen-seventy/))
+    > Nobody asked you to surrender blind obedience, okay? But without a prophet we would be---you want to have the women in here that believe they hold the priesthood, so they're gonna say it just like you. They’re gonna talk just like you...So you’re gonna tell me they're all three right because they're all gonna testify that that holy ghost that told you to do it that way is the same holy ghost that tell them to do it that way... (source: nearingkolob.com, no longer online)
 
 [^goodness_test]: The test to determine if a spiritual impression is to be trusted: "Does it persuade one to do good, to rise, to stand tall, to do the right thing, to be kind, to be generous? Then it is of the Spirit of God." ([Preach My Gospel](https://www.churchofjesuschrist.org/manual/preach-my-gospel-a-guide-to-missionary-service/how-do-i-recognize-and-understand-the-spirit.p140?lang=eng))
 
@@ -393,7 +393,7 @@ The reward for such investigation is likely worth the discomfort---the more accu
 
 [^current_revelation_may_not_be_complete]: If spiritual experiences (especially revelation) are mediated through imperfect men, feelings, and thought patterns, then additional revelation may be useful in helping to clarify and correct past revelation.
 
-[^jensendaughter]: At the ["Swedish Rescue"](http://www.roadkilldelight.com/NOM/SFMJRT.pdf), Church leaders Marlin Jensen (MJ) and Richard Turley (RT) discuss how one's preconceptions (i.e., culture) strongly influence whether or not a person experiences the feelings of the Holy Ghost:
+[^jensendaughter]: At the ["Swedish Rescue"](https://web.archive.org/web/20240517162657/http://www.roadkilldelight.com/NOM/SFMJRT.pdf), Church leaders Marlin Jensen (MJ) and Richard Turley (RT) discuss how one's preconceptions (i.e., culture) strongly influence whether or not a person experiences the feelings of the Holy Ghost:
 
     > Question: Why do we have such a bad feeling when we come to the temple? If the Holy Ghost was there this would give a testimony, you feel good about it, you like to go there again, you feel uplifted. But this is just you feel sad, you wonder, what I've been deceived, you really have nightmares, at least for a week.
 

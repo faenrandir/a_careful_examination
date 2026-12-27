@@ -29,7 +29,7 @@ Pelagius was known as a heretic to the early Christian Church who believed in a 
 
 Collier recorded the teachings of Pelagius in his [An Ecclesiastical History of Great Britain, Chiefly of England](https://books.google.com/books?id=9LcxAQAAMAAJ&pg=PA42&lpg=PA42&dq=pelagius+collier+%22ecclesiastical+history+of+great+britain%22&source=bl&ots=Qwpl28ZxlD&sig=LpNIO86pDFCreZ6teLYhS34FYhQ&hl=en&sa=X&ved=0ahUKEwiolaHAtpvRAhUM42MKHQfdAB4Q6AEIIjAC#v=snippet&q=%22That%20Adam%20had%20Mortality%22&f=false) in the early 1700s, and it was somewhat common for theologians to respond to Collier's twelve points summarizing Pelagianism.[^respondtotwelvepoints]
 
-Others have previously pointed out that teachings from the Book of Mormon can be seen as a response to Pelagian thought (e.g., [Are Mormons Pelagians?  Autonomy, Grace, and Freedom](https://www.uvu.edu/religiousstudies/docs/mormonevangelical/smpt_2010_are_mormons_pelagians.pdf)).
+Others have previously pointed out that teachings from the Book of Mormon can be seen as a response to Pelagian thought (e.g., [Are Mormons Pelagians?  Autonomy, Grace, and Freedom](https://web.archive.org/web/20160822163814/http://www.uvu.edu/religiousstudies/docs/mormonevangelical/smpt_2010_are_mormons_pelagians.pdf)).
 
 ### The Twelve Points of Pelagianism
 

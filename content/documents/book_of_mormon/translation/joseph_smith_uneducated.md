@@ -131,7 +131,7 @@ Journal entry of [December 12, 1835](https://www.josephsmithpapers.org/paper-sum
 
 ### Intellectual powers
 
-John Taylor [said of him](https://www.churchofjesuschrist.org/manual/teachings-joseph-smith/chapter-47?lang=eng) (emphasis added):
+John Taylor [said of him](https://www.churchofjesuschrist.org/study/manual/teachings-joseph-smith/chapter-47?lang=eng) (emphasis added):
 
 > He was ignorant of letters as the world has it, but **the most profoundly learned and intelligent man that I ever met in my life**, and I have traveled hundreds of thousands of miles, been on different continents and mingled among all classes and creeds of people, yet **I have never met a man so intelligent as he was**.
 

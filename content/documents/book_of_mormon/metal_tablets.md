@@ -33,7 +33,7 @@ of Mormon[^plates_with_the_book_of_mormon]:
 
     > Although metal was undoubtedly used as an epigraphic medium in Israel-Judah from early times, there is no evidence to support the assumption that it figured in an established scribal tradition of lengthy literary composition or archival storage.
 
-1. While there are some examples of symbols and designs carved into gold disks, [no metal books have ever been found associated with an ancient American culture](https://www.deseretnews.com/article/705371752/Ancient-gold-plates-in-Mesoamerica.html) (records were kept on media like paper, skins or painted plaster).
+1. While there are some examples of symbols and designs carved into gold disks, [no metal books have ever been found associated with an ancient American culture](https://web.archive.org/web/20180924044617/https://www.deseretnews.com/article/705371752/Ancient-gold-plates-in-Mesoamerica.html) (records were kept on media like paper, skins or painted plaster).
 
 ## Joseph Smith's cultural milieu
 
@@ -45,7 +45,7 @@ In addition, there are some reasons to believe that the idea of scripture record
 
 * [Job 19:24](http://biblehub.com/job/19-24.htm) can be read as an an indication that lead can be inscribed with an iron pen (see above book for an example).
 * [Jeremiah 17:1](http://biblehub.com/jeremiah/17-1.htm) alludes to carving tables or tablets (albeit metaphorical) with an iron tool.
-* If we are to believe Peter Ingersoll's affidavit (there are good reasons to doubt it since late and from antagonistic source), then Joseph Smith Sr. had already been referring to a "golden bible" some time before the creation of the Book of Mormon (see pg 232 [here](http://www.solomonspalding.com/docs/1834howf.htm)) (emphasis added):
+* If we are to believe Peter Ingersoll's affidavit (there are good reasons to doubt it since late and from antagonistic source), then Joseph Smith Jr. had already been referring to a "golden bible" some time before the creation of the Book of Mormon (see pg 232 [here](http://www.solomonspalding.com/docs/1834howf.htm)) (emphasis added):
 
     > One day he came, and greeted me with a joyful countenance. -- Upon asking the cause of his unusual happiness, he replied in the following language: "As I was passing, yesterday, across the woods, after a heavy shower of rain, I found, in a hollow, some beautiful white sand, that had been washed up by the water. I took off my frock, and tied up several quarts of it, and then went home. On my entering the house, I found the family at the table eating dinner. They were all anxious to know the contents of my frock. At that moment, I happened to think of what I had heard about a history found in Canada, **called the golden Bible**; so **I very gravely told them it was the golden Bible**. To my surprise, they were credulous enough to believe what I said. Accordingly I told them that I had received a commandment to let no one see it, for, says I, no man can see it with the naked eye and live. However, I offered to take out the book and show it to them, but they refuse to see it, and left the room." Now, said Jo, "I have got the damned fools fixed, and will carry out the fun." Notwithstanding, he told me he had no such book, and believed there never was any such book..
 

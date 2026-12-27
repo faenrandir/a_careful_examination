@@ -31,7 +31,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "static" / "documents" / "link_audit"
+from scope import OUT, SCOPE, linked_essays  # noqa: E402  (LINK_AUDIT_SCOPE)
 ARCHIVE_LIST = ROOT / "static" / "documents" / "new_bom_challenge" / "links.csv"
 EXEMPT = ("https://archive.org/", "https://openlibrary.org/", "https://web.archive.org/", "https://doi.org/",
           "https://www.facebook.com/")
