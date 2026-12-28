@@ -1,0 +1,13 @@
+lost-prophets-zenos | C | partly | Chronicles cites lost prophetic books, Edwards an Enoch prophecy of Christ found only in Jude, Genesis Joseph's prophecy for Israel. No named non-biblical prophet's messianic prophecies appear.
+revelation-visions-dreams-voice | B | partly | Numbers 12:6 matches God revealing himself in vision and dream; Exodus pillars and speech partly match. Fire pillar there only guides; no voice in the mind.
+messiah-details-foretold | C | partly | Daniel's dated Messiah prophecy, Josiah named beforehand, and Jesus named before birth cover timing and naming separately. Mary's name foretold is absent; no centuries-early Messiah naming.
+ordination-laying-hands | A | yes | Acts, the Methodist ordinal and the Baptist confession all set officers apart by prayer and laying on of hands, conferring the Holy Ghost. Offices are deacons, bishops, elders.
+wresting-scripture | A | yes | 2 Peter 3:16 says the unstable wrest scriptures to their own destruction, in nearly identical words. It lacks the specific motive of excusing sin.
+born-again | A | partly | John 3:3 states the need to be born again to enter God's kingdom; Wesley calls it a great change. Lacks Spirit's enticings, no disposition to evil, sons of Christ.
+latter-day-seer | D | partly | Deuteronomy foretells a raised-up prophet like Moses; Exodus supplies a spokesman. Absent: Joseph's prophecy of a seer of his seed, named Joseph, bringing forth a record.
+baptism-covenant | B | partly | Methodist vows and Gouge show baptism as a covenant to keep God's commandments. Galatians' burden-bearing is not tied to baptism; Christ's name, comforting mourners, witnessing are absent.
+church-officers-order | C | partly | Titus and Acts ordain elders in every city or church; Methodist leaders watch over classes. Priests, teachers, high priests, record-keeping and unified regulation are missing.
+brass-plates-contents | N | no | Maccabees shares only an epistle written on brass tablets. Nothing about scripture, Mosaic books, genealogy or worldwide distribution on brass.
+judges-voice-of-people | C | yes | Deuteronomy's wise men chosen from tribes, Exodus's tiered judges, and Dow's people-chosen rulers give components. Judging by commandments and lower judges checking higher are missing.
+transfiguration-to-behold-god | D | partly | Swedenborg's opened spiritual sight, Paul's uncertain bodily rapture, and Clarke's strengthening to behold visions share the question. None shows flesh changed temporarily into an immortal state.
+lamanites-scourge-nephites | B | yes | Joshua's nations as scourges until Israel perishes and Judges' testing whether Israel keeps God's way match the doctrine. Lacks the explicit "stir up to remembrance" wording.

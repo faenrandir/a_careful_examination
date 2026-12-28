@@ -26,6 +26,8 @@ tags = [
 
 +++
 
+> A systematic [catalogue of every doctrine the Book of Mormon teaches](/book-of-mormon-theology-and-its-milieu/), each graded against the King James Bible and religious literature published before 1830, is now on this site. The parallels below remain as collected.
+
 ### Introduction
 
 Richard Bushman, well-known Mormon historian, [stated](/bushman-on-19th-century-phrasing-and-theology-in-the-book-of-mormon/):[^bushman]

@@ -1,0 +1,15 @@
+[project]
+name = "bom-theology"
+version = "0"
+description = "A catalogue of the Book of Mormon's doctrines and their parallels in literature published before 1830"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.uv]
+package = false
+exclude-newer = "2026-11-01T00:00:00Z"
+
+[tool.site]
+page = "content/documents/book_of_mormon/theology_and_its_milieu.md"
+results = "static/documents/bom_theology"
+stats = ["stats.json"]

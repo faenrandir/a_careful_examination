@@ -208,8 +208,8 @@ evidence = "/how-could-joseph-smith-composed-bom/"
 
 [[answer]]
 q = 3
-body_sha256 = "c960e10002ca00ee22661fe31340f2707242c84761d263f6798e4b5296c143e0"
-estimated = "2026-12-27"
+body_sha256 = "f249eae386489b2d75f37daf12d4836a765aaaa960fe30a9dae20956a5295734"
+estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -276,6 +276,11 @@ evidence = "/skousen-protestant-concerns-in-bom/"
 summary = "Bushman: the book's theology is nineteenth-century theology."
 origin = "site"
 evidence = "/bushman-on-19th-century-phrasing-and-theology-in-the-book-of-mormon/"
+
+[[answer.point]]
+summary = "A catalogue of all 428 doctrines in the book finds the same doctrine before 1830 for 333; the rest are chiefly its own story or combinations of earlier ideas."
+origin = "ai-analysis"
+evidence = "/book-of-mormon-theology-and-its-milieu/"
 
 [[answer]]
 q = 4
@@ -2084,8 +2089,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 44
-body_sha256 = "35cacfeb683fa90ae50b63c9521f321c9ca362ed6b1821236d02ab98b817217c"
-estimated = "2026-12-26"
+body_sha256 = "38d92e8ad1e8a02037d8975a5ef70ff0b13b20e5c8113f89bf659f0d287c5dca"
+estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -2122,6 +2127,11 @@ evidence = "#believing-arguments-and-replies"
 summary = "Concealing plural marriage while devout fits P2's reasoning, a believer who judged a higher law justified deceiving outsiders; it does not tell a believer from a con man by itself."
 origin = "direction"
 evidence = "#the-question-s-parts"
+
+[[answer.point]]
+summary = "The theology catalogue finds the same doctrine before 1830 for 333 of the Book of Mormon's 428 doctrines."
+origin = "ai-analysis"
+evidence = "/book-of-mormon-theology-and-its-milieu/"
 
 [[answer]]
 q = 45

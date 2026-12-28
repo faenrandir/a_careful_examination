@@ -1,0 +1,234 @@
+"""Build the published tables of the theology catalogue (§T.37).
+
+Reads the hand-curated static/documents/bom_theology/catalogue.toml (one [[doctrine]] per
+teaching, with its verses, its grade, and its [[doctrine.parallel]] sources) and claims.toml
+(one [[claim]] per published claim that a teaching of the book was new or ahead of its time),
+and writes, beside them:
+
+catalogue.csv   one row per doctrine: id, category, grade, number of verses and parallels
+parallels.csv   one row per parallel: doctrine, author, title, year, circulation, relation, url
+claims.csv      one row per claim: id, source, claim, doctrines, verdict
+stats.json      the counts the page quotes
+tables/*.md     the page's tables (copied into the page by analysis_standard.py fill-tables)
+outputs.sha256  the SHA-256 of every file above, and of corpus.csv (fetch.py) and verify.csv (verify.py)
+
+Standard library only.
+"""
+
+from __future__ import annotations
+
+import collections
+import csv
+import hashlib
+import json
+import re
+import sys
+import tomllib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+DATA = ROOT / "static" / "documents" / "bom_theology"
+GRADES = ["A", "B", "C", "D", "N", "not yet searched"]
+GRADE_TEXT = {"A": "same doctrine, similar terms", "B": "same doctrine, different terms",
+              "C": "one of the period's answers, or all its parts present",
+              "D": "only the kind of question or approach", "N": "no parallel found",
+              "not yet searched": "not yet searched"}
+CATEGORIES = ["revelation-scripture", "god", "christ", "holy-ghost", "creation-fall", "humanity-agency",
+              "sin", "atonement-salvation", "grace-works", "faith-repentance", "baptism-ordinances",
+              "priesthood-authority", "church", "israel-covenant", "americas-gentiles",
+              "prophecy-last-days", "death-afterlife", "resurrection-judgment", "satan-spirits",
+              "ethics-society"]
+CAT_TEXT = {"revelation-scripture": "Revelation and scripture", "god": "God", "christ": "Christ",
+            "holy-ghost": "The Holy Ghost", "creation-fall": "Creation and the Fall",
+            "humanity-agency": "Humanity and agency", "sin": "Sin",
+            "atonement-salvation": "Atonement and salvation", "grace-works": "Grace and works",
+            "faith-repentance": "Faith and repentance", "baptism-ordinances": "Baptism and ordinances",
+            "priesthood-authority": "Priesthood and authority", "church": "The church",
+            "israel-covenant": "Israel and the covenant", "americas-gentiles": "The Americas and the Gentiles",
+            "prophecy-last-days": "Prophecy and the last days", "death-afterlife": "Death and the afterlife",
+            "resurrection-judgment": "Resurrection and judgment", "satan-spirits": "Satan and spirits",
+            "ethics-society": "Ethics and society"}
+REF = re.compile(r"^(?:[1-4] )?[A-Z][a-z]+(?: of Mormon)? \d+:\d+(?:[-–]\d+)?$")
+
+
+def verses(ref: str) -> int:
+    m = re.search(r":(\d+)(?:[-–](\d+))?$", ref)
+    return int(m.group(2) or m.group(1)) - int(m.group(1)) + 1 if m else 0
+
+
+def table(header: list[str], rows: list[list]) -> str:
+    out = ["| " + " | ".join(header) + " |", "|" + "|".join("---" for _ in header) + "|"]
+    out += ["| " + " | ".join(str(c) for c in r) + " |" for r in rows]
+    return "\n".join(out) + "\n"
+
+
+def main() -> int:
+    cat = tomllib.loads((DATA / "catalogue.toml").read_text(encoding="utf-8"))["doctrine"]
+    claims = tomllib.loads((DATA / "claims.toml").read_text(encoding="utf-8")).get("claim", [])
+    errs = []
+    ids = [d["id"] for d in cat]
+    errs += [f"duplicate id {i}" for i, n in collections.Counter(ids).items() if n > 1]
+    for d in cat:
+        if d["category"] not in CATEGORIES:
+            errs.append(f"{d['id']}: unknown category {d['category']}")
+        if d["grade"] not in GRADES:
+            errs.append(f"{d['id']}: unknown grade {d['grade']}")
+        errs += [f"{d['id']}: bad ref {r!r}" for r in d["refs"] if not REF.match(r)]
+        if d["grade"] in "ABCD" and not d.get("parallel"):
+            errs.append(f"{d['id']}: grade {d['grade']} without a parallel")
+        if d["grade"] == "N" and not d.get("searched"):
+            errs.append(f"{d['id']}: grade N without a record of the searches")
+    for c in claims:
+        errs += [f"claim {c['id']}: unknown doctrine {x}" for x in c["doctrines"] if x not in ids]
+    if errs:
+        print("\n".join(errs), file=sys.stderr)
+        return 1
+
+    (DATA / "tables").mkdir(parents=True, exist_ok=True)
+    written = []
+
+    def write(name: str, text: str) -> None:
+        (DATA / name).write_text(text, encoding="utf-8")
+        written.append(name)
+
+    def write_csv(name: str, fields: list[str], rows: list[dict]) -> None:
+        with open(DATA / name, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
+            w.writeheader()
+            w.writerows(rows)
+        written.append(name)
+
+    write_csv("catalogue.csv", ["id", "category", "grade", "kjv", "refs", "verses", "parallels", "statement"],
+              [{"id": d["id"], "category": d["category"], "grade": d["grade"], "kjv": d.get("kjv", ""),
+                "refs": "; ".join(d["refs"]), "verses": sum(verses(r) for r in d["refs"]),
+                "parallels": len(d.get("parallel", [])), "statement": d["statement"]} for d in cat])
+    write_csv("parallels.csv", ["doctrine", "author", "title", "year", "circulation", "relation", "page", "url", "quote"],
+              [{"doctrine": d["id"], **{k: p.get(k, "") for k in
+                ["author", "title", "year", "circulation", "relation", "page", "url", "quote"]}}
+               for d in cat for p in d.get("parallel", [])])
+    write_csv("claims.csv", ["id", "source", "claim", "doctrines", "verdict"],
+              [{"id": c["id"], "source": c["source"], "claim": c["claim"],
+                "doctrines": "; ".join(c["doctrines"]), "verdict": c["verdict"]} for c in claims])
+
+    by_grade = collections.Counter(d["grade"] for d in cat)
+    by_cat = {c: collections.Counter(d["grade"] for d in cat if d["category"] == c) for c in CATEGORIES}
+    bible = lambda p: p["author"] == "(King James Version)"  # noqa: E731  (the KJV, with its Apocrypha)
+    kjv = sum(1 for d in cat if any(bible(p) for p in d.get("parallel", [])))
+    pars = [p for d in cat for p in d.get("parallel", [])]
+    stats = {
+        "doctrines": len(cat),
+        "by_grade": {g: by_grade.get(g, 0) for g in GRADES},
+        "with_bible_parallel": kjv,
+        "a_on_bible": sum(1 for d in cat if d["grade"] == "A" and d.get("parallel") and bible(d["parallel"][0])),
+        "with_other_parallel": sum(1 for d in cat if any(not bible(p) for p in d.get("parallel", []))),
+        "bible_parallels": sum(1 for p in pars if bible(p)),
+        "graded": sum(1 for d in cat if d["grade"] in "ABCDN"),
+        "found_by_claims_check": sum(1 for d in cat if d.get("found_by") == "claims check"),
+        "parallels": len(pars),
+        "parallel_authors": len({p["author"] for p in pars}),
+        "american_edition_parallels": sum(1 for p in pars if p.get("circulation", "").startswith("American")),
+        "claims": len(claims),
+        "claims_by_verdict": dict(collections.Counter(c["verdict"] for c in claims)),
+        "claims_same_doctrine": sum(1 for c in claims if c["verdict"].endswith(("(A)", "(B)"))),
+        "claims_partial": sum(1 for c in claims if c["verdict"].endswith(("(C)", "(D)", "(N)"))),
+        "claims_not_taught": sum(1 for c in claims if c["verdict"].startswith("not taught")),
+        "claims_general": sum(1 for c in claims if c["verdict"].startswith("no specific")),
+        "verses": sum(verses(r) for d in cat for r in d["refs"]),
+        "same_doctrine": by_grade.get("A", 0) + by_grade.get("B", 0),
+        "partial_or_kind": by_grade.get("C", 0) + by_grade.get("D", 0) + by_grade.get("N", 0),
+        "partial_about_story": sum(1 for d in cat if d["grade"] in ("C", "D", "N") and d.get("subject")),
+        "partial_about_doctrine": sum(1 for d in cat if d["grade"] in ("C", "D", "N") and not d.get("subject")),
+    }
+    corpus = list(csv.DictReader(open(DATA / "corpus.csv", encoding="utf-8")))
+    inv = {r: list(csv.DictReader(open(DATA / f"inventory_{r}.tsv", encoding="utf-8"), delimiter="\t")) for r in "AB"}
+    seen = {r: {x["doctrine"] for x in inv[r]} for r in "AB"}
+    stats.update({
+        "corpus_texts": len(corpus),
+        "corpus_words": sum(int(r["words"]) for r in corpus),
+        "corpus_american": sum(1 for r in corpus if r["place"] and not re.search(r"London|Paris|Edinburgh|Oxford", r["place"])),
+        "searches": sum(1 for _ in csv.DictReader(open(DATA / "searches.csv", encoding="utf-8"))),
+        "inventory_rows": {r: len(inv[r]) for r in "AB"},
+        "found_by_both_readers": sum(1 for d in cat if d["id"] in seen["A"] and d["id"] in seen["B"]),
+        "found_by_one_reader": sum(1 for d in cat if (d["id"] in seen["A"]) != (d["id"] in seen["B"])),
+        "claims_by_source": dict(collections.Counter(c["id"].split(":")[0] for c in claims)),
+        "found_by_challenge": sum(1 for d in cat if d.get("found_by") == "completeness challenge"),
+        "audit_changes": sum(1 for d in cat if d.get("audit")),
+        "audit_lowered": sum(1 for d in cat if d.get("audit") and "ABCDN".index(d["grade"]) > "ABCDN".index(d["audit"].split()[1].rstrip(";"))),
+        "audit_raised": sum(1 for d in cat if d.get("audit") and "ABCDN".index(d["grade"]) < "ABCDN".index(d["audit"].split()[1].rstrip(";"))),
+        "challenge_lowered": sum(1 for d in cat if d.get("challenge_result") == "lowered"),
+        "challenge_kept": sum(1 for d in cat if d.get("challenge_result") == "kept"),
+        "review": json.loads((DATA / "review" / "summary.json").read_text(encoding="utf-8")),
+        "challenge_objections": sum(1 for d in cat if d.get("challenge_result")),
+    })
+    write("stats.json", json.dumps(stats, indent=2) + "\n")
+
+    SHOWN = [g for g in GRADES if by_grade.get(g) or len(g) == 1]  # drop "not yet searched" once none remain
+    write("tables/by_category.md", table(
+        ["Category", "Doctrines"] + [g if len(g) == 1 else "Not yet searched" for g in SHOWN],
+        [[CAT_TEXT[c], sum(by_cat[c].values())] + [by_cat[c].get(g, 0) for g in SHOWN]
+         for c in CATEGORIES if by_cat[c]]
+        + [["**All**", len(cat)] + [by_grade.get(g, 0) for g in SHOWN]]))
+    write("tables/by_grade.md", table(
+        ["Grade", "Meaning", "Doctrines"], [[g, GRADE_TEXT[g], by_grade.get(g, 0)] for g in SHOWN]))
+    named = collections.Counter(x for c in claims for x in c["doctrines"])
+
+    def source(p: dict) -> str:
+        return f"{p['author']}, [*{p['title']}*]({p['url']}) ({p['year']})"
+
+    def refs(d: dict, n: int = 3) -> str:
+        return ", ".join(d["refs"][:n]) + (f" and {len(d['refs']) - n} more" if len(d["refs"]) > n else "")
+
+    write("tables/closest.md", table(
+        ["Doctrine", "Verses", "Grade", "About the book's own story", "Claims naming it", "What the closest sources show and lack"],
+        [[d["statement"], refs(d), d["grade"], "yes" if d.get("subject") else "", named.get(d["id"], 0), d.get("note", "")]
+         for d in sorted(cat, key=lambda d: ("NDC".find(d["grade"]), bool(d.get("subject")), CATEGORIES.index(d["category"])))
+         if d["grade"] in ("C", "D", "N")]))
+    write("tables/catalogue.md", table(
+        ["Category", "Doctrine", "Verses", "Grade", "Closest source before 1830"],
+        [[CAT_TEXT[d["category"]], d["statement"], refs(d), d["grade"],
+          source(d["parallel"][0]) if d.get("parallel") else "—"]
+         for d in sorted(cat, key=lambda d: (CATEGORIES.index(d["category"]), GRADES.index(d["grade"]), d["id"]))]))
+    kinds = ["new", "distinctive", "restored", "clarified"]
+    verdicts = sorted({c["verdict"] for c in claims}, key=lambda v: (v[-2:-1] if v.endswith(")") else "Z", v))
+    write("tables/claims.md", table(
+        ["Verdict", "Claims"] + [f"Claimed {k}" for k in kinds],
+        [[v, sum(c["verdict"] == v for c in claims)] + [sum(c["verdict"] == v and c["kind"] == k for c in claims) for k in kinds]
+         for v in verdicts]
+        + [["**All**", len(claims)] + [sum(c["kind"] == k for c in claims) for k in kinds]]))
+
+    sample = json.loads((DATA / "review" / "sample.json").read_text(encoding="utf-8"))
+    stats["audit_entries"] = len(sample["ids"])
+    stats["audit_low"] = sum(1 for g in sample["grades"].values() if g in ("C", "D"))
+    stats["audit_random"] = sum(1 for g in sample["grades"].values() if g in ("A", "B"))
+    write("stats.json", json.dumps(stats, indent=2) + "\n")
+    byid = {d["id"]: d for d in cat}
+    seen = collections.defaultdict(dict)
+    for r in csv.DictReader(open(DATA / "review" / "results.csv", encoding="utf-8")):
+        seen[r["id"]][r["model"]] = r["referee"]
+    chal = list(csv.DictReader(open(DATA / "review" / "challenge.csv", encoding="utf-8")))
+    for c in chal:
+        stats.setdefault("challenge", {}).setdefault(c["referee"], {}).setdefault(c["kind"].replace(" ", "_"), collections.Counter())[c["verdict"].replace(" ", "_")] += 1
+    for ref in stats["challenge"].values():
+        for k in ref:
+            ref[k] = dict(sorted(ref[k].items())) | {"all": sum(ref[k].values())}
+    write("stats.json", json.dumps(stats, indent=2) + "\n")
+    names = {"opus": "Opus 5.5", "nemosuper": "Nemotron 3.5 Super"}
+    write("tables/challenge.md", table(
+        ["Referee", "Point raised", "Referee's grade", "Answer", "Entries", "Grade now"],
+        [[names[c["referee"]], c["point"], c["referee_grade"] or "—", f'{c["verdict"]}: {c["response"]}',
+          c["ids"], "; ".join(byid[i.strip()]["grade"] for i in c["ids"].split(";"))]
+         for c in chal]))
+    write("tables/review.md", table(
+        ["Doctrine", "Grade audited", "Opus 5.5", "Nemotron 3.5 Super", "Grade now"],
+        [[byid[i]["statement"], sample["grades"][i], v.get("opus", "—"), v.get("nemosuper", "—"), byid[i]["grade"]]
+         for i, v in sorted(seen.items(), key=lambda kv: ("ABCDN".index(sample["grades"][kv[0]]), kv[0]))
+         if any(g != sample["grades"][i] for g in v.values())]))
+
+    sums = [f"{hashlib.sha256((DATA / n).read_bytes()).hexdigest()}  {n}" for n in sorted(set(written) | {"corpus.csv", "verify.csv"})]
+    (DATA / "outputs.sha256").write_text("\n".join(sums) + "\n", encoding="utf-8")
+    print(json.dumps(stats))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

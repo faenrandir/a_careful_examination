@@ -18,6 +18,7 @@ The contract for this site, in plain English. The goal and constraints (C1–C8)
 | `spec/invariants/challenge_review.md` | the blind AI review of the challenge response and its text measurements | V43–V46 |
 | `spec/invariants/geographies.md` | the catalogue of proposed Book of Mormon geographies | V47–V48 |
 | `spec/invariants/analyses.md` | the standard every reproducible analysis follows: project, page skeleton, numbers, tables, figures, sizes, manifests | V49–V56 |
+| `spec/invariants/theology.md` | the catalogue of the Book of Mormon's doctrines and their parallels before 1830 | V58–V62 |
 | `spec/data-model.md` | front matter, categories, generated and static JSON, survey, analysis, and statement data, and the challenge exchange log, registry, and contributions, the eruption extracts, the documentary record, the name extracts, the blind review, the text measurements, the proposed geographies, and an analysis under the standard | D.1–D.18 |
 | `spec/interfaces.md` | scripts, URL scheme, sort parameters, survey, analysis, export, exchange, link-archive, contributions, eruption-analysis, record, base-rate, review, measurement, geography, and analysis-standard commands | I.1–I.20 |
 | `spec/tasks.md` | build order | T1–T32 |

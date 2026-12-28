@@ -1,0 +1,26 @@
+{
+ "nemosuper": {
+  "entries": 129,
+  "same": 61,
+  "one_grade_lower": 36,
+  "two_or_more_lower": 11,
+  "higher": 21,
+  "support": {
+   "yes": 94,
+   "partly": 32,
+   "no": 3
+  }
+ },
+ "opus": {
+  "entries": 130,
+  "same": 100,
+  "one_grade_lower": 20,
+  "two_or_more_lower": 2,
+  "higher": 8,
+  "support": {
+   "yes": 74,
+   "partly": 55,
+   "no": 1
+  }
+ }
+}

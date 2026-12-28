@@ -1,0 +1,132 @@
+{
+ "model": "opus",
+ "task": "audit_07",
+ "date": "2026-12-28",
+ "prompt_sha256": "55889f651d2b8364cce6440ba5d0ea82d5a9bcfb4850a17b438a3d5e4d23b27f",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 26234,
+    "stop_reason": "end_turn",
+    "session_id": "b2fc7e7c-c972-41dc-8f0d-541c5f837dfb",
+    "total_cost_usd": 0.10180800000000001,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 5895,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 2732,
+     "output_tokens_details": {
+      "thinking_tokens": 1733
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 5895,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 2732,
+       "cache_read_input_tokens": 0,
+       "cache_creation_input_tokens": 5895,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 5895
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 2732,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 5895,
+      "webSearchRequests": 0,
+      "costUSD": 0.10180800000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1733,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 5895,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "false-churches-for-gain | C | partly | Campbell's paid clergy, 2 Timothy's denial of power in the last days and Isaiah's precepts of men cover most parts; robbing the poor, pride and the curse are absent.\nword-of-god-iron-rod | C | partly | Proverbs gives a tree of life to those who lay hold, and Ephesians the word of God guarding against the wicked; Revelation's rod of iron rules and is not a guide.\nchrist-atones-for-sins | A | yes | John 1:29 gives the Lamb of God taking away the world's sin; 1 John 2:2 and Isaiah 53:5 add propitiation for the whole world and vicarious suffering.\nkingdom-before-riches | C | yes | Matthew 6:33 has seeking the kingdom first, 1 Timothy 6:7 carrying nothing out, and 6:17-18 the rich doing good; they are not joined to seeking riches for good.\ngod-empowers-servants | B | yes | Clarke: preachers are only instruments in God's hand, without their own power, effecting conversions; 2 Corinthians 4:7 says the power is God's. God granting strength is implicit only.\ndevil-carnal-security | C | partly | Fletcher has carnal security, Campbell no hell, and Amos ease in Zion; the devil as the lulling agent and the denial of the devil are missing.\nspirit-with-rememberers | C | yes | Luke and the Prayer Book join the sacrament with remembrance and the Holy Spirit, and John 14:16 has the abiding Comforter; none promises the Spirit to those who remember.\nunprofitable-servant | A | yes | Luke 17:10 says those who have done all that is commanded are unprofitable servants; Matthew Henry adds being forever indebted, to grace rather than service.\nsealed-book-to-unlearned | A | yes | Isaiah 29:11-12 has the sealed book the learned cannot read, delivered to one not learned, in nearly the same words; only the slumbering people are absent.\nserpent-beguiled-parents | A | yes | Genesis 3:13, 2 Corinthians 11:3 and Revelation 12:9 together say that old serpent, the Devil, beguiled Eve into eating; \"first parents\" is only implied.\nmiracle-purity | C | partly | Hebrews 13:8 shows an unchanging Christ, Mark 16:17 signs in his name, and John 9:31 that God does not hear sinners; none requires purity for miracles or argues they have not ceased.\npromised-land-choice | C | partly | Ezekiel's land the glory of all lands, Genesis's land covenanted to a seed, and Ethan Smith's America as Israel's refuge; America as a covenant inheritance is not stated.\nsalvation-only-through-christ | A | yes | Acts 4:12 says there is none other name; Fletcher has the only sure foundation, the merits of Christ, and Gleig that man can merit nothing.",
+    "ttft_ms": 17769,
+    "type": "result",
+    "duration_ms": 26399,
+    "uuid": "6a9e479e-b7f8-4c09-a97f-2fd02bb6c1fb",
+    "ttft_stream_ms": 1173,
+    "time_to_request_ms": 167,
+    "first_content_frame_ms": 1173,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 27
+  }
+ ],
+ "session_id": "b2fc7e7c-c972-41dc-8f0d-541c5f837dfb"
+}

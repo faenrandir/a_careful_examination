@@ -1,0 +1,132 @@
+{
+ "model": "opus",
+ "task": "audit_02",
+ "date": "2026-12-28",
+ "prompt_sha256": "c94655b2dae21f6e147592e89b591123f05bf6652d7bcd2ea8ba4995648223fc",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 26386,
+    "stop_reason": "end_turn",
+    "session_id": "e7415ccc-bd3a-4e14-bb5c-950de3a8e475",
+    "total_cost_usd": 0.098404,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 5567,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 2693,
+     "output_tokens_details": {
+      "thinking_tokens": 1767
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 5567,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 2693,
+       "cache_read_input_tokens": 0,
+       "cache_creation_input_tokens": 5567,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 5567
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 2693,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 5567,
+      "webSearchRequests": 0,
+      "costUSD": 0.098404,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1767,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 5567,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "man-image-of-god | A | yes | Genesis 1:27 states that God created man in his own image, nearly verbatim; \"in the beginning\" is implicit in the creation account.\namericas-peoples-led | C | partly | Boudinot has Israelites led by Providence into empty America; Acts gives God-set bounds; Dow hints at a dormant land. Lacks vessel preparation, multiple migrations, exclusivity.\nthree-nephites | C | partly | Clarke and John 21 show a disciple believed to tarry undying until Christ comes. They lack three Nephites, their unknown presence, and ministry to the scattered tribes.\nforgive-others | B | yes | Matthew 6:15 and 18:35 teach that the unforgiving are not forgiven by God, which matches condemnation. They lack the explicit condition of the neighbor's repentance.\nsecret-combinations | C | partly | Clarke links Cain, the devil, and murder for gain and power. Acts shows an oath-bound murder pact; Proverbs shows a covert plot for spoil. Unjoined; national destruction and exposure are missing.\nchrist-creator | A | yes | John 1:3 and Colossians 1:16 state that all things in heaven and earth were made by Christ, in near-identical terms.\nsalvation-free-to-all | A | yes | Isaiah 55:1 gives \"without money and without price\" verbatim; Clarke has \"salvation is free for all.\" The arm-of-mercy image is absent but not essential.\nfaith-unveils | C | partly | John 3:12 shows unbelief barring heavenly knowledge, and Watts has faith rising \"within the vail.\" They are not joined, and faith becoming perfect knowledge is absent.\npower-authority-word | C | yes | 1 Kings 17:1 has things done \"according to my word,\" and 1 John 5:14 has asking according to God's will. The components are present but not joined into one doctrine.\nhigh-priest | C | partly | Boudinot has a God-instituted high priest presiding, and Clarke reports succession as the sole authority to ordain. Unjoined, and they lack the high priest as channel for teachers.\nchrist-adds-to-scripture | D | partly | Luke 24:27 has Christ expounding scripture, and Revelation 1:19 commands writing. Neither has Christ correcting a record or supplying missing books like Malachi.\nquotation-isaiah-11 | A | yes | Isaiah 11:1 and 11:6 match the quoted Book of Mormon text virtually word for word.\nbaptism-in-israel | C | yes | Isaiah 48:1 has Israel come forth from the waters of Judah, and 1 Corinthians 10:2 and Clarke have Israel baptized in the sea. Never equated as \"waters of baptism.\"",
+    "ttft_ms": 18791,
+    "type": "result",
+    "duration_ms": 26593,
+    "uuid": "93bba197-d387-4f7b-a61f-1cbea377fd08",
+    "ttft_stream_ms": 1228,
+    "time_to_request_ms": 207,
+    "first_content_frame_ms": 1228,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 27
+  }
+ ],
+ "session_id": "e7415ccc-bd3a-4e14-bb5c-950de3a8e475"
+}

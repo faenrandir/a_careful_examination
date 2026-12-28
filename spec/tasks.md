@@ -333,5 +333,14 @@ measure; cited from questions 16, 22 and 25.
 **Refs:** T25
 
 `static/documents/new_bom_challenge/steelman.csv` records, for all 50 answers, the strongest
-Latter-day Saint reply and whether the answer engages it. Q7 and Q34 gained replies; Q44 waits on T37.
+Latter-day Saint reply and whether the answer engages it. Q7 and Q34 gained replies; Q44 links T37.
+
+### T37 — Catalogue the Book of Mormon's theology against the literature before 1830
+
+**Status:** done
+**Refs:** V58–V62, T35
+
+`analysis/bom_theology/` and `static/documents/bom_theology/`: every doctrine from two readings,
+graded by its closest verified parallel before 1830, audited and challenged by two AI referees.
+Q3 and Q44 cite it.
 

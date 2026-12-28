@@ -1,0 +1,11 @@
+version = 1
+revision = 3
+requires-python = ">=3.12"
+
+[options]
+exclude-newer = "2026-11-01T00:00:00Z"
+
+[[package]]
+name = "bom-theology"
+version = "0"
+source = { virtual = "." }

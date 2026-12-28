@@ -1,0 +1,132 @@
+{
+ "model": "opus",
+ "task": "audit_08",
+ "date": "2026-12-28",
+ "prompt_sha256": "aff3297a366e836ee7131d18126002d1e35b8fb103784ab4f513138577ac9720",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 28132,
+    "stop_reason": "end_turn",
+    "session_id": "ac395f8f-0d96-4089-8dd0-76cf06c0b898",
+    "total_cost_usd": 0.098776,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 5561,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 2714,
+     "output_tokens_details": {
+      "thinking_tokens": 1859
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 5561,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 2714,
+       "cache_read_input_tokens": 0,
+       "cache_creation_input_tokens": 5561,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 5561
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 2714,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 5561,
+      "webSearchRequests": 0,
+      "costUSD": 0.098776,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1859,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 5561,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "latter-records-confirm-bible | D | partly | Ethan Smith and Ezekiel join the stick of Ephraim with Judah's; nothing about records establishing the Bible's truth or restoring lost plain things.\nchastity | B | partly | Henry values chastity as dear as life, Proverbs prizes virtue, and Corinthians condemns fornicators; none says the Lord delights in women's chastity.\nsoul-immortal | A | yes | The Philadelphia Confession says souls \"neither die nor sleep, having an immortal subsistence,\" the same doctrine in similar terms.\ngod-avenges-saints | A | partly | Genesis 4:10 and Revelation 6 have blood crying from the ground for vengeance, and Revelation 19 has it avenged; none has blood witnessing at the last day.\nchrist-son-only-begotten | A | yes | John 1:14 gives \"only begotten of the Father, full of grace and truth,\" and Matthew 16:16 says the Christ is the Son of God, in nearly identical words.\njohn-writes-end-of-world | C | partly | Revelation commissions John to write what shall be hereafter and forbids writing some visions; nothing has another seer forbidden because John was ordained to write.\ntwelve-disciples | C | partly | Christ chooses twelve to judge, and Ethan Smith says the gospel was anciently preached in America; nothing has the risen Christ choosing twelve there.\nbelievers-saved | A | yes | John 3:16 and Acts 10:43 give everlasting life and remission of sins to whoever believes on his name, in nearly the same words.\nhell-as-guilt | B | yes | Dow says punishment is \"the horror of a guilty conscience,\" and Watts has conscience gnawing and fire tormenting spirits, in different terms.\nambition-for-power | B | yes | Clarke says ambition promotes discord and depopulation, and Daniel has a kingdom obtained by flatteries; fraud and the honor of the world are only implicit.\nquotation-exodus-20 | A | yes | Exodus 20:3-4 matches the quoted commandments almost word for word.\npride-riches | B | partly | Deuteronomy and Watts link riches to pride, scorn of the poor and boasting, and the Methodists condemn costly apparel; nothing covers setting hearts on learning.\nlamanite-curse-lifted | D | partly | Boudinot treats skin colour as changeable by climate and living, and Boston removes a spiritual curse by faith; neither links conversion to lifting a curse or whitening skin.",
+    "ttft_ms": 21185,
+    "type": "result",
+    "duration_ms": 28271,
+    "uuid": "9dc4f04d-fc77-4e64-95d1-f226fe430412",
+    "ttft_stream_ms": 1740,
+    "time_to_request_ms": 139,
+    "first_content_frame_ms": 1741,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 29
+  }
+ ],
+ "session_id": "ac395f8f-0d96-4089-8dd0-76cf06c0b898"
+}

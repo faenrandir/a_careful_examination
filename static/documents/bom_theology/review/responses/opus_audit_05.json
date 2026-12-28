@@ -1,0 +1,132 @@
+{
+ "model": "opus",
+ "task": "audit_05",
+ "date": "2026-12-28",
+ "prompt_sha256": "c91c095d4e5809e5a88b8cd09411aa9c765fc083a2f76fc7c22e752170dff58e",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 38886,
+    "stop_reason": "end_turn",
+    "session_id": "53673329-48e1-4fa8-9b68-e70370e506e6",
+    "total_cost_usd": 0.12697999999999998,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 6144,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 3891,
+     "output_tokens_details": {
+      "thinking_tokens": 2850
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 6144,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 3891,
+       "cache_read_input_tokens": 0,
+       "cache_creation_input_tokens": 6144,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 6144
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 3891,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 6144,
+      "webSearchRequests": 0,
+      "costUSD": 0.12697999999999998,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2850,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 6144,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "lost-prophets-zenos | C | partly | Chronicles cites lost prophetic books, Edwards an Enoch prophecy of Christ found only in Jude, Genesis Joseph's prophecy for Israel. No named non-biblical prophet's messianic prophecies appear.\nrevelation-visions-dreams-voice | B | partly | Numbers 12:6 matches God revealing himself in vision and dream; Exodus pillars and speech partly match. Fire pillar there only guides; no voice in the mind.\nmessiah-details-foretold | C | partly | Daniel's dated Messiah prophecy, Josiah named beforehand, and Jesus named before birth cover timing and naming separately. Mary's name foretold is absent; no centuries-early Messiah naming.\nordination-laying-hands | A | yes | Acts, the Methodist ordinal and the Baptist confession all set officers apart by prayer and laying on of hands, conferring the Holy Ghost. Offices are deacons, bishops, elders.\nwresting-scripture | A | yes | 2 Peter 3:16 says the unstable wrest scriptures to their own destruction, in nearly identical words. It lacks the specific motive of excusing sin.\nborn-again | A | partly | John 3:3 states the need to be born again to enter God's kingdom; Wesley calls it a great change. Lacks Spirit's enticings, no disposition to evil, sons of Christ.\nlatter-day-seer | D | partly | Deuteronomy foretells a raised-up prophet like Moses; Exodus supplies a spokesman. Absent: Joseph's prophecy of a seer of his seed, named Joseph, bringing forth a record.\nbaptism-covenant | B | partly | Methodist vows and Gouge show baptism as a covenant to keep God's commandments. Galatians' burden-bearing is not tied to baptism; Christ's name, comforting mourners, witnessing are absent.\nchurch-officers-order | C | partly | Titus and Acts ordain elders in every city or church; Methodist leaders watch over classes. Priests, teachers, high priests, record-keeping and unified regulation are missing.\nbrass-plates-contents | N | no | Maccabees shares only an epistle written on brass tablets. Nothing about scripture, Mosaic books, genealogy or worldwide distribution on brass.\njudges-voice-of-people | C | yes | Deuteronomy's wise men chosen from tribes, Exodus's tiered judges, and Dow's people-chosen rulers give components. Judging by commandments and lower judges checking higher are missing.\ntransfiguration-to-behold-god | D | partly | Swedenborg's opened spiritual sight, Paul's uncertain bodily rapture, and Clarke's strengthening to behold visions share the question. None shows flesh changed temporarily into an immortal state.\nlamanites-scourge-nephites | B | yes | Joshua's nations as scourges until Israel perishes and Judges' testing whether Israel keeps God's way match the doctrine. Lacks the explicit \"stir up to remembrance\" wording.",
+    "ttft_ms": 29734,
+    "type": "result",
+    "duration_ms": 39000,
+    "uuid": "f3a74cce-24ae-491f-b0f8-bb3b3d394128",
+    "ttft_stream_ms": 1084,
+    "time_to_request_ms": 114,
+    "first_content_frame_ms": 1084,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 39
+  }
+ ],
+ "session_id": "53673329-48e1-4fa8-9b68-e70370e506e6"
+}

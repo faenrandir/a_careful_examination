@@ -17,6 +17,7 @@ analysis/bom_origin_record/cache/
 analysis/coincidence_base_rates/cache/
 analysis/bom_geographies/cache/
 analysis/threading_comparison/cache/
+analysis/bom_theology/cache/
 analysis/*/.venv/
 static/documents/challenge_review/*/.run_log.lock
 analysis/link_audit/cache/

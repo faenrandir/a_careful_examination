@@ -1,0 +1,132 @@
+{
+ "model": "opus",
+ "task": "audit_04",
+ "date": "2026-12-28",
+ "prompt_sha256": "cf8c50d8fbead7ba51a8d5a7a2f44b7d10740ced6f050a7374e883ce35bc057e",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 28766,
+    "stop_reason": "end_turn",
+    "session_id": "fff606c0-a33c-4720-9ffc-4a90eb24b398",
+    "total_cost_usd": 0.11071599999999998,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 5966,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 3149,
+     "output_tokens_details": {
+      "thinking_tokens": 2200
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 5966,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 3149,
+       "cache_read_input_tokens": 0,
+       "cache_creation_input_tokens": 5966,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 5966
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 3149,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 5966,
+      "webSearchRequests": 0,
+      "costUSD": 0.11071599999999998,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2200,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 5966,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "judgment-perfect-remembrance | B | yes | Boston's conscience made \"legible in every point\" at judgment is perfect remembrance of guilt; Wesley adds no disguise, Matthew words condemning; thoughts condemning not explicit.\nlast-days-judgments | A | yes | Malachi 4:1 nearly verbatim: proud and wicked as stubble, burned up; Isaiah adds tempest and fire; 1 Corinthians 3:15 \"saved, yet so as by fire.\"\nsign-seeking | B | yes | Henry: a sign asked to tempt Christ is refused, one asked to trust is given; John 20:31 says signs are for belief; wording differs.\nworld-scorn-falling-away | B | yes | Bunyan: pride and the shame attending religion make professors return to their former course; lacks the great and spacious building imagery.\ncovenant-by-faith | B | partly | Galatians makes believers Abraham's seed and Romans has the unbelieving broken off; baptism and not fighting Zion are absent from the quotations.\ngifts-continue | C | yes | Kinkade argues Spirit and inspiration continue today, against cessationists; Mark 16 promises signs to believers; Matthew 13:58 ties lack to unbelief; deniers-don't-know-gospel absent.\nnew-jerusalem-america | C | partly | Revelation gives New Jerusalem with God dwelling among men; Ethan Smith has American Gentiles restoring Israelite natives; no quotation places the New Jerusalem in America.\nchrist-visit-americas | D | partly | Ethan Smith reports a white bearded visitor to ancient Americans who promised to return; not identified as Christ, nor resurrected, nor ministering bodily.\nrecord-witnesses-christ | A | yes | John 20:31 nearly verbatim: written that ye might believe Jesus is the Christ; Acts 10:43 remission; specific address to Jews, Gentiles and Israel absent.\nrepentance-required | A | yes | Acts 17:30 states it verbatim: God \"commandeth all men every where to repent\"; Luke 13:3 gives perishing without repentance, though not \"kingdom\" wording.\nother-sheep-nephites | C | partly | John 10 gives good shepherd, other sheep, one fold; Smith makes American natives Israel; never joined, and withholding because of Jewish unbelief is absent.\ndeath-and-hell | A | partly | Revelation 20:13 has death and hell delivering up their dead; Dwight distinguishes temporal and spiritual death; nothing equates spiritual death with hell.\nwords-of-christ-guide | C | yes | Colossians (word of Christ dwelling), Jeremiah (eating words), Psalm 119 (word as guide) supply the components separately; none says Christ's words tell all things to do.",
+    "ttft_ms": 21281,
+    "type": "result",
+    "duration_ms": 28970,
+    "uuid": "ad792c32-f179-46e5-8a0e-6e594f84e772",
+    "ttft_stream_ms": 1184,
+    "time_to_request_ms": 205,
+    "first_content_frame_ms": 1184,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 29
+  }
+ ],
+ "session_id": "fff606c0-a33c-4720-9ffc-4a90eb24b398"
+}

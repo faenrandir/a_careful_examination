@@ -1,0 +1,132 @@
+{
+ "model": "opus",
+ "task": "completeness",
+ "date": "2026-12-28",
+ "prompt_sha256": "65723e545f28a20ed55d5f4eacb2fd88f3b983445ad509c749d46273c7947ba0",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 231090,
+    "stop_reason": "end_turn",
+    "session_id": "8d173b32-264e-44e6-afda-534e0f4f744f",
+    "total_cost_usd": 0.7822560000000001,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 39351,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 23372,
+     "output_tokens_details": {
+      "thinking_tokens": 20018
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 39351,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 23372,
+       "cache_read_input_tokens": 0,
+       "cache_creation_input_tokens": 39351,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 39351
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 23372,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 39351,
+      "webSearchRequests": 0,
+      "costUSD": 0.7822560000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 20018,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 39351,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "MISSING | Disciples are to become as Christ is, as he is as the Father, and to receive a fulness of joy; the risen Christ includes himself in the call to perfection | 3 Nephi 28:10; 3 Nephi 27:27; 3 Nephi 12:48 | A deifying goal beyond conventional sanctification. The change from Matthew 5:48 marks Christ's perfection after his resurrection. Scattered entries on seeing God miss it.\nMISSING | The \"doctrine of Christ\" is a defined, closed sequence: faith, repentance, baptism, the Holy Ghost and enduring to the end. \"This is my doctrine,\" \"this is the gospel,\" and nothing more or less | 2 Nephi 31:17-21; 2 Nephi 32:6; 3 Nephi 11:31-40; 3 Nephi 27:13-21 | The catalogue splits these into generic Protestant fragments. It loses the book's own formal definition of the gospel, which structures its soteriology and ordinances.\nMISSING | All creation is divided into things to act and things to be acted upon. Agency requires enticement by both sides. The Messiah redeems men so they are free forever, to act and not be acted upon | 2 Nephi 2:13-14; 2 Nephi 2:16; 2 Nephi 2:26-27 | A metaphysics of agency grounded in redemption, not mere free will. agency-free-to-choose reduces it to generic Arminian choice.\nMISSING | The Holy One of Israel is the keeper of the gate and employs no servant there; he cannot be deceived | 2 Nephi 9:41 | Christ personally judges entry, with no mediating clergy or saints. This is a pointed, distinctive claim absent from the catalogue.\nMISSING | Through perfect faith the brother of Jared was redeemed from the Fall and brought back into Christ's presence in mortality. Christ had never shown himself so before and named himself Father and Son | Ether 3:13-16; Ether 12:19-21 | Mortal redemption from the Fall into the divine presence is a restored doctrine. faith-unveils treats it as mere knowledge.\nMISSING | Christ's \"seed,\" answering Isaiah's \"who shall declare his generation,\" are the prophets and all who hearken to them and look for redemption | Mosiah 15:10-13 | A distinctive exegesis making believers Christ's posterity. born-again cites the verse but drops the content.\nMISSING | After the Fall, God sent angels to teach men the plan of redemption before giving them commandments, so that sin could be fully accountable | Alma 12:28-32; Alma 42:4-5 | It orders revelation before law and shows the gospel taught from Adam. Neither is captured by all-prophets-testify-christ.\nMISSING | Those already baptized were rebaptized when Christ re-established his church and its authority | 3 Nephi 19:10-13; 3 Nephi 7:24-26; 3 Nephi 11:21-22 | It implies authority and dispensation, not just correct form, govern validity. This is central to restorationist ecclesiology.\nMISSING | Angels speak by the power of the Holy Ghost. Those who receive the Holy Ghost speak with the tongue of angels and so speak the words of Christ | 2 Nephi 31:13-14; 2 Nephi 32:2-3 | It links pneumatology, angelology and revelation in a way absent from the catalogue's generic Holy Ghost entries.\nMISSING | No witness is received until after the trial of faith; miracles, angels and visions follow faith rather than produce it | Ether 12:6; Ether 12:12; Ether 12:18 | A distinctive epistemology of testimony that sign-seeking and faith-nature only partially reflect.\nMISSING | After Christ's visit a whole society lived about two centuries without contention or \"-ites,\" because the love of God dwelt in their hearts: \"there could not be a happier people\" | 4 Nephi 1:2-3; 4 Nephi 1:15-17 | A realized Zion society in history, not just goods held in common. all-things-common flattens it.\nMISSING | Charity is bestowed by the Father on true followers of Christ who pray for it with all energy of heart, so they become sons of God and are purified | Moroni 7:47-48 | It treats charity as a sought, covenantal endowment leading to likeness with Christ. charity-love gives only the 1 Corinthians 13 commonplace.\nMISSING | If people deny themselves of all ungodliness and love God with all their might, his grace is sufficient to perfect and sanctify them in Christ through his blood | Moroni 10:32-33 | A conditional grace-perfection sequence central to the book's soteriology. It is neither Reformed nor standard Wesleyan.\nMISSING | The disciples prayed directly to the present, risen Jesus, and he explained this was because he was with them. Praying, they were transfigured white as his countenance | 3 Nephi 19:18-25; 3 Nephi 19:30 | An unusual liturgical distinction tied to Christ's presence, and a communal transfiguration. The catalogue omits both.\nMISSING | God consecrates the afflictions of the faithful for their gain, and they should pray that he consecrate their performance to the welfare of their souls | 2 Nephi 2:2; 2 Nephi 32:9 | A distinctive covenantal language of consecration applied to suffering and to daily acts. The catalogue omits it.\nTOO HIGH | fall-necessary | D | Pre-1830 orthodoxy held unfallen Adam and Eve would have had children. \"Adam fell that men might be\" contradicts this, and felix culpa does not supply it.\nTOO HIGH | opposition-in-all-things | D | The claim that without opposition there would be no God, and creation would lose its purpose, has no pre-1830 Christian parallel beyond generic contraries.\nTOO HIGH | christ-premortal | C | Christ's pre-existence is standard. A premortal spirit body in human form, after which man was created, is not; spirit-body-likeness itself is graded C.\nTOO HIGH | olive-tree-allegory | C | Romans 11 supplies grafting only. Zenos's elaborate allegory has no pre-1830 counterpart: the Lord laboring with servants, nethermost parts, repeated prunings, and a final restoration of natural fruit.\nTOO HIGH | sealed-book-to-unlearned | C | Isaiah 29 is quoted, but the expansion is new: a book of those who slumbered, a sealed portion, a learned man refusing, and the unlearned man commissioned.\nTOO HIGH | gospel-gentiles-first | C | \"Fulness of the Gentiles\" exists, but a latter-day fulness carried from American Gentiles to the Lehite remnant has no pre-1830 counterpart.\nTOO HIGH | gentiles-unrepentant-judged | C | Micah 5 supplies the lion image. Its application to Lamanite descendants judging unrepentant American Gentiles is the distinctive, unparalleled content.\nTOO HIGH | records-to-remnant | D | No pre-1830 source has buried Israelite-American scripture preserved to come forth through Gentiles to the Indians. Lost-book speculation reaches only the general idea.\nTOO HIGH | other-sheep-nephites | D | Pre-1830 exegesis read John 10:16 as the Gentiles. Identifying the other sheep with American Israelites, withheld from Jews for unbelief, lacks a source.\nTOO HIGH | christ-eternal-father | C | Isaiah 9:6 and Swedenborg give components. Abinadi's rationale\u2014Father by conception through God's power, Son by flesh, the Son's will swallowed up\u2014is not joined anywhere.\nTOO HIGH | saved-by-grace | C | Grace with required works is Arminian, but \"after all we can do\" sequences them distinctively. The catalogue's B ignores that formulation.\nTOO HIGH | lost-tribes-led-away | C | Esdras gives tribes led to unknown lands. The resurrected Christ visiting them as other sheep, with their own records forthcoming, is unparalleled.\nTOO HIGH | lehites-of-israel | C | Pre-1830 Indian-Israel theories centered on the ten tribes. Descent from Manasseh via a 600 BC departure from Jerusalem is the distinctive element.\nTOO HIGH | christ-suffers-pains-of-all | B | Hebrews has succor through temptation. Suffering every person's pains, sicknesses and infirmities \"according to the flesh,\" to learn mercy experientially, is not stated in similar terms.\nTOO HIGH | baptism-fire-holy-ghost | B | Protestants located remission in faith or water. Remission coming by a subsequent fire-baptism of the Holy Ghost, as the \"gate,\" is differently framed.\nTOO HIGH | all-return-to-presence | C | That Christ's resurrection redeems all, the wicked included, from the first spiritual death back into God's presence for judgment departs from standard theology.\nTOO HIGH | baptismal-words | B | The Trinitarian formula is standard. The prescribed prefix \"Having authority given me of Jesus Christ\" and the stress on exact words are not paralleled.\nTOO HIGH | spirits-subject-to-devil | D | No pre-1830 source holds that without resurrection all spirits would become devils, angels to a devil. Only the general question appears.\nTOO HIGH | monogamy | C | Monogamy is common. The explicit divine exception \"to raise up seed\" is not standard, appearing only in isolated debate (Madan), not joined thus.\nTOO HIGH | three-witnesses-of-book | D | Deuteronomy's witness rule is generic. Three named witnesses shown sacred plates by divine power to attest a latter-day book have no pre-1830 parallel.",
+    "ttft_ms": 200997,
+    "type": "result",
+    "duration_ms": 231207,
+    "uuid": "eeef4f4d-15b7-4bf3-b7b2-52576e83ae74",
+    "ttft_stream_ms": 1574,
+    "time_to_request_ms": 109,
+    "first_content_frame_ms": 1574,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 232
+  }
+ ],
+ "session_id": "8d173b32-264e-44e6-afda-534e0f4f744f"
+}

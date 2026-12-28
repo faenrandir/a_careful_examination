@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Reproduce the theology catalogue's outputs from the repository root (§V.49, §T.37).
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+uv run --project analysis/bom_theology python analysis/bom_theology/fetch.py
+uv run --project analysis/bom_theology python analysis/bom_theology/verify.py
+uv run --project analysis/bom_theology python analysis/bom_theology/build.py > /dev/null
+python3 scripts/analysis_standard.py fill-tables bom_theology
