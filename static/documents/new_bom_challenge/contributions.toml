@@ -50,7 +50,7 @@ reviewed = "2026-12-26"
 [[page]]
 slug = "methods"
 file = "bom_challenge_questions/methods.md"
-body_sha256 = "38a092c75593040e5ae471c889f1da852dca9046e96b2658490982fb78b327e2"
+body_sha256 = "b6c94c666319ee976d7adc306ca84fa5a25549dd2a815cd06210f5e75a7373d8"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -851,7 +851,7 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 16
-body_sha256 = "d2797956d3ab0578b7909a4621bae0fce7f12fd8314d58ba7e4e8b2c13e7ad5c"
+body_sha256 = "b4d1d3399de18187aa8c553b86ab0e0ee76177d87930d040e649d5fd20567769"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -894,6 +894,11 @@ evidence = "#the-question-s-parts"
 summary = "Scribal corrections of hearing and spelling are what fluent oral composition leaves."
 origin = "ai-analysis"
 evidence = "#believing-arguments-and-replies"
+
+[[answer.point]]
+summary = "Against fifteen other long texts of its era and earlier, its threading falls inside the range, and the novels thread more tightly."
+origin = "ai-analysis"
+evidence = "/book-of-mormon-threading-compared-with-books-of-its-era/"
 
 [[answer]]
 q = 17
@@ -1142,7 +1147,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 22
-body_sha256 = "2dc1e637b9fb503ebe9095442e769b93f0f2fbb69877874dd0e9438f9932cad2"
+body_sha256 = "38c3a94e8287475b3c6fad3037f4ed794ea13d7a27ef506f09b4482ad9e26ef1"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -1190,6 +1195,11 @@ evidence = "#the-question-s-parts"
 summary = "The claimed consistency has not been measured against a standard for an oral composer who rereads."
 origin = "reddit"
 evidence = "https://www.reddit.com/r/mormon/comments/zmdr0n/_/j0ho94x/"
+
+[[answer.point]]
+summary = "Against fifteen other long texts of its era and earlier, its threading falls inside the range, and the novels thread more tightly."
+origin = "ai-analysis"
+evidence = "/book-of-mormon-threading-compared-with-books-of-its-era/"
 
 [[answer]]
 q = 23
@@ -1265,7 +1275,7 @@ evidence = "#the-question-s-parts"
 
 [[answer]]
 q = 25
-body_sha256 = "c91dadd0ac7049c8beee8a4d44974290f3a113302111b289753f02e2c13a54de"
+body_sha256 = "56a6ccf7fb87aaf0e0511c68d40cf92a150a512f3dd2f792bdcef1e61e91b0f9"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 

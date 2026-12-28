@@ -1,0 +1,15 @@
+[project]
+name = "threading-comparison"
+version = "0"
+description = "The narrative threading of the Book of Mormon against fifteen texts of its era and earlier"
+requires-python = ">=3.12"
+dependencies = ["matplotlib>=3.9"]
+
+[tool.uv]
+package = false
+exclude-newer = "2026-11-01T00:00:00Z"
+
+[tool.site]
+page = "content/documents/book_of_mormon/threading_compared_with_books_of_its_era.md"
+results = "static/documents/threading_comparison"
+stats = ["stats.json"]

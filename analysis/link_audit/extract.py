@@ -24,6 +24,7 @@ SUPPORT = [
     "content/documents/book_of_mormon/mesoamerican_eruptions_3_nephi_8.md",
     "content/documents/book_of_mormon/narrative_threads_and_modularity.md",
     "content/documents/book_of_mormon/proposed_geographies.md",
+    "content/documents/book_of_mormon/threading_compared_with_books_of_its_era.md",
     "content/documents/book_of_mormon/translation/documentary_record_of_book_of_mormon_origins.md",
 ]
 LINK = re.compile(r"\[((?:[^\[\]]|\[[^\]]*\])*)\]\((https?://[^\s()]+(?:\([^\s()]*\)[^\s()]*)*)\)")

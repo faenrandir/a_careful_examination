@@ -16,6 +16,7 @@ analysis/bom_origin_record/cache/
 # Full downloads read by the name base-rate analysis; only its extracts are committed
 analysis/coincidence_base_rates/cache/
 analysis/bom_geographies/cache/
+analysis/threading_comparison/cache/
 analysis/*/.venv/
 static/documents/challenge_review/*/.run_log.lock
 analysis/link_audit/cache/

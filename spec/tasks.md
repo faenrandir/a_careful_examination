@@ -317,3 +317,13 @@ The survey passes §V.49–§V.56; §V.50 allows back matter (D-backmatter-a). H
 
 T30 applied to the 74 linked essays (`LINK_AUDIT_SCOPE=essays`): 11 fixes, 122 dead links
 repointed or unlinked.
+
+### T34 — Compare the Book of Mormon's threading with books of its era
+
+**Status:** done
+**Refs:** T29, §V.49
+
+`analysis/threading_comparison/`: the T29 measures on 35,000-word windows of 15 other texts
+(imitation scripture, novels, chronicles, Davis's dictated revelation). Inside the range on every
+measure; cited from questions 16, 22 and 25.
+

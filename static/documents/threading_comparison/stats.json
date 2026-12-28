@@ -1,0 +1,1789 @@
+{
+ "params": {
+  "unit_words": 40,
+  "window_words": 35000,
+  "long_window_words": 100000,
+  "min_mentions": 3,
+  "block_words": 2000,
+  "permutations": 1000,
+  "long_share_percent": 25,
+  "texts": 17,
+  "comparison_texts": 16,
+  "windowed_texts": 16,
+  "windowed_comparison_texts": 15,
+  "long_windowed_texts": 13
+ },
+ "texts": {
+  "bom": {
+   "label": "The Book of Mormon",
+   "group": "bom",
+   "year": 1830,
+   "source": "Project Gutenberg #17",
+   "words": 267257,
+   "units": 4432,
+   "ocr_rate": 0.47,
+   "window": {
+    "windows": 7,
+    "long_range_percent": 64.5,
+    "long_range_percent_range": [
+     42.9,
+     79.4
+    ],
+    "long_gap_percent": 39.171,
+    "long_gap_percent_range": [
+     21.4,
+     61.8
+    ],
+    "typed_first_percent": 80.657,
+    "typed_first_percent_range": [
+     66.7,
+     91.1
+    ],
+    "runs_to_shuffled": 0.751,
+    "runs_to_shuffled_range": [
+     0.71,
+     0.819
+    ],
+    "local_percent": 16.3,
+    "local_percent_range": [
+     5.9,
+     28.9
+    ],
+    "median_span_share": 0.415,
+    "median_span_share_range": [
+     0.18,
+     0.705
+    ],
+    "elements": 41.286,
+    "elements_range": [
+     25,
+     63
+    ]
+   },
+   "long_window": {
+    "windows": 2,
+    "long_range_percent": 48.5,
+    "long_range_percent_range": [
+     42.7,
+     54.3
+    ],
+    "long_gap_percent": 20.95,
+    "long_gap_percent_range": [
+     18.6,
+     23.3
+    ],
+    "typed_first_percent": 82.7,
+    "typed_first_percent_range": [
+     77.1,
+     88.3
+    ],
+    "runs_to_shuffled": 0.694,
+    "runs_to_shuffled_range": [
+     0.685,
+     0.703
+    ],
+    "local_percent": 14.9,
+    "local_percent_range": [
+     14.3,
+     15.5
+    ],
+    "median_span_share": 0.224,
+    "median_span_share_range": [
+     0.17,
+     0.278
+    ],
+    "elements": 86.5,
+    "elements_range": [
+     70,
+     103
+    ]
+   },
+   "whole": {
+    "long_range_percent": 40.2,
+    "long_gap_percent": 24.3,
+    "typed_first_percent": 87.0,
+    "runs_to_shuffled": 0.675,
+    "local_percent": 14.8,
+    "median_span_share": 0.111,
+    "elements": 169,
+    "words": 267257
+   }
+  },
+  "bible": {
+   "label": "Genesis to 2 Kings (KJV)",
+   "group": "bible",
+   "year": 1611,
+   "source": "Project Gutenberg #10",
+   "words": 291737,
+   "units": 5236,
+   "ocr_rate": 0.65,
+   "window": {
+    "windows": 8,
+    "long_range_percent": 60.2,
+    "long_range_percent_range": [
+     42.1,
+     81.7
+    ],
+    "long_gap_percent": 30.738,
+    "long_gap_percent_range": [
+     13.3,
+     43.7
+    ],
+    "typed_first_percent": 85.938,
+    "typed_first_percent_range": [
+     72.5,
+     98.3
+    ],
+    "runs_to_shuffled": 0.784,
+    "runs_to_shuffled_range": [
+     0.745,
+     0.856
+    ],
+    "local_percent": 19.075,
+    "local_percent_range": [
+     5.9,
+     33.8
+    ],
+    "median_span_share": 0.297,
+    "median_span_share_range": [
+     0.148,
+     0.464
+    ],
+    "elements": 104.25,
+    "elements_range": [
+     51,
+     157
+    ]
+   },
+   "long_window": {
+    "windows": 2,
+    "long_range_percent": 37.6,
+    "long_range_percent_range": [
+     34.6,
+     40.6
+    ],
+    "long_gap_percent": 22.9,
+    "long_gap_percent_range": [
+     20.9,
+     24.9
+    ],
+    "typed_first_percent": 87.55,
+    "typed_first_percent_range": [
+     85.0,
+     90.1
+    ],
+    "runs_to_shuffled": 0.708,
+    "runs_to_shuffled_range": [
+     0.69,
+     0.727
+    ],
+    "local_percent": 22.4,
+    "local_percent_range": [
+     19.5,
+     25.3
+    ],
+    "median_span_share": 0.17,
+    "median_span_share_range": [
+     0.151,
+     0.189
+    ],
+    "elements": 237.5,
+    "elements_range": [
+     182,
+     293
+    ]
+   },
+   "whole": {
+    "long_range_percent": 41.8,
+    "long_gap_percent": 26.7,
+    "typed_first_percent": 89.1,
+    "runs_to_shuffled": 0.707,
+    "local_percent": 13.9,
+    "median_span_share": 0.163,
+    "elements": 649,
+    "words": 291737
+   }
+  },
+  "late_war": {
+   "label": "The Late War (Hunt)",
+   "group": "scripture",
+   "year": 1816,
+   "source": "Internet Archive OCR, 1816 edition",
+   "words": 53062,
+   "units": 832,
+   "ocr_rate": 2.63,
+   "lines_kept": 11145,
+   "window": {
+    "windows": 1,
+    "long_range_percent": 68.2,
+    "long_range_percent_range": [
+     68.2,
+     68.2
+    ],
+    "long_gap_percent": 43.2,
+    "long_gap_percent_range": [
+     43.2,
+     43.2
+    ],
+    "typed_first_percent": 57.6,
+    "typed_first_percent_range": [
+     57.6,
+     57.6
+    ],
+    "runs_to_shuffled": 0.871,
+    "runs_to_shuffled_range": [
+     0.871,
+     0.871
+    ],
+    "local_percent": 23.5,
+    "local_percent_range": [
+     23.5,
+     23.5
+    ],
+    "median_span_share": 0.402,
+    "median_span_share_range": [
+     0.402,
+     0.402
+    ],
+    "elements": 132,
+    "elements_range": [
+     132,
+     132
+    ]
+   },
+   "long_window": {
+    "windows": 0
+   },
+   "whole": {
+    "long_range_percent": 64.0,
+    "long_gap_percent": 43.3,
+    "typed_first_percent": 55.6,
+    "runs_to_shuffled": 0.838,
+    "local_percent": 14.0,
+    "median_span_share": 0.387,
+    "elements": 178,
+    "words": 53062
+   }
+  },
+  "napoleon": {
+   "label": "The First Book of Napoleon",
+   "group": "scripture",
+   "year": 1809,
+   "source": "Internet Archive OCR, 1809 edition",
+   "words": 19925,
+   "units": 309,
+   "ocr_rate": 1.45,
+   "lines_kept": 5020,
+   "window": {
+    "windows": 0
+   },
+   "long_window": {
+    "windows": 0
+   },
+   "whole": {
+    "elements": 8
+   }
+  },
+  "eri": {
+   "label": "Chronicles of Eri (O'Connor)",
+   "group": "scripture",
+   "year": 1822,
+   "source": "Internet Archive OCR, 1822 edition",
+   "words": 142594,
+   "units": 1961,
+   "ocr_rate": 1.99,
+   "lines_kept": 49216,
+   "note_lines_dropped": 22535,
+   "window": {
+    "windows": 4,
+    "long_range_percent": 50.8,
+    "long_range_percent_range": [
+     43.0,
+     65.1
+    ],
+    "long_gap_percent": 22.55,
+    "long_gap_percent_range": [
+     16.3,
+     29.2
+    ],
+    "typed_first_percent": 70.6,
+    "typed_first_percent_range": [
+     62.8,
+     80.3
+    ],
+    "runs_to_shuffled": 0.725,
+    "runs_to_shuffled_range": [
+     0.665,
+     0.772
+    ],
+    "local_percent": 26.5,
+    "local_percent_range": [
+     24.1,
+     29.7
+    ],
+    "median_span_share": 0.258,
+    "median_span_share_range": [
+     0.147,
+     0.433
+    ],
+    "elements": 139,
+    "elements_range": [
+     106,
+     172
+    ]
+   },
+   "long_window": {
+    "windows": 1,
+    "long_range_percent": 47.0,
+    "long_range_percent_range": [
+     47.0,
+     47.0
+    ],
+    "long_gap_percent": 21.8,
+    "long_gap_percent_range": [
+     21.8,
+     21.8
+    ],
+    "typed_first_percent": 70.1,
+    "typed_first_percent_range": [
+     70.1,
+     70.1
+    ],
+    "runs_to_shuffled": 0.687,
+    "runs_to_shuffled_range": [
+     0.687,
+     0.687
+    ],
+    "local_percent": 24.2,
+    "local_percent_range": [
+     24.2,
+     24.2
+    ],
+    "median_span_share": 0.213,
+    "median_span_share_range": [
+     0.213,
+     0.213
+    ],
+    "elements": 298,
+    "elements_range": [
+     298,
+     298
+    ]
+   },
+   "whole": {
+    "long_range_percent": 40.3,
+    "long_gap_percent": 22.3,
+    "typed_first_percent": 69.1,
+    "runs_to_shuffled": 0.672,
+    "local_percent": 24.8,
+    "median_span_share": 0.139,
+    "elements": 444,
+    "words": 142594
+   }
+  },
+  "knickerbocker": {
+   "label": "Knickerbocker's History of New York (Irving)",
+   "group": "scripture",
+   "year": 1809,
+   "source": "Project Gutenberg #13042",
+   "words": 110389,
+   "units": 1654,
+   "ocr_rate": 3.08,
+   "lines_kept": 11065,
+   "note_lines_dropped": 460,
+   "window": {
+    "windows": 3,
+    "long_range_percent": 61.5,
+    "long_range_percent_range": [
+     52.2,
+     72.5
+    ],
+    "long_gap_percent": 34.4,
+    "long_gap_percent_range": [
+     28.0,
+     46.2
+    ],
+    "typed_first_percent": 37.4,
+    "typed_first_percent_range": [
+     28.0,
+     45.1
+    ],
+    "runs_to_shuffled": 0.799,
+    "runs_to_shuffled_range": [
+     0.691,
+     0.876
+    ],
+    "local_percent": 14.767,
+    "local_percent_range": [
+     12.2,
+     17.6
+    ],
+    "median_span_share": 0.396,
+    "median_span_share_range": [
+     0.28,
+     0.494
+    ],
+    "elements": 80.667,
+    "elements_range": [
+     69,
+     91
+    ]
+   },
+   "long_window": {
+    "windows": 1,
+    "long_range_percent": 64.5,
+    "long_range_percent_range": [
+     64.5,
+     64.5
+    ],
+    "long_gap_percent": 43.0,
+    "long_gap_percent_range": [
+     43.0,
+     43.0
+    ],
+    "typed_first_percent": 41.6,
+    "typed_first_percent_range": [
+     41.6,
+     41.6
+    ],
+    "runs_to_shuffled": 0.754,
+    "runs_to_shuffled_range": [
+     0.754,
+     0.754
+    ],
+    "local_percent": 10.7,
+    "local_percent_range": [
+     10.7,
+     10.7
+    ],
+    "median_span_share": 0.415,
+    "median_span_share_range": [
+     0.415,
+     0.415
+    ],
+    "elements": 214,
+    "elements_range": [
+     214,
+     214
+    ]
+   },
+   "whole": {
+    "long_range_percent": 65.4,
+    "long_gap_percent": 41.2,
+    "typed_first_percent": 40.8,
+    "runs_to_shuffled": 0.763,
+    "local_percent": 9.6,
+    "median_span_share": 0.411,
+    "elements": 228,
+    "words": 110389
+   }
+  },
+  "spalding": {
+   "label": "Manuscript Story (Spalding)",
+   "group": "scripture",
+   "year": 1812,
+   "source": "Internet Archive OCR, 1885 edition",
+   "words": 37956,
+   "units": 685,
+   "ocr_rate": 5.47,
+   "lines_kept": 5330,
+   "window": {
+    "windows": 1,
+    "long_range_percent": 48.9,
+    "long_range_percent_range": [
+     48.9,
+     48.9
+    ],
+    "long_gap_percent": 12.8,
+    "long_gap_percent_range": [
+     12.8,
+     12.8
+    ],
+    "typed_first_percent": 44.7,
+    "typed_first_percent_range": [
+     44.7,
+     44.7
+    ],
+    "runs_to_shuffled": 0.61,
+    "runs_to_shuffled_range": [
+     0.61,
+     0.61
+    ],
+    "local_percent": 12.8,
+    "local_percent_range": [
+     12.8,
+     12.8
+    ],
+    "median_span_share": 0.237,
+    "median_span_share_range": [
+     0.237,
+     0.237
+    ],
+    "elements": 47,
+    "elements_range": [
+     47,
+     47
+    ]
+   },
+   "long_window": {
+    "windows": 0
+   },
+   "whole": {
+    "long_range_percent": 45.5,
+    "long_gap_percent": 10.9,
+    "typed_first_percent": 38.2,
+    "runs_to_shuffled": 0.638,
+    "local_percent": 14.5,
+    "median_span_share": 0.209,
+    "elements": 55,
+    "words": 37956
+   }
+  },
+  "waverley": {
+   "label": "Waverley (Scott)",
+   "group": "novel",
+   "year": 1814,
+   "source": "Project Gutenberg #2034",
+   "words": 168950,
+   "units": 2731,
+   "ocr_rate": 1.79,
+   "lines_kept": 17274,
+   "note_lines_dropped": 0,
+   "window": {
+    "windows": 4,
+    "long_range_percent": 77.275,
+    "long_range_percent_range": [
+     65.0,
+     85.1
+    ],
+    "long_gap_percent": 47.675,
+    "long_gap_percent_range": [
+     30.0,
+     57.4
+    ],
+    "typed_first_percent": 30.425,
+    "typed_first_percent_range": [
+     20.8,
+     40.0
+    ],
+    "runs_to_shuffled": 0.831,
+    "runs_to_shuffled_range": [
+     0.774,
+     0.86
+    ],
+    "local_percent": 9.325,
+    "local_percent_range": [
+     1.3,
+     21.2
+    ],
+    "median_span_share": 0.574,
+    "median_span_share_range": [
+     0.397,
+     0.683
+    ],
+    "elements": 83,
+    "elements_range": [
+     75,
+     101
+    ]
+   },
+   "long_window": {
+    "windows": 1,
+    "long_range_percent": 68.9,
+    "long_range_percent_range": [
+     68.9,
+     68.9
+    ],
+    "long_gap_percent": 42.1,
+    "long_gap_percent_range": [
+     42.1,
+     42.1
+    ],
+    "typed_first_percent": 31.1,
+    "typed_first_percent_range": [
+     31.1,
+     31.1
+    ],
+    "runs_to_shuffled": 0.765,
+    "runs_to_shuffled_range": [
+     0.765,
+     0.765
+    ],
+    "local_percent": 7.3,
+    "local_percent_range": [
+     7.3,
+     7.3
+    ],
+    "median_span_share": 0.554,
+    "median_span_share_range": [
+     0.554,
+     0.554
+    ],
+    "elements": 164,
+    "elements_range": [
+     164,
+     164
+    ]
+   },
+   "whole": {
+    "long_range_percent": 73.1,
+    "long_gap_percent": 46.2,
+    "typed_first_percent": 32.5,
+    "runs_to_shuffled": 0.803,
+    "local_percent": 6.4,
+    "median_span_share": 0.554,
+    "elements": 249,
+    "words": 168950
+   }
+  },
+  "emma": {
+   "label": "Emma (Austen)",
+   "group": "novel",
+   "year": 1815,
+   "source": "Project Gutenberg #158",
+   "words": 161173,
+   "units": 2831,
+   "ocr_rate": 0.83,
+   "lines_kept": 16417,
+   "window": {
+    "windows": 4,
+    "long_range_percent": 79.975,
+    "long_range_percent_range": [
+     75.0,
+     86.0
+    ],
+    "long_gap_percent": 45.75,
+    "long_gap_percent_range": [
+     38.0,
+     51.2
+    ],
+    "typed_first_percent": 23.525,
+    "typed_first_percent_range": [
+     12.0,
+     32.6
+    ],
+    "runs_to_shuffled": 0.864,
+    "runs_to_shuffled_range": [
+     0.841,
+     0.874
+    ],
+    "local_percent": 5.7,
+    "local_percent_range": [
+     0.0,
+     8.0
+    ],
+    "median_span_share": 0.759,
+    "median_span_share_range": [
+     0.644,
+     0.83
+    ],
+    "elements": 43.5,
+    "elements_range": [
+     40,
+     50
+    ]
+   },
+   "long_window": {
+    "windows": 1,
+    "long_range_percent": 78.9,
+    "long_range_percent_range": [
+     78.9,
+     78.9
+    ],
+    "long_gap_percent": 32.4,
+    "long_gap_percent_range": [
+     32.4,
+     32.4
+    ],
+    "typed_first_percent": 28.2,
+    "typed_first_percent_range": [
+     28.2,
+     28.2
+    ],
+    "runs_to_shuffled": 0.794,
+    "runs_to_shuffled_range": [
+     0.794,
+     0.794
+    ],
+    "local_percent": 2.8,
+    "local_percent_range": [
+     2.8,
+     2.8
+    ],
+    "median_span_share": 0.647,
+    "median_span_share_range": [
+     0.647,
+     0.647
+    ],
+    "elements": 71,
+    "elements_range": [
+     71,
+     71
+    ]
+   },
+   "whole": {
+    "long_range_percent": 77.9,
+    "long_gap_percent": 29.1,
+    "typed_first_percent": 26.7,
+    "runs_to_shuffled": 0.796,
+    "local_percent": 4.7,
+    "median_span_share": 0.689,
+    "elements": 86,
+    "words": 161173
+   }
+  },
+  "midlothian": {
+   "label": "The Heart of Mid-Lothian (Scott)",
+   "group": "novel",
+   "year": 1818,
+   "source": "Project Gutenberg #6944",
+   "words": 211857,
+   "units": 3402,
+   "ocr_rate": 2.38,
+   "lines_kept": 21708,
+   "window": {
+    "windows": 6,
+    "long_range_percent": 65.783,
+    "long_range_percent_range": [
+     53.0,
+     73.4
+    ],
+    "long_gap_percent": 40.15,
+    "long_gap_percent_range": [
+     33.3,
+     52.4
+    ],
+    "typed_first_percent": 30.367,
+    "typed_first_percent_range": [
+     20.6,
+     37.9
+    ],
+    "runs_to_shuffled": 0.789,
+    "runs_to_shuffled_range": [
+     0.733,
+     0.832
+    ],
+    "local_percent": 12.65,
+    "local_percent_range": [
+     7.6,
+     25.8
+    ],
+    "median_span_share": 0.413,
+    "median_span_share_range": [
+     0.296,
+     0.493
+    ],
+    "elements": 63,
+    "elements_range": [
+     51,
+     68
+    ]
+   },
+   "long_window": {
+    "windows": 2,
+    "long_range_percent": 75.5,
+    "long_range_percent_range": [
+     74.1,
+     76.9
+    ],
+    "long_gap_percent": 46.1,
+    "long_gap_percent_range": [
+     39.3,
+     52.9
+    ],
+    "typed_first_percent": 33.7,
+    "typed_first_percent_range": [
+     31.9,
+     35.5
+    ],
+    "runs_to_shuffled": 0.773,
+    "runs_to_shuffled_range": [
+     0.769,
+     0.777
+    ],
+    "local_percent": 5.55,
+    "local_percent_range": [
+     3.7,
+     7.4
+    ],
+    "median_span_share": 0.498,
+    "median_span_share_range": [
+     0.463,
+     0.532
+    ],
+    "elements": 128,
+    "elements_range": [
+     121,
+     135
+    ]
+   },
+   "whole": {
+    "long_range_percent": 69.5,
+    "long_gap_percent": 45.4,
+    "typed_first_percent": 30.1,
+    "runs_to_shuffled": 0.779,
+    "local_percent": 4.4,
+    "median_span_share": 0.499,
+    "elements": 249,
+    "words": 211857
+   }
+  },
+  "ivanhoe": {
+   "label": "Ivanhoe (Scott)",
+   "group": "novel",
+   "year": 1819,
+   "source": "Project Gutenberg #82",
+   "words": 177624,
+   "units": 2866,
+   "ocr_rate": 2.03,
+   "lines_kept": 19292,
+   "window": {
+    "windows": 5,
+    "long_range_percent": 70.54,
+    "long_range_percent_range": [
+     55.6,
+     79.2
+    ],
+    "long_gap_percent": 42.48,
+    "long_gap_percent_range": [
+     29.7,
+     55.6
+    ],
+    "typed_first_percent": 31.38,
+    "typed_first_percent_range": [
+     23.5,
+     44.3
+    ],
+    "runs_to_shuffled": 0.805,
+    "runs_to_shuffled_range": [
+     0.696,
+     0.889
+    ],
+    "local_percent": 9.72,
+    "local_percent_range": [
+     4.1,
+     13.6
+    ],
+    "median_span_share": 0.51,
+    "median_span_share_range": [
+     0.291,
+     0.615
+    ],
+    "elements": 76.2,
+    "elements_range": [
+     66,
+     88
+    ]
+   },
+   "long_window": {
+    "windows": 1,
+    "long_range_percent": 78.7,
+    "long_range_percent_range": [
+     78.7,
+     78.7
+    ],
+    "long_gap_percent": 45.6,
+    "long_gap_percent_range": [
+     45.6,
+     45.6
+    ],
+    "typed_first_percent": 30.9,
+    "typed_first_percent_range": [
+     30.9,
+     30.9
+    ],
+    "runs_to_shuffled": 0.827,
+    "runs_to_shuffled_range": [
+     0.827,
+     0.827
+    ],
+    "local_percent": 8.8,
+    "local_percent_range": [
+     8.8,
+     8.8
+    ],
+    "median_span_share": 0.655,
+    "median_span_share_range": [
+     0.655,
+     0.655
+    ],
+    "elements": 136,
+    "elements_range": [
+     136,
+     136
+    ]
+   },
+   "whole": {
+    "long_range_percent": 71.6,
+    "long_gap_percent": 38.2,
+    "typed_first_percent": 31.9,
+    "runs_to_shuffled": 0.795,
+    "local_percent": 7.4,
+    "median_span_share": 0.6,
+    "elements": 204,
+    "words": 177624
+   }
+  },
+  "pioneers": {
+   "label": "The Pioneers (Cooper)",
+   "group": "novel",
+   "year": 1823,
+   "source": "Project Gutenberg #2275",
+   "words": 171748,
+   "units": 2939,
+   "ocr_rate": 1.93,
+   "lines_kept": 17485,
+   "window": {
+    "windows": 4,
+    "long_range_percent": 80.6,
+    "long_range_percent_range": [
+     76.8,
+     86.0
+    ],
+    "long_gap_percent": 50.875,
+    "long_gap_percent_range": [
+     39.3,
+     62.8
+    ],
+    "typed_first_percent": 29.125,
+    "typed_first_percent_range": [
+     21.1,
+     35.7
+    ],
+    "runs_to_shuffled": 0.81,
+    "runs_to_shuffled_range": [
+     0.792,
+     0.835
+    ],
+    "local_percent": 5.725,
+    "local_percent_range": [
+     2.6,
+     10.2
+    ],
+    "median_span_share": 0.657,
+    "median_span_share_range": [
+     0.558,
+     0.749
+    ],
+    "elements": 49,
+    "elements_range": [
+     38,
+     59
+    ]
+   },
+   "long_window": {
+    "windows": 1,
+    "long_range_percent": 75.7,
+    "long_range_percent_range": [
+     75.7,
+     75.7
+    ],
+    "long_gap_percent": 33.3,
+    "long_gap_percent_range": [
+     33.3,
+     33.3
+    ],
+    "typed_first_percent": 30.6,
+    "typed_first_percent_range": [
+     30.6,
+     30.6
+    ],
+    "runs_to_shuffled": 0.814,
+    "runs_to_shuffled_range": [
+     0.814,
+     0.814
+    ],
+    "local_percent": 7.2,
+    "local_percent_range": [
+     7.2,
+     7.2
+    ],
+    "median_span_share": 0.541,
+    "median_span_share_range": [
+     0.541,
+     0.541
+    ],
+    "elements": 111,
+    "elements_range": [
+     111,
+     111
+    ]
+   },
+   "whole": {
+    "long_range_percent": 80.1,
+    "long_gap_percent": 49.6,
+    "typed_first_percent": 28.4,
+    "runs_to_shuffled": 0.805,
+    "local_percent": 5.7,
+    "median_span_share": 0.706,
+    "elements": 141,
+    "words": 171748
+   }
+  },
+  "mohicans": {
+   "label": "The Last of the Mohicans (Cooper)",
+   "group": "novel",
+   "year": 1826,
+   "source": "Project Gutenberg #940",
+   "words": 147260,
+   "units": 2598,
+   "ocr_rate": 0.98,
+   "lines_kept": 14751,
+   "window": {
+    "windows": 4,
+    "long_range_percent": 84.225,
+    "long_range_percent_range": [
+     79.2,
+     88.6
+    ],
+    "long_gap_percent": 42.425,
+    "long_gap_percent_range": [
+     29.5,
+     52.3
+    ],
+    "typed_first_percent": 32.1,
+    "typed_first_percent_range": [
+     25.0,
+     40.4
+    ],
+    "runs_to_shuffled": 0.795,
+    "runs_to_shuffled_range": [
+     0.744,
+     0.896
+    ],
+    "local_percent": 2.725,
+    "local_percent_range": [
+     0.0,
+     4.5
+    ],
+    "median_span_share": 0.638,
+    "median_span_share_range": [
+     0.568,
+     0.708
+    ],
+    "elements": 47,
+    "elements_range": [
+     44,
+     52
+    ]
+   },
+   "long_window": {
+    "windows": 1,
+    "long_range_percent": 95.9,
+    "long_range_percent_range": [
+     95.9,
+     95.9
+    ],
+    "long_gap_percent": 48.6,
+    "long_gap_percent_range": [
+     48.6,
+     48.6
+    ],
+    "typed_first_percent": 37.8,
+    "typed_first_percent_range": [
+     37.8,
+     37.8
+    ],
+    "runs_to_shuffled": 0.762,
+    "runs_to_shuffled_range": [
+     0.762,
+     0.762
+    ],
+    "local_percent": 0.0,
+    "local_percent_range": [
+     0.0,
+     0.0
+    ],
+    "median_span_share": 0.764,
+    "median_span_share_range": [
+     0.764,
+     0.764
+    ],
+    "elements": 74,
+    "elements_range": [
+     74,
+     74
+    ]
+   },
+   "whole": {
+    "long_range_percent": 85.9,
+    "long_gap_percent": 34.1,
+    "typed_first_percent": 36.5,
+    "runs_to_shuffled": 0.744,
+    "local_percent": 0.0,
+    "median_span_share": 0.767,
+    "elements": 85,
+    "words": 147260
+   }
+  },
+  "pickwick": {
+   "label": "The Pickwick Papers (Dickens)",
+   "group": "novel",
+   "year": 1837,
+   "source": "Project Gutenberg #580",
+   "words": 304296,
+   "units": 5563,
+   "ocr_rate": 3.19,
+   "lines_kept": 36439,
+   "window": {
+    "windows": 8,
+    "long_range_percent": 48.363,
+    "long_range_percent_range": [
+     34.1,
+     68.0
+    ],
+    "long_gap_percent": 26.875,
+    "long_gap_percent_range": [
+     14.0,
+     60.0
+    ],
+    "typed_first_percent": 21.812,
+    "typed_first_percent_range": [
+     10.0,
+     41.2
+    ],
+    "runs_to_shuffled": 0.68,
+    "runs_to_shuffled_range": [
+     0.596,
+     0.775
+    ],
+    "local_percent": 19.85,
+    "local_percent_range": [
+     8.0,
+     31.8
+    ],
+    "median_span_share": 0.259,
+    "median_span_share_range": [
+     0.138,
+     0.557
+    ],
+    "elements": 48.5,
+    "elements_range": [
+     42,
+     63
+    ]
+   },
+   "long_window": {
+    "windows": 3,
+    "long_range_percent": 46.567,
+    "long_range_percent_range": [
+     40.4,
+     56.0
+    ],
+    "long_gap_percent": 32.433,
+    "long_gap_percent_range": [
+     26.9,
+     42.9
+    ],
+    "typed_first_percent": 24.5,
+    "typed_first_percent_range": [
+     19.8,
+     29.8
+    ],
+    "runs_to_shuffled": 0.699,
+    "runs_to_shuffled_range": [
+     0.678,
+     0.714
+    ],
+    "local_percent": 18.367,
+    "local_percent_range": [
+     16.5,
+     22.1
+    ],
+    "median_span_share": 0.231,
+    "median_span_share_range": [
+     0.141,
+     0.381
+    ],
+    "elements": 101.333,
+    "elements_range": [
+     91,
+     109
+    ]
+   },
+   "whole": {
+    "long_range_percent": 50.0,
+    "long_gap_percent": 32.4,
+    "typed_first_percent": 25.6,
+    "runs_to_shuffled": 0.675,
+    "local_percent": 18.9,
+    "median_span_share": 0.249,
+    "elements": 238,
+    "words": 304296
+   }
+  },
+  "josephus": {
+   "label": "The Wars of the Jews (Josephus, tr. Whiston)",
+   "group": "chronicle",
+   "year": 1737,
+   "source": "Project Gutenberg #2850",
+   "words": 233983,
+   "units": 3009,
+   "ocr_rate": 0.73,
+   "lines_kept": 21121,
+   "window": {
+    "windows": 6,
+    "long_range_percent": 64.367,
+    "long_range_percent_range": [
+     57.0,
+     74.3
+    ],
+    "long_gap_percent": 39.967,
+    "long_gap_percent_range": [
+     29.8,
+     51.5
+    ],
+    "typed_first_percent": 54.083,
+    "typed_first_percent_range": [
+     47.1,
+     60.9
+    ],
+    "runs_to_shuffled": 0.814,
+    "runs_to_shuffled_range": [
+     0.73,
+     0.899
+    ],
+    "local_percent": 14.967,
+    "local_percent_range": [
+     6.8,
+     20.2
+    ],
+    "median_span_share": 0.473,
+    "median_span_share_range": [
+     0.364,
+     0.67
+    ],
+    "elements": 87.167,
+    "elements_range": [
+     46,
+     122
+    ]
+   },
+   "long_window": {
+    "windows": 2,
+    "long_range_percent": 72.5,
+    "long_range_percent_range": [
+     72.5,
+     72.5
+    ],
+    "long_gap_percent": 49.7,
+    "long_gap_percent_range": [
+     49.4,
+     50.0
+    ],
+    "typed_first_percent": 53.4,
+    "typed_first_percent_range": [
+     52.5,
+     54.3
+    ],
+    "runs_to_shuffled": 0.817,
+    "runs_to_shuffled_range": [
+     0.815,
+     0.82
+    ],
+    "local_percent": 5.8,
+    "local_percent_range": [
+     3.1,
+     8.5
+    ],
+    "median_span_share": 0.5,
+    "median_span_share_range": [
+     0.449,
+     0.551
+    ],
+    "elements": 209,
+    "elements_range": [
+     160,
+     258
+    ]
+   },
+   "whole": {
+    "long_range_percent": 65.2,
+    "long_gap_percent": 40.4,
+    "typed_first_percent": 53.7,
+    "runs_to_shuffled": 0.784,
+    "local_percent": 5.9,
+    "median_span_share": 0.434,
+    "elements": 376,
+    "words": 233983
+   }
+  },
+  "chronicles": {
+   "label": "1 Chronicles to Esther (KJV)",
+   "group": "chronicle",
+   "year": 1611,
+   "source": "Project Gutenberg #10",
+   "words": 70200,
+   "units": 1249,
+   "ocr_rate": 1.41,
+   "window": {
+    "windows": 2,
+    "long_range_percent": 66.95,
+    "long_range_percent_range": [
+     63.5,
+     70.4
+    ],
+    "long_gap_percent": 43.65,
+    "long_gap_percent_range": [
+     39.8,
+     47.5
+    ],
+    "typed_first_percent": 83.3,
+    "typed_first_percent_range": [
+     81.9,
+     84.7
+    ],
+    "runs_to_shuffled": 0.815,
+    "runs_to_shuffled_range": [
+     0.79,
+     0.84
+    ],
+    "local_percent": 12.45,
+    "local_percent_range": [
+     12.1,
+     12.8
+    ],
+    "median_span_share": 0.389,
+    "median_span_share_range": [
+     0.375,
+     0.403
+    ],
+    "elements": 239,
+    "elements_range": [
+     196,
+     282
+    ]
+   },
+   "long_window": {
+    "windows": 0
+   },
+   "whole": {
+    "long_range_percent": 61.6,
+    "long_gap_percent": 48.0,
+    "typed_first_percent": 81.8,
+    "runs_to_shuffled": 0.828,
+    "local_percent": 9.6,
+    "median_span_share": 0.462,
+    "elements": 450,
+    "words": 70200
+   }
+  },
+  "davis": {
+   "label": "The Principles of Nature (A. J. Davis, dictated)",
+   "group": "chronicle",
+   "year": 1847,
+   "source": "Internet Archive OCR, 1847 edition",
+   "words": 321007,
+   "units": 5577,
+   "ocr_rate": 3.48,
+   "lines_kept": 36755,
+   "window": {
+    "windows": 4,
+    "long_range_percent": 57.85,
+    "long_range_percent_range": [
+     50.0,
+     66.7
+    ],
+    "long_gap_percent": 34.275,
+    "long_gap_percent_range": [
+     25.6,
+     41.7
+    ],
+    "typed_first_percent": 24.45,
+    "typed_first_percent_range": [
+     17.9,
+     31.9
+    ],
+    "runs_to_shuffled": 0.754,
+    "runs_to_shuffled_range": [
+     0.634,
+     0.843
+    ],
+    "local_percent": 18.175,
+    "local_percent_range": [
+     2.6,
+     27.0
+    ],
+    "median_span_share": 0.316,
+    "median_span_share_range": [
+     0.264,
+     0.389
+    ],
+    "elements": 49.25,
+    "elements_range": [
+     12,
+     74
+    ]
+   },
+   "long_window": {
+    "windows": 3,
+    "long_range_percent": 50.033,
+    "long_range_percent_range": [
+     33.8,
+     59.2
+    ],
+    "long_gap_percent": 31.3,
+    "long_gap_percent_range": [
+     15.4,
+     57.1
+    ],
+    "typed_first_percent": 22.0,
+    "typed_first_percent_range": [
+     12.2,
+     32.4
+    ],
+    "runs_to_shuffled": 0.706,
+    "runs_to_shuffled_range": [
+     0.588,
+     0.778
+    ],
+    "local_percent": 13.933,
+    "local_percent_range": [
+     2.0,
+     21.4
+    ],
+    "median_span_share": 0.388,
+    "median_span_share_range": [
+     0.188,
+     0.656
+    ],
+    "elements": 66.333,
+    "elements_range": [
+     14,
+     136
+    ]
+   },
+   "whole": {
+    "long_range_percent": 34.3,
+    "long_gap_percent": 21.3,
+    "typed_first_percent": 29.8,
+    "runs_to_shuffled": 0.741,
+    "local_percent": 9.6,
+    "median_span_share": 0.172,
+    "elements": 178,
+    "words": 321007
+   }
+  }
+ },
+ "ranks_40k": {
+  "long_range_percent": {
+   "rank": 9,
+   "n": 16,
+   "bom": 64.5,
+   "others_min": 48.363,
+   "others_max": 84.225,
+   "others_median": 65.783,
+   "within_range": true
+  },
+  "long_gap_percent": {
+   "rank": 10,
+   "n": 16,
+   "bom": 39.171,
+   "others_min": 12.8,
+   "others_max": 50.875,
+   "others_median": 40.15,
+   "within_range": true
+  },
+  "typed_first_percent": {
+   "rank": 3,
+   "n": 16,
+   "bom": 80.657,
+   "others_min": 21.812,
+   "others_max": 85.938,
+   "others_median": 32.1,
+   "within_range": true
+  },
+  "runs_to_shuffled": {
+   "rank": 13,
+   "n": 16,
+   "bom": 0.751,
+   "others_min": 0.61,
+   "others_max": 0.871,
+   "others_median": 0.799,
+   "within_range": true
+  }
+ },
+ "by_group_40k": {
+  "scripture": {
+   "long_range_percent": 57.35,
+   "long_gap_percent": 28.238,
+   "typed_first_percent": 52.575,
+   "runs_to_shuffled": 0.751,
+   "texts": 4
+  },
+  "novel": {
+   "long_range_percent": 72.394,
+   "long_gap_percent": 42.319,
+   "typed_first_percent": 28.391,
+   "runs_to_shuffled": 0.796,
+   "texts": 7
+  },
+  "chronicle": {
+   "long_range_percent": 63.056,
+   "long_gap_percent": 39.297,
+   "typed_first_percent": 53.944,
+   "runs_to_shuffled": 0.794,
+   "texts": 3
+  }
+ },
+ "bom_verse_windows": {
+  "windows": 7,
+  "long_range_percent": 63.714,
+  "long_range_percent_range": [
+   41.9,
+   79.4
+  ],
+  "long_gap_percent": 38.957,
+  "long_gap_percent_range": [
+   20.9,
+   61.8
+  ],
+  "typed_first_percent": 80.329,
+  "typed_first_percent_range": [
+   69.8,
+   91.5
+  ],
+  "runs_to_shuffled": 0.756,
+  "runs_to_shuffled_range": [
+   0.712,
+   0.833
+  ],
+  "local_percent": 17.271,
+  "local_percent_range": [
+   5.9,
+   31.9
+  ],
+  "median_span_share": 0.404,
+  "median_span_share_range": [
+   0.173,
+   0.704
+  ],
+  "elements": 42.429,
+  "elements_range": [
+   26,
+   67
+  ]
+ },
+ "bible_verse_windows": {
+  "windows": 8,
+  "long_range_percent": 57.375,
+  "long_range_percent_range": [
+   39.9,
+   81.7
+  ],
+  "long_gap_percent": 29.625,
+  "long_gap_percent_range": [
+   13.3,
+   42.3
+  ],
+  "typed_first_percent": 84.263,
+  "typed_first_percent_range": [
+   73.1,
+   98.3
+  ],
+  "runs_to_shuffled": 0.783,
+  "runs_to_shuffled_range": [
+   0.735,
+   0.818
+  ],
+  "local_percent": 20.988,
+  "local_percent_range": [
+   8.3,
+   36.2
+  ],
+  "median_span_share": 0.283,
+  "median_span_share_range": [
+   0.126,
+   0.457
+  ],
+  "elements": 108.375,
+  "elements_range": [
+   52,
+   159
+  ]
+ },
+ "bom_verse_window_rows": [
+  {
+   "covers": "1 Nephi 1:1 to 2 Nephi 9:23",
+   "long_range_percent": 79.4,
+   "long_gap_percent": 61.8,
+   "typed_first_percent": 70.6,
+   "runs_to_shuffled": 0.792,
+   "elements": 34
+  },
+  {
+   "covers": "2 Nephi 13:23 to Mosiah 5:2",
+   "long_range_percent": 41.9,
+   "long_gap_percent": 20.9,
+   "typed_first_percent": 69.8,
+   "runs_to_shuffled": 0.719,
+   "elements": 43
+  },
+  {
+   "covers": "Mosiah 9:5 to Alma 10:23",
+   "long_range_percent": 68.6,
+   "long_gap_percent": 40.0,
+   "typed_first_percent": 77.1,
+   "runs_to_shuffled": 0.757,
+   "elements": 35
+  },
+  {
+   "covers": "Alma 13:2 to Alma 40:5",
+   "long_range_percent": 68.9,
+   "long_gap_percent": 33.3,
+   "typed_first_percent": 84.4,
+   "runs_to_shuffled": 0.712,
+   "elements": 45
+  },
+  {
+   "covers": "Alma 43:21 to Helaman 5:27",
+   "long_range_percent": 55.3,
+   "long_gap_percent": 31.9,
+   "typed_first_percent": 91.5,
+   "runs_to_shuffled": 0.757,
+   "elements": 47
+  },
+  {
+   "covers": "Helaman 7:26 to 3 Nephi 24:8",
+   "long_range_percent": 69.2,
+   "long_gap_percent": 38.5,
+   "typed_first_percent": 80.8,
+   "runs_to_shuffled": 0.721,
+   "elements": 26
+  },
+  {
+   "covers": "3 Nephi 28:34 to Moroni 10:34",
+   "long_range_percent": 62.7,
+   "long_gap_percent": 46.3,
+   "typed_first_percent": 88.1,
+   "runs_to_shuffled": 0.833,
+   "elements": 67
+  }
+ ],
+ "nearest_40k": [
+  {
+   "text": "bible",
+   "distance": 1.11
+  },
+  {
+   "text": "chronicles",
+   "distance": 1.13
+  },
+  {
+   "text": "josephus",
+   "distance": 1.56
+  },
+  {
+   "text": "knickerbocker",
+   "distance": 2.17
+  },
+  {
+   "text": "late_war",
+   "distance": 2.21
+  },
+  {
+   "text": "eri",
+   "distance": 2.22
+  },
+  {
+   "text": "midlothian",
+   "distance": 2.36
+  },
+  {
+   "text": "ivanhoe",
+   "distance": 2.47
+  },
+  {
+   "text": "davis",
+   "distance": 2.67
+  },
+  {
+   "text": "mohicans",
+   "distance": 2.96
+  },
+  {
+   "text": "waverley",
+   "distance": 2.99
+  },
+  {
+   "text": "pioneers",
+   "distance": 3.16
+  },
+  {
+   "text": "pickwick",
+   "distance": 3.49
+  },
+  {
+   "text": "emma",
+   "distance": 3.51
+  },
+  {
+   "text": "spalding",
+   "distance": 4.12
+  }
+ ],
+ "nearest_40k_without_first_mention": [
+  {
+   "text": "midlothian",
+   "distance": 0.61
+  },
+  {
+   "text": "davis",
+   "distance": 0.8
+  },
+  {
+   "text": "knickerbocker",
+   "distance": 0.94
+  },
+  {
+   "text": "josephus",
+   "distance": 0.98
+  },
+  {
+   "text": "ivanhoe",
+   "distance": 1.07
+  },
+  {
+   "text": "bible",
+   "distance": 1.09
+  },
+  {
+   "text": "chronicles",
+   "distance": 1.12
+  },
+  {
+   "text": "waverley",
+   "distance": 1.93
+  },
+  {
+   "text": "late_war",
+   "distance": 1.95
+  },
+  {
+   "text": "mohicans",
+   "distance": 1.99
+  },
+  {
+   "text": "pioneers",
+   "distance": 2.13
+  },
+  {
+   "text": "eri",
+   "distance": 2.18
+  },
+  {
+   "text": "pickwick",
+   "distance": 2.26
+  },
+  {
+   "text": "emma",
+   "distance": 2.37
+  },
+  {
+   "text": "spalding",
+   "distance": 3.79
+  }
+ ],
+ "max_ocr_rate": 5.47,
+ "max_clean_rate": 3.19
+}
