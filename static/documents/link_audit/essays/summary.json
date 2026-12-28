@@ -3,9 +3,8 @@
  "urls": 1020,
  "pages": 74,
  "live": {
-  "ok": 1136,
-  "refused": 119,
-  "broken": 2
+  "ok": 1137,
+  "refused": 120
  },
  "quote": {
   "none": 1121,
@@ -21,8 +20,8 @@
   "partial": 1
  },
  "archived": {
-  "no": 534,
-  "exempt": 231,
-  "yes": 492
+  "no": 312,
+  "exempt": 232,
+  "yes": 713
  }
 }

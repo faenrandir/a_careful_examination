@@ -50,7 +50,7 @@ reviewed = "2026-12-26"
 [[page]]
 slug = "methods"
 file = "bom_challenge_questions/methods.md"
-body_sha256 = "8d88b50f8c1d4bceb3ac8acaa5cb6cdc827c9a7f36ad55bffbad6c77374dc91b"
+body_sha256 = "38a092c75593040e5ae471c889f1da852dca9046e96b2658490982fb78b327e2"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 

@@ -315,5 +315,5 @@ The survey passes §V.49–§V.56; §V.50 allows back matter (D-backmatter-a). H
 **Status:** done
 **Refs:** T30
 
-T30 applied to the 74 linked essays (`LINK_AUDIT_SCOPE=essays`): 11 fixes, 121 dead links
+T30 applied to the 74 linked essays (`LINK_AUDIT_SCOPE=essays`): 11 fixes, 122 dead links
 repointed or unlinked.
