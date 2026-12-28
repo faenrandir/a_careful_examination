@@ -50,7 +50,7 @@ reviewed = "2026-12-26"
 [[page]]
 slug = "methods"
 file = "bom_challenge_questions/methods.md"
-body_sha256 = "b6c94c666319ee976d7adc306ca84fa5a25549dd2a815cd06210f5e75a7373d8"
+body_sha256 = "b375ba4455654e6ee3747357f9aed14fffe7e418d4011d000d81573e5598c17e"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -417,7 +417,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 7
-body_sha256 = "03564438e17cc8fbe02c7e89764f0afb123b3ad921a7cc05ef78087f153cf34e"
+body_sha256 = "2657bae6e3e95bfe14e86c3c115ac53181bf3f667ebaf5fe78d9e7016a419fab"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -460,6 +460,11 @@ evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/5?lan
 summary = "The silence fits a replacement account written after the loss of the 116 pages."
 origin = "ai-analysis"
 evidence = "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/10?lang=eng&id=p38-p45#p38"
+
+[[answer.point]]
+summary = "In the threading of its names the book is nearest the biblical chronicles and Josephus among fifteen texts."
+origin = "ai-analysis"
+evidence = "/book-of-mormon-threading-compared-with-books-of-its-era/"
 
 [[answer]]
 q = 8
@@ -1659,7 +1664,7 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 34
-body_sha256 = "b0b21f851b70560c78c71024463bfe55d049bed33b8867a99a83b56912c961b6"
+body_sha256 = "0ebc9009913cfb43664d9e7972bb78055fed066cbd74af5b3b9017782eddb117"
 estimated = "2026-12-27"
 reviewed = "2026-12-26"
 
@@ -1707,6 +1712,11 @@ evidence = "#believing-arguments-and-replies"
 summary = "The book's names resemble Egyptian names no more often than Oahspe's invented names or generated names."
 origin = "ai-analysis"
 evidence = "/base-rates-for-book-of-mormon-name-coincidences/#egyptian-names"
+
+[[answer.point]]
+summary = "The Onomasticon's own entries favor a Jaredite source for Korihor, leave Pahoran's first element unexplained, and note Nephi in the KJV Apocrypha."
+origin = "ai-source"
+evidence = "https://onoma.lib.byu.edu/index.php/KORIHOR"
 
 [[answer]]
 q = 35

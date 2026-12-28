@@ -327,3 +327,11 @@ repointed or unlinked.
 (imitation scripture, novels, chronicles, Davis's dictated revelation). Inside the range on every
 measure; cited from questions 16, 22 and 25.
 
+### T35 — Check each answer against its strongest believing reply
+
+**Status:** done
+**Refs:** T25
+
+`static/documents/new_bom_challenge/steelman.csv` records, for all 50 answers, the strongest
+Latter-day Saint reply and whether the answer engages it. Q7 and Q34 gained replies; Q44 waits on T37.
+
