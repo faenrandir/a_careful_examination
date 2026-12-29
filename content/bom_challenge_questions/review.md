@@ -168,6 +168,37 @@ After the revisions of 28 December 2026 (the strongest-reply audit, which change
 
 Pooled, the round's median equals the site's rating for 24 answers and falls below it for 26, and it is lower than the phase 3 median for 27. That comparison mixes two panels. Nemotron 3.5 Super VL, which replaced the phase 3 Nemotron and GLM, rated 80% of its answers adequate and almost none strong, so it pulls every strong answer's pooled median down by itself. The comparison that holds the referee fixed is Opus against its own phase 3 ratings: its median is unchanged for 35 answers, higher for 7 (questions 2, 3, 7, 11, 12, 14, and 47, including two of the four answers revised in this round), and lower for 8 (questions 6, 17, 19, 26, 30, 35, 38, and 50), and its mean rating over all answers is 3.56 against 3.55 in phase 3. Question 50 is a placeholder awaiting the author's answer, so its lower rating is expected. The other seven answers whose Opus median fell are candidates for revision under the rule above.
 
+### Recheck of the seven revised answers
+
+The seven answers whose Opus median fell in `recheck7` (questions 6, 17, 19, 26, 30, 35, and 38) were revised from that round's flags: claims the referees found unsupported were corrected or sourced, conjectures were labelled as such, and the strongest believing replies they named were added with answers. An eighth round, `recheck8`, then reran the five batches that hold them (batches 2, 4, 6, 7, and 8, questions 6 to 10, 16 to 20, and 26 to 40) with the same prompts, models, and repeats as `recheck7`: 60 runs, 12 for each of 25 answers.
+
+<!-- BEGIN table:recheck8 -->
+
+| Question | Site | Phase 3 median | Recheck8 median | Opus 5.5 | Nemotron 3.5 Super VL | Runs |
+|---|---|---|---|---|---|---|
+| 7 | strong | between | adequate | strong | adequate | 12 |
+| 10 | strong | strong | between | strong | adequate | 12 |
+| 16 | strong | strong | adequate | adequate | adequate | 12 |
+| 17 | strong | strong | adequate | adequate | adequate | 12 |
+| 18 | adequate | partial | between | partial | adequate | 12 |
+| 19 | strong | strong | adequate | adequate | adequate | 12 |
+| 27 | strong | strong | adequate | strong | adequate | 12 |
+| 29 | strong | strong | adequate | strong | adequate | 12 |
+| 30 | strong | strong | adequate | adequate | adequate | 12 |
+| 32 | strong | strong | adequate | strong | adequate | 12 |
+| 34 | strong | between | between | strong | adequate | 12 |
+| 37 | adequate | adequate | partial | partial | partial | 12 |
+| 38 | strong | strong | adequate | adequate | adequate | 12 |
+| 39 | strong | strong | between | strong | adequate | 12 |
+
+<!-- END table:recheck8 -->
+
+*Table 4. The answers whose pooled median in `recheck8` differs from the site's rating or from the phase 3 median, on the scale of Table 3.*
+
+The revisions did not raise Opus's ratings. Against its own `recheck7` ratings, Opus's median rose for questions 6 and 35, both revised, and 34, which was not; it fell for questions 30 and 38, both revised; and it was unchanged for the other 20. Summed over Opus's six runs of each answer (strong = 4, adequate = 3, partial = 2), the seven revised answers changed by +2 (question 6), −1 (17), 0 (19), −1 (26), −3 (30), +1 (35), and −3 (38). The 18 answers in the same batches that were not revised changed by between −2 and +3, and 6 of them changed at all, so every change in the revised answers lies within the variation between two rounds of the same text. Opus's mean over the 25 answers was 3.34 in `recheck7` and 3.30 in `recheck8`, against 3.43 in phase 3.
+
+The referees' reasons for withholding "strong" from questions 30 and 38 point to the evidence, not to the wording. For question 30 they judged that the route's one specific element, the eastward turn at Nahom, belongs to question 35 and caps question 30 at adequate until that is weighed. For question 38 they asked for two measurements the answer says have not been made: how often the if-and construction occurs in Smith's other dictated texts or in English of the period, and how often Biblical Hebrew conditionals take *and* before the result clause.
+
 ## 4. Conclusions
 
 * **Agreement.** On the revised answers the panel's median equalled the site's rating on 46 of the fifty questions. Where the panel and the site differ, the panel more often rates lower: its mean score was 0.20 points below the site's in phase 1 and 0.12 below in phase 3.
@@ -221,7 +252,7 @@ Phase 3 measured the answers as frozen on 22 December 2026. The following change
 bash analysis/challenge_review/all.sh
 ```
 
-`all.sh` runs `aggregate.py` for every round and then `summarize.py`, with `uv run` in the analysis's own environment (`analysis/challenge_review/pyproject.toml` and `uv.lock`), and copies the generated tables into this page. It recomputes every table, figure, and statistic from the recorded replies. The referee runs themselves are the step that calls language models; each round's folder records their prompts' hashes, and the figures of the phase 1 round and of each recheck round are published beside its results ([phase 1](/documents/challenge_review/phase1/fig_ratings.svg), [`recheck1`](/documents/challenge_review/recheck1/fig_ratings.svg), [`recheck2`](/documents/challenge_review/recheck2/fig_ratings.svg), [`recheck3`](/documents/challenge_review/recheck3/fig_ratings.svg), [`recheck4`](/documents/challenge_review/recheck4/fig_ratings.svg), [`recheck5`](/documents/challenge_review/recheck5/fig_ratings.svg), [`recheck6`](/documents/challenge_review/recheck6/fig_ratings.svg), [`recheck7`](/documents/challenge_review/recheck7/fig_ratings.svg)).
+`all.sh` runs `aggregate.py` for every round and then `summarize.py`, with `uv run` in the analysis's own environment (`analysis/challenge_review/pyproject.toml` and `uv.lock`), and copies the generated tables into this page. It recomputes every table, figure, and statistic from the recorded replies. The referee runs themselves are the step that calls language models; each round's folder records their prompts' hashes, and the figures of the phase 1 round and of each recheck round are published beside its results ([phase 1](/documents/challenge_review/phase1/fig_ratings.svg), [`recheck1`](/documents/challenge_review/recheck1/fig_ratings.svg), [`recheck2`](/documents/challenge_review/recheck2/fig_ratings.svg), [`recheck3`](/documents/challenge_review/recheck3/fig_ratings.svg), [`recheck4`](/documents/challenge_review/recheck4/fig_ratings.svg), [`recheck5`](/documents/challenge_review/recheck5/fig_ratings.svg), [`recheck6`](/documents/challenge_review/recheck6/fig_ratings.svg), [`recheck7`](/documents/challenge_review/recheck7/fig_ratings.svg), [`recheck8`](/documents/challenge_review/recheck8/fig_ratings.svg)).
 
 The review costs nothing to rerun. Every prompt is published, with its SHA-256 in [`phase3/prompts.sha256`](/documents/challenge_review/phase3/prompts.sha256). To rerun one batch without code, open a new chat in any model with memory, custom instructions, and web search turned off, paste one prompt as the only message, and save the reply. The script `check.py` in the [code folder](https://github.com/faenrandir/a_careful_examination/tree/main/analysis/challenge_review) validates a reply, and `aggregate.py` computes the tables from a folder of replies. The protocol gives the exact command used for each model.
 

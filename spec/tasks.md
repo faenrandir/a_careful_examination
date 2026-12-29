@@ -341,7 +341,9 @@ Latter-day Saint reply and whether the answer engages it. Q7 and Q34 gained repl
 **Refs:** T25, T35, T37
 
 `recheck7` reran all ten batches (Opus 5.5 and Nemotron 3.5 Super VL, 120 runs). Opus's median
-fell for questions 6, 17, 19, 26, 30, 35, 38 and 50 (a placeholder); those await revision.
+fell for questions 6, 17, 19, 26, 30, 35, 38 and 50 (a placeholder). The seven were revised
+(`cecbcec75`) and `recheck8` reran their five batches (60 runs): no change exceeded the variation
+between rounds of unchanged answers.
 
 ### T37 — Catalogue the Book of Mormon's theology against the literature before 1830
 

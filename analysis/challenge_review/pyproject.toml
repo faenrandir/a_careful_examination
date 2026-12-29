@@ -12,4 +12,4 @@ exclude-newer = "2026-11-01T00:00:00Z"
 [tool.site]
 page = "content/bom_challenge_questions/review.md"
 results = "static/documents/challenge_review"
-stats = ["summary.json", "phase1/stats.json", "phase3/stats.json", "recheck1/stats.json", "recheck2/stats.json", "recheck3/stats.json", "recheck4/stats.json", "recheck5/stats.json", "recheck6/stats.json", "recheck7/stats.json"]
+stats = ["summary.json", "phase1/stats.json", "phase3/stats.json", "recheck1/stats.json", "recheck2/stats.json", "recheck3/stats.json", "recheck4/stats.json", "recheck5/stats.json", "recheck6/stats.json", "recheck7/stats.json", "recheck8/stats.json"]

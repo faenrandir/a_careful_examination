@@ -261,5 +261,76 @@
   "opus_mean_phase3": 3.55,
   "opus_mean_recheck7": 3.56,
   "nemosuper_adequate_share": 0.8
+ },
+ "recheck8": {
+  "runs_by_model": {
+   "nemosuper": 30,
+   "opus": 30
+  },
+  "questions": 25,
+  "median_equal_site": 11,
+  "median_below_site": 14,
+  "median_above_site": 0,
+  "vs_phase3_same": 12,
+  "vs_phase3_lower": 12,
+  "vs_phase3_higher": 1,
+  "opus_vs_phase3": {
+   "same": 18,
+   "lower": 5,
+   "higher": 2
+  },
+  "opus_lower_questions": [
+   17,
+   19,
+   26,
+   30,
+   38
+  ],
+  "opus_higher_questions": [
+   7,
+   34
+  ],
+  "opus_mean_phase3": 3.43,
+  "opus_mean_recheck8": 3.3,
+  "nemosuper_adequate_share": 0.82,
+  "revised_questions": [
+   6,
+   17,
+   19,
+   26,
+   30,
+   35,
+   38
+  ],
+  "opus_score_change_revised": {
+   "6": 2,
+   "17": -1,
+   "19": 0,
+   "26": -1,
+   "30": -3,
+   "35": 1,
+   "38": -3
+  },
+  "opus_score_change_unchanged_range": [
+   -2,
+   3
+  ],
+  "opus_score_change_unchanged_nonzero": 6,
+  "opus_score_change_unchanged_count": 18,
+  "opus_mean_recheck7_same_questions": 3.34,
+  "opus_vs_recheck7": {
+   "same": 20,
+   "lower": 2,
+   "higher": 3
+  },
+  "opus_lower_than_recheck7": [
+   30,
+   38
+  ],
+  "opus_higher_than_recheck7": [
+   6,
+   34,
+   35
+  ]
  }
 }

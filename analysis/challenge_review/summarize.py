@@ -11,6 +11,8 @@ tables/triage.md             phase 3 flags by kind, with the verdicts of their t
 tables/recheck_q18.md        Opus 5.5's ratings of question 18 in phase 3 and each recheck round.
 tables/recheck7.md           the answers whose median rating in recheck7 (all 50, after the
                              2026-12-28 revisions) differs from the site's rating or from phase 3.
+tables/recheck8.md           the same for recheck8 (batches 2, 4, 6, 7, 8, after the revisions
+                             of the seven answers whose Opus median fell in recheck7).
 outputs.sha256               the hash of every output.
 
 The triage verdicts are judgments recorded by hand in the triage files; this script only counts
@@ -139,14 +141,20 @@ def table_q18(rows: list[dict]) -> str:
     return "\n".join(lines)
 
 
-def recheck7_summary() -> tuple[dict, str]:
-    """Each answer's median in recheck7, by model and pooled, against the site and phase 3."""
-    site = aggregate.site_ratings("recheck7")
+# The answers revised between a recheck round and the round before it, from the commit that
+# revised them (cecbcec75, for recheck8).
+REVISED_BEFORE = {"recheck8": [6, 17, 19, 26, 30, 35, 38]}
+
+
+def recheck_summary(rnd: str, prev: str | None = None) -> tuple[dict, str]:
+    """Each answer's median in a full recheck round, by model and pooled, against the site and
+    phase 3; with prev, Opus's median is also compared with its median in that earlier round."""
+    site = aggregate.site_ratings(rnd)
     res3 = {int(r["question"]): r for r in read_csv(OUT / "phase3" / "results.csv")}
-    runs = aggregate.load("recheck7")
+    runs = aggregate.load(rnd)
     rows, counts = [], Counter()
     for n in sorted(site):
-        rs = ratings("recheck7", n)
+        rs = ratings(rnd, n)
         if not rs:
             continue
         pooled = statistics.median(SCORE[x["rating"]] for x in rs)
@@ -161,16 +169,22 @@ def recheck7_summary() -> tuple[dict, str]:
                         + " | ".join(median_label(by.get(m, 0)) if m in by else "—" for m in ("opus", "nemosuper"))
                         + f" | {len(rs)} |")
     opus = {"same": [], "lower": [], "higher": []}
+    prev_cmp = {"same": [], "lower": [], "higher": []}
     o3, o7 = [], []
     for n in sorted(site):
         a = [SCORE[x["rating"]] for x in ratings("phase3", n) if x["model"] == "opus"]
-        b = [SCORE[x["rating"]] for x in ratings("recheck7", n) if x["model"] == "opus"]
+        b = [SCORE[x["rating"]] for x in ratings(rnd, n) if x["model"] == "opus"]
         if not a or not b:
             continue
         o3 += a
         o7 += b
         ma, mb = statistics.median(a), statistics.median(b)
         opus["same" if ma == mb else ("lower" if mb < ma else "higher")].append(n)
+        if prev:
+            c = [SCORE[x["rating"]] for x in ratings(prev, n) if x["model"] == "opus"]
+            if c:
+                mc = statistics.median(c)
+                prev_cmp["same" if mc == mb else ("lower" if mb < mc else "higher")].append(n)
     summ = {"runs_by_model": dict(sorted(Counter(r["model"] for r in runs).items())),
             "questions": sum(counts[k] for k in ("equal", "below", "above")),
             "median_equal_site": counts["equal"], "median_below_site": counts["below"],
@@ -178,10 +192,32 @@ def recheck7_summary() -> tuple[dict, str]:
             "vs_phase3_lower": counts["vs_phase3_lower"], "vs_phase3_higher": counts["vs_phase3_higher"],
             "opus_vs_phase3": {k: len(v) for k, v in opus.items()},
             "opus_lower_questions": opus["lower"], "opus_higher_questions": opus["higher"],
-            "opus_mean_phase3": round(statistics.mean(o3), 2), "opus_mean_recheck7": round(statistics.mean(o7), 2),
-            "nemosuper_adequate_share": round(sum(x["rating"] == "adequate" for n in site for x in ratings("recheck7", n)
-                                                  if x["model"] == "nemosuper") / max(1, sum(1 for n in site for x in ratings("recheck7", n) if x["model"] == "nemosuper")), 2)}
-    table = ("| Question | Site | Phase 3 median | Recheck7 median | Opus 5.5 | Nemotron 3.5 Super VL | Runs |\n"
+            "opus_mean_phase3": round(statistics.mean(o3), 2), f"opus_mean_{rnd}": round(statistics.mean(o7), 2),
+            "nemosuper_adequate_share": round(sum(x["rating"] == "adequate" for n in site for x in ratings(rnd, n)
+                                                  if x["model"] == "nemosuper") / max(1, sum(1 for n in site for x in ratings(rnd, n) if x["model"] == "nemosuper")), 2)}
+    if prev:
+        # Change in each answer's summed Opus score (six runs) since the earlier round, split into
+        # the answers revised between the rounds and those left unchanged, as a measure of the
+        # variation between repeats.
+        delta = {}
+        for n in sorted(site):
+            a = [SCORE[x["rating"]] for x in ratings(prev, n) if x["model"] == "opus"]
+            b = [SCORE[x["rating"]] for x in ratings(rnd, n) if x["model"] == "opus"]
+            if a and b:
+                delta[n] = sum(b) - sum(a)
+        rev = REVISED_BEFORE.get(rnd, [])
+        unchanged = [d for n, d in delta.items() if n not in rev]
+        summ["revised_questions"] = rev
+        summ["opus_score_change_revised"] = {str(n): delta[n] for n in rev if n in delta}
+        summ["opus_score_change_unchanged_range"] = [min(unchanged), max(unchanged)] if unchanged else []
+        summ["opus_score_change_unchanged_nonzero"] = sum(d != 0 for d in unchanged)
+        summ["opus_score_change_unchanged_count"] = len(unchanged)
+        summ[f"opus_mean_{prev}_same_questions"] = round(statistics.mean(
+            SCORE[x["rating"]] for n in delta for x in ratings(prev, n) if x["model"] == "opus"), 2)
+        summ[f"opus_vs_{prev}"] = {k: len(v) for k, v in prev_cmp.items()}
+        summ[f"opus_lower_than_{prev}"] = prev_cmp["lower"]
+        summ[f"opus_higher_than_{prev}"] = prev_cmp["higher"]
+    table = (f"| Question | Site | Phase 3 median | {rnd.capitalize()} median | Opus 5.5 | Nemotron 3.5 Super VL | Runs |\n"
              "|---|---|---|---|---|---|---|\n" + "\n".join(rows))
     return summ, table
 
@@ -238,11 +274,12 @@ def main() -> int:
         },
     }
     outs = ["summary.json", "tables/triage.md", "tables/recheck_q18.md"]
-    if (OUT / "recheck7" / "responses").exists():
-        summary["recheck7"], t7 = recheck7_summary()
-        (OUT / "tables").mkdir(exist_ok=True)
-        (OUT / "tables" / "recheck7.md").write_text(t7 + "\n", encoding="utf-8")
-        outs.append("tables/recheck7.md")
+    for rnd, prev in (("recheck7", None), ("recheck8", "recheck7")):
+        if (OUT / rnd / "responses").exists():
+            summary[rnd], tab = recheck_summary(rnd, prev)
+            (OUT / "tables").mkdir(exist_ok=True)
+            (OUT / "tables" / f"{rnd}.md").write_text(tab + "\n", encoding="utf-8")
+            outs.append(f"tables/{rnd}.md")
     (OUT / "summary.json").write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
     (OUT / "tables").mkdir(exist_ok=True)
     (OUT / "tables" / "triage.md").write_text(table_triage(tri) + "\n", encoding="utf-8")

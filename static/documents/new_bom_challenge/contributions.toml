@@ -92,7 +92,7 @@ reviewed = "2026-12-26"
 [[page]]
 slug = "review"
 file = "bom_challenge_questions/review.md"
-body_sha256 = "a808d29bbb609c3bf92fe7cd42f9fc0a0f6c95a85ba1d2d3a8583cedf396f182"
+body_sha256 = "6376c94b0a1e4f63315fd40be5a240917b2f8f07283eda876194e79faf1b0b0a"
 estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
