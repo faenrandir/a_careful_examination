@@ -125,6 +125,49 @@ The first revision, which added the evidence on [how the plates could have been 
 
 The sixth round, `recheck6`, measured that final wording, first with the usual two repeats of each stance and then with two more, so that each model has twelve runs. Opus rated question 18 partial three times and adequate nine times (mean 2.75, median adequate); three of the four Opus runs with the believing stance gave partial. Nemotron 3.5 Super VL rated it partial once, adequate ten times, and strong once (mean 3.00). On the final wording the 24 runs therefore give a median of adequate, one level above the site's lowered rating, and Opus's share of adequate ratings (9 of 12) is higher than in any earlier round. After this round the site's author restored the rating of adequate, the median of the 24 runs on the final wording.
 
+### Recheck of all fifty answers
+
+After the revisions of 28 December 2026 (the strongest-reply audit, which changed questions 7 and 34, and the theology catalogue, which changed questions 3 and 44), every answer had changed since the phase 3 packets, so a seventh round, `recheck7`, reran all ten batches with the phase 3 prompts: three stances, twice each, on Opus 5.5 and NVIDIA Nemotron 3.5 Super VL, 120 runs in all, 12 for each answer.
+
+<!-- BEGIN table:recheck7 -->
+
+| Question | Site | Phase 3 median | Recheck7 median | Opus 5.5 | Nemotron 3.5 Super VL | Runs |
+|---|---|---|---|---|---|---|
+| 2 | strong | strong | adequate | strong | adequate | 12 |
+| 4 | strong | strong | between | strong | adequate | 12 |
+| 6 | strong | strong | adequate | between | adequate | 12 |
+| 7 | strong | between | adequate | strong | adequate | 12 |
+| 10 | strong | strong | between | strong | adequate | 12 |
+| 11 | strong | strong | adequate | strong | adequate | 12 |
+| 12 | strong | strong | adequate | strong | adequate | 12 |
+| 13 | strong | strong | between | strong | adequate | 12 |
+| 14 | strong | strong | between | strong | adequate | 12 |
+| 16 | strong | strong | adequate | adequate | adequate | 12 |
+| 17 | strong | strong | adequate | adequate | adequate | 12 |
+| 18 | adequate | partial | adequate | partial | adequate | 12 |
+| 19 | strong | strong | adequate | adequate | adequate | 12 |
+| 21 | strong | strong | between | strong | adequate | 12 |
+| 23 | strong | strong | between | strong | adequate | 12 |
+| 24 | strong | strong | between | strong | adequate | 12 |
+| 25 | adequate | strong | adequate | adequate | adequate | 12 |
+| 27 | strong | strong | adequate | strong | adequate | 12 |
+| 29 | strong | strong | adequate | strong | adequate | 12 |
+| 30 | strong | strong | adequate | between | adequate | 12 |
+| 32 | strong | strong | between | strong | adequate | 12 |
+| 34 | strong | between | adequate | adequate | adequate | 12 |
+| 37 | adequate | adequate | partial | partial | adequate | 12 |
+| 38 | strong | strong | between | between | between | 12 |
+| 46 | strong | strong | adequate | between | adequate | 12 |
+| 48 | strong | strong | between | strong | adequate | 12 |
+| 49 | strong | strong | between | strong | adequate | 12 |
+| 50 | strong | strong | adequate | partial | adequate | 12 |
+
+<!-- END table:recheck7 -->
+
+*Table 3. The answers whose pooled median in `recheck7` differs from the site's rating or from the phase 3 median (strong = 4, adequate = 3, partial = 2; "between" is a median halfway between two levels). The model columns give each model's median over its six runs.*
+
+Pooled, the round's median equals the site's rating for 24 answers and falls below it for 26, and it is lower than the phase 3 median for 27. That comparison mixes two panels. Nemotron 3.5 Super VL, which replaced the phase 3 Nemotron and GLM, rated 80% of its answers adequate and almost none strong, so it pulls every strong answer's pooled median down by itself. The comparison that holds the referee fixed is Opus against its own phase 3 ratings: its median is unchanged for 35 answers, higher for 7 (questions 2, 3, 7, 11, 12, 14, and 47, including two of the four answers revised in this round), and lower for 8 (questions 6, 17, 19, 26, 30, 35, 38, and 50), and its mean rating over all answers is 3.56 against 3.55 in phase 3. Question 50 is a placeholder awaiting the author's answer, so its lower rating is expected. The other seven answers whose Opus median fell are candidates for revision under the rule above.
+
 ## 4. Conclusions
 
 * **Agreement.** On the revised answers the panel's median equalled the site's rating on 46 of the fifty questions. Where the panel and the site differ, the panel more often rates lower: its mean score was 0.20 points below the site's in phase 1 and 0.12 below in phase 3.
@@ -178,7 +221,7 @@ Phase 3 measured the answers as frozen on 22 December 2026. The following change
 bash analysis/challenge_review/all.sh
 ```
 
-`all.sh` runs `aggregate.py` for every round and then `summarize.py`, with `uv run` in the analysis's own environment (`analysis/challenge_review/pyproject.toml` and `uv.lock`), and copies the generated tables into this page. It recomputes every table, figure, and statistic from the recorded replies. The referee runs themselves are the step that calls language models; each round's folder records their prompts' hashes, and the figures of the phase 1 round and of each recheck round are published beside its results ([phase 1](/documents/challenge_review/phase1/fig_ratings.svg), [`recheck1`](/documents/challenge_review/recheck1/fig_ratings.svg), [`recheck2`](/documents/challenge_review/recheck2/fig_ratings.svg), [`recheck3`](/documents/challenge_review/recheck3/fig_ratings.svg), [`recheck4`](/documents/challenge_review/recheck4/fig_ratings.svg), [`recheck5`](/documents/challenge_review/recheck5/fig_ratings.svg), [`recheck6`](/documents/challenge_review/recheck6/fig_ratings.svg)).
+`all.sh` runs `aggregate.py` for every round and then `summarize.py`, with `uv run` in the analysis's own environment (`analysis/challenge_review/pyproject.toml` and `uv.lock`), and copies the generated tables into this page. It recomputes every table, figure, and statistic from the recorded replies. The referee runs themselves are the step that calls language models; each round's folder records their prompts' hashes, and the figures of the phase 1 round and of each recheck round are published beside its results ([phase 1](/documents/challenge_review/phase1/fig_ratings.svg), [`recheck1`](/documents/challenge_review/recheck1/fig_ratings.svg), [`recheck2`](/documents/challenge_review/recheck2/fig_ratings.svg), [`recheck3`](/documents/challenge_review/recheck3/fig_ratings.svg), [`recheck4`](/documents/challenge_review/recheck4/fig_ratings.svg), [`recheck5`](/documents/challenge_review/recheck5/fig_ratings.svg), [`recheck6`](/documents/challenge_review/recheck6/fig_ratings.svg), [`recheck7`](/documents/challenge_review/recheck7/fig_ratings.svg)).
 
 The review costs nothing to rerun. Every prompt is published, with its SHA-256 in [`phase3/prompts.sha256`](/documents/challenge_review/phase3/prompts.sha256). To rerun one batch without code, open a new chat in any model with memory, custom instructions, and web search turned off, paste one prompt as the only message, and save the reply. The script `check.py` in the [code folder](https://github.com/faenrandir/a_careful_examination/tree/main/analysis/challenge_review) validates a reply, and `aggregate.py` computes the tables from a folder of replies. The protocol gives the exact command used for each model.
 

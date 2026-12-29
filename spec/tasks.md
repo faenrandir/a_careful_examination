@@ -335,6 +335,14 @@ measure; cited from questions 16, 22 and 25.
 `static/documents/new_bom_challenge/steelman.csv` records, for all 50 answers, the strongest
 Latter-day Saint reply and whether the answer engages it. Q7 and Q34 gained replies; Q44 links T37.
 
+### T36 — Rerun the blind panel on the revised answers
+
+**Status:** done
+**Refs:** T25, T35, T37
+
+`recheck7` reran all ten batches (Opus 5.5 and Nemotron 3.5 Super VL, 120 runs). Opus's median
+fell for questions 6, 17, 19, 26, 30, 35, 38 and 50 (a placeholder); those await revision.
+
 ### T37 — Catalogue the Book of Mormon's theology against the literature before 1830
 
 **Status:** done

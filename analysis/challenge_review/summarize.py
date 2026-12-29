@@ -9,6 +9,8 @@ hand-made triage files of phase 1 and phase 3. Writes:
 summary.json                 the counts the page quotes that no round's stats.json holds.
 tables/triage.md             phase 3 flags by kind, with the verdicts of their triage.
 tables/recheck_q18.md        Opus 5.5's ratings of question 18 in phase 3 and each recheck round.
+tables/recheck7.md           the answers whose median rating in recheck7 (all 50, after the
+                             2026-12-28 revisions) differs from the site's rating or from phase 3.
 outputs.sha256               the hash of every output.
 
 The triage verdicts are judgments recorded by hand in the triage files; this script only counts
@@ -137,6 +139,53 @@ def table_q18(rows: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def recheck7_summary() -> tuple[dict, str]:
+    """Each answer's median in recheck7, by model and pooled, against the site and phase 3."""
+    site = aggregate.site_ratings("recheck7")
+    res3 = {int(r["question"]): r for r in read_csv(OUT / "phase3" / "results.csv")}
+    runs = aggregate.load("recheck7")
+    rows, counts = [], Counter()
+    for n in sorted(site):
+        rs = ratings("recheck7", n)
+        if not rs:
+            continue
+        pooled = statistics.median(SCORE[x["rating"]] for x in rs)
+        by = {m: statistics.median(SCORE[x["rating"]] for x in rs if x["model"] == m)
+              for m in sorted({x["model"] for x in rs})}
+        ours, p3 = SCORE[site[n]["rating"]], float(res3[n]["median"])
+        rel = "equal" if pooled == ours else ("below" if pooled < ours else "above")
+        counts[rel] += 1
+        counts["vs_phase3_" + ("same" if pooled == p3 else ("lower" if pooled < p3 else "higher"))] += 1
+        if pooled != ours or pooled != p3:
+            rows.append(f"| {n} | {site[n]['rating']} | {median_label(p3)} | {median_label(pooled)} | "
+                        + " | ".join(median_label(by.get(m, 0)) if m in by else "—" for m in ("opus", "nemosuper"))
+                        + f" | {len(rs)} |")
+    opus = {"same": [], "lower": [], "higher": []}
+    o3, o7 = [], []
+    for n in sorted(site):
+        a = [SCORE[x["rating"]] for x in ratings("phase3", n) if x["model"] == "opus"]
+        b = [SCORE[x["rating"]] for x in ratings("recheck7", n) if x["model"] == "opus"]
+        if not a or not b:
+            continue
+        o3 += a
+        o7 += b
+        ma, mb = statistics.median(a), statistics.median(b)
+        opus["same" if ma == mb else ("lower" if mb < ma else "higher")].append(n)
+    summ = {"runs_by_model": dict(sorted(Counter(r["model"] for r in runs).items())),
+            "questions": sum(counts[k] for k in ("equal", "below", "above")),
+            "median_equal_site": counts["equal"], "median_below_site": counts["below"],
+            "median_above_site": counts["above"], "vs_phase3_same": counts["vs_phase3_same"],
+            "vs_phase3_lower": counts["vs_phase3_lower"], "vs_phase3_higher": counts["vs_phase3_higher"],
+            "opus_vs_phase3": {k: len(v) for k, v in opus.items()},
+            "opus_lower_questions": opus["lower"], "opus_higher_questions": opus["higher"],
+            "opus_mean_phase3": round(statistics.mean(o3), 2), "opus_mean_recheck7": round(statistics.mean(o7), 2),
+            "nemosuper_adequate_share": round(sum(x["rating"] == "adequate" for n in site for x in ratings("recheck7", n)
+                                                  if x["model"] == "nemosuper") / max(1, sum(1 for n in site for x in ratings("recheck7", n) if x["model"] == "nemosuper")), 2)}
+    table = ("| Question | Site | Phase 3 median | Recheck7 median | Opus 5.5 | Nemotron 3.5 Super VL | Runs |\n"
+             "|---|---|---|---|---|---|---|\n" + "\n".join(rows))
+    return summ, table
+
+
 def main() -> int:
     p1, p3 = (json.loads((OUT / p / "stats.json").read_text()) for p in ("phase1", "phase3"))
     s1, s3 = (aggregate.site_ratings(p) for p in ("phase1", "phase3"))
@@ -188,11 +237,16 @@ def main() -> int:
             "recheck6_opus_believing_runs": sum(x["model"] == "opus" and x["stance"] == "believing" for x in q18_r6),
         },
     }
+    outs = ["summary.json", "tables/triage.md", "tables/recheck_q18.md"]
+    if (OUT / "recheck7" / "responses").exists():
+        summary["recheck7"], t7 = recheck7_summary()
+        (OUT / "tables").mkdir(exist_ok=True)
+        (OUT / "tables" / "recheck7.md").write_text(t7 + "\n", encoding="utf-8")
+        outs.append("tables/recheck7.md")
     (OUT / "summary.json").write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
     (OUT / "tables").mkdir(exist_ok=True)
     (OUT / "tables" / "triage.md").write_text(table_triage(tri) + "\n", encoding="utf-8")
     (OUT / "tables" / "recheck_q18.md").write_text(table_q18(rounds) + "\n", encoding="utf-8")
-    outs = ["summary.json", "tables/triage.md", "tables/recheck_q18.md"]
     (OUT / "outputs.sha256").write_text("".join(
         f"{hashlib.sha256((OUT / o).read_bytes()).hexdigest()}  {o}\n" for o in outs), encoding="utf-8")
     print(f"wrote {len(outs)} outputs")

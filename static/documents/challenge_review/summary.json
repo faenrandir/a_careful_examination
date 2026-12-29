@@ -221,5 +221,45 @@
   },
   "recheck6_opus_believing_partial": 3,
   "recheck6_opus_believing_runs": 4
+ },
+ "recheck7": {
+  "runs_by_model": {
+   "nemosuper": 60,
+   "opus": 60
+  },
+  "questions": 50,
+  "median_equal_site": 24,
+  "median_below_site": 26,
+  "median_above_site": 0,
+  "vs_phase3_same": 22,
+  "vs_phase3_lower": 27,
+  "vs_phase3_higher": 1,
+  "opus_vs_phase3": {
+   "same": 35,
+   "lower": 8,
+   "higher": 7
+  },
+  "opus_lower_questions": [
+   6,
+   17,
+   19,
+   26,
+   30,
+   35,
+   38,
+   50
+  ],
+  "opus_higher_questions": [
+   2,
+   3,
+   7,
+   11,
+   12,
+   14,
+   47
+  ],
+  "opus_mean_phase3": 3.55,
+  "opus_mean_recheck7": 3.56,
+  "nemosuper_adequate_share": 0.8
  }
 }

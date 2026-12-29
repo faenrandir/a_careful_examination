@@ -1,3 +1,4 @@
 static/documents/coincidence_base_rates/geonames_tokens.tsv  # every GeoNames place-name word for three countries, the Nahom test's input; it compresses poorly and splitting it would only add files
 static/documents/challenge_review/phase3/flags.csv  # every flag the phase 3 reviewers raised, the input to the triage; it is the record the review cites
 static/documents/coincidence_base_rates/bom_verse_stems.csv  # the word stems of every verse, the input to the land test; one row per verse, just over 1 MB
+static/documents/challenge_review/recheck7/flags.csv  # every flag the recheck7 referees raised on all 50 answers, the input to any triage of that round; like phase 3, it is the record of the round
