@@ -149,19 +149,21 @@ def reddit_target(url: str) -> str:
     return f"https://api.pullpush.io/reddit/search/{kind}/?ids={ident}"
 
 
-def norm(s: str) -> str:
+def norm(s: str, quote: bool = False) -> str:
     s = s.lower().replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
-    s = re.sub(r"\[[^\]]*\]", " ", s)              # editorial brackets in quotations
+    # editorial brackets in quotations and footnote marks in pages; the bound keeps a stray
+    # bracket in OCR text from hiding everything up to the next closing bracket
+    s = re.sub(r"\[[^\]]{0,60}\]", " ", s)
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9' ]", " ", s)).strip()
 
 
 def quote_found(q: str, t: str) -> str:
     """found, near, or False for quotation q in normalized text t."""
-    parts = [norm(p) for p in re.split(r"\s*(?:\.\s?\.\s?\.|…)\s*", q)]
+    parts = [norm(p, True) for p in re.split(r"\s*(?:\.\s?\.\s?\.|…)\s*", q)]
     parts = [p for p in parts if len(p.split()) >= 2]
     if parts and all(p in t for p in parts):
         return "found"
-    words = norm(q).split()
+    words = norm(q, True).split()
     grams = [" ".join(words[i:i + 3]) for i in range(len(words) - 2)]
     if grams and sum(g in t for g in grams) / len(grams) >= NEAR:
         return "near"

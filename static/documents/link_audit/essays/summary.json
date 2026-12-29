@@ -9,9 +9,9 @@
  "quote": {
   "none": 1121,
   "missing": 18,
-  "found": 84,
+  "found": 85,
   "found by hand": 21,
-  "near": 13
+  "near": 12
  },
  "claim": {
   "supported": 963,
@@ -20,8 +20,8 @@
   "partial": 1
  },
  "archived": {
-  "no": 312,
+  "no": 227,
   "exempt": 232,
-  "yes": 713
+  "yes": 798
  }
 }
