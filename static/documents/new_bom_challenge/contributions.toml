@@ -92,7 +92,7 @@ reviewed = "2026-12-26"
 [[page]]
 slug = "review"
 file = "bom_challenge_questions/review.md"
-body_sha256 = "6376c94b0a1e4f63315fd40be5a240917b2f8f07283eda876194e79faf1b0b0a"
+body_sha256 = "d4a9a05ae69be6288bcab22bf8059cf340402e0b7f66290a702d86bfb2a67f11"
 estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
@@ -1545,7 +1545,7 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 30
-body_sha256 = "431731630aeca334b6ef70f1c863f1420d1e36a0aa9b5ecb33b126d1ced52d74"
+body_sha256 = "ed1cc271315ce18c05c7453fa9eb78eeea4c764e48a1b3756ac884aa870bfa88"
 estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
@@ -1873,7 +1873,7 @@ evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
 
 [[answer]]
 q = 38
-body_sha256 = "bce13a6ae153a755acdb7755ff3c10edb24efb593255fb8a6e7e28a34f7ae125"
+body_sha256 = "83fb9f5cfcf0aeab86027a28baa2be3abeb8e8452295e7b8527c92b8f6fe1a19"
 estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
