@@ -1087,3 +1087,10 @@ date,doctrine,pattern,texts_searched,hits,texts_with_hits
 2026-12-28,medicinal-plants,"(herbs?|plants?|roots?|vegetables?)[^.]{0,150}(diseases?|distempers?|maladies|sickness)[^.]{0,100}(god|providence|creator)",51,0,
 2026-12-28,medicinal-plants,"(god|providence|creator)[^.]{0,150}(herbs?|plants?|roots?|vegetables?)[^.]{0,100}(heal|cure|medicin|remed)",51,1,watts_world_to_come:1
 2026-12-28,medicinal-plants,(medicinal|healing) (virtues?|qualities|properties),51,16,baxter_saints_rest:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 henry_exposition_v5:10 watts_psalms_hymns:1
+2026-12-28,rebaptism-new-church,anabaptist,51,47,baxter_saints_rest:1 book_common_prayer:1 buck_theological_dictionary:34 edwards_history_redemption:2 shakers_testimony:9
+2026-12-28,rebaptism-new-church,baptiz\w* (each other|one another),51,0,
+2026-12-28,rebaptism-new-church,rebaptiz,51,7,buck_theological_dictionary:2 clarke_nt_v1_1818:4 priestley_corruptions_v2:1
+2026-12-28,baptism-by-burial,baptiz\w* himself,51,0,
+2026-12-28,baptism-by-burial,se.baptist,51,1,elias_smith_life:1
+2026-12-28,baptism-by-burial,smyth,51,0,
+2026-12-28,baptism-by-burial,baptized each other|baptize one another|baptized one another,51,0,

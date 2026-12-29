@@ -15156,6 +15156,7 @@ found_by = "claims check"
 grade = "C"
 relation = "components"
 note = "Edwards: Christ appeared before the incarnation in the human form he would later take; Swedenborg: the body takes the form of the spirit; Glanvill: souls first lived in ethereal bodies."
+kjv = ["Exodus 31:18"]
 
 [[doctrine.parallel]]
 author = "Jonathan Edwards"
@@ -15186,6 +15187,16 @@ circulation = "edition quoted printed outside the United States"
 url = "https://archive.org/details/b30251588"
 file = "glanvill_lux_orientalis_1682.txt"
 quote = "Thus then did we at firft live and aft in a p7^re md ethereal body"
+
+[[doctrine.parallel]]
+author = "(King James Version)"
+title = "The Holy Bible, Exodus 31:18"
+year = 1611
+edition = "1769"
+circulation = "American edition before 1830"
+url = "https://www.gutenberg.org/ebooks/10"
+file = "kjv_bible.txt"
+quote = "written with the finger of God."
 
 [[doctrine]]
 id = "baptism-before-christ"
@@ -15739,7 +15750,7 @@ found_by = "claims check"
 grade = "C"
 relation = "components"
 debated_1820s = "Baptists required immersion; Methodists, Presbyterians and Episcopalians allowed sprinkling or pouring"
-note = "Clarke: the baptized person is buried under the water; Elias Smith: burying in water the only scriptural baptism. Unfound: the administrator burying himself with the first candidate."
+note = "Clarke and Elias Smith: baptism as burial in water; Buck: English Baptists renounced their baptism and sent one to be immersed so he could baptize the rest. Unfound: the administrator burying himself with the first candidate."
 subject = "the book's own story"
 kjv = ["Romans 6:4"]
 
@@ -15772,6 +15783,16 @@ circulation = "American edition before 1830"
 url = "https://www.gutenberg.org/ebooks/10"
 file = "kjv_bible.txt"
 quote = "Therefore we are buried with him by baptism into death"
+
+[[doctrine.parallel]]
+author = "Charles Buck"
+title = "A Theological Dictionary"
+year = 1802
+edition = "Philadelphia 1815"
+circulation = "American edition before 1830"
+url = "https://archive.org/details/theologicaldicti1815buck"
+file = "buck_theological_dictionary.txt"
+quote = "having renounced their former baptism, they sent over one of their number to he immersed by one of the Dutch Anabaptists of Amsterdam, that he might be qualified to baptize his friends in England after the same manner."
 
 [[doctrine]]
 id = "become-as-christ"

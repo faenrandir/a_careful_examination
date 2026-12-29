@@ -2788,8 +2788,8 @@ year = "2024"
 url = "https://www.reddit.com/r/mormon/comments/1foft81/_/https://www.reddit.com/r/mormon/comments/1foft81/_/ (claim is in the post body)/"
 kind = "new"
 claim = "A spirit has a human-shaped body: the premortal Lord's spirit has a finger like flesh and blood."
-doctrines = ["christ-premortal"]
-verdict = "parallel before 1830: the same doctrine in different terms (B)"
+doctrines = ["christ-premortal", "spirit-body-likeness"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
 
 [[claim]]
 id = "s3:C08"
