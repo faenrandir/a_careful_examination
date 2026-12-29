@@ -376,8 +376,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 6
-body_sha256 = "27ee5ae6a67725e8d672bef6d0065d0a5467b158da6cf54e616f35489284c5f7"
-estimated = "2026-12-27"
+body_sha256 = "930befd67e4452ee20258221148ef0374a5694d11f05448ec5c95c9e1aee45af"
+estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -419,6 +419,11 @@ evidence = "/short-critique-horses-bom/"
 summary = "A limited geography does not explain why the details match the 1820s New York image of Indians."
 origin = "ai-analysis"
 evidence = "#believing-arguments-and-replies"
+
+[[answer.point]]
+summary = "Ethan Smith's View of the Hebrews made the mound builders and their destroyers Israelite kin, as the book does."
+origin = "ai-source"
+evidence = "https://archive.org/details/viewofhebrewsort00smit/mode/2up?q=%22savage+brethren%22"
 
 [[answer]]
 q = 7
@@ -912,8 +917,8 @@ evidence = "/book-of-mormon-threading-compared-with-books-of-its-era/"
 
 [[answer]]
 q = 17
-body_sha256 = "7a73a61eb6171173bcae78fed287f754a93a2760bce21b4c2cd1caeb1cac04a7"
-estimated = "2026-12-27"
+body_sha256 = "c32ad0a47ac967e3561d9a494aab647afe4f7ec612525d28a99531d53ac27ecc"
+estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -960,6 +965,11 @@ evidence = "/comparison-table-book-of-mormon-and-bible-verses-origins-project/"
 summary = "The planning Welch finds no time for need not have happened during the three months."
 origin = "ai-analysis"
 evidence = "#believing-arguments-and-replies"
+
+[[answer.point]]
+summary = "About nine months passed between the lost 116 pages and the rapid phase that began when Cowdery arrived on 5 April 1829."
+origin = "ai-source"
+evidence = "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng&id=p66#p66"
 
 [[answer]]
 q = 18
@@ -1044,8 +1054,8 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 19
-body_sha256 = "011927160ddc7864a29f68faa502da6dbfba83f1203ebe68af3d2120ea39aa6f"
-estimated = "2026-12-27"
+body_sha256 = "cbf98b0779c2d5a1a13f31928bd4aa2e143a014fe4c5c0dc92f08b4274b5e007"
+estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1082,6 +1092,11 @@ evidence = "/religious-interest-and-capability-from-1832-statement/"
 summary = "Lucy's and Emma's statements about his reading and ability are answered by their context."
 origin = "site"
 evidence = "/reasons-to-discount-emmas-bom-testimony/"
+
+[[answer.point]]
+summary = "Spencer attributes the italics variants to two individuals, a prior translator and Smith restoring the omitted words."
+origin = "ai-source"
+evidence = "https://interpreterfoundation.org/journal/missing-words-king-james-bible-italics-the-translation-of-the-book-of-mormon-and-joseph-smith-as-an-unlearned-reader/"
 
 [[answer]]
 q = 20
@@ -1321,8 +1336,8 @@ evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 26
-body_sha256 = "7c98ac88ad47e17286072957a15b8278e4ec29bad06632a71fedbaf0efb6e935"
-estimated = "2026-12-27"
+body_sha256 = "230a70175b3834eeafa0fc9eafe4939f467d857c76f5f6b18a58c73c8957ad33"
+estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1374,6 +1389,11 @@ evidence = "/new-bom-challenge/witnesses/#when-anyone-saw-the-engravings"
 summary = "The accounts of how the witnesses saw the plates are mostly late and disagree."
 origin = "direction"
 evidence = "/documentary-record-of-book-of-mormon-origins/"
+
+[[answer.point]]
+summary = "Ford (1854) reports late, secondhand hearsay that the witnesses first saw an empty box and saw the plates after prayer."
+origin = "ai-source"
+evidence = "https://archive.org/details/historyofillinoi00forduoft/page/257/mode/2up"
 
 [[answer]]
 q = 27
@@ -1525,8 +1545,8 @@ evidence = "/documentary-record-of-book-of-mormon-origins/"
 
 [[answer]]
 q = 30
-body_sha256 = "8c74c4683a0ddf071242ea1fb2e13ad011b24e1486e4c41a804c08d7ad20b094"
-estimated = "2026-12-27"
+body_sha256 = "431731630aeca334b6ef70f1c863f1420d1e36a0aa9b5ecb33b126d1ced52d74"
+estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1556,6 +1576,11 @@ evidence = "#the-question-s-parts"
 
 [[answer.point]]
 summary = "The eastward turn follows from the geography of the peninsula."
+origin = "ai-analysis"
+evidence = "#believing-arguments-and-replies"
+
+[[answer.point]]
+summary = "A route to the coast near Aden needs no eastward leg, so the eastern destination is not dictated by geography."
 origin = "ai-analysis"
 evidence = "#believing-arguments-and-replies"
 
@@ -1725,8 +1750,8 @@ evidence = "https://onoma.lib.byu.edu/index.php/KORIHOR"
 
 [[answer]]
 q = 35
-body_sha256 = "38c9a345ddd87774b41fc7392dd0acfba4eab47b8249e5e6e4281ea8730ca7ba"
-estimated = "2026-12-27"
+body_sha256 = "1da93b86e282978311f27b1a32a5a1af1acfa7e8bf302554721ff72f4f22afbf"
+estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1763,6 +1788,11 @@ evidence = "#the-question-s-parts"
 summary = "The believing case (Lindsay, Brown, Aston) rests on the eastward turn and the altars' date."
 origin = "site"
 evidence = "/nhm-nahom-resources/"
+
+[[answer.point]]
+summary = "The base rate does not measure the altars' ancient attestation at the turn, the believing case's strongest element."
+origin = "ai-analysis"
+evidence = "#believing-arguments-and-replies"
 
 [[answer]]
 q = 36
@@ -1843,8 +1873,8 @@ evidence = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
 
 [[answer]]
 q = 38
-body_sha256 = "84e9166a89ea2ac632d1eb0afb673cee0f7324dc00a917f6865bf94703c6fc87"
-estimated = "2026-12-27"
+body_sha256 = "bce13a6ae153a755acdb7755ff3c10edb24efb593255fb8a6e7e28a34f7ae125"
+estimated = "2026-12-28"
 reviewed = "2026-12-26"
 
 [[answer.point]]
@@ -1884,6 +1914,11 @@ evidence = "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/9?lan
 
 [[answer.point]]
 summary = "A construction need not be standard English to come from an English speaker dictating aloud."
+origin = "ai-analysis"
+evidence = "#believing-arguments-and-replies"
+
+[[answer.point]]
+summary = "Neither the rate of if-and slips in English dictation nor the rate a literal translation would produce has been measured."
 origin = "ai-analysis"
 evidence = "#believing-arguments-and-replies"
 

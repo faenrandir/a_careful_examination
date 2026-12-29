@@ -80,7 +80,7 @@ section = "I"
 label = "No period vocabulary for American Indians"
 text = "Why doesn’t the text use any of the most common vocabulary from Joseph Smith’s time and place related to Native Americans (e.g. feathers, beads, maize, teepee, wigwam, redskin, wampum, etc.), if the book was intended to depict them and their origin, as most hoax theories suppose?"
 rating = "strong"
-short_answer = "The book is written as biblical scripture, where frontier words such as wigwam and redskin do not belong. In that English it depicts Indians much as Smith's contemporaries imagined them (shaven heads, red war paint, scalping) and tells the period's Mound Builder story."
+short_answer = "The book is written as biblical scripture, where frontier words such as wigwam and redskin do not belong. In that English it gives its Lamanites traits of the period's image of Indians (loincloths, shaven heads, red marks on the forehead) and tells the Mound Builder story in Ethan Smith's version."
 
 [[question]]
 n = 7
@@ -168,7 +168,7 @@ section = "II"
 label = "The speed of dictation"
 text = "All relevant historical evidence--concurrent events inspired by the text (such as the presentation of the plates to witnesses or the institution of baptism), the presence of scribes whose handwriting is on the manuscript--suggests that the entire manuscript was produced in less than three months. That’s a miraculously, blindingly quick speed for the creation of an original, complex text. How do you account for such a miraculously fast process of production? If your response is to claim that he worked on it in secret ahead of that time, please produce documentary evidence that such was the case, if possible."
 rating = "strong"
-short_answer = "About 4,200 words a day is under an hour of speech and several hours of a scribe's handwriting, so the scribe set the pace. Andrew Jackson Davis's scribe recorded about 2,100 words a sitting. Lucy Smith recalled his stories of ancient Americans from 1823; he dictated the opening in 1828."
+short_answer = "About 4,200 words a day is several hours of a scribe's handwriting, which capped the pace; composing it was harder. Davis dictated about half that per sitting. Smith had dictated the opening in 1828, nine months before the rapid phase, and had occasionally described ancient Americans to his family."
 
 [[question]]
 n = 18
@@ -184,7 +184,7 @@ section = "II"
 label = "No witness to research or notes"
 text = "How do you explain the lack of any witness ever testifying that Smith did any research or used any notes or existing manuscripts during the production of the Book of Mormon? Wouldn’t someone have seen him at the library, or digging through the shelves at some learned minister’s house? Despite the insistence of critics that Smith must have done research and had access to various maps and books, nobody has ever claimed to have actually seen him with any such materials, or even to have seen him in places that might have had the materials he allegedly used in the composition."
 rating = "strong"
-short_answer = "The model needs no library research: Smith composed aloud from what he knew. The King James chapters show King James wording in the text; on the model it came by memory or a Bible out of sight, whatever the witnesses saw. Pomeroy Tucker said Smith \"frequently perused the bible.\""
+short_answer = "The model needs no library research: Smith composed aloud from what he knew, chiefly the Bible, which his own 1832 history says he searched from about age twelve. The King James chapters reproduce King James wording; on the model it came from memory or from a Bible consulted between sessions."
 
 [[question]]
 n = 20
@@ -240,7 +240,7 @@ section = "IV"
 label = "The eleven witnesses"
 text = "Eleven men have testimonies of the Book of Mormon printed inside the book–eleven who said they saw and handled the golden plates and three who had the same experience in the presence of an angel. A. If they were lying co-conspirators with Smith, what was their motive for the deception? In what way did each of them benefit? B. Can you document that such deception was consistent with what is known of their characters?\n\nOR B. If Smith deceived them, how did he do so? Can you provide any evidence for that claim?"
 rating = "adequate"
-short_answer = "They were sincere believers from Smith's circle. The Three were promised a view \"by your faith\" and had a vision in prayer; Harris spoke of a \"spiritual eye.\" The Eight, Smith and Whitmer relatives, handled an object Smith showed them, a deception on P1 to P3. Strang's witnesses testified similarly."
+short_answer = "They were sincere believers from Smith's circle. The Three, promised a view \"by your faith,\" had a vision in prayer. The Eight, Smith and Whitmer relatives, handled an object Smith showed them: on P1 to P3 a made object he knowingly presented, though no record of its making survives."
 
 [[question]]
 n = 27
@@ -272,7 +272,7 @@ section = "V"
 label = "The route through Arabia"
 text = "The Arabian travel path described in 1 Nephi matches trade routes from that time and place that are known of today, but would not have been available to Joseph Smith. https://evidencecentral.org/recency/evidence/the-frankincense-trail"
 rating = "strong"
-short_answer = "The route is general (down the Red Sea side, then east), which follows the shape of Arabia. The incense trade was in the Bible (\"camels … from Sheba … incense,\" Isaiah 60:6) and in Pliny. The narrative names no towns or traders and no camels, weak evidence given its brevity."
+short_answer = "The route is general: down the Red Sea side, then east, as the shape of Arabia allows; the turn is weighed with Nahom. The Bible gives the incense trade (\"camels … from Sheba … incense,\" Isaiah 60:6), as does Pliny. The narrative names no towns, traders, or camels."
 
 [[question]]
 n = 31
@@ -312,7 +312,7 @@ section = "V"
 label = "Nahom"
 text = "Nahom. The Book of Mormon says that a previously unknown site named “Nahom” existed in a certain time and place on the Arabian peninsula (1 Nephi 16:34). The site turns out to be real: https://evidencecentral.org/recency/evidence/nahom"
 rating = "adequate"
-short_answer = "The name was in print: Niebuhr's Travels through Arabia (English, 1792) describes \"the Principalities of Nehhm,\" and his map was in some American libraries. The inscribed NHM uses a different h from the Hebrew nḥm usually cited for mourning, though a plain-h root exists, and modern place-name matches are common."
+short_answer = "The name was in print: Niebuhr's Travels through Arabia (English, 1792) describes \"the Principalities of Nehhm.\" Three-consonant names match places near the route often by chance. The altars' attestation near Lehi's time is the believing case's strongest element, and how surprising it is has not been measured."
 
 [[question]]
 n = 36
@@ -336,7 +336,7 @@ section = "V"
 label = "Hebrew-like syntax"
 text = "Hebrew writing style. The first printed edition had extensive uses of oddly ungrammatical phrasing, not present in the King James translation of the Bible, which were largely revised in future editions of the book, and which turn out to reflect a thorough use of literal Hebrew syntax (such as the first edition’s pervasive use of “if-and” statements instead of our typical “if-then.”) https://www.fairlatterdaysaints.org/answers/Question:_What_do_%22if-and_conditionals%22_tell_us_about_the_Book_of_Mormon_translation%3F"
 rating = "strong"
-short_answer = "The if-and conditional is rare: about fifteen cases among about 620 uses of \"if.\" Several follow the KJV's \"say unto this mountain … it shall be done\" (Helaman 10:9 nearly reproduces Matthew 21:21). The first edition's nonstandard grammar is mostly English, and the book says its Hebrew was altered."
+short_answer = "The if-and conditional is rare: about fifteen cases among about 620 uses of \"if.\" Several follow the KJV's \"say unto this mountain … it shall be done\" (Matthew 21:21). The first edition's nonstandard grammar is mostly English. Neither side's expected rate for the construction has been measured."
 
 [[question]]
 n = 39

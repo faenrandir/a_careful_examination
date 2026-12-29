@@ -330,9 +330,10 @@ content/bom_challenge_questions/q25.md,53,https://scholarsarchive.byu.edu/re/vol
 content/bom_challenge_questions/q25.md,53,https://openlibrary.org/works/OL19537872W,,catalogue,Full read.
 content/bom_challenge_questions/q25.md,53,https://openlibrary.org/works/OL15451757W,,catalogue,Full read.
 content/bom_challenge_questions/q26.md,35,https://en.wikipedia.org/wiki/Three_Witnesses#Martin_Harris,,supported,Full read.
-content/bom_challenge_questions/q26.md,48,https://openlibrary.org/works/OL4635071W,,catalogue,Full read.
-content/bom_challenge_questions/q26.md,48,https://openlibrary.org/works/OL20945719W,,catalogue,Full read.
-content/bom_challenge_questions/q26.md,48,https://openlibrary.org/works/OL21134545W,,catalogue,Full read.
+content/bom_challenge_questions/q26.md,39,https://openlibrary.org/works/OL4635071W,,catalogue,Full read.
+content/bom_challenge_questions/q26.md,51,https://openlibrary.org/works/OL4635071W,,catalogue,Full read.
+content/bom_challenge_questions/q26.md,51,https://openlibrary.org/works/OL20945719W,,catalogue,Full read.
+content/bom_challenge_questions/q26.md,51,https://openlibrary.org/works/OL21134545W,,catalogue,Full read.
 content/bom_challenge_questions/q27.md,45,https://archive.org/details/addresstoallbeli00whit,,supported,Full read.
 content/bom_challenge_questions/q27.md,45,https://openlibrary.org/works/OL4635071W,,catalogue,Full read.
 content/bom_challenge_questions/q27.md,45,https://openlibrary.org/works/OL20945719W,,catalogue,Full read.
@@ -511,10 +512,10 @@ content/bom_challenge_questions/q50.md,73,https://www.reddit.com/r/mormon/commen
 content/bom_challenge_questions/q50.md,74,https://www.reddit.com/r/mormon/comments/10t0yb3/_/j7a0yyc/,,supported,Full read.
 content/bom_challenge_questions/q50.md,75,https://openlibrary.org/works/OL5637063W,,catalogue,Full read.
 content/bom_challenge_questions/q50.md,76,https://www.reddit.com/r/mormon/comments/10t0yb3/_/j752tuc/,,supported,Full read.
-content/bom_challenge_questions/review.md,183,https://github.com/faenrandir/a_careful_examination/tree/main/analysis/challenge_review,,supported,Full read: Repository folder exists locally (analysis/challenge_review with check.py and aggregate.py); resolves after merge.
-content/bom_challenge_questions/review.md,190,https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/challenge_review/phase1,,supported,Full read: Repository folder exists locally; resolves after merge.
-content/bom_challenge_questions/review.md,191,https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/challenge_review/phase3,,supported,Full read: Repository folder exists locally; resolves after merge.
-content/bom_challenge_questions/review.md,192,https://github.com/faenrandir/a_careful_examination/tree/main/analysis/challenge_review,,supported,Full read: Repository folder exists locally; resolves after merge.
+content/bom_challenge_questions/review.md,226,https://github.com/faenrandir/a_careful_examination/tree/main/analysis/challenge_review,,supported,Full read: Repository folder exists locally (analysis/challenge_review with check.py and aggregate.py); resolves after merge.
+content/bom_challenge_questions/review.md,233,https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/challenge_review/phase1,,supported,Full read: Repository folder exists locally; resolves after merge.
+content/bom_challenge_questions/review.md,234,https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/challenge_review/phase3,,supported,Full read: Repository folder exists locally; resolves after merge.
+content/bom_challenge_questions/review.md,235,https://github.com/faenrandir/a_careful_examination/tree/main/analysis/challenge_review,,supported,Full read: Repository folder exists locally; resolves after merge.
 content/bom_challenge_questions/statement.md,25,https://www.youtube.com/watch?v=qX2-_aLpcEI,,not checked,Full read: Video interview; the title confirms the interview but its content was not transcribed.
 content/bom_challenge_questions/statement.md,35,https://en.wikipedia.org/wiki/Fawn_M._Brodie,,supported,"Full read: ""At the University of Chicago ... she lost her faith in religion entirely""; she began researching the Book of Mormon's origins at the Harper Library."
 content/bom_challenge_questions/statement.md,36,https://en.wikipedia.org/wiki/Jerald_and_Sandra_Tanner,,supported,Full read.
@@ -768,3 +769,7 @@ content/bom_challenge_questions/q34.md,44,https://onoma.lib.byu.edu/index.php/PA
 content/bom_challenge_questions/q34.md,44,https://www.gutenberg.org/ebooks/124,,supported,"Full read of the plain text (pg124.txt): 1 Esdras 5:21 ""the sons of Nephis, an hundred fifty and six""; 2 Maccabees 1:36 ""And Neemias called this thing Naphthar, which is as much as to say, a cleansing: but many men call it Nephi."""
 content/bom_challenge_questions/q34.md,44,https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/91?lang=eng,,supported,"Full read: the section heading says that in March 1833 ""The Prophet was at this time engaged in the translation of the Old Testament. Having come to that portion of the ancient writings called the Apocrypha, he inquired of the Lord""."
 content/bom_challenge_questions/q34.md,55,https://onoma.lib.byu.edu/,,supported,"Full read: the home page of the Book of Mormon Onomasticon, the reference work named."
+content/bom_challenge_questions/q06.md,33,https://archive.org/details/viewofhebrewsort00smit/mode/2up?q=%22savage+brethren%22,,supported,"Quotation verbatim in the 1825 edition: the more civilized tribes fought ""their savage brethren, till the former became extinct"" (read 2026-12-28)."
+content/bom_challenge_questions/q17.md,32,https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng&id=p66#p66,,supported,Verse 66 gives 5 April 1829 for Cowdery's arrival (read 2026-12-28).
+content/bom_challenge_questions/q19.md,25,https://interpreterfoundation.org/journal/missing-words-king-james-bible-italics-the-translation-of-the-book-of-mormon-and-joseph-smith-as-an-unlearned-reader/,,supported,Both quotations verbatim; Spencer attributes the italics variants to two individuals (read 2026-12-28).
+content/bom_challenge_questions/q26.md,30,https://archive.org/details/historyofillinoi00forduoft/page/257/mode/2up,,supported,"Ford pp. 257-258 gives the empty-box story as report, not his own observation (read 2026-12-28)."

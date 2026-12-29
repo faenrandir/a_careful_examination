@@ -1,29 +1,29 @@
 {
- "links": 769,
- "urls": 546,
+ "links": 774,
+ "urls": 550,
  "pages": 69,
  "live": {
-  "ok": 650,
-  "refused": 101,
+  "ok": 654,
+  "refused": 102,
   "pending merge": 18
  },
  "quote": {
-  "none": 488,
-  "found": 229,
+  "none": 490,
+  "found": 232,
   "near": 19,
   "found by hand": 23,
   "missing": 10
  },
  "claim": {
-  "supported": 684,
-  "catalogue": 77,
+  "supported": 688,
+  "catalogue": 78,
   "partial": 4,
   "not checked": 3,
   "pending": 1
  },
  "archived": {
-  "yes": 543,
-  "exempt": 195,
+  "yes": 545,
+  "exempt": 198,
   "no": 31
  }
 }
