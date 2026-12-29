@@ -354,3 +354,14 @@ between rounds of unchanged answers.
 graded by its closest verified parallel before 1830, audited and challenged by two AI referees.
 Q3 and Q44 cite it.
 
+
+### T38 — Link the theology catalogue's quotations and references to their pages and verses
+
+**Status:** done
+**Refs:** V63, T37
+
+bwv549's review of 2026-12-28: label the KJV as the 1769 text it is, link KJV quotations
+(D-kjvlink-a, Church edition) and Book of Mormon references to their verses, link Internet Archive
+quotations to their pages, and show the closest source's quotation in the tables (D-quotes-b),
+with `parallels.csv` linked before each table for the rest. `links.py` places every quotation
+(1,100 exact, 56 by the 60% rule) and links all 3,394 distinct references.

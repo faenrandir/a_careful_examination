@@ -77,3 +77,23 @@ def test_inventories_map_to_the_catalogue():
             named.add(r["doctrine"])
     from_claims = {d["id"] for d in catalogue() if d.get("found_by") in ("claims check", "completeness challenge")}
     assert ids - from_claims <= named
+
+
+def test_quotations_and_references_link_to_their_place():
+    """§V.63: page links for Internet Archive parallels, verse links for the KJV and the Book of Mormon."""
+    cat = catalogue()
+    links = {(r["doctrine"], int(r["n"])): r for r in csv.DictReader(open(DATA / "links.csv", encoding="utf-8"))}
+    for d in cat:
+        for n, p in enumerate(d.get("parallel", []), 1):
+            r = links[(d["id"], n)]
+            if "archive.org/details/" in p["url"]:
+                assert "/page/" in r["link"] and r["check"].startswith(("found", "near")), (d["id"], n, r["check"])
+            elif p["author"] == "(King James Version)":
+                assert "churchofjesuschrist.org/study/scriptures/" in r["link"], (d["id"], n)
+                assert r["check"].startswith(("found", "near")), (d["id"], n, r["check"])
+            else:
+                assert r["check"] == "whole source", (d["id"], n)
+    bom = {r["ref"]: r for r in csv.DictReader(open(DATA / "bom_links.csv", encoding="utf-8"))}
+    for d in cat:
+        for ref in d["refs"]:
+            assert bom[ref]["check"] == "ok", ref

@@ -41,3 +41,13 @@ or "none", and every doctrine of the catalogue is named by at least one row, exc
 review named a teaching both readings missed).
 
 Test: tests/test_bom_theology.py::test_inventories_map_to_the_catalogue
+
+### V63 — Every quotation and reference links to where it stands
+
+`links.csv` has a row for every parallel. An Internet Archive parallel links to a page of its
+item (`/page/`) on which `links.py` found its quotation; a King James parallel links to its verse
+in the Church's online edition, and its quotation was found in that verse; only a source that is
+neither links to the whole work. `bom_links.csv` has a row for every Book of Mormon reference in
+the catalogue, linking to verses that exist.
+
+Test: tests/test_bom_theology.py::test_quotations_and_references_link_to_their_place

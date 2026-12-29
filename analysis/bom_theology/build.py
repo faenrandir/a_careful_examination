@@ -10,7 +10,10 @@ parallels.csv   one row per parallel: doctrine, author, title, year, circulation
 claims.csv      one row per claim: id, source, claim, doctrines, verdict
 stats.json      the counts the page quotes
 tables/*.md     the page's tables (copied into the page by analysis_standard.py fill-tables)
-outputs.sha256  the SHA-256 of every file above, and of corpus.csv (fetch.py) and verify.csv (verify.py)
+outputs.sha256  the SHA-256 of every file above, and of corpus.csv (fetch.py), verify.csv (verify.py),
+                and links.csv and bom_links.csv (links.py)
+
+The page and verse links come from links.csv and bom_links.csv, which links.py derives.
 
 Standard library only.
 """
@@ -49,6 +52,41 @@ CAT_TEXT = {"revelation-scripture": "Revelation and scripture", "god": "God", "c
             "resurrection-judgment": "Resurrection and judgment", "satan-spirits": "Satan and spirits",
             "ethics-society": "Ethics and society"}
 REF = re.compile(r"^(?:[1-4] )?[A-Z][a-z]+(?: of Mormon)? \d+:\d+(?:[-–]\d+)?$")
+BOM_SLUG = {"1 Nephi": "1-ne", "2 Nephi": "2-ne", "Jacob": "jacob", "Enos": "enos", "Jarom": "jarom",
+            "Omni": "omni", "Words of Mormon": "w-of-m", "Mosiah": "mosiah", "Alma": "alma",
+            "Helaman": "hel", "3 Nephi": "3-ne", "4 Nephi": "4-ne", "Mormon": "morm", "Ether": "ether",
+            "Moroni": "moro"}
+BOM_ORDER = list(BOM_SLUG)
+
+
+def bom_link(book: str, ch: int, a: int, b: int) -> str:
+    ids = f"p{a}" if a == b else f"p{a}-p{b}"
+    return (f"https://www.churchofjesuschrist.org/study/scriptures/bofm/{BOM_SLUG[book]}/{ch}"
+            f"?lang=eng&id={ids}#p{a}")
+
+
+def linked_refs(refs: list[str]) -> str:
+    """Every reference linked to its verses, overlapping ranges merged, grouped by book:
+    '1 Nephi [4:6](...), [7:15](...); Alma [5:3-4](...)'."""
+    spans = collections.defaultdict(list)
+    for r in refs:
+        m = re.match(r"^(.+) (\d+):(\d+)(?:[-–](\d+))?$", r)
+        spans[(m.group(1), int(m.group(2)))].append((int(m.group(3)), int(m.group(4) or m.group(3))))
+    books = collections.defaultdict(list)
+    for (book, ch) in sorted(spans, key=lambda k: (BOM_ORDER.index(k[0]), k[1])):
+        merged: list[list[int]] = []
+        for a, b in sorted(spans[(book, ch)]):
+            if merged and a <= merged[-1][1] + 1:
+                merged[-1][1] = max(merged[-1][1], b)
+            else:
+                merged.append([a, b])
+        books[book] += [f"[{ch}:{a}{'' if a == b else f'-{b}'}]({bom_link(book, ch, a, b)})" for a, b in merged]
+    return "; ".join(f"{book} " + ", ".join(v) for book, v in books.items())
+
+
+def cell(s: str) -> str:
+    """Text safe inside a Markdown table cell."""
+    return re.sub(r"\s+", " ", s).replace("|", "\\|").strip()
 
 
 def verses(ref: str) -> int:
@@ -102,10 +140,13 @@ def main() -> int:
               [{"id": d["id"], "category": d["category"], "grade": d["grade"], "kjv": d.get("kjv", ""),
                 "refs": "; ".join(d["refs"]), "verses": sum(verses(r) for r in d["refs"]),
                 "parallels": len(d.get("parallel", [])), "statement": d["statement"]} for d in cat])
-    write_csv("parallels.csv", ["doctrine", "author", "title", "year", "circulation", "relation", "page", "url", "quote"],
-              [{"doctrine": d["id"], **{k: p.get(k, "") for k in
-                ["author", "title", "year", "circulation", "relation", "page", "url", "quote"]}}
-               for d in cat for p in d.get("parallel", [])])
+    links = {(r["doctrine"], int(r["n"])): r for r in csv.DictReader(open(DATA / "links.csv", encoding="utf-8"))}
+    write_csv("parallels.csv", ["doctrine", "n", "author", "title", "year", "edition", "circulation", "where",
+                                "link", "quote", "source"],
+              [{"doctrine": d["id"], "n": n, **{k: p.get(k, "") for k in
+                ["author", "title", "year", "edition", "circulation", "quote"]},
+                "where": links[(d["id"], n)]["where"], "link": links[(d["id"], n)]["link"], "source": p["url"]}
+               for d in cat for n, p in enumerate(d.get("parallel", []), 1)])
     write_csv("claims.csv", ["id", "source", "claim", "doctrines", "verdict"],
               [{"id": c["id"], "source": c["source"], "claim": c["claim"],
                 "doctrines": "; ".join(c["doctrines"]), "verdict": c["verdict"]} for c in claims])
@@ -172,21 +213,38 @@ def main() -> int:
         ["Grade", "Meaning", "Doctrines"], [[g, GRADE_TEXT[g], by_grade.get(g, 0)] for g in SHOWN]))
     named = collections.Counter(x for c in claims for x in c["doctrines"])
 
-    def source(p: dict) -> str:
-        return f"{p['author']}, [*{p['title']}*]({p['url']}) ({p['year']})"
+    def source(d: dict) -> str:
+        """The closest parallel, linked to its page or verse."""
+        if not d.get("parallel"):
+            return "—"
+        p, ln = d["parallel"][0], links[(d["id"], 1)]
+        if p["author"] == "(King James Version)" and "Apocrypha" not in p["title"]:
+            return f"King James Version (1769 text), [{ln['where']}]({ln['link']})"
+        if p["author"] == "(King James Version)":
+            ref = p["title"].split("Apocrypha),")[-1].strip() if "Apocrypha)," in p["title"] else "Apocrypha"
+            return f"King James Version, [{ref}]({ln['link']}) (New York printing of 1816)"
+        where = f", [{ln['where']}]({ln['link']})" if ln["where"] else ""
+        return f"{p['author']}, [*{p['title']}*]({p['url']}) ({p['year']}){where}"
 
-    def refs(d: dict, n: int = 3) -> str:
-        return ", ".join(d["refs"][:n]) + (f" and {len(d['refs']) - n} more" if len(d["refs"]) > n else "")
+    def quote(d: dict) -> str:
+        if not d.get("parallel"):
+            return "—"
+        # OCR text keeps stray asterisks, brackets and angle brackets; show them as characters.
+        return "“" + re.sub(r"([*_\[\]<>`])", r"\\\1", cell(d["parallel"][0]["quote"])) + "”"
+
+    def refs(d: dict) -> str:
+        return linked_refs(d["refs"])
 
     write("tables/closest.md", table(
-        ["Doctrine", "Verses", "Grade", "About the book's own story", "Claims naming it", "What the closest sources show and lack"],
-        [[d["statement"], refs(d), d["grade"], "yes" if d.get("subject") else "", named.get(d["id"], 0), d.get("note", "")]
+        ["Doctrine", "Verses", "Grade", "About the book's own story", "Claims naming it",
+         "What the closest sources show and lack", "Closest source", "Its quotation"],
+        [[d["statement"], refs(d), d["grade"], "yes" if d.get("subject") else "", named.get(d["id"], 0),
+          d.get("note", ""), source(d), quote(d)]
          for d in sorted(cat, key=lambda d: ("NDC".find(d["grade"]), bool(d.get("subject")), CATEGORIES.index(d["category"])))
          if d["grade"] in ("C", "D", "N")]))
     write("tables/catalogue.md", table(
-        ["Category", "Doctrine", "Verses", "Grade", "Closest source before 1830"],
-        [[CAT_TEXT[d["category"]], d["statement"], refs(d), d["grade"],
-          source(d["parallel"][0]) if d.get("parallel") else "—"]
+        ["Category", "Doctrine", "Verses", "Grade", "Closest source before 1830", "Its quotation"],
+        [[CAT_TEXT[d["category"]], d["statement"], refs(d), d["grade"], source(d), quote(d)]
          for d in sorted(cat, key=lambda d: (CATEGORIES.index(d["category"]), GRADES.index(d["grade"]), d["id"]))]))
     kinds = ["new", "distinctive", "restored", "clarified"]
     verdicts = sorted({c["verdict"] for c in claims}, key=lambda v: (v[-2:-1] if v.endswith(")") else "Z", v))
@@ -224,7 +282,7 @@ def main() -> int:
          for i, v in sorted(seen.items(), key=lambda kv: ("ABCDN".index(sample["grades"][kv[0]]), kv[0]))
          if any(g != sample["grades"][i] for g in v.values())]))
 
-    sums = [f"{hashlib.sha256((DATA / n).read_bytes()).hexdigest()}  {n}" for n in sorted(set(written) | {"corpus.csv", "verify.csv"})]
+    sums = [f"{hashlib.sha256((DATA / n).read_bytes()).hexdigest()}  {n}" for n in sorted(set(written) | {"corpus.csv", "verify.csv", "links.csv", "bom_links.csv"})]
     (DATA / "outputs.sha256").write_text("\n".join(sums) + "\n", encoding="utf-8")
     print(json.dumps(stats))
     return 0
