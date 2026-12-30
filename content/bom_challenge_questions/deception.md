@@ -1,7 +1,7 @@
 +++
 title = "Instances in which Joseph Smith arguably deceived"
 path = "/new-bom-challenge/deception/"
-updated = "2026-12-22"
+updated = "2026-12-27"
 description = "The documented instances in which Joseph Smith arguably misled or concealed, with the evidence in each for a religious purpose, for reluctance, and for an effort to stay technically truthful, as background for the positions on the plates in the response to the New Book of Mormon Challenge."
 
 [extra]

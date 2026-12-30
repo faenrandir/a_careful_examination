@@ -1,0 +1,77 @@
+### Q31
+rating: adequate
+confidence: 0.6
+parts_answered: partly
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The scripture citations are accurate as far as I can check them: 1 Nephi 17:1, 4–11; Deuteronomy 8:8–9; Matthew 3:4. The correction of the premise is also accurate. The text says nothing of a "hidden oasis" or "fresh water." The question's wording reflects Aston's description of Khor Kharfot, not the text. Timber is implied, though, by the ship-building in 1 Nephi 18:1, and the answer does acknowledge this later. The Niebuhr attribution needs checking (moderate confidence). Niebuhr did not visit Hadramaut or Dhofar and wrote about them from report. The quoted "hills are extremely fertile... well-watered vales" may describe Hadramaut as a province, not the Dhofar coast. If so, the answer's phrase "fertile hills and the incense port of Dafar" in the short answer joins two separate statements into a picture of the Dhofar coast that Niebuhr does not give. The geography is slightly off (fairly confident). Due east of the Nihm district (about 15.5–16°N) reaches the Mahra coast near al-Ghaydah and Nishtun, not the Hadramawt coast; Mukalla is near 14.5°N. Dhofar's green strip and Khor Kharfot (about 16.7°N) lie a little north of east. "Several hundred miles of shoreline" is therefore generous. The answer also implies that Khor Rori is a live alternative to Kharfot without noting that Sumhuram, the port at Khor Rori, dates well after 600 BC. Believers who favour Kharfot use that point.
+overstated: The short answer says "the site's specificity rests on Nahom." That is largely fair, but it understates the separate problem the answer itself concedes: why an author working from "Arabia Felix" sources sends the party east of Yemen at all. The phrase "The candidate was selected from the coast because it met them" implies circular selection. Aston's case is that he surveyed the coast between the Yemen border and Oman and found that only a few inlets meet the criteria. Choosing the best fit from a survey is not the same as fitting criteria after the fact. The real objection is that the criteria are general, and the answer should state it that way.
+understated: The answer could make more of the Deuteronomic template. The ore, the fruit, the honey, and the land "prepared of the Lord" are a promised-land motif, and the template accounts for most of the listed features without any geographic knowledge. The believing side is understated in four ways. The text says Bountiful has timber fit for an ocean-going ship (1 Nephi 18:1), and the answer concedes that no pre-1830 English source places such timber on that coast. Flint for fire (17:11) and the cliffs implied in 17:48 are among Aston's criteria. Kharfot's isolation is what lies behind the question's word "hidden." And the textual silence about inhabitants fits an isolated inlet as well as it fits ignorance. The answer does call the argument from silence weak, which is fair.
+bias: Mild. A Reddit comment is used as the source for the coastline estimate; the author's own measurement, stated and shown, would be better. In "The strongest believing reply," "the reply is..." is used both for the believer's claim and for the author's rebuttal, which makes the section hard to read and blurs which voice is speaking. Otherwise the answer is fair and openly concedes the believing case's strongest point.
+path_to_strong: None that I know of. Strong would need a documented pre-1830 English description of a fruitful, timbered coast in Dhofar, or a Nahom result that independently favours composition. The answer itself makes Bountiful depend on Nahom, and I rate Nahom no higher than adequate.
+other: Answer parts A to D explicitly. A and C: Morse, Conder, and Niebuhr were available, with no evidence Smith read them. B: the Bible's promised-land template. D: a providential refuge before the voyage, as the narrative requires. Quote exactly what Niebuhr says of Dafar and of Hadramaut, and keep the two statements separate.
+
+### Q32
+rating: adequate
+confidence: 0.55
+parts_answered: partly
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The count in 3 Nephi 9 checks out: sixteen cities, of which six were burned, four flooded or sunk in the sea, and six buried or sunk into the earth. The archaeologist's name is, I believe, Sonia Medrano, not "Sonya" (moderate confidence). The statement that "several of its shoreline sites are now under water" rests on the KnoWhy's report of an unpublished sonar survey. The answer treats this as established when it is a secondhand report. One point to verify (moderate confidence): Lake Atitlán's changes in level, and possible submerged remains, appear in archaeological literature before 1985, for example in Samuel Lothrop's work on Atitlán in the 1930s. If so, Sorenson's suggestion was an informed one, and the answer should document this rather than rely on a Reddit description of it as an "educated guess."
+overstated: The answer says a submerged or buried site "almost anywhere" could be matched. That is too broad. Jerusalem's fate is specifically replacement by water, near the borders of Mormon, so buried cities do not count as targets for this match. They do multiply the general targets, but that is a separate point. Atlantis is not relevant to the question. Huston asks why a correlation with a real site exists, not whether sunken-city stories exist.
+understated: The answer could state plainly that Huston's "astronomically unlikely" is unsupported. Nothing at Samabaj ties it to the text, and the date is only constrained to no later than about AD 300. The answer leaves out the strongest biblical source for the model's claim that the narrative was composed from the Bible: Ezekiel 26:19 on Tyre, "I shall bring up the deep upon thee, and great waters shall cover thee." This is nearly the language of 3 Nephi 9:7. For the believing side, Sorenson's placement was published before the 1996 discovery and was derived from the text. The answer grants this, and fairly.
+bias: Mild. Reddit comments are placed in the position of scholarly reply, and the believing case is argued against them instead of against Sorenson's own reasoning. The second paragraph of the reply does engage the derivation fairly.
+path_to_strong: Answer A to D explicitly within this answer, not only by reference to Q43. Give the KJV sources for drowned cities, Ezekiel 26:19 among them. Document from pre-1985 literature that the lake's level rose over submerged settlements. Report the published dating of Samabaj's submergence from the excavation itself. Together these would show that the premise is false from documented evidence.
+other: Correct the spelling of Medrano. Cite Atwood's 2015 Archaeology article directly, not through the KnoWhy.
+
+### Q33
+rating: strong
+confidence: 0.65
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The Ether citations are accurate: 7:9, 9:18–19, 10:23, 15:2. Saying the Jaredites were destroyed "before the Nephite era" is imprecise. Coriantumr was found alive by the people of Zarahemla (Omni 1:21; Ether 13:21), so the end overlaps the arrival of the Mulekites and Lehites, about the sixth century BC or later. Some believers put the end later still, nearer the decline of La Venta (about 400 BC). I cannot verify the Roylance quotations. Roylance's "tens of millions of Jaredites" is his own extrapolation, not a figure in Ether, and his conclusion may reflect his own preferred geography.
+overstated: "Any story of an ancient people destroyed... will match" is broadly true. But the book's window is narrower than "the first millennium BC," and the answer should argue from the actual window. Relying on Roylance gives a single non-specialist's verdict more weight than it deserves. Turning the challenge's own link against it is effective rhetoric, but it is not a refutation of the strongest believing case.
+understated: The anachronisms (horses, elephants, steel, population size) could be set beside the believing replies, such as loanshift and the hypothesis that "elephants" or "steel" are mistranslations. The anachronisms can then be shown to remain problems on their own terms. The Mound Builder parallel, a lost advanced people destroyed in war, could be documented more fully here, since it answers parts A to D directly.
+bias: Some one-sided selection. The answer leans on Roylance and gives Sorenson a paragraph, but it omits John E. Clark, an Olmec archaeologist and Latter-day Saint, and Brant Gardner's treatment of Ether. These are the best-informed believing advocates of the correlation.
+path_to_strong: already strong
+other: Engage Clark and Gardner directly on timeline and geography. Remove the link to "the author's comment on r/mormon." It may compromise blind review.
+
+### Q34
+rating: adequate
+confidence: 0.55
+parts_answered: partly
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The citations for Helaman 1:3, Alma 50:39–40, and Alma 30 are correct. The figure of about 188 non-biblical names matches the commonly cited count. Nibley also compared Paanchi with "Piankhi," the Kushite king now usually read Piye; that reading weakens one of his matches. I have not verified "Pa-her-an" as an attested name. Anthon's Classical Dictionary dates from 1841, after the Book of Mormon. The sentence about Anthon should make clear it illustrates the method rather than proposes a source. As written, the sentence is also unclear about which Book of Mormon names Memnon and Cremera are meant to match.
+overstated: The 7%/8%/11% base-rate result is a self-published, unreviewed test on which the answer's conclusion largely rests. Results of this kind are sensitive to the matching rule. Comparing consonant skeletons ignores the quality of particular matches, such as Paanchi with the element ꜥnḫ. The answer partly concedes the cluster point.
+understated: The answer misses a strong point (fairly confident). Herihor's name is Ḥrj-Ḥr, "Horus is chief," with a pharyngeal ḥ, not ḫ. The "Kherihor" form behind the Korihor comparison depends on an outdated or loose transliteration. The answer also misses that the KJV itself contains Egyptian-derived names, such as Phinehas (from pꜣ-nḥsy), Potiphar, Poti-pherah, Pathros, and possibly Pashur. A KJV reader therefore had Egyptian-type models, including pa- forms. The same fact helps believers: Israelites did bear Egyptian names, which makes Egyptian names in a Lehite record plausible. The answer's dismissal of the believing explanation is too brief.
+bias: Mild. The decisive evidence is the author's own work, and the believing explanation (attested Egyptian names in Israel) gets one dismissive sentence.
+path_to_strong: Correct the Herihor transliteration. Cite the KJV's Egyptian-derived names as available models. Have the base-rate test independently replicated, or tie it to published onomastic work. Measure how common the book's own sound-clusters are, to address the pa- cluster quantitatively.
+other: Answer part D explicitly. On the model, the names were coined in a biblical style rather than chosen to sound Egyptian, and the answer should say so in those terms.
+
+### Q35
+rating: adequate
+confidence: 0.5
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: These are accurate as far as I know: Niebuhr's English translation by Heron (1792) and its "Nehhm"; the Bar'an altars; the modern Nihm district; Lindsay (Interpreter, 2016); Jenkins's "Nahom Follies"; Aston in JBMS 10/2 (2001). I cannot confirm the title "Nice Try, But No Cigar" for Brown's reply (low confidence). The altars read NHMYN ("the Nihmite"), as the answer says later. The short answer's claim that the inscribed name uses "a different h from the Hebrew root for mourning" is misleading as it stands. The plain-h root nhm, "groan," is rendered "mourn" in the KJV (Proverbs 5:11; Ezekiel 24:23), as the answer itself concedes in the reply section.
+overstated: The answer presents the Maraqten point as removing the "mourning" fit, then concedes the plain-h root in the reply section. The two parts are in tension, and the main text should be corrected. The heading "Not very" surprising rests on matches to modern place names, while the answer admits that the relevant base rate, ancient attestation, has not been measured. Comparing Nahom with Lemuel, Laman, and Shazer is unfair: the party itself named those places, so no inscriptional match is expected for them.
+understated: For believers, the text says "the place which was called Nahom." The passive suggests a name that already existed there, unlike "we called" for Bountiful and Shazer. The answer's own parallel in Genesis 35:8 ("the name of it was called Allonbachuth") partly answers this point and should be used explicitly. For the model, Niebuhr's map, a direct parallel in English print, could be given more weight as a possible source, while keeping the honest statement that there is no evidence Smith saw it.
+bias: Mild. The heavy reliance on self-published base-rate pages is the main concern. The believing case is otherwise stated fairly, with Lindsay, Brown, and Aston named.
+path_to_strong: Strong would need an analysis of the existing Old South Arabian epigraphic corpora, such as DASI. It would have to show that ancient attestation of three-consonant names near the route, combined with the eastward constraint, is common enough to make the Nahom–Bountiful combination unremarkable. That result is not established, so for now none is available.
+other: Correct the short answer on the root. Address the passive "was called" directly.
+
+### General
+comprehensive: partly
+consistent: yes
+overall: The answers are well researched, cite primary texts accurately, and usually concede the believing case's real strengths. The concessions on Dhofar's unusual greenness and on Sorenson's prior prediction are examples. Each answer applies the single model consistently. Their weaknesses are threefold. Huston's parts A to D are often not answered explicitly. Several conclusions rest heavily on the author's own unreviewed statistics. Reddit comments are used as sources. Speaking as a believing scholar, I find Q32 (Samabaj) and Q33 (Jaredites and Olmecs) refute or deflate their premises convincingly. Q34 is reasonable but improvable. Q31 and Q35 together are the believing case's strongest ground, and there I judge the evidence roughly balanced, not favourable to composition. The answers could also note that Huston's "no one noticed in Smith's lifetime" is expected on both readings, since these matches came from twentieth-century searches.
+recognized_text: yes — Huston's New Book of Mormon Challenge and its questions, together with the cited scholarship (Nibley, Sorenson, Aston, Lindsay, Thomas, Jenkins). I did not recognize the submission itself.
+recognized_author: no
+outside_sources: These came from memory, without page citations: Ezekiel 26:19; Omni 1:21 and Ether 13:21; Proverbs 5:11 and Ezekiel 24:23 for the plain-h root nhm; the Egyptological reading Ḥrj-Ḥr for Herihor and Piye for "Piankhi"; the Egyptian etymology of Phinehas and other KJV names; the 1841 date of Anthon's Classical Dictionary; Lothrop's 1930s work on Atitlán; John E. Clark's and Brant Gardner's work on the Jaredites; the dating of Sumhuram; and the latitudes of the Arabian coast.

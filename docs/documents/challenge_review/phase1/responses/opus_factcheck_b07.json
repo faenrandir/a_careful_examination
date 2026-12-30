@@ -1,0 +1,153 @@
+{
+ "phase": "phase1",
+ "model": "opus",
+ "role": "factcheck",
+ "batch": 7,
+ "date": "2026-12-22",
+ "prompt_sha256": "47fa3403e0c8bcd25ab743e1c355758db71f0a18a0484ef70a8605b76518cc47",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-opus-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "WebFetch,WebSearch",
+    "--system-prompt",
+    "Follow the instructions in the user's message.",
+    "--allowedTools",
+    "WebFetch",
+    "WebSearch"
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 433203,
+    "stop_reason": "end_turn",
+    "session_id": "ebfd0897-5c7f-4943-a3f5-4b58f46284cc",
+    "total_cost_usd": 1.2980561,
+    "usage": {
+     "input_tokens": 36,
+     "cache_creation_input_tokens": 54982,
+     "cache_read_input_tokens": 581318,
+     "output_tokens": 28051,
+     "output_tokens_details": {
+      "thinking_tokens": 8706
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 54982,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 9370,
+       "cache_read_input_tokens": 51190,
+       "cache_creation_input_tokens": 5128,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 5128
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-opus-5-5": {
+      "inputTokens": 36,
+      "outputTokens": 28051,
+      "cacheReadInputTokens": 581318,
+      "cacheCreationInputTokens": 54982,
+      "webSearchRequests": 0,
+      "costUSD": 1.1172836000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 8706,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 54982,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     },
+     "claude-haiku-5-5": {
+      "inputTokens": 785270,
+      "outputTokens": 44491,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 8,
+      "costUSD": 0.18077249999999997,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 29678,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 57,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "### Q31\n- claim: 1 Nephi 17 says they came to \"the land which we called Bountiful, because of its much fruit and also wild honey,\" by the sea, with a mountain and ore nearby\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=eng\n  quote: \"And we did come to the land which we called Bountiful, because of its much fruit and also wild honey\"\n  note: Verses 6–9 have the seashore, \"get thee into the mountain,\" and \"ore to molten.\"\n- claim: After Nahom the party traveled \"nearly eastward\" for eight years\n  verdict: partly supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=eng\n  quote: \"And we did sojourn for the space of many years, yea, even eight years in the wilderness.\"\n  note: Verse 4 gives the eight years as their whole time in the wilderness. It does not say the eight years came after Nahom or were spent going east. The fetch tool returned only the start of verse 1, so I could not confirm \"nearly eastward\" word for word there. The verse does read that way.\n- claim: The text does not call Bountiful hidden or an oasis, and does not mention fresh water\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=eng\n  quote: none\n  note: None of these words or ideas appears in 1 Nephi 17:1–9.\n- claim: Fruit and honey are \"prepared of the Lord\"\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=eng\n  quote: \"and all these things were prepared of the Lord that we might not perish.\"\n  note: none\n- claim: The party builds a ship from local timber\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/18?lang=eng\n  quote: \"we did work timbers of curious workmanship.\"\n  note: This is in 1 Nephi 18:1. 1 Nephi 17 does not mention timber.\n- claim: Morse's *Geography* (1806): \"the southern part of Arabia, deservedly called the Happy … honey and wax in plenty\"\n  verdict: supported\n  source: https://www.patheos.com/blogs/faithpromotingrumor/2015/09/nahom-and-lehis-journey-through-arabia-a-historical-perspective/\n  quote: \"But the southern part of Arabia, deservedly called the Happy, is blessed with an excellent soil, and, in general, is very fertile.\"\n  note: Thomas cites the book as *Geography Made Easy* (Boston, 1806), p. 388. I confirmed the opening sentence and \"honey and wax in plenty.\" The fetch tool only paraphrased the middle (the list of fruits), so I could not check \"oranges, lemons, pomegranates, figs\" word for word.\n- claim: Conder's *Modern Traveller* (1824): Arabia \"can boast of Yemen and her sparkling springs, … her luscious dates, and her honey of the rock\"\n  verdict: partly supported\n  source: https://www.patheos.com/blogs/faithpromotingrumor/2015/09/nahom-and-lehis-journey-through-arabia-a-historical-perspective/\n  quote: \"can boast of Yemen and her sparkling springs.\" … \"her luscious dates, and her honey of the rock.\"\n  note: The wording matches. Thomas's footnote dates the work to 1825, not 1824.\n- claim: Thomas notes that these sources do not explain why Bountiful is east of Yemen\n  verdict: supported\n  source: https://www.patheos.com/blogs/faithpromotingrumor/2015/09/nahom-and-lehis-journey-through-arabia-a-historical-perspective/\n  quote: \"still does not explain why Joseph Smith chose to locate the fertile qualities of Arabia Felix where he did, far away from its original home in Yemen\"\n  note: Thomas suggests a map as the explanation and leaves that to Part 3.\n- claim: Thomas lists \"ignorance about the native inhabitants of southern Arabia\" among features \"pointing to its origin as imaginative and invented story\"\n  verdict: supported\n  source: https://www.patheos.com/blogs/faithpromotingrumor/2015/09/nahom-and-lehis-journey-through-arabia-a-historical-perspective/\n  quote: \"pointing to its origin as imaginative and invented story, including ignorance about the native inhabitants of southern Arabia, reliance on local timber for shipbuilding\"\n  note: none\n- claim: u/questionr estimated that \"nearly eastward\" could reach from eastern Yemen to Qatar, about 1,800 miles of coast\n  verdict: could not check\n  source: https://www.reddit.com/r/mormon/comments/zwvtfv/_/j1zlcj7/\n  quote: none\n  note: The fetch tool cannot reach Reddit.\n- claim: Warren Aston favours Khor Kharfot in \"Nephi's 'Bountiful': Contrasting Both Candidates\" (*Interpreter* 55)\n  verdict: supported\n  source: https://scholarsarchive.byu.edu/interpreter/vol55/iss1/9\n  quote: \"show Khor Kharfot to be a superior candidate meeting all criteria\"\n  note: The other candidate in the article is Khor Rori.\n- claim: Dhofar was the heart of the frankincense trade and was inhabited\n  verdict: partly supported\n  source: (search results for \"Land of Frankincense\"; whc.unesco.org/en/list/1010/ returned 403)\n  quote: none\n  note: The search results confirm that Dhofar (Wadi Dawkah, Shisr, Khor Rori/Sumhuram, Al-Baleed) was central to the frankincense trade. But they date Sumhuram's founding to the 3rd or late 1st century BC, after Nephi's time (about 590 BC). I did not check whether the coast was inhabited around 600 BC.\n- claim: The model holds that Smith composed the account\n  verdict: could not check\n  source: https://faenrandir.github.io/a_careful_examination/new-bom-challenge/model/\n  quote: none\n  note: HTTP 404, probably not yet published.\n- claim: This site's LDS Living response has a Bountiful section\n  verdict: supported\n  source: https://faenrandir.github.io/a_careful_examination/response-to-lds-living-article-supporting-the-bom/\n  quote: none\n  note: The section is under \"Fortifications and the Land of Bountiful.\"\n\n### Q32\n- claim: Alma 21:1–2: Jerusalem was built by Lamanites and others, \"away joining the borders of Mormon\"\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/21?lang=eng\n  quote: \"and it was away joining the borders of Mormon.\" … \"the Lamanites and the Amalekites and the people of Amulon had built a great city\"\n  note: none\n- claim: 3 Nephi 9:7: \"waters … to come up in the stead thereof,\" with no lake mentioned\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=eng\n  quote: \"and waters have I caused to come up in the stead thereof.\"\n  note: The verse does not mention a lake.\n- claim: Sixteen cities are destroyed in four ways; four go under water (Moroni sunk in the sea; Onihah, Mocum, Jerusalem); six more are sunk or buried\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=eng\n  quote: none\n  note: Six are burned. Moroni sinks in the sea. Three are replaced by water. Moronihah is covered with earth. Five (Gilgal, Gadiandi, Gadiomnah, Jacob, Gimgimno) are sunk into the earth. That makes ten flooded, sunk or buried.\n- claim: The KnoWhy reports, from an unpublished sonar survey, \"even more man-made structures at other underwater locations along Lake Atitlan's southern shore\"\n  verdict: supported\n  source: http://scripturecentral.org/knowhy/is-there-evidence-of-sunken-cities-in-ancient-america (the challenge's link redirects here)\n  quote: \"A geophysical survey using side sonar scanning revealed even more man-made structures at other underwater locations along Lake Atitlan's southern shore.\"\n  note: The footnote reads \"Based on an unpublished geophysical survey examined by Book of Mormon Central staff.\"\n- claim: The KnoWhy says the rise in water \"was likely due to local volcanic activity\"\n  verdict: supported\n  source: http://scripturecentral.org/knowhy/is-there-evidence-of-sunken-cities-in-ancient-america\n  quote: \"was likely due to local volcanic activity\"\n  note: none\n- claim: Lake Atitlán fills a volcanic caldera\n  verdict: supported\n  source: https://pubs.usgs.gov/publication/70014132 (seen as a search result title only)\n  quote: \"Recent geologic history of lake Atitlán, a caldera lake in western Guatemala\"\n  note: I saw this title in the search results but did not open the page.\n- claim: Sorenson judged from ceramics that the ruins were \"probably around the time of Christ\"\n  verdict: supported\n  source: http://scripturecentral.org/knowhy/is-there-evidence-of-sunken-cities-in-ancient-america\n  quote: \"Late Pre-Classic period, probably around the time of Christ\"\n  note: none\n- claim: Sonya Medrano, an archaeologist in the underwater excavation, dated \"the island's moment of destruction to no later than A.D. 300\"\n  verdict: supported\n  source: http://scripturecentral.org/knowhy/is-there-evidence-of-sunken-cities-in-ancient-america\n  quote: \"the island's moment of destruction to no later than A.D. 300\"\n  note: The KnoWhy calls her \"an archaeologist involved with the site's recent underwater excavation and mapping.\"\n- claim: Sorenson suggested Lake Atitlán in 1985, and Samabaj was found in the 1990s\n  verdict: partly supported\n  source: http://scripturecentral.org/knowhy/is-there-evidence-of-sunken-cities-in-ancient-america\n  quote: \"several LDS scholars identified the region of Lake Atitlan with the waters of Mormon\"\n  note: The KnoWhy cites Sorenson 1985 (pp. 175–176, 223–225) but does not name him alone or give a year for the proposal. It says Roberto Samayoa found the ruins \"in the 1990s.\" Other sources give 1996–1999.\n- claim: The sources are Sorenson's *An Ancient American Setting* (1985) and Atwood, \"Lost Island of the Maya,\" *Archaeology* 68:4 (2015), as cited in the KnoWhy\n  verdict: supported\n  source: http://scripturecentral.org/knowhy/is-there-evidence-of-sunken-cities-in-ancient-america\n  quote: none\n  note: The KnoWhy's footnote spells the journal \"Archeology.\" The magazine's own name is *Archaeology*, and the article cites it correctly.\n- claim: u/Lightsider called it a lucky or educated guess; u/Cybshaw12 noted the tradition of sunken cities (Atlantis)\n  verdict: could not check\n  source: https://www.reddit.com/r/mormon/comments/zxqnmb/_/j2215m6/ ; https://www.reddit.com/r/mormon/comments/zxqnmb/_/j222h74/\n  quote: none\n  note: The fetch tool cannot reach Reddit.\n- claim: The model, question 43 and question 23 pages\n  verdict: could not check\n  source: https://faenrandir.github.io/a_careful_examination/new-bom-challenge/model/\n  quote: none\n  note: The model page returns 404. I did not fetch the q23 and q43 pages.\n\n### Q33\n- claim: The cited article is \"Who Were Jaredites?, Part 1: Could They Be the Olmecs?\" by Robert Roylance, 2016, hosted by Book of Mormon Central\n  verdict: supported\n  source: https://scripturecentral.org/archive/articles/web-article/who-were-jaredites-part-1-could-they-be-olmecs (the challenge's link redirects here)\n  quote: none\n  note: The metadata gives 2016, last updated July 2016.\n- claim: Roylance: the Olmecs' \"emergence was approximately 1000 years after the Tower of Babel\"\n  verdict: could not check\n  source: https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/roylance/2016-09-01/robert_roylance_who_were_jaredites_part_1_2016.pdf\n  quote: none\n  note: The PDF came back as unreadable compressed data, and web.archive.org is blocked. Search snippets of the PDF suggest the same claim (about 1,000 years after Babel), but I could not check the wording.\n- claim: Roylance: \"The Olmec population numbers are only a fraction of the Jaredite numbers\"; land mass \"woefully inadequate\" for tens of millions\n  verdict: could not check\n  source: same PDF\n  quote: none\n  note: Search snippets say Roylance puts the Olmec population below a million and the Jaredites at 10–20 million. That agrees in substance, but I could not confirm the wording.\n- claim: Roylance: \"The Olmecs practices Shamanism and child sacrifice, beliefs that were not mentioned in the Book of Ether\"\n  verdict: could not check\n  source: same PDF\n  quote: none\n  note: A search for the exact phrase returned nothing.\n- claim: The summary has sixteen points (fifteen differences, one match), and concludes: \"The only correlation between the Olmecs and the Jaredites is the fact that they were annihilated at the same time\"\n  verdict: could not check\n  source: same PDF\n  quote: none\n  note: Search snippets say the falls of the two peoples \"line up\" and that the Olmecs were involved with the Jaredites only on a limited basis. I could not confirm the point count or the exact sentence.\n- claim: Ether 9:18–19 lists horses, asses, cattle, sheep, swine, goats, and \"elephants and cureloms and cumoms\"\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/9?lang=eng\n  quote: \"And they also had horses, and asses, and there were elephants and cureloms and cumoms;\"\n  note: none\n- claim: \"swords out of steel\" (Ether 7:9); they work iron (Ether 10:23)\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/7?lang=eng ; https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=eng\n  quote: \"made swords out of steel\" … \"and they did make gold, and silver, and iron, and brass, and all manner of metals\"\n  note: none\n- claim: Ether 15:2: \"nearly two millions of mighty men, and also their wives and their children\"\n  verdict: partly supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/15?lang=eng\n  quote: \"nearly two millions of his people\" … \"there had been slain two millions of mighty men, and also their wives and their children.\"\n  note: The answer's quotation runs two phrases together. \"Nearly\" goes with \"two millions of his people.\" The phrase about mighty men reads \"two millions of mighty men,\" without \"nearly.\"\n- claim: Sorenson's *An Ancient American Setting for the Book of Mormon* argues for a Jaredite–Olmec correspondence\n  verdict: partly supported\n  source: https://archive.org/details/ancientamericans0000sore\n  quote: none\n  note: The book's details are correct (Deseret Book/FARMS, c1985), but the archive.org copy is a 1996 printing. I did not read the book's argument. A search snippet (Grover 2018) says Sorenson documented the comparison, but it names *Mormon's Codex*.\n- claim: The Mound Builder story of Smith's day was a story of a great people destroyed long ago\n  verdict: partly supported\n  source: https://faenrandir.github.io/a_careful_examination/bom-as-mound-builder-mythology/\n  quote: \"The red man came,\" … \"warlike and fierce,\" … \"the mound-builders vanished from the earth.\"\n  note: The page implies destruction by invaders but does not say outright that the Mound Builders were destroyed in war.\n- claim: The author's r/mormon comment (2022-12-29)\n  verdict: could not check\n  source: https://www.reddit.com/r/mormon/comments/zypwhf/_/j27iyvm/\n  quote: none\n  note: The fetch tool cannot reach Reddit.\n\n### Q34\n- claim: Nibley and others compared Korihor with Herihor/Kherihor (a high priest of Amun), Paanchi with Piankhi, Pahoran with Pa-her-an, Pacumeni with Pakamen\n  verdict: supported\n  source: https://faenrandir.github.io/a_careful_examination/response-to-light-and-truth-letter-linguistic-evidence/\n  quote: none\n  note: The page gives all four comparisons and calls Kherihor a high priest who took the Egyptian throne. I did not confirm the Nibley attribution on this page.\n- claim: Alternatives: Korah (Numbers 16:1), Paran (Genesis 21:21), Pachus + Cumeni\n  verdict: supported\n  source: https://faenrandir.github.io/a_careful_examination/response-to-light-and-truth-letter-linguistic-evidence/\n  quote: none\n  note: The page cites Pachus as Alma 62:6 and Cumeni as Alma 56:14.\n- claim: Paanchi is not the Egyptian name, which is Piankhi (now Piye)\n  verdict: supported\n  source: https://faenrandir.github.io/a_careful_examination/response-to-light-and-truth-letter-linguistic-evidence/\n  quote: \"The Egyptian King was named Piankhi, not Paanchi\"\n  note: I did not check the \"now Piye\" detail.\n- claim: Anthon's *Classical Dictionary* (1827 edition of Lemprière) lists *Pavorane*\n  verdict: supported\n  source: https://faenrandir.github.io/a_careful_examination/charles-anthon-proper-names-and-the-bom/\n  quote: \"Pavorane → Pahoran\"\n  note: The page gives item 17, p. 220, and links the 1827 edition. The Light and Truth page does not mention Pavorane.\n- claim: The same method finds Memnon, Cremera, Antion, Sidon, Nepherites in Anthon\n  verdict: supported\n  source: https://faenrandir.github.io/a_careful_examination/charles-anthon-proper-names-and-the-bom/\n  quote: none\n  note: All five are listed.\n- claim: Pahoran, Paanchi and Pacumeni appear together in Helaman 1:3\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/1?lang=eng\n  quote: \"Pahoran, Paanchi, and Pacumeni.\"\n  note: none\n- claim: About 188 Book of Mormon names are not found in the Bible\n  verdict: supported\n  source: https://faenrandir.github.io/a_careful_examination/response-to-light-and-truth-letter-linguistic-evidence/\n  quote: \"There are 188 unique names in the Book of Mormon that are not found in the Bible.\"\n  note: The page quotes this as the letter's claim.\n- claim: 7% of names match an Egyptian consonant skeleton, against 8% in Oahspe and 11% for random names\n  verdict: could not check\n  source: https://faenrandir.github.io/a_careful_examination/base-rates-for-book-of-mormon-name-coincidences/\n  quote: none\n  note: HTTP 404, probably not yet published.\n- claim: u/dudleydidwrong said many names come from obscure parts of the Bible and the Apocrypha\n  verdict: could not check\n  source: https://www.reddit.com/r/mormon/comments/10044zx/_/j2fzioa/\n  quote: none\n  note: The fetch tool cannot reach Reddit.\n- claim: The model holds that Smith composed the names\n  verdict: could not check\n  source: https://faenrandir.github.io/a_careful_examination/new-bom-challenge/model/\n  quote: none\n  note: HTTP 404.\n\n### Q35\n- claim: 1 Nephi 16:34, \"the place which was called Nahom\"; 16:35, the daughters \"did mourn exceedingly\"\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=eng\n  quote: \"Ishmael died, and was buried in the place which was called Nahom.\" … \"the daughters of Ishmael did mourn exceedingly\"\n  note: none\n- claim: Altars from the Bar'an temple near Marib, dated to about the sixth or seventh century BC, carry the name NHM\n  verdict: supported\n  source: https://scholarsarchive.byu.edu/jbms/vol10/iss2/9 ; http://tabsir.net/?p=2419\n  quote: \"has been dated to about the sixth or seventh century BC\"\n  note: Aston's abstract does not name Bar'an. Tabsir places the altar at the Barʾān Temple, about the 6th century BC.\n- claim: A tribal region called Nihm still exists northeast of Sanaa\n  verdict: supported\n  source: https://interpreterfoundation.org/journal/joseph-and-the-amazing-technicolor-dream-map-part-1-of-2\n  quote: \"centered about 40 kilometers northeast of Sana'a\"\n  note: none\n- claim: Niebuhr, *Travels through Arabia* (Edinburgh, 1792, trans. Heron), vol. 2, has a chapter \"Of the Principalities of Nehhm and Khaulan\"; the sheikh \"is an independent prince\" with \"a few small inconsiderable towns\"\n  verdict: supported\n  source: https://archive.org/stream/b28773263_0002/b28773263_0002_djvu.txt (full text of https://archive.org/details/b28773263_0002)\n  quote: \"The prefent Schiech … is an independent prince. He poffefles a few fmall inconfiderable towns, with a fertile mountain\"\n  note: The spelling is the scan's long-s OCR. The archive.org record lists Heron and says the translator abridged the text.\n- claim: Niebuhr's map marks Nehhm\n  verdict: supported\n  source: https://interpreterfoundation.org/journal/joseph-and-the-amazing-technicolor-dream-map-part-1-of-2\n  quote: \"A form of NHM (Nehhm) shows up for instance in the travel narrative and maps of Carsten Niebuhr.\"\n  note: These are Jenkins's words, quoted by Lindsay, who accepts the point.\n- claim: Lindsay acknowledges Niebuhr's map was \"available in some US libraries in Joseph's day\" and that \"there were other European maps of Arabia that had NHM-related names on them\"\n  verdict: partly supported\n  source: https://interpreterfoundation.org/journal/joseph-and-the-amazing-technicolor-dream-map-part-1-of-2\n  quote: \"This map was available in some US libraries in Joseph's day.\"\n  note: The first quotation is Lindsay's. The second is Philip Jenkins's point, quoted by Lindsay, who answers \"Yes, and with many of the same limitations.\" He does acknowledge it, but the quoted words are not his.\n- claim: Maraqten says the word is NHMYN with plain h, which \"has for sure NOTHING to do with Biblical NḤM with / Ḥ / and the Canaanite root NḤM\"; he reads it as the tribe Nihm or \"stonemason\"; quoted in Tabsir, 2014\n  verdict: supported\n  source: http://tabsir.net/?p=2419 (live page; I could not reach the web.archive.org link the answer gives)\n  quote: \"has for sure NOTHING to do with Biblical NḤM with / Ḥ / and the Canaanite root NḤM.\"\n  note: The quotation matches, apart from the page's character-encoding errors. The post is dated April 18, 2014. Maraqten writes \"The root is NHM and not NḤM,\" gives the nisba al-Nihmī, and offers \"Stonemason\" (munahhim/muhandis).\n- claim: 67 of 73 three-consonant names match a place within 150 km of Nihm; 37 match more places than NHM; random patterns match 75%\n  verdict: could not check\n  source: https://faenrandir.github.io/a_careful_examination/base-rates-for-book-of-mormon-name-coincidences/\n  quote: none\n  note: HTTP 404.\n- claim: The other journey place names (Lemuel, Laman, Shazer, Bountiful) have no comparable inscriptional match\n  verdict: could not check\n  source: none read\n  quote: none\n  note: I did not search for this.\n- claim: Genesis 35:8, Rebekah's nurse buried under \"Allon-bachuth,\" the oak of weeping\n  verdict: supported\n  source: https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=eng\n  quote: \"and the name of it was called Allon-bachuth.\" Footnote: \"Oak of weeping.\"\n  note: none\n- claim: The strongest believing reply is Aston's \"Newly Found Altars from Nahom,\" 2001\n  verdict: supported\n  source: https://scholarsarchive.byu.edu/jbms/vol10/iss2/9\n  quote: none\n  note: The article is Warren P. Aston, *Journal of Book of Mormon Studies* 10/2 (2001).\n- claim: S. Kent Brown's \"Nice Try, But No Cigar\" and Jenkins's \"The Nahom Follies\" (2015) are listed in the resources page\n  verdict: supported\n  source: https://faenrandir.github.io/a_careful_examination/nhm-nahom-resources/\n  quote: none\n  note: Brown's article is at mormoninterpreter.com, and Jenkins's URL is patheos.com/blogs/anxiousbench/2015/06/the-nahom-follies/.\n- claim: Lindsay's article is from 2016\n  verdict: supported\n  source: https://interpreterfoundation.org/journal/joseph-and-the-amazing-technicolor-dream-map-part-1-of-2\n  quote: none\n  note: none\n- claim: The model treats Nahom as a common kind of coincidence\n  verdict: could not check\n  source: https://faenrandir.github.io/a_careful_examination/new-bom-challenge/model/\n  quote: none\n  note: HTTP 404.",
+    "ttft_ms": 3951,
+    "type": "result",
+    "duration_ms": 309015,
+    "uuid": "e71f5b06-b32f-4883-b689-f992a8b7ed94",
+    "ttft_stream_ms": 1159,
+    "time_to_request_ms": 167,
+    "first_content_frame_ms": 1159,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 309
+  }
+ ],
+ "session_id": "ebfd0897-5c7f-4943-a3f5-4b58f46284cc"
+}

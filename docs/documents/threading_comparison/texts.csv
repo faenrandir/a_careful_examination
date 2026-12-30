@@ -1,0 +1,18 @@
+text,label,group,year,source,words,units,ocr_rate_percent,windows_40k,long_range_percent_40k,long_gap_percent_40k,typed_first_percent_40k,runs_to_shuffled_40k,local_percent_40k,windows_100k,long_range_percent_100k,long_gap_percent_100k,typed_first_percent_100k,runs_to_shuffled_100k,local_percent_100k
+bom,The Book of Mormon,bom,1830,Project Gutenberg #17,267257,4432,0.47,7,64.5,39.171,80.657,0.751,16.3,2,48.5,20.95,82.7,0.694,14.9
+bible,Genesis to 2 Kings (KJV),bible,1611,Project Gutenberg #10,291737,5236,0.65,8,60.2,30.738,85.938,0.784,19.075,2,37.6,22.9,87.55,0.708,22.4
+late_war,The Late War (Hunt),scripture,1816,"Internet Archive OCR, 1816 edition",53062,832,2.63,1,68.2,43.2,57.6,0.871,23.5,0,,,,,
+napoleon,The First Book of Napoleon,scripture,1809,"Internet Archive OCR, 1809 edition",19925,309,1.45,0,,,,,,0,,,,,
+eri,Chronicles of Eri (O'Connor),scripture,1822,"Internet Archive OCR, 1822 edition",142594,1961,1.99,4,50.8,22.55,70.6,0.725,26.5,1,47.0,21.8,70.1,0.687,24.2
+knickerbocker,Knickerbocker's History of New York (Irving),scripture,1809,Project Gutenberg #13042,110389,1654,3.08,3,61.5,34.4,37.4,0.799,14.767,1,64.5,43.0,41.6,0.754,10.7
+spalding,Manuscript Story (Spalding),scripture,1812,"Internet Archive OCR, 1885 edition",37956,685,5.47,1,48.9,12.8,44.7,0.61,12.8,0,,,,,
+waverley,Waverley (Scott),novel,1814,Project Gutenberg #2034,168950,2731,1.79,4,77.275,47.675,30.425,0.831,9.325,1,68.9,42.1,31.1,0.765,7.3
+emma,Emma (Austen),novel,1815,Project Gutenberg #158,161173,2831,0.83,4,79.975,45.75,23.525,0.864,5.7,1,78.9,32.4,28.2,0.794,2.8
+midlothian,The Heart of Mid-Lothian (Scott),novel,1818,Project Gutenberg #6944,211857,3402,2.38,6,65.783,40.15,30.367,0.789,12.65,2,75.5,46.1,33.7,0.773,5.55
+ivanhoe,Ivanhoe (Scott),novel,1819,Project Gutenberg #82,177624,2866,2.03,5,70.54,42.48,31.38,0.805,9.72,1,78.7,45.6,30.9,0.827,8.8
+pioneers,The Pioneers (Cooper),novel,1823,Project Gutenberg #2275,171748,2939,1.93,4,80.6,50.875,29.125,0.81,5.725,1,75.7,33.3,30.6,0.814,7.2
+mohicans,The Last of the Mohicans (Cooper),novel,1826,Project Gutenberg #940,147260,2598,0.98,4,84.225,42.425,32.1,0.795,2.725,1,95.9,48.6,37.8,0.762,0.0
+pickwick,The Pickwick Papers (Dickens),novel,1837,Project Gutenberg #580,304296,5563,3.19,8,48.363,26.875,21.812,0.68,19.85,3,46.567,32.433,24.5,0.699,18.367
+josephus,"The Wars of the Jews (Josephus, tr. Whiston)",chronicle,1737,Project Gutenberg #2850,233983,3009,0.73,6,64.367,39.967,54.083,0.814,14.967,2,72.5,49.7,53.4,0.817,5.8
+chronicles,1 Chronicles to Esther (KJV),chronicle,1611,Project Gutenberg #10,70200,1249,1.41,2,66.95,43.65,83.3,0.815,12.45,0,,,,,
+davis,"The Principles of Nature (A. J. Davis, dictated)",chronicle,1847,"Internet Archive OCR, 1847 edition",321007,5577,3.48,4,57.85,34.275,24.45,0.754,18.175,3,50.033,31.3,22.0,0.706,13.933

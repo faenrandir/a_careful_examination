@@ -1,7 +1,7 @@
 +++
 title = "Coincidence ledger"
 path = "/new-bom-challenge/coincidences/"
-updated = "2026-12-21"
+updated = "2026-12-27"
 description = "Every place where an answer to the New Book of Mormon Challenge attributes a correspondence to chance, with the base rate where it could be measured and a note where it could not."
 
 [extra]

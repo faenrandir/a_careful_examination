@@ -1,0 +1,304 @@
+# The slides of the theology catalogue's presentation, in order (§T.39). deck.py builds
+# deck/index.html from this file and the catalogue's data; see its docstring for the slide kinds.
+# Numbers in braces come from stats.json, so the slides follow the data.
+
+title = "Was the Theology of the Book of Mormon New in 1830?"
+
+[[slide]]
+kind = "title"
+title = "Was the theology of the Book of Mormon new in 1830?"
+subtitle = "Every doctrine the book teaches, set beside the King James Bible and the religious books in print before 1830"
+note = """
+A presentation of [the theology catalogue](/book-of-mormon-theology-and-its-milieu/). The [full catalogue](/book-of-mormon-theology-catalogue/) lists all {doctrines} doctrines with their sources.
+Use the arrow keys to move, and O to see all slides.
+"""
+
+[[slide]]
+kind = "quote"
+kicker = "The claim"
+quote = "Where did he get the deep and expansive doctrine taught in the Book of Mormon—much of which is contrary to the religious beliefs of his time?"
+cite = "Tad R. Callister, [“The Book of Mormon—Man-Made or God-Given?”](https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/), BYU devotional, 1 November 2016"
+body = """
+Latter-day Saint writers have long named doctrines of the book that they hold were new in 1830. Question 3 of the [New Book of Mormon Challenge](/new-bom-challenge/q03/) asks why the book has “such original theology.”
+"""
+
+[[slide]]
+kind = "text"
+kicker = "The test"
+heading = "What would answer the question"
+body = """
+- If the book's teachings were new, a search of what was in print before 1830 should come up empty for many of them.
+- If they were not new, the search should find each teaching already stated: often in the King James Bible, and otherwise in the sermons, commentaries, creeds, and dictionaries that American readers of the 1820s could buy.
+- A parallel shows only that an idea was in print. It does not show that Joseph Smith read any particular book.
+"""
+
+[[slide]]
+kind = "steps"
+kicker = "Method"
+heading = "How the catalogue was made"
+note = "Every quotation on these slides links to the page or verse that holds it."
+[[slide.items]]
+title = "Read"
+text = "Two independent readings of the whole book recorded every theological statement: {inventory_rows[A]:,} and {inventory_rows[B]:,}."
+[[slide.items]]
+title = "Group"
+text = "The statements were grouped into {doctrines} doctrines in 20 categories, each with its verses."
+[[slide.items]]
+title = "Search"
+text = "{searches:,} searches of the King James Bible and {corpus_texts} religious books printed before 1830, {corpus_words:,} words in all."
+[[slide.items]]
+title = "Verify"
+text = "Each of the {parallels:,} quotations was checked by script against the scanned page and linked to it."
+[[slide.items]]
+title = "Grade and review"
+text = "Each doctrine was graded by its closest parallel. AI referees audited {audit_entries} grades and argued the believing case."
+
+[[slide]]
+kind = "scale"
+kicker = "Method"
+heading = "Each doctrine is graded by its closest parallel"
+body = """
+A and B mean the doctrine itself was in print before 1830.
+C means the period debated the question and the book gives one of the period's answers, or every part of the doctrine was in print but not joined.
+D means only the kind of question was there. N means nothing was found.
+"""
+
+[[slide]]
+kind = "pair"
+kicker = "Grade A: the same doctrine, in similar terms"
+doctrine = "no-fall-no-change"
+heading = "Had Adam not fallen, all things would have stayed as they were created"
+bom = [{ref = "2 Nephi 2:22", text = "if Adam had not transgressed he would not have fallen … And all things which were created must have remained in the same state in which they were after they were created; and they must have remained forever"}]
+par = [{n = 1, text = "the happy state in which he placed mankind, in which Adam and all his race would have continued forever, had they not fallen from it"},
+       {n = 3, text = "He would never have died, if he had not sinned"}]
+
+[[slide]]
+kind = "pair"
+kicker = "Grade B: the same doctrine, in different terms"
+doctrine = "christ-eternal-father"
+heading = "Christ is the Father because conceived by the power of God, and the Son because of the flesh"
+bom = [{ref = "Mosiah 15:2-4", text = "being the Father and the Son— The Father, because he was conceived by the power of God; and the Son, because of the flesh … the very Eternal Father of heaven and of earth"}]
+par = [{n = 1, text = "His soul was the Divinity Itself, which is called the Father, and that the Humanity thence bom is the Humanity of God the Father, which is called the Son of God"}]
+note = "Swedenborg's “bom” is the scan's misreading of “born”; the slide shows the text as the script verified it."
+
+[[slide]]
+kind = "pair"
+kicker = "Grade C: one of the period's answers, or all its parts"
+doctrine = "fall-necessary"
+heading = "The Fall was necessary, and brought joy"
+bom = [{ref = "2 Nephi 2:23", text = "they would have had no children; wherefore they would have remained in a state of innocence, having no joy"},
+       {ref = "2 Nephi 2:25", text = "Adam fell that men might be; and men are, that they might have joy."}]
+par = [{n = 1, text = "mankind in general have gained by the Fall of Adam, a capacity of attaining more holiness and happiness on earth, than it would have been possible for them to attain, if Adam had not fallen."}]
+note = "Wesley has the gain from the Fall; other sources have its link to children and to knowing good and evil. No source joins them as the book does."
+
+[[slide]]
+kind = "pair"
+kicker = "Grade D: only the kind of question"
+doctrine = "transfiguration-to-behold-god"
+heading = "A body of flesh changed for a time so that it can behold the things of God"
+bom = [{ref = "3 Nephi 28:15", text = "whether they were in the body or out of the body, they could not tell; for it did seem unto them like a transfiguration of them, that they were changed from this body of flesh into an immortal state"}]
+par = [{n = 2, text = "whether in the body, I cannot tell; or whether out of the body, I cannot tell: God knoweth"},
+       {n = 1, text = "when he is withdrawn from the bodily sight, and the sight of his spirit is opened"}]
+note = "Paul supplies the book's wording, and Swedenborg a vision of heavenly things. No source changes the flesh itself."
+
+[[slide]]
+kind = "figure"
+kicker = "Results"
+heading = "In every category, most doctrines were already in print"
+figure = "fig1_grades_by_category.svg"
+caption = "{same_doctrine} of {doctrines} doctrines are graded A or B; for {a_on_bible} of them the closest parallel is a King James verse. The C, D, and N grades gather in the categories about the book's own story."
+
+[[slide]]
+kind = "figure"
+kicker = "Results"
+heading = "What became of {claims} published claims that a teaching was new"
+figure = "fig2_claims.svg"
+caption = "{claims_same_doctrine} of the claims name a doctrine graded A or B. {claims_not_taught} describe something the book does not teach, and {claims_general} are too general to test."
+
+[[slide]]
+kind = "text"
+kicker = "Surprise"
+heading = "Which parallels would surprise a reader today?"
+body = """
+Some teachings of the book are still widely taught or argued, so finding them in 1820s print surprises no one. Others are now unfamiliar, or are now known mainly as Latter-day Saint teachings.
+Two AI models rated each doctrine, from its statement alone, for how familiar it is to a present-day Christian who is not a Latter-day Saint, on a scale of 1 to 5, and for whether that reader would take it for a Latter-day Saint teaching.
+A doctrine graded A or B that is unfamiliar today, or taken for a Latter-day Saint teaching, is marked **high surprise**: {surprise[by_label][high]} doctrines.
+"""
+
+[[slide]]
+kind = "figure"
+kicker = "Surprise"
+heading = "Many teachings now thought distinctive were in print before 1830"
+figure = "fig3_surprise_map.svg"
+caption = "Each dot is a doctrine, placed by its familiarity today and the grade of its closest parallel. The shaded corner holds doctrines that are unfamiliar today yet were stated in print before 1830."
+
+[[slide]]
+kind = "pair"
+kicker = "auto"
+doctrine = "infinite-atonement"
+heading = "An infinite atonement"
+bom = [{ref = "Alma 34:10", text = "not a sacrifice of man, neither of beast … but it must be an infinite and eternal sacrifice."},
+       {ref = "Alma 34:12", text = "there can be nothing which is short of an infinite atonement which will suffice for the sins of the world."}]
+par = [{n = 1, text = "the same infinite atonement would have been necessary for the salvation of one soul, consistently with justice, as for the salvation of a world."},
+       {n = 3, text = "For it is not possible that the blood of bulls and of goats should take away sins."}]
+note = "Callister wrote that 2 Nephi 9:7 “introduces for the first time the phrase ‘an infinite atonement.’”"
+
+[[slide]]
+kind = "pair"
+kicker = "auto"
+doctrine = "opposition-in-all-things"
+heading = "There must be opposition in all things"
+bom = [{ref = "2 Nephi 2:11", text = "it must needs be, that there is an opposition in all things. If not so … righteousness could not be brought to pass, neither wickedness"},
+       {ref = "2 Nephi 2:13", text = "if these things are not there is no God."}]
+par = [{n = 2, text = "If there be moral good in any of those tempers or actions, there must be moral evil in the directly opposite"},
+       {n = 1, text = "neither wise nor good : Which is to have no God"}]
+
+[[slide]]
+kind = "pair"
+kicker = "auto"
+doctrine = "christ-premortal"
+heading = "Man was created in the likeness of the premortal Christ"
+bom = [{ref = "Ether 3:16", text = "this body, which ye now behold, is the body of my spirit; and man have I created after the body of my spirit"}]
+par = [{n = 1, text = "it may refer to the God man, to Christ in his pre-existent state. … perhaps to intimate that Adam was made in the likeness of the human soul of Christ"},
+       {n = 2, text = "Christ appeared to him in a human form, in the form of that nature which he was afterwards to receive"}]
+note = "Buck, reporting Isaac Watts, has a pre-existent human soul, not a spirit body; that difference is why the grade is B."
+
+[[slide]]
+kind = "pair"
+kicker = "auto"
+doctrine = "more-scripture-than-bible"
+heading = "The Bible does not contain all of God's words"
+bom = [{ref = "2 Nephi 29:3", text = "A Bible! A Bible! We have got a Bible, and there cannot be any more Bible."},
+       {ref = "2 Nephi 29:10", text = "because that ye have a Bible ye need not suppose that it contains all my words"}]
+par = [{n = 1, text = "Therefore they are greatly deceived, who imagine that the Scriptures are the Word of God … the Word of God always abode in a man of God"}]
+
+[[slide]]
+kind = "pair"
+kicker = "auto"
+doctrine = "truth-known-by-holy-ghost"
+heading = "The Holy Ghost witnesses that the record is true"
+bom = [{ref = "Moroni 10:4", text = "ask God, the Eternal Father, in the name of Christ, if these things are not true … he will manifest the truth of it unto you, by the power of the Holy Ghost."}]
+par = [{n = 1, text = "our full persuasion and assurance of the infallible truth, and divine authority thereof, is from the inward work of the Holy Spirit, bearing witness, by and with the word, in our hearts"},
+       {n = 2, text = "If any of you lack wisdom, let him ask of God"}]
+
+[[slide]]
+kind = "pair"
+kicker = "auto"
+doctrine = "two-churches"
+heading = "There are only two churches"
+bom = [{ref = "1 Nephi 14:10", text = "there are save two churches only; the one is the church of the Lamb of God, and the other is the church of the devil"}]
+par = [{n = 1, text = "Here are two fathers spoken of, according to the two families, into which the sons of men are divided — God and the devil"},
+       {n = 2, text = "the kingdom of the devil in the world, will fall at the same time"}]
+
+[[slide]]
+kind = "pair"
+kicker = "auto"
+doctrine = "zion-society-without-contention"
+heading = "A whole people without contention, divisions, or “-ites”"
+bom = [{ref = "4 Nephi 1:15", text = "there was no contention in the land, because of the love of God which did dwell in the hearts of the people."},
+       {ref = "4 Nephi 1:17", text = "neither were there Lamanites, nor any manner of —ites; but they were in one"}]
+par = [{n = 1, text = "Christians will not be divided into various sects and denominations ; but there will be a beautiful and happy union"}]
+note = "Hopkins describes the coming millennium; the book places such a society in its past."
+
+[[slide]]
+kind = "pair"
+kicker = "auto"
+doctrine = "great-spirit-is-god"
+heading = "The Great Spirit of the native Americans is God the Creator"
+bom = [{ref = "Alma 18:28", text = "Believest thou that this Great Spirit, who is God, created all things which are in heaven and in the earth?"}]
+par = [{n = 1, text = "acknowledge one, and only one God, the Great Spirit, who created all things seen and unseen."}]
+
+[[slide]]
+kind = "pair"
+kicker = "auto"
+doctrine = "remnant-restored-knowledge"
+heading = "The native Americans, as Israel, will be restored in the last days"
+bom = [{ref = "2 Nephi 30:5", text = "they shall be restored unto the knowledge of their fathers, and also to the knowledge of Jesus Christ"}]
+par = [{n = 1, text = "the sudden successful missionary events of the last days, which shall issue in the recovery and restoration of … the ancient people of God"},
+       {n = 2, text = "they may be miraculously prepared for instruction"}]
+
+[[slide]]
+kind = "pair"
+kicker = "auto"
+doctrine = "infant-baptism-condemned"
+heading = "Little children need no baptism"
+bom = [{ref = "Moroni 8:8", text = "little children are whole, for they are not capable of committing sin"},
+       {ref = "Moroni 8:14", text = "he that supposeth that little children need baptism is in the gall of bitterness"}]
+par = [{n = 1, text = "They contend that infants can receive no benefit from it, and are not capable of faith and repentance"}]
+note = "Christians still argue about infant baptism, so its presence in the 1820s surprises few readers. No source before 1830 was found calling it wickedness, which is why the grade is C."
+
+[[slide]]
+kind = "pair"
+kicker = "Grade C, searched again in the treasure lore of the 1820s"
+doctrine = "land-cursed-for-iniquity"
+heading = "Treasures hidden in a cursed land become slippery"
+bom = [{ref = "Helaman 13:31", text = "he curseth your riches, that they become slippery, that ye cannot hold them"},
+       {ref = "Helaman 13:35", text = "we have hid up our treasures and they have slipped away from us, because of the curse of the land."}]
+par = [{n = 2, text = "Still he was ever prone to play the money-diggers some slippery trick."},
+       {n = 3, text = "the guardian spirit had power to sink it deeper into the earth, and convey it out of their reach."},
+       {n = 1, text = "Cursed shall be thy basket and thy store."}]
+note = "The money-digging lore of the period has treasure that slips away; the Bible has the land cursed for disobedience. No source before 1830 joins the two, so the grade is C."
+
+[[slide]]
+kind = "text"
+kicker = "What was not found"
+heading = "The few teachings without a clear parallel"
+body = """
+{by_grade[D]} doctrines are graded D and {by_grade[N]} is graded N. Most of them concern the book's own story: the Liahona, the brass plates, Christ's visit to the Americas, a latter-day seer.
+For each, the slides that follow show the nearest source found and what it lacks.
+A doctrine about the book's own story could not have been in print before the story was.
+"""
+
+[[slide]]
+kind = "pair"
+kicker = "Grade D"
+doctrine = "keeper-of-the-gate"
+heading = "The Holy One of Israel keeps the gate and employs no servant there"
+bom = [{ref = "2 Nephi 9:41", text = "the keeper of the gate is the Holy One of Israel; and he employeth no servant there"}]
+par = [{n = 1, text = "Let not our Lord be offended with his hand-maidens, for that we have knocked at his princely gate"}]
+note = "Bunyan has a gate with a keeper. Searches for servant, deputy, porter, and “in person” found no source in which Christ keeps the gate himself."
+
+[[slide]]
+kind = "pair"
+kicker = "Grade D"
+doctrine = "liahona-works-by-faith"
+heading = "A brass ball that guided by faith"
+bom = [{ref = "1 Nephi 16:10", text = "a round ball of curious workmanship; and it was of fine brass. And within the ball were two spindles; and the one pointed the way whither we should go"}]
+par = [{n = 1, text = "the LORD went before them by day in a pillar of a cloud, to lead them the way"}]
+note = "Guidance through the wilderness is biblical. No compass-like instrument that works by faith was found; the searches tried compass, loadstone, ball, and Urim."
+
+[[slide]]
+kind = "pair"
+kicker = "Grade N: nothing found"
+doctrine = "brass-plates-contents"
+heading = "The brass plates held the books of Moses, the prophets, and a genealogy"
+bom = [{ref = "1 Nephi 5:11", text = "they did contain the five books of Moses"},
+       {ref = "1 Nephi 5:14", text = "my father, Lehi, also found upon the plates of brass a genealogy of his fathers"},
+       {ref = "1 Nephi 5:18", text = "these plates of brass should go forth unto all nations, kindreds, tongues, and people"}]
+right = """
+Only the practice of engraving important records on tables of brass (1 Maccabees 8:22) was found.
+No source describes a brass record of Moses, the prophets, and a genealogy, kept to go to every nation.
+"""
+
+[[slide]]
+kind = "text"
+kicker = "Limits"
+heading = "What this cannot show"
+body = """
+- A parallel shows that an idea was in print, not that Joseph Smith read that book. The question is whether the ideas were available, not who borrowed from whom.
+- The search covered {corpus_texts} books and the Bible. A teaching graded C or D may have a closer source that was not searched.
+- The grades and the surprise ratings are judgments. The grades were audited by AI referees, and every quotation was checked by script, but no human panel rated them.
+- A teaching's presence before 1830 says nothing about whether it is true.
+"""
+
+[[slide]]
+kind = "end"
+kicker = "Sources"
+heading = "Where to read more"
+body = """
+- [The analysis](/book-of-mormon-theology-and-its-milieu/): methods, results, the AI review, and the limits.
+- [The full catalogue](/book-of-mormon-theology-catalogue/): all {doctrines} doctrines with their verses, grades, and closest sources.
+- [parallels.csv](/documents/bom_theology/parallels.csv): all {parallels:,} parallels, each quotation linked to its page or verse.
+- Book of Mormon verses link to the Church's online edition, which differs in a few places from the 1830 text. King James verses are from the 1769 text.
+- These slides were drafted by AI models (Claude, Anthropic) at the request of bwv549, from the catalogue's data. Every quotation was checked against its source by script.
+"""

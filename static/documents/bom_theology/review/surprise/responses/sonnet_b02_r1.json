@@ -1,0 +1,133 @@
+{
+ "model": "sonnet",
+ "batch": 2,
+ "repeat": 1,
+ "date": "2026-12-29",
+ "prompt_sha256": "dae7e70d79b17290339e8b9d9cdf68d2b40579a6e2baa3f15856d1179dafd4bc",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 22377,
+    "stop_reason": "end_turn",
+    "session_id": "29884447-4c8c-49dd-866d-91419febff3c",
+    "total_cost_usd": 0.043034,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3325,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 2973,
+     "output_tokens_details": {
+      "thinking_tokens": 2367
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 3325,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 2973,
+       "cache_read_input_tokens": 0,
+       "cache_creation_input_tokens": 3325,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 3325
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 2973,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 3325,
+      "webSearchRequests": 0,
+      "costUSD": 0.043034,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2367,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 3325,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "church-officers-order | 3 | partly\nthree-witnesses-of-book | 1 | yes\nsearch-the-scriptures | 5 | no\ndecalogue-binding | 5 | no\nintermediate-state | 3 | partly\ngod-created-all | 5 | no\nquotation-isaiah-4 | 3 | no\nsatan-bound | 4 | no\nidolatry | 5 | no\nantichrist | 4 | no\nquotation-isaiah-52 | 4 | no\njudges-voice-of-people | 3 | no\npromised-land-choice | 1 | yes\nhatred-of-sin-taught | 4 | no\nlamanite-curse | 1 | yes\nmarvelous-work | 3 | partly\nquotation-isaiah-10 | 3 | no\noath-no-bloodshed | 3 | no\nkeep-commandments | 5 | no\ndevil-as-angel-of-light | 4 | no\nchrist-future-reign | 4 | no\nsmall-means-great-things | 4 | no\nmiracle-purity | 4 | partly\ngod-strengthens-in-battle | 4 | no\ntwo-masters-wages | 4 | no\nprophecies-fulfilled | 4 | no\nlord-slays-wicked | 2 | partly\nmessiah-details-foretold | 1 | yes\neternal-life-covenanted | 4 | no\npreach-christ-repentance | 5 | no\nhg-sanctifies | 5 | no\nfear-of-death | 5 | no\nbaptism-before-christ | 1 | yes\nchristian-virtues | 5 | no\nrepent-now | 4 | no\ngod-delivers-people | 5 | no\ntree-of-life-guarded | 2 | partly\ndevil-carnal-security | 4 | no\nbecome-as-christ | 3 | partly\nopposition-in-all-things | 1 | yes",
+    "ttft_ms": 19935,
+    "type": "result",
+    "duration_ms": 22522,
+    "uuid": "df9ff8c1-a0ea-4152-b05c-27f673b1afc4",
+    "ttft_stream_ms": 629,
+    "time_to_request_ms": 141,
+    "first_content_frame_ms": 629,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 23
+  }
+ ],
+ "session_id": "29884447-4c8c-49dd-866d-91419febff3c"
+}

@@ -1,0 +1,205 @@
+{
+ "saxton_rule2": [
+  {
+   "structure": 1,
+   "proposed_pairs": 8,
+   "rule2_pairs": 1,
+   "kept": [
+    {
+     "level": "G",
+     "shared": [
+      "hand"
+     ]
+    }
+   ],
+   "L_lower_bound": 1.0
+  },
+  {
+   "structure": 2,
+   "proposed_pairs": 10,
+   "rule2_pairs": 0,
+   "kept": [],
+   "L_lower_bound": 1.0
+  },
+  {
+   "structure": 3,
+   "proposed_pairs": 5,
+   "rule2_pairs": 1,
+   "kept": [
+    {
+     "level": "C",
+     "shared": [
+      "chosen",
+      "family"
+     ]
+    }
+   ],
+   "L_lower_bound": 1.0
+  },
+  {
+   "structure": 4,
+   "proposed_pairs": 3,
+   "rule2_pairs": 1,
+   "kept": [
+    {
+     "level": "B",
+     "shared": [
+      "look"
+     ]
+    }
+   ],
+   "L_lower_bound": 1.0
+  },
+  {
+   "structure": 5,
+   "proposed_pairs": 6,
+   "rule2_pairs": 1,
+   "kept": [
+    {
+     "level": "C",
+     "shared": [
+      "nation"
+     ]
+    }
+   ],
+   "L_lower_bound": 1.0
+  },
+  {
+   "structure": 6,
+   "proposed_pairs": 3,
+   "rule2_pairs": 0,
+   "kept": [],
+   "L_lower_bound": 1.0
+  },
+  {
+   "structure": 7,
+   "proposed_pairs": 3,
+   "rule2_pairs": 0,
+   "kept": [],
+   "L_lower_bound": 1.0
+  },
+  {
+   "structure": 8,
+   "proposed_pairs": 3,
+   "rule2_pairs": 0,
+   "kept": [],
+   "L_lower_bound": 1.0
+  },
+  {
+   "structure": 9,
+   "proposed_pairs": 2,
+   "rule2_pairs": 0,
+   "kept": [],
+   "L_lower_bound": 1.0
+  },
+  {
+   "structure": 10,
+   "proposed_pairs": 5,
+   "rule2_pairs": 1,
+   "kept": [
+    {
+     "level": "D",
+     "shared": [
+      "indian",
+      "trib",
+      "western"
+     ]
+    }
+   ],
+   "L_lower_bound": 1.0
+  },
+  {
+   "structure": 11,
+   "proposed_pairs": 4,
+   "rule2_pairs": 2,
+   "kept": [
+    {
+     "level": "A",
+     "shared": [
+      "judah"
+     ]
+    },
+    {
+     "level": "B",
+     "shared": [
+      "land"
+     ]
+    }
+   ],
+   "L_lower_bound": 0.3333333333333333
+  },
+  {
+   "structure": 12,
+   "proposed_pairs": 3,
+   "rule2_pairs": 1,
+   "kept": [
+    {
+     "level": "A",
+     "shared": [
+      "testamoni"
+     ]
+    }
+   ],
+   "L_lower_bound": 1.0
+  },
+  {
+   "structure": 13,
+   "proposed_pairs": 6,
+   "rule2_pairs": 0,
+   "kept": [],
+   "L_lower_bound": 1.0
+  }
+ ],
+ "saxton_summary": {
+  "structures": 13,
+  "proposed_pairs": 61,
+  "rule2_pairs": 8,
+  "max_rule2_pairs": 2,
+  "min_L_lower_bound": 0.3333333333333333
+ },
+ "mechanical_power_check": {
+  "Helaman 6:9-11": {
+   "appearances": 20,
+   "elements": 10,
+   "levels": 5,
+   "L": 0.1095,
+   "edwards_L": 9.6e-05
+  },
+  "Mosiah 3:18-19": {
+   "appearances": 12,
+   "elements": 6,
+   "levels": 2,
+   "L": 0.986,
+   "edwards_L": 0.0011
+  },
+  "Mosiah 5:10-12": {
+   "appearances": 16,
+   "elements": 7,
+   "levels": 4,
+   "L": 0.3425,
+   "edwards_L": 0.0011
+  },
+  "Leviticus 24:13-23": {
+   "appearances": 37,
+   "elements": 16,
+   "levels": 8,
+   "L": 0.0295,
+   "edwards_L": 7.4e-06
+  },
+  "Alma 36:1-30": {
+   "appearances": 201,
+   "elements": 74,
+   "levels": 18,
+   "L": 0.225,
+   "edwards_L": 4.9e-07
+  },
+  "Saxton letter (whole)": {
+   "appearances": 346,
+   "elements": 132,
+   "levels": 21,
+   "L": 0.9035,
+   "edwards_L": null
+  }
+ },
+ "note": "The mechanical version fails to detect Edwards's control chiasms (compare L with edwards_L), so its values for Alma 36 and the Saxton letter are uninformative."
+}

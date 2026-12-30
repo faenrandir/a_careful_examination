@@ -1,7 +1,7 @@
 +++
 title = "The premortal existence in pre-1830's thought"
 path = "/premortal-existence-pre-1830s/"
-updated = "2020-06-01"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

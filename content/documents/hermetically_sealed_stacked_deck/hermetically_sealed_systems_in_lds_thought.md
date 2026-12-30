@@ -2,7 +2,7 @@
 title = "Hermetically Sealed Systems in LDS Thought"
 path = "/hermetically-sealed-systems-in-lds-thought/"
 toc = "true"
-updated = "2026-12-02"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "other",

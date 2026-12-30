@@ -1,0 +1,133 @@
+{
+ "model": "sonnet",
+ "batch": 11,
+ "repeat": 2,
+ "date": "2026-12-29",
+ "prompt_sha256": "6aae62271d906309fac48fb3f1ad7cae20d23e1e3cd8871af1bab2e88658dda1",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 16681,
+    "stop_reason": "end_turn",
+    "session_id": "c45eba22-0001-431b-8ca3-4f0d7d9f571f",
+    "total_cost_usd": 0.0253336,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 384,
+     "cache_read_input_tokens": 2236,
+     "output_tokens": 2357,
+     "output_tokens_details": {
+      "thinking_tokens": 1915
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 384,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 2357,
+       "cache_read_input_tokens": 2236,
+       "cache_creation_input_tokens": 384,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 384
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 2357,
+      "cacheReadInputTokens": 2236,
+      "cacheCreationInputTokens": 384,
+      "webSearchRequests": 0,
+      "costUSD": 0.0253336,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1915,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 384,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "mankind-lost-fallen | 5 | no\nchrist-prays-to-father | 4 | no\nlehites-of-israel | 1 | yes\nwords-of-christ-guide | 5 | no\ngod-unchangeable | 5 | no\nquotation-isaiah-14 | 4 | no\nbaptism-immersion | 4 | no\nrevelation-limited-mysteries | 5 | no\nredeemed-from-hell | 5 | no\njohn-writes-end-of-world | 3 | partly\nman-image-of-god | 5 | no\nsealing-power | 4 | partly\nson-of-god-coming | 5 | no\nrecords-to-remnant | 1 | yes\nword-of-god-iron-rod | 5 | partly\njohn-baptist-foretold | 5 | no\nbrass-plates-contents | 1 | yes\nquotation-isaiah-54 | 4 | no\nliahona-type | 1 | yes\ndeath-and-hell | 3 | partly\nauthority-to-baptize | 4 | partly\nafflictions-consecrated | 4 | no\ntower-language-confounded | 2 | partly\ngod-permits-wicked | 5 | no\nchastity | 5 | no\nnephite-beatitudes | 5 | no\nrecord-is-abridgment | 1 | yes\nsacred-records-kept-preserved | 4 | partly",
+    "ttft_ms": 14988,
+    "type": "result",
+    "duration_ms": 16872,
+    "uuid": "832c4580-3c71-4dbb-964e-c8134f266e7f",
+    "ttft_stream_ms": 670,
+    "time_to_request_ms": 192,
+    "first_content_frame_ms": 670,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 17
+  }
+ ],
+ "session_id": "c45eba22-0001-431b-8ca3-4f0d7d9f571f"
+}

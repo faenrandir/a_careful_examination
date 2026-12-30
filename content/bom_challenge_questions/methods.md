@@ -1,7 +1,7 @@
 +++
 title = "How the answers to the New Book of Mormon Challenge were written and rated"
 path = "/new-bom-challenge/methods/"
-updated = "2026-12-24"
+updated = "2026-12-27"
 description = "The structure of each answer, the order in which sources are used, the definitions of the strength ratings, and the credit and archiving policies."
 
 [extra]

@@ -1,0 +1,186 @@
+{
+  "doctrines": 428,
+  "by_grade": {
+    "A": 256,
+    "B": 77,
+    "C": 83,
+    "D": 11,
+    "N": 1,
+    "not yet searched": 0
+  },
+  "with_bible_parallel": 394,
+  "a_on_bible": 212,
+  "with_other_parallel": 245,
+  "bible_parallels": 768,
+  "graded": 428,
+  "found_by_claims_check": 16,
+  "parallels": 1159,
+  "parallel_authors": 48,
+  "american_edition_parallels": 1141,
+  "claims": 337,
+  "claims_by_verdict": {
+    "no specific doctrine: the claim is general": 17,
+    "partial parallel before 1830: one of the period's answers, or its parts (C)": 142,
+    "parallel before 1830: the same doctrine in similar terms (A)": 105,
+    "parallel before 1830: the same doctrine in different terms (B)": 45,
+    "only the kind of question before 1830 (D)": 16,
+    "not taught: the Book of Mormon does not contain the claimed teaching": 11,
+    "no parallel found before 1830 (N)": 1
+  },
+  "claims_same_doctrine": 150,
+  "claims_partial": 159,
+  "claims_not_taught": 11,
+  "claims_general": 17,
+  "verses": 6462,
+  "same_doctrine": 333,
+  "partial_or_kind": 95,
+  "partial_about_story": 43,
+  "partial_about_doctrine": 52,
+  "corpus_texts": 53,
+  "corpus_words": 14071871,
+  "corpus_american": 44,
+  "searches": 1105,
+  "inventory_rows": {
+    "A": 3078,
+    "B": 3126
+  },
+  "found_by_both_readers": 391,
+  "found_by_one_reader": 5,
+  "claims_by_source": {
+    "s1": 41,
+    "s4": 231,
+    "s3": 65
+  },
+  "found_by_challenge": 16,
+  "audit_changes": 21,
+  "audit_lowered": 16,
+  "audit_raised": 5,
+  "challenge_lowered": 10,
+  "challenge_kept": 21,
+  "review": {
+    "nemosuper": {
+      "entries": 129,
+      "same": 61,
+      "one_grade_lower": 36,
+      "two_or_more_lower": 11,
+      "higher": 21,
+      "support": {
+        "yes": 94,
+        "partly": 32,
+        "no": 3
+      }
+    },
+    "opus": {
+      "entries": 130,
+      "same": 100,
+      "one_grade_lower": 20,
+      "two_or_more_lower": 2,
+      "higher": 8,
+      "support": {
+        "yes": 74,
+        "partly": 55,
+        "no": 1
+      }
+    }
+  },
+  "challenge_objections": 31,
+  "surprise": {
+    "rated": 428,
+    "cuts": {
+      "main": [
+        2.5,
+        3.5
+      ],
+      "strict": [
+        2.0,
+        3.0
+      ],
+      "loose": [
+        3.0,
+        4.0
+      ]
+    },
+    "ratings_per_doctrine": 4,
+    "by_label": {
+      "high": 34,
+      "moderate": 119,
+      "low": 263,
+      "none": 12
+    },
+    "by_cuts": {
+      "main": {
+        "high": 34,
+        "moderate": 119,
+        "low": 263,
+        "none": 12
+      },
+      "strict": {
+        "high": 26,
+        "moderate": 91,
+        "low": 299,
+        "none": 12
+      },
+      "loose": {
+        "high": 77,
+        "moderate": 179,
+        "low": 160,
+        "none": 12
+      }
+    },
+    "unfamiliar": 95,
+    "lds_yes": 53,
+    "high_ab": 34,
+    "agreement": {
+      "runs": 44,
+      "doctrines": 428,
+      "fully_rated": 428,
+      "alpha_all_runs": 0.817,
+      "alpha_between_models": 0.816,
+      "f_median_counts": {
+        "1.0": 43,
+        "1.5": 8,
+        "2.0": 26,
+        "2.5": 18,
+        "3.0": 58,
+        "3.5": 29,
+        "4.0": 103,
+        "4.5": 26,
+        "5.0": 117
+      },
+      "l_counts": {
+        "yes": 53,
+        "partly": 106,
+        "no": 269
+      }
+    }
+  },
+  "audit_entries": 130,
+  "audit_low": 70,
+  "audit_random": 60,
+  "challenge": {
+    "opus": {
+      "missing": {
+        "added": 15,
+        "all": 15
+      },
+      "too_high": {
+        "kept": 11,
+        "lowered": 9,
+        "all": 20
+      }
+    },
+    "nemosuper": {
+      "missing": {
+        "added": 1,
+        "covered": 19,
+        "all": 20
+      },
+      "too_high": {
+        "answered_before": 9,
+        "kept": 10,
+        "lowered": 1,
+        "all": 20
+      }
+    }
+  }
+}

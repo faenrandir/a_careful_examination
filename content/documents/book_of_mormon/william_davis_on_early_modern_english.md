@@ -1,7 +1,7 @@
 +++
 title = "William Davis on Early Modern English in the Book of Mormon"
 path = "/william-davis-on-early-modern-english-in-the-bom/"
-updated = "2021-07-06"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

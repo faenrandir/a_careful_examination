@@ -1,0 +1,77 @@
+### Q41
+rating: strong
+confidence: 0.65
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The core facts check out against my knowledge: every named operation (pruning, digging, dunging, grafting, burning) is in the KJV at the verses cited, and the quotations of Jacob 5:4, 47; Romans 11:17–24; Luke 13:8; Matthew 3:10; Exodus 10:21 are accurate. The Hess article exists and does discuss interpretations that violate botanical rules, consistent with the answer's use. The Hillhouse essay (Paris, 1820) I believe to be real, but the quotations from it are unverifiable here and should be checked against the source. "Columella himself was in print in English from 1745" is, to my knowledge, correct (the London translation of *De re rustica* appeared then). One imprecision: "the reverse of what the allegory describes" — the allegory also grafts tame branches into wild trees elsewhere in the vineyard (Jacob 5:7–8), so the central event is "contrary to nature," but the reverse direction appears too.
+overstated: "An author who knew olive culture first hand would not have made wild branches yield tame fruit" is stated flatly; a believer can reply, with Paul himself, that the "contrary to nature" graft is the allegory's deliberate point (Gentiles partaking of Israel's root), so the botanical impossibility does not by itself favor a nineteenth-century author over an ancient one using the same symbol. The answer treats Hess's concession as settling the premise, which is slightly stronger than the botanists' own literature, where the detail is debated.
+understated: The verbatim overlap with Luke 13:8 ("dig about it, and dung it") is a stronger documentary point than the answer's phrase "shares phrasing" conveys, and it is the sort of evidence that most directly answers parts A–C. The believing case in Ricks and Welch's 1994 volume (ancient Near Eastern olive symbolism and literary forms beyond Romans 11) is cited but not engaged in the reply.
+bias: The "strongest believing reply" rests mainly on the botanists' statements as quoted on a blog; it is a fair sample of the premise but not the fullest believing case, which would argue that Zenos underlies Paul rather than the reverse and would press the olive-specific details (root-crown regrowth, longevity, balance of top and root) harder than the answer's quick treatment of them. This is mild one-sidedness, mitigated by the answer's own citation of the defending literature.
+path_to_strong: already strong. The documented KJV availability of every operation named, plus Hess's own concession on the central event, sufficiently undermines the premise of "accurate and detailed" knowledge "outside Smith's experience."
+other: The answer would be improved by citing Hillhouse's and Columella's passages directly (they are checkable) and by addressing the direction-of-dependence question (Zenos → Paul) explicitly rather than assuming Paul → Jacob.
+
+### Q42
+rating: strong
+confidence: 0.7
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The Book of Mormon passages quoted (Alma 50:1–4; 43:19–20; 1 Nephi 4:9; 2 Nephi 5:14; Jarom 1:8; Ether 7:9; Mosiah 8:10–11; Ether 15:2) are accurately rendered. Clinton's *Memoir on the Antiquities of the Western Parts of the State of New-York* is real, and the general claims (western New York earthwork forts widely discussed, Canandaigua roughly ten miles from the Smith farm) are consistent with my knowledge, though the verbatim Clinton quotations are unverifiable here and should be checked. "Iron was never smelted anywhere in the pre-Columbian Americas" is, to my knowledge, correct, and Mesoamerican metallurgy beginning around AD 700–800 is broadly right. Psalm 18:34's "bow of steel" rendering a bronze word is correct. Sorenson's Becan article and Roper's piece exist as described. One doubtful claim: "The earliest depiction of the macuahuitl dates from about AD 378" — I know of no source for this precise date and suspect it is wrong or an over-precise reading of Teotihuacan-era evidence; it should be cut or sourced. I am moderately confident of this.
+overstated: "Most of the evidence for this equipment is later than the book's war chapters" is stated as though the post-dating were settled; the obsidian-bladed wooden club is plausibly old even if the iconographic record is late, and believing scholars press this. The point could be made more carefully: the iconographic record is late, so it cannot confirm first-century-BC practice.
+understated: Part D is thin. The fuller answer is that the fortification detail was not "never noticed" or gratuitous: the mounds were the most publicized antiquities in America, and a book presenting itself as a history of the ancient Americans had obvious reasons to explain them; indeed, contemporary readers connected the book to the Mound Builder question almost at once. That the premise of "no known records of anybody noticing" is dubious for this question is a point the answer leaves on the table.
+bias: The strongest believing reply as given is Sorenson's Becan comparison plus the peaceful-Maya point; the broader case in *Warfare in the Book of Mormon* (Hamblin's seasonality argument, tactical and logistical patterns) is named but not argued. Since the question asked about fortifications, this is a modest omission rather than a distortion.
+path_to_strong: already strong. The premise ("not the kind practiced in Smith's time and place") is flatly contradicted by documented local earthworks and a printed source ten miles from Smith's farm, and the metal arms and casualty figures supply positive evidence for a modern origin.
+other: Remove or source the AD 378 macuahuitl claim; the answer does not need it, since the point is about the limits of the iconographic record.
+
+### Q43
+rating: strong
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The parallels table is accurate against both texts (Matthew 27:45, 51; Exodus 10:21; Isaiah 29:6; 1 Nephi 19:11; 3 Nephi 8:6–21). Pinkerton's voyages published in Philadelphia around 1812 is plausible. Kowallis's article exists as cited, and my recollection agrees that he allowed the account might be assembled from reports from different regions, so the answer's characterization is fair. The New Madrid earthquakes of 1811–12 were widely reported in the East. The specific eruption-catalog data (Smithsonian entries, VEI values, the Nicaraguan eruption "dated 50 BC ± 100," the Popocatépetl dating dispute, ice-core sulfate levels) cannot be verified from my knowledge and rest on the author's own site essay; the underlying general points — that Mesoamerica had frequent eruptions across the covered centuries, and that radiometric precision of ±100 years or worse makes a tight AD 34 match impossible — are sound to my knowledge.
+overstated: "The ice cores show the decades around AD 34 to be among the quietest of the last 2,500 years" is a precise quantitative claim resting on an unverifiable source; I would want the specific sulfate record cited before accepting "among the quietest." The Google Ngram is weak evidence and is, appropriately, presented only as background, but the answer should not lean on it.
+understated: Some elements of 3 Nephi 8 that believing writers press — cities swallowed in the sea, people carried away in whirlwinds, cities buried (Moroniha) — are not individually matched to sources in the table, though whirlwinds and engulfment have biblical echoes (2 Kings 2; Jeremiah 51:42) and the answer's general point covers them. The believing reply would be slightly stronger with these addressed, and the answer could have been slightly stronger by addressing them.
+bias: The strongest believing reply (Kowallis) is presented accurately and with his own concessions. The counter that a three-day darkness matches the burial-and-resurrection number, not volcanology, is a fair analytical point, not a loaded one. I find no bias beyond the submission's position.
+path_to_strong: already strong. The documented KJV sourcing of each element answers A–C decisively, and the premise that volcanism was "alien" to Smith's world is shown false by the print record and by New Madrid.
+other: The eruption-record section should distinguish clearly between what is in the Smithsonian catalog, what is in the ice-core literature, and what is the author's own compilation, and give primary citations for each figure.
+
+### Q44
+rating: adequate
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The 26 May 1844 quotation ("seven wives, when I can only find one") is, to my knowledge, genuine as reported. The manual's introduction does state that it omits plural marriage and other topics, so the answer's use of it is accurate. The statement that the Book of Mormon's "largely trinitarian language about God gave way in Nauvoo to a plurality of gods" is a mainstream scholarly characterization (contested by some believers, but defensible from Mosiah 15 and the Nauvoo discourses). Mild doubt on "Ellen G. White and Mary Baker Eddy wrote far more than Smith did": true for White, doubtful for Eddy, whose corpus is substantial but not clearly "far more" than Smith's recorded discourses and revelations.
+overstated: The polygamy material is accurate but is deployed to rebut "saintly devotion" in a way that slightly exceeds what the question asks; the question is about the teachings, and the answer turns partway into an indictment of conduct. The facts are not overstated; the use of them extends somewhat beyond the question.
+understated: The comparative move (devoted founders whose revelations Latter-day Saints reject) is the answer's strongest card and is asserted in one sentence with no documentation or detail in this answer itself; the answer relies on links to its other answers rather than making the case here. The believing reply as stated ("depth and coherence from a man with little schooling") is a real but generic version; the fuller believing case would point to the teachings' continuing fruitfulness and to prophetic claims vindicated in the movement's history.
+bias: Beyond the mild prosecutorial extension noted above, none. The answer is candid that the model accepts Smith as sincere and that devotion does not settle the book's origin.
+path_to_strong: A documented, substantive comparison — showing, with specifics, that the quantity, quality, and devotional cost of Smith's teachings are matched by founders whose revelations Latter-day Saints reject (White, Eddy, Davis, Strang) — would show the question's premise (that inspiring originality of this kind requires divine origin) is false, and would justify strong. Alternatively, citation of specific teachings traceable to identifiable 1820s–40s sources would favor the nineteenth-century reading directly. As it stands, the answer neutralizes the point but does not tip the evidence.
+other: none
+
+### Q45
+rating: adequate
+confidence: 0.65
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The event is accurately reported: the mobbing at Hiram on the night of 24–25 March 1832 while Smith watched a sick adopted twin (the Murdock baby, who died within days of exposure), the scraping of tar through the night, the sermon and baptisms the following day. The quotations from History, 1838–1856, vol. A-1 match my recollection of the source. Emma Smith's 1879 "Last Testimony" comment about the door left open and the child relapsing and dying is, as I recall, genuine. The "some revelations are of man" statement rests on the author's own site page and I cannot verify its provenance from my knowledge; it should be sourced to a primary document here.
+overstated: "Willingness to deceive for what one judges a higher end is compatible with the courage and restraint Smith showed" is asserted rather than demonstrated; it is a fair claim but is stated more confidently than any evidence in this answer supports.
+understated: The believing case is, if anything, understated in the "strongest believing reply" field's first sentence ("critics have long called Smith a fraud") — but the answer then supplies the genuinely strongest anti-model argument itself (sincerity strains the plates account) and answers it with unusual candor. The answer could also have noted that Smith identified some of the mobbers and did not press for vengeance, which believers cite as evidence of character; it cuts the same way for the model.
+bias: none. This answer is notably even-handed: it concedes the facts are inconsistent with a con-man reading, articulates the strongest believing objection against its own model, and accepts the cost on P2 rather than hiding it.
+path_to_strong: none available. The episode — courage under persecution — is predicted equally by the believing reading and by the model's base (prediction B3), so no evidence from it can favor a nineteenth-century origin over an ancient one. The most the model can do, and does, is show that the question's con-man dichotomy is false; that defeats a straw alternative but does not discriminate between the two surviving readings, which caps the answer at adequate.
+other: none
+
+### General
+comprehensive: yes
+consistent: yes
+overall: These five answers are among the more serious attempts I have seen to answer Huston's challenge on its own terms. The Section V answers (41–43) are the strongest: in each case the question's premise — that the material was unavailable to Smith — is met with documented availability (the KJV, local earthworks, print culture), and in 41 and 42 with affirmative anachronism arguments (the grafting detail, steel and casualties). Facts are overwhelmingly accurate, with only a couple of doubtful or unverifiable specifics (the AD 378 macuahuitl date; the eruption-catalog and ice-core figures resting on the author's own essays; Hillhouse's quotations), and the "strongest believing reply" sections are for the most part genuine, with Q45 going further than duty requires by stating the best objection to its own model. The recurring weaknesses are three: the sidecar's candor about the plates sits uneasily beneath the confident evidentiary tone of the Section V answers; the character answers (44–45) can at best neutralize the believing evidence, not tip it, and Q44 relies on links rather than making its comparative case in the room; and key load-bearing details are too often sourced to the author's own site or to reddit rather than to primary scholarship. The answers meet the challenge's criteria of substance, plausibility, and single-model consistency; on my scale they run from strong (41–43) to adequate (44–45), and I judge that ordering to reflect the evidence, not the author's effort.
+recognized_text: no
+recognized_author: no
+outside_sources: my own general knowledge of LDS history and Book of Mormon scholarship (Bushman, Vogel, Taves, Hess, Ricks and Welch, Sorenson, Kowallis, Roper), of the primary sources cited (History, 1838–1856; Emma Smith's 1879 Last Testimony; the KJV), and of pre-Columbian archaeology and the history of American antiquarianism (Clinton's Memoir, Adair, Mound Builder literature).

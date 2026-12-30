@@ -1,0 +1,287 @@
+id,question,origin,finding,verification,verdict,action,applied
+O001,1,referees: opus x4,"'On every position he believed the book' contradicts P1, defined as an unbelieving fraud",model.md defines P1 as using props he knew to be false; the model judges it to fit poorly but keeps it in range,confirmed,"fix: 'on the base and on P2 to P4', P1 named as the exception",2026-12-25
+O002,1,referees: opus x3,"The deception on P2/P3 is said to be about the plates, not the book, though the book itself asserts the plates","Title page, Ether 5, 2 Nephi 27 assert the plates",confirmed in part,fix: the book's account of its origin depends on the plates; the message is what he believed,2026-12-25
+O003,1,referees: glm x5; nemotron x3; opus x3,'Most historians' hold the sincere view,already changed to 'Many historians' in the factual triage (P002),resolved earlier,none,
+O004,1,referees: glm x3; opus x1,'The book was the calling itself' from 1823 states Smith's inner understanding as fact,text already attributes it to his 1838 account,rejected,none: already qualified 'as he told it in 1838',
+O005,1,referees: opus x4; nemotron x1,Persistence at cost is overstated as evidence of sincerity,"the argument is made in question 10, not here",deferred,see question 10,
+O006,1,referees: nemotron x2,'Almost everyone believed in God' is hyperbole,the phrase no longer appears,resolved earlier,none,
+O007,2,referees: glm x3; nemotron x3; opus x4,"'Length was cheap' measures scribal time, not composition",the dictation arithmetic measures writing time only,confirmed,"fix: the cost lay in composition, not writing (description, body, rating, short answer)",2026-12-25
+O008,2,referees: glm x3; nemotron x2; opus x5,'Smith had been rehearsing for years' states a conjecture as fact,the model says only that reflection could precede the dictation,confirmed,"fix: stated as the model's allowance, with no document of the preparation",2026-12-25
+O009,2,referees: glm x4; opus x5,The list of mistakes is presented as settled without the believing replies,each item has a published believing reply,confirmed,fix: the replies named and the conclusion marked as the site's reading,2026-12-25
+O010,2,referees: glm x1; opus x1,"The Andrew Jackson Davis comparison: a discourse, not a narrative",The Principles of Nature is philosophical discourse,confirmed,fix: 'long volumes ... though not narrative histories',2026-12-25
+O011,2,referees: opus x1,"A short pamphlet would not have carried scriptural weight, though Smith's short revelations did",D&C revelations 1828–1833 carried scriptural authority,confirmed,"fix: length was needed for the history claim, not for scriptural standing",2026-12-25
+O012,2,referees: opus x2,'A sincere author does not shorten' / 'does not weigh the risk of exposure' asserted,the exposure sentence already cites D&C 10; the shorten sentence was categorical,confirmed in part,fix: 'would have no reason to shorten',2026-12-25
+O013,2,referees: nemotron x1,15 words per minute is not documented,stated in the answer as an assumption,rejected,none,
+O014,3,referees: glm x3; nemotron x5; opus x3,'Each was already argued for' and 'close earlier analogues' are too uniform,"analogues are close for felix culpa and the atonement, thinner for premortal existence",confirmed,"fix: 'an earlier analogue, closer for some than for others'",2026-12-25
+O015,3,referees: opus x4,2 Nephi 2 goes beyond felix culpa (no posterity without the Fall),2 Nephi 2:22–25,confirmed,"fix: the difference stated, with thinner precedent",2026-12-25
+O016,3,referees: glm x2; opus x3,Alma 13 is foreordination by foreknowledge; Ether 3:16 is the stronger premortal text; better analogues exist,"Alma 13:3; Ether 3:16; Glanvill, Lux Orientalis (1662)",confirmed,"fix: Ether 3:16 and Origen, Glanvill, More added",2026-12-25
+O017,3,referees: glm x3,'Nearly every point' on Pelagius rests on the site's own essay,the twelve-point analysis is the site's,confirmed,fix: attributed to the site's analysis,2026-12-25
+O018,3,referees: opus x2,"'Arminian, broadly Methodist' oversimplifies (Mosiah 3:19)",Mosiah 3:19,confirmed in part,"fix: 'mostly' Arminian, with the depravity passages noted",2026-12-25
+O019,3,referees: opus x2,'What drew ridicule' is asserted with Campbell as the only support,"Palmyra Reflector satires of the 'Gold Bible', 1830–1831",confirmed in part,fix: Reflector added,2026-12-25
+O020,3,referees: opus x1,"Welch's temple argument is dismissed, not answered",3 Nephi 12–14 follows KJV Matthew 5–7,confirmed in part,fix: reply extended,2026-12-25
+O021,3,referees: opus x1,Skousen's 1500s–1600s finding is used against 1820s composition without explanation,the answer already says both are English Protestant debates,rejected,none,
+O022,4,referees: glm x3,'Matches the episode' of February 1828 is too strong,the parallel is in outline; Anthon's accounts differ,confirmed,fix: 'closely parallels',2026-12-25
+O023,4,referees: glm x1; nemotron x2; opus x4,'Prepares for' / 'setting up April 1830' implies design,the believing reading sees fulfilment in the same sequence,confirmed,fix: 'anticipates' (body and short answer),2026-12-25
+O024,4,referees: opus x1,'A prophecy can say anything' is rhetoric,,confirmed,fix: removed,2026-12-25
+O025,4,referees: glm x2; opus x1,"The survey of revelatory books is small, partly post-1830, and omits figures treated as divine (Ann Lee)",the linked survey; Shaker belief about Ann Lee,confirmed,fix: survey limits and Ann Lee stated,2026-12-25
+O026,4,referees: nemotron x2,'Foretells its own translator ... and the events of its own production' reads later events back,"2 Nephi 3, 27",confirmed,fix: stated as what readers identify,2026-12-25
+O027,4,referees: opus x1,'Exactly that role' is an accommodative prediction,,confirmed,fix: the prediction called loose,2026-12-25
+O028,5,referees: glm x5; nemotron x3; opus x6,"'It does flatter its first readers' ignores the conditions and the warnings to the same Gentiles, and the question's word 'inherently'",Ether 2:12; 3 Nephi 16:10; 21:12; 1 Nephi 13:15,confirmed,"fix: privilege called conditional, the warnings and the one unconditional praise stated (body and short answer)",2026-12-25
+O029,5,referees: glm x4; opus x1,'Revival preaching did not flatter its hearers' is too flat,"Hatch, Democratization of American Christianity",confirmed,"fix: narrowed to anti-pride preaching, Hatch's point added",2026-12-25
+O030,5,referees: nemotron x1,'First readers' were a small circle,minor; the answer means the book's first audience,rejected,none,
+O031,6,referees: glm x3; opus x6,Lamanite traits said to match the New York image 'rather than anything distinctive of Mesoamerica'; several are pan-American or biblical,"loincloths, paint, bows, tents are widespread; shaven heads and scalping are the specific ones",confirmed,fix: generic traits named as non-discriminating; the specific ones carry the claim,2026-12-25
+O032,6,referees: opus x2,The Lamanites are presented only as savages,Alma 23–24; Helaman 6:1; 13–15,confirmed,"fix: kings, cities, conversions, and righteous periods noted",2026-12-25
+O033,6,referees: glm x3; nemotron x2; opus x2,'The question reversed' omits the loan-shift and limited-geography replies,Sorenson's loan-shift naming,confirmed,fix: the replies stated with what they leave unexplained,2026-12-25
+O034,6,referees: opus x2,Register does not explain the absence of 'feathers' and 'beads',"the answer already says their absence reflects what the book describes, not register",resolved earlier,none,
+O035,6,referees: glm x1; opus x1,"'Corn' is neutral, not evidence for either side",the answer already says the word fits either origin,resolved earlier,none,
+O036,6,referees: glm x1; nemotron x2; opus x1,The Mound Builder story is stated as established,attributed to the period with Vogel's sources; the parallel is the stronger argument,rejected,none,
+O037,7,referees: glm x4; nemotron x1; opus x6,'Skipped by design' for 2 Nephi 5 overstates the 116-page inference; the body concedes it fits an ancient editor equally,body already neutral; the short answer was not,confirmed,fix: short answer says it fits both,2026-12-25
+O038,7,referees: glm x2; opus x3,"Dullness is 'predicted' and 'expected' of an untrained author, which is weak and unfalsifiable",,confirmed,"fix: 'likely', with the weakness stated (description, body, short answer)",2026-12-25
+O039,7,referees: glm x3; nemotron x1,The Spalding comparison is a taste judgment and the manuscript is much shorter,,confirmed,"fix: marked as the site's judgment, length noted",2026-12-25
+O040,7,referees: opus x1,'And it came to pass' marks King James imitation as much as dictation,KJV narrative formula,confirmed,fix: stated,2026-12-25
+O041,7,referees: nemotron x2; opus x3,The war chapters are attributed to American wars without evidence here,argued in question 42,confirmed,"fix: 'may reflect', with the reading attributed to question 42",2026-12-25
+O042,7,referees: nemotron x1,"D&C 10's stated reason was alteration, not reappearance",the 'could not afford to retell' wording no longer appears,resolved earlier,none,
+O043,8,referees: glm x3; nemotron x2,'Three features show' the variants were made in English states a contested inference as demonstrated,,confirmed,"fix: 'indicate', with the believing reading pointed to question 9",2026-12-25
+O044,8,referees: glm x3; nemotron x1; opus x1,Deutero-Isaiah dating presented as settled,Oswalt and others defend the unity of Isaiah,confirmed,fix: the minority view named,2026-12-25
+O045,8,referees: opus x4,Townsend's phrase links are weak alone; Stromberg's structural argument is stronger,'mighty to save' cf. Zephaniah 3:17; hymnic idiom,confirmed,fix: weakness of the phrase links stated,2026-12-25
+O046,8,referees: glm x1; opus x4,The 'more often than not' calculation depends on assumptions; Isaiah 60 and 66 are gathering chapters,,confirmed,"fix: assumptions referred to, gathering chapters noted",2026-12-25
+O047,8,referees: opus x4,Part C asserts the 1830 reception without evidence; critics counted the borrowing against the book,"Campbell 1831, Delusions",confirmed,fix: Campbell's objection quoted,2026-12-25
+O048,8,referees: glm x2; opus x1,"Short answer drops hedges ('usually', 'not much support')",short answer already says 'rarely support' after the factual triage,resolved earlier,none,
+O049,8,referees: glm x2,'No published rebuttal' is an argument from silence,already worded 'known to this site as of December 2026',resolved earlier,none,
+O050,8,referees: opus x1,The italics ratio may reflect word class rather than typography,Spencer's method not checked here,not verified,left unchanged; noted for review,
+O051,9,referees: glm x1; nemotron x1; opus x5,'The seam between the two is still visible' states an interpretation as fact; 'vineyard' appears from 5:3,Jacob 5:3,confirmed,"fix: attributed to van den Heuvel as a suggestion, 5:3 noted",2026-12-25
+O052,9,referees: glm x1; opus x5,Hillhouse and The First Book of Napoleon have no link to Smith; the blasted tree is a biblical image,Matthew 7:17–19,confirmed,fix: both presented as illustrations of availability only,2026-12-25
+O053,9,referees: opus x4,The Google Ngram and London 1829 book are weak evidence of local currency,"Boudinot, A Star in the West (1816)",confirmed,fix: Ngram called a rough measure; Boudinot added,2026-12-25
+O054,9,referees: opus x2,Grafting as a practice is older than Paul's written figure,,confirmed,"fix: 'first attested in writing', practice older",2026-12-25
+O055,9,referees: opus x1,The Ten Commandments in Mosiah 13 do not show composition more plainly under believing translation models,,confirmed,fix: Moroni 7 named as the plainer case; the believing expectation for Mosiah 13 stated,2026-12-25
+O056,9,referees: glm x1,'Composition in the 1820s predicts that phrasing',,confirmed,fix: 'explains',2026-12-25
+O057,9,referees: nemotron x1,'Runs through the whole Book of Mormon' overstates Frederick,,confirmed,fix: 'appears throughout ... densest in some sections',2026-12-25
+O058,9,referees: glm x2; nemotron x1,"The structural argument against the translation-idiom reply is asserted, not shown",Romans 11:17–24 grafting of wild into tame,rejected,none: the reply states the specific Pauline figure; a fuller demonstration is in the linked comparison,
+O059,10,referees: glm x2; opus x2,"'The model predicts exactly the persistence' double-counts persistence, which the base also rests on",model.md B3,confirmed,"fix: 'expects', with the double-counting stated",2026-12-25
+O060,10,referees: opus x3,"Persistence counts against P1 for money but much less for standing, which Smith gained",,confirmed,fix: narrowed,2026-12-25
+O061,10,referees: opus x3,'Persistence shows that Smith believed' is too strong,,confirmed,"fix: 'is good evidence', with the alternatives named",2026-12-25
+O062,10,referees: opus x3,'Any more than the apostles abandoned theirs' is rhetoric,,confirmed,fix: removed,2026-12-25
+O063,10,referees: opus x1,The first believing argument is a weak version,careful believers argue persistence rules out fraud for gain,confirmed,"fix: stronger version stated, reply adjusted",2026-12-25
+O064,10,referees: glm x2; nemotron x1,Strang 'persisted the same way' though he gained standing on Beaver Island,,confirmed,fix: short answer 'also persisted in their claims',2026-12-25
+O065,11,referees: opus x4,"'Because he believed it' holds cleanly only on the base, P4; on P2 and P3 he maintained claims about the plates he knew were not literal","model.md P2, P3",confirmed,fix: stated in the first part,2026-12-25
+O066,11,referees: glm x2; nemotron x1; opus x4,"Persistence counts against P1 only modestly: the claims still paid in standing, and deceivers bound to a movement persist",,confirmed,"fix: 'only modestly', with the reason",2026-12-25
+O067,11,referees: glm x1; opus x1,'Steadfastness shows conviction' is too strong,,confirmed,fix: 'is consistent with' (body and short answer),2026-12-25
+O068,11,referees: opus x1,'Recanting would have cost him everything' asserted without support,,confirmed in part,fix: framed as on the model,2026-12-25
+O069,11,referees: opus x1,Liberty Jail and Carthage were not persecution for the book directly,1838 Missouri charges; Nauvoo Expositor,confirmed,fix: the causes stated,2026-12-25
+O070,11,referees: glm x1; opus x1,The Strang analogy carries weight on one source and his sincerity is disputed,the answer already says 'whether Strang was sincere or not',rejected,none,
+O071,11,referees: nemotron x1,The short answer's 'cannot show the book is ancient' is absolute,"steadfastness alone cannot; the answer says so of steadfastness, not of the whole believing case",rejected,none,
+O072,12,referees: glm x6; opus x7,"'Sincere belief predicts no wavering' is too strong; believers often doubt, deceivers persist, and a true prophet would not waver either",,confirmed,"fix: 'unsurprising', and the observation called non-discriminating (description, body, rating, short answer)",2026-12-25
+O073,12,referees: opus x4,"The gift for oral composition, cited as independent support, is inferred from the book itself",,confirmed,fix: removed from the independent list and stated as not independent,2026-12-25
+O074,12,referees: opus x1,An 'ordinary experience' understates P4's demand on Smith's psychology,model.md: P4 asks the most of his psychology,confirmed,fix: P4 noted,2026-12-25
+O075,12,referees: glm x1,'Most people who have such experiences are not mentally ill' lacks a source,,confirmed,fix: narrowed to 'not in themselves a sign of mental illness',2026-12-25
+O076,12,referees: opus x3,"Only P1 is said to require hiding doubt, though P2 requires concealing knowledge about the plates",the answer already says that on P2 and P3 he concealed knowledge about the object,resolved earlier,none,
+O077,13,referees: glm x3; opus x2; nemotron x1,"Amulek's self-correction is a character's, and engravers who cannot erase would correct inline",Alma 24:19 narrator-level correction,confirmed,fix: the weakness stated and a narrator-level example added,2026-12-25
+O078,13,referees: glm x2; opus x2; nemotron x1,"The three features are presented as settled; the King James errors bear on literal translation, not directly on ancient origin","Skousen, Gardner",confirmed,"fix: 'over a literal translation', contested, with the looser believing view stated",2026-12-25
+O079,13,referees: nemotron x1,Skousen's conclusion is misrepresented,Skousen holds the English was revealed,confirmed in part,fix: his view stated beside the quotation,2026-12-25
+O080,13,referees: glm x3; opus x2,"Davis's reply does not meet Carmack's syntactic claims, and the Smiths' reading aloud is undocumented",,confirmed,"fix: 'may have been available', undocumented household reading, Carmack's reply, debate open",2026-12-25
+O081,13,referees: glm x2; opus x2,'Loses its basis' and 'no longer the one critics hold' are too strong,the phrases no longer appear,resolved earlier,none,
+O082,14,referees: glm x3; opus x3,'Writing did not come easily ... Speaking did' overstates; Emma said he could not dictate a coherent letter; the dictation habit is documented mostly from the 1830s,Emma Smith 1879; 1832 holograph,confirmed,"fix: narrowed, with Emma's statement and the dating of the evidence",2026-12-25
+O083,14,referees: opus x4,"On P2 and P3, Emma was deceived about the plates at close range, the question's own scenario",model's question 29 row,confirmed,fix: stated,2026-12-25
+O084,14,referees: glm x1; nemotron x1,"'A practiced skill' is Davis's argument, not a settled finding",,confirmed,fix: attributed to Davis,2026-12-25
+O085,14,referees: glm x1; opus x1,The scribes 'saw what they reported' treats late testimony with too much confidence,Emma 1879; Whitmer 1880s,confirmed,"fix: 'reported, most of them decades later' (body and short answer)",2026-12-25
+O086,14,referees: glm x1; opus x1,The Metcalfe suggestion conflicts with Emma's account of resuming without the manuscript,Emma Smith 1879,confirmed,fix: the tension stated,2026-12-25
+O087,14,referees: nemotron x1,The dictation rate is extraordinary and presented as routine,covered in questions 16–17,deferred,see question 17,
+O088,15,referees: glm x1; opus x6,'Shutting out the room is an aid to ... composing from inner imagery' is conjecture,,confirmed,fix: marked as inference,2026-12-25
+O089,15,referees: nemotron x3; opus x2,'No evidence that the stone ever found the treasures' is absolute; Harris told of a pin,Harris 1859,confirmed,"fix: 'no independent or contemporary evidence', with the pin story",2026-12-25
+O090,15,referees: glm x1,Whitmer and Harris observed the externals firsthand,,confirmed,fix: stated,2026-12-25
+O091,15,referees: glm x1,The D&C 10 reading is one-sided,,confirmed,fix: the believing reading stated,2026-12-25
+O092,15,referees: glm x3; opus x1,'Eyewitnesses agree' overstates the late and divided accounts,the phrase no longer appears,resolved earlier,none,
+O093,15,referees: nemotron x1,Judging the stone's treasure record is a double standard,the point concerns whether the method gives independent reason for trust,rejected,none,
+O094,16,referees: glm x4; opus x8,"The Davis and Parry–Lord comparisons answer length and a single draft, not the book's interlocking narrative complexity; one case does not make a norm",Principles of Nature is discursive cosmology; South Slavic epic is traditional retelling,confirmed,fix: the limits of the comparisons stated; 'normal form' already gone,2026-12-25
+O095,16,referees: opus x4,The 1837 correction is what a translator would do too; it does not show authorship,,confirmed,"fix: 'as an author would, or a translator'; believers also accept the text was not fixed",2026-12-25
+O096,16,referees: opus x1,'Printed from that one draft' for Davis understates Fishbough's editing,,confirmed,fix: 'after its scribe's light editing',2026-12-25
+O097,16,referees: glm x2; nemotron x1; opus x1,The coherence measurements rest on the site's own essays and are stated as established,,confirmed,fix: attributed to the site's count and reading,2026-12-25
+O098,16,referees: glm x2; opus x5,Replacing the 116 pages called 'a substantial revision',the phrase no longer appears,resolved earlier,none,
+O099,16,referees: nemotron x1,A promise in Ether 1:2–5 is unfulfilled,Ether 1:2 names the source of the account; it is not a promise to tell something later,rejected,none,
+O100,17,referees: glm x3; nemotron x1; opus x2,"'4,200 words in half an hour' assumes reading speed, not composition",,confirmed,"fix: stated as reading speed, composition slower; short answer 'under an hour'",2026-12-25
+O101,17,referees: opus x2,Pauses between phrases are not time for structural planning,,confirmed,fix: planning placed before 1829 and between sessions,2026-12-25
+O102,17,referees: glm x1; opus x3,'The ordinary skill of preachers and exhorters' overstates the comparison,,confirmed,"fix: 'a related skill', with the difference stated",2026-12-25
+O103,17,referees: glm x2; nemotron x1; opus x3,Davis never sustained Smith's daily output; per-sitting equivalence is not sustained equivalence,"300,000 words in about fifteen months",confirmed,fix: Davis's daily average stated,2026-12-25
+O104,17,referees: glm x3; opus x4,"'Storytelling about these peoples for years' overstates Lucy's late, general account","Lucy says 'occasionally', about ancient inhabitants",confirmed,"fix: attributed to Lucy, decades later, about the continent's inhabitants (body and short answer)",2026-12-25
+O105,17,referees: opus x1,The King James passages are a modest share and lower the load only slightly,,confirmed,fix: stated,2026-12-25
+O106,17,referees: opus x1,The measurements do not address the believing complexity claims,,confirmed,fix: 'in part',2026-12-25
+O107,17,referees: opus x1,Rereading the manuscript is an inference,already attributed to Metcalfe with Emma's contrary statement,resolved earlier,none,
+O108,19,referees: glm x4; opus x3,'The text settles that a written source entered the book' begs the question against believing translation views,,confirmed,fix: settles King James wording only; how it entered is disputed,2026-12-25
+O109,19,referees: opus x4,'The witnesses' testimony cannot have been complete' holds only on the model,,confirmed,fix: made conditional,2026-12-25
+O110,19,referees: glm x1; opus x2,'Several people said they had' seen him reading: in effect one late hostile witness,Tucker 1867,confirmed,fix: narrowed,2026-12-25
+O111,19,referees: opus x1,'The evidence that he knew the Bible is strong' rests on late and partly hostile sources,,confirmed,"fix: sources named, 'substantial'",2026-12-25
+O112,19,referees: glm x1,'Most believing scholars' is unsupported,,confirmed,"fix: 'many', with Skousen",2026-12-25
+O113,19,referees: nemotron x3; opus x1,"Palmyra's books show availability, not use",the answer already says the sources for maps and learned works are thin,rejected,none,
+O114,19,referees: opus x1,'Accounts commonly played down a prophet's education' is a broad generalization,cited to William Davis,rejected,none,
+O115,20,referees: glm x5; opus x6,Lucy's recitals are claimed as 'Book of Mormon material',the phrase no longer appears; the body says 'general subject',resolved earlier,none,
+O116,20,referees: glm x3; opus x6,The convert-silence explanation is untestable and does not cover the hostile neighbors of 1833,Hurlbut affidavits,confirmed,"fix: called untestable and compatible, the neighbors addressed",2026-12-25
+O117,20,referees: opus x1,'Show that the material and the method were in place' is too strong,,confirmed,fix: 'are consistent with',2026-12-25
+O118,20,referees: glm x1,Testimony to rehearsal 'in his mind' cannot exist,,confirmed,fix: the two separated,2026-12-25
+O119,18,referees: all models,Q18's overstatements,worked through in the recheck rounds recheck1–recheck6 (protocol.md),resolved in rechecks,"see the review page, rechecks of question 18",
+O120,21,referees: glm x2; opus x1,"'None reported a conspiracy, because none had taken part in one' states the model's inference as fact",,confirmed,"fix: 'fits the model's reading', silence cannot show it",2026-12-25
+O121,21,referees: glm x3; nemotron x3; opus x4,'No one besides Smith needed to know anything' rests on an undocumented maker who need not have known the purpose,"no maker, materials, or purchase documented",confirmed,fix: Smith could have made it; the maker point marked as undocumented (body and short answer),2026-12-25
+O122,21,referees: opus x3,'A small private commission need leave no record' is untestable,,confirmed,fix: marked as an untestable possibility,2026-12-25
+O123,21,referees: opus x1,'The witnesses who left continued to defend the book' needs qualifying,Harris's equivocal statements; Burnett 1838,confirmed,fix: qualified,2026-12-25
+O124,21,referees: nemotron x1; opus x1,'What oral composition looks like' is equally what the believing account describes,,confirmed,fix: stated,2026-12-25
+O125,21,referees: opus x1,'A vision received by faith' is stated as settled; the Three's testimony describes an angel,"Burnett to Lyman Johnson, 1838",confirmed,fix: the Three's statement and Burnett's report given; vision framed as the model's reading,2026-12-25
+O126,21,referees: glm x2,The financial incentive applied to anyone with embarrassing knowledge,,confirmed,fix: 'chiefly',2026-12-25
+O127,21,referees: opus x2,'Most handling was through a cloth' passes over the Eight's uncovered handling,the answer already separates the Eight's statement,resolved earlier,none,
+O128,22,referees: glm x3; nemotron x3; opus x6,'Evidence shows the manuscript was reread during dictation' overstates Cowdery's Articles,the body already says the Articles do not show directly that Smith reread,resolved earlier,none in the body; short answer already says Cowdery drew on the manuscript,
+O129,22,referees: glm x1; nemotron x2; opus x5,'The map is simple' understates the war chapters' many relative positions,Clark 1989; Sorenson 1992,confirmed,"fix: the frame called simple, the content not (body, rating, short answer)",2026-12-25
+O130,22,referees: opus x2,'Oral composers keep consistent worlds' asserted without a comparison case,,confirmed,fix: stated,2026-12-25
+O131,22,referees: glm x2; opus x3,'A setting rehearsed for years' rests on one late recollection about other topics,Lucy Mack Smith 1844–45,confirmed,fix: attributed to his mother's late account (reply and short answer),2026-12-25
+O132,22,referees: nemotron x2,Some travel times constrain the geography,"the answer says distances are rare, not absent",rejected,none,
+O133,23,referees: glm x5; nemotron x1; opus x5,"'Fitting many places shows vagueness, not history' is stronger than the body",,confirmed,"fix: short answer 'no setting fits without adjustment, and none is confirmed'",2026-12-25
+O134,23,referees: opus x3,The closing line misreads Huston's 'any real world settings at all','at all' means 'even one',confirmed,fix: sentence removed,2026-12-25
+O135,23,referees: glm x1,'Says almost nothing about climate' understates believing constraints,"Sorenson, Clark",confirmed,"fix: 'says little', with the constraints believers cite",2026-12-25
+O136,23,referees: glm x1,"The Church's neutrality is policy, not evidence",the answer reports it as context,rejected,none,
+O137,23,referees: opus x1,Requiring no adjustment is a demanding standard,"the answer's claim is that none is confirmed, which holds",rejected,none,
+O138,24,referees: glm x5; nemotron x2; opus x6,"Rereading is stated as shown ('suggests the opposite', 'could and did')","Cowdery's Articles show consultation, not Smith's rereading",confirmed,"fix: narrowed in the description, premise, and part A",2026-12-25
+O139,24,referees: glm x3; nemotron x3; opus x5,"The repeat measurement is the site's own, exact-match, and unpublished; 'the only long repeat' is an artefact of the threshold",Mosiah 3:8 and Helaman 14:12 near-verbatim,confirmed,"fix: the method stated, a near-verbatim example given, 'removes the need' softened",2026-12-25
+O140,25,referees: glm x4; nemotron x3; opus x3,The catalogue of 11 promises is the site's own count and definition,,confirmed,fix: attributed (body and short answer),2026-12-25
+O141,25,referees: opus x5,The slips do not discriminate between origins; ancient compilers make them and the title page allows mistakes,Mark 2:26; title page,confirmed,fix: stated,2026-12-25
+O142,25,referees: glm x2; nemotron x1; opus x1,'The large structure was known in advance' rests on a late recollection,,confirmed,fix: 'may have been',2026-12-25
+O143,25,referees: glm x1,The editors' reasoning in 1837 and 1849 is undocumented,,confirmed,fix: 'treated ... as slips',2026-12-25
+O144,25,referees: opus x1,'Hardy's design is what a gifted composer can achieve' lacks a comparison case,,confirmed,fix: stated,2026-12-25
+O145,25,referees: opus x2,"A name slip is an inconsistency, not an untied tangent",the answer treats both kinds of loose end separately,rejected,none,
+O146,26,referees: opus x6,"The 'third option' does not apply to the Eight on P1 to P3, where Smith knowingly showed a made object; the evidence offered is feasibility only",,confirmed,fix: stated in the premise and short answer,2026-12-25
+O147,26,referees: glm x1; nemotron x1; opus x1,'Perhaps of tin' has no documentary basis,,confirmed,fix: 'of a metal no source records',2026-12-25
+O148,26,referees: nemotron x2; opus x5,Research on individual perceptions does not explain a shared vision with matching content,,confirmed,fix: the shared-vision account marked as inference,2026-12-25
+O149,26,referees: opus x1,'Neither can decide' treats as neutral what may favor real plates for the Eight,,confirmed,fix: the believing point stated,2026-12-25
+O150,26,referees: glm x2; nemotron x2,"Strang's witnesses claimed handling, not an angel",the short answer says 'seeing and handling',resolved earlier,short answer kept to plates,
+O151,26,referees: glm x1; opus x2,'Most historians' unquantified,the text already says 'many historians',resolved earlier,none,
+O152,26,referees: glm x1,Clark's Harris report is a report of a report,the witnesses page gives its provenance,rejected,none,
+O153,27,referees: glm x3; opus x3,"'None did' believe they had been fooled is absolute, though Burnett reports Harris qualifying",Burnett 1838,confirmed,"fix: 'their statements indicate', with the Burnett exception",2026-12-25
+O154,27,referees: opus x4,"The Strang parallel is imperfect (prominence, documentation, the movement's collapse)",,confirmed,fix: stated,2026-12-25
+O155,27,referees: opus x2,The synthesis leans on late or reported statements,,confirmed,fix: stated,2026-12-25
+O156,27,referees: opus x1,'Gives its subject no reason to doubt' asserted,,confirmed,fix: 'need give',2026-12-25
+O157,27,referees: nemotron x1,'Steadfastness shows belief' stated as settled,,confirmed,fix: short answer 'indicates',2026-12-25
+O158,27,referees: nemotron x1,"Bennett, William Smith and Samuel Graham published denials",Bennett and William Smith were not witnesses to Strang's plates; Graham's later denial is reported but not verified here,rejected,none,
+O159,27,referees: glm x1,The 1838 dissenters line should be confined to the witnesses,"the sentence is about the dissenters of 1838, not Hurlbut or Howe",rejected,none,
+O160,28,referees: opus x5,'Remained deceived assumes someone was deceiving' contradicts P1 to P3; 'no one was maintaining a fraud' holds only on P4,the model's table for Q26,confirmed,fix: the second disjunct answered for P1 to P3 (body and short answer),2026-12-25
+O161,28,referees: glm x3; nemotron x1,'Believers coming home' and 'persecution confirmed their faith' asserted as fact,,confirmed,"fix: softened, other motives named",2026-12-25
+O162,28,referees: opus x1,Harris's Strang path 'shows' his conviction attached elsewhere,,confirmed,fix: 'suggests',2026-12-25
+O163,28,referees: opus x1,The Clark report may concern the covered plates,,confirmed,fix: stated,2026-12-25
+O164,28,referees: opus x1,Family loyalty does not explain Hyrum's resolve unto death,"family is offered for staying, belief for the rest",rejected,none,
+O165,29,referees: opus x3,'Most historians now hold' unquantified,,confirmed,fix: 'many',2026-12-25
+O166,29,referees: glm x1; opus x4,The coverture argument is speculative and fits poorly with Emma's open opposition to plural marriage,,confirmed,fix: replaced with the point that her opposition shows silence is best explained by belief,2026-12-25
+O167,29,referees: glm x3; nemotron x2,The polygamy dilemma omits a narrow understanding of the terms,,confirmed,fix: third possibility added,2026-12-25
+O168,29,referees: opus x1,'Mistaken only about that object' softens what P2 and P3 entail,,confirmed,fix: stated plainly,2026-12-25
+O169,29,referees: glm x2; nemotron x1; opus x1,'Contradicted by the record' is too strong for the letters,the text no longer says this,resolved earlier,none,
+O170,29,referees: nemotron x1; opus x1,The Book of Abraham aside omits believing replies,the text gives the missing-scroll and catalyst replies,resolved earlier,none,
+O171,29,referees: opus x1,Davis may not frame the downplaying of education as a general pattern,not verified,not verified,none,
+O172,30,referees: glm x3; nemotron x3; opus x3,"'No' to knowledge of the route, and 'the shape of Arabia dictates', ignore the turn and fertile coast",,confirmed,"fix: 'little, apart from' the turn and coast, with links",2026-12-25
+O173,30,referees: glm x2,'Existence and course' of the trade were not both well known,,confirmed,fix: existence and general direction only,2026-12-25
+O174,30,referees: opus x4,"Silence about towns, traders and camels is weak evidence in a compressed record",1 Nephi 6; 9,confirmed,"fix: stated (body, reply, short answer)",2026-12-25
+O175,30,referees: nemotron x1; opus x2,'Available to an author of 1829' implies access by Smith,,confirmed,"fix: 'in print', no access shown",2026-12-25
+O176,30,referees: opus x1,The turn's location is not generic,,confirmed,fix: 'the name and its place',2026-12-25
+O177,30,referees: opus x1,'A route lined with them' needs a source,,confirmed,fix: reworded and qualified,2026-12-25
+O178,30,referees: opus x1,Nahom alone is introduced passively while the party names its own camps,Q35 handles this argument,rejected,none,
+O179,30,referees: opus x1,Citing Reddit users adds no weight,the site's source order includes others' Reddit; kept as attribution,rejected,none,
+O180,31,referees: glm x4; nemotron x3; opus x4,'Bountiful adds little on its own' discounts a modest conditional fit at the one green stretch of coast,,confirmed,"fix: stated as a modest further fit, not counted apart from Nahom and the direction",2026-12-25
+O181,31,referees: opus x3,'Selected from the coast because it met them' misdescribes Aston's survey; timber for a ship not engaged,Aston's coastal survey,confirmed,fix: survey's best fit; timber discussed,2026-12-25
+O182,31,referees: glm x1; nemotron x1; opus x3,'Follow Deuteronomy 8' claims derivation; it is a parallel,,confirmed,"fix: 'echo' (description, body, rating, short answer)",2026-12-25
+O183,31,referees: opus x1,The specificity rests on Nahom and the direction 'nearly eastward',,confirmed,fix: stated (body and short answer),2026-12-25
+O184,31,referees: glm x1; opus x1,The fresh-water point scores against loose wording; a place of much fruit implies water,,confirmed,fix: stated; dropped from the short answer,2026-12-25
+O185,31,referees: glm x1; nemotron x1,Niebuhr's notice is not the detailed knowledge believers rely on,the text says Niebuhr says nothing of timber or fruit,resolved earlier,none,
+O186,32,referees: opus x3,'A submerged or buried site almost anywhere could be matched' overreaches; Jerusalem requires replacement by water near Mormon,Alma 21:1,confirmed,fix: narrowed (body and short answer),2026-12-25
+O187,32,referees: glm x1,The AD 300 terminus neither favors nor excludes AD 34,,confirmed,fix: stated,2026-12-25
+O188,32,referees: opus x3,The Atlantis remark does no evidential work,,confirmed,fix: removed,2026-12-25
+O189,32,referees: nemotron x2; opus x1,Sorenson's placement was constrained by his reading of the text,,confirmed,fix: stated,2026-12-25
+O190,32,referees: glm x2; opus x2,'Not unusual' rests on an unpublished survey,the text already names the closed caldera and marks the survey as unpublished,resolved earlier,none,
+O191,32,referees: nemotron x1,"There are six cities, not ten","3 Nephi 9:3–10 floods four and sinks or buries six, ten in all",rejected,none,
+O192,33,referees: glm x3; nemotron x4; opus x4,"'Any story will match' is sweeping; the text's window (after about 587 BC, before Mosiah I) brackets La Venta's decline",Omni 1:15–21,confirmed,"fix: the window and La Venta's date stated (body, reply, short answer)",2026-12-25
+O193,33,referees: opus x3,Roylance is a non-specialist; believing specialists hold the correspondence real but limited,Sorenson; Clark; Gardner,confirmed,fix: stated,2026-12-25
+O194,33,referees: glm x1,'None of these fits' omits the loose readings believers propose,,confirmed,fix: the readings named,2026-12-25
+O195,33,referees: opus x1,Sorenson's geography was built largely from internal constraints,,confirmed,fix: stated,2026-12-25
+O196,33,referees: glm x1,Later parts of Roylance's series may qualify Part 1,not checked,not verified,none,
+O197,34,referees: glm x5; nemotron x3; opus x5,"The base-rate test is the site's own and unreviewed, its rule permissive, yet it is called 'a published test'",,confirmed,"fix: status, rule and limits stated (body, reply, rating, short answer)",2026-12-25
+O198,34,referees: glm x1; nemotron x1; opus x2,The single-name test does not answer Nibley's paired Theban names; 'not of one family' answers a claim he did not make,,confirmed,fix: sentence replaced with the test's limit,2026-12-25
+O199,34,referees: glm x1; opus x3,Pahoran–Paran is as loose as the Egyptian resemblances; no source offered for Paanchi,,confirmed,"fix: 'may echo', looseness and Paanchi stated (body and short answer)",2026-12-25
+O200,34,referees: glm x1; opus x1,'Equally expected from composition' and 'follows from the commonness of pa-' state conjecture as settled,,confirmed,"fix: 'suggests', 'may'",2026-12-25
+O201,34,referees: nemotron x1,The Anthon matches are not shown,linked to the Anthon page,rejected,none,
+O202,35,referees: glm x2; nemotron x2; opus x5,'Not very' surprising rests on a test against mostly modern place names; ancient attestation unmeasured,,confirmed,"fix: heading softened, the test's basis stated (body and short answer)",2026-12-25
+O203,35,referees: glm x2; opus x4,The h/ḥ point is stated as settled though the plain-h nhm is rendered 'mourn' in the KJV; Maraqten is one reading,Ezekiel 24:23; Proverbs 5:11,confirmed,"fix: pun on plain-h survives in weaker form; Maraqten marked as one specialist, secondhand",2026-12-25
+O204,35,referees: nemotron x1; opus x4,'The eastward turn is a feature of any journey' is false as stated (Aden needs no turn),,confirmed,fix: narrowed to the defensible version,2026-12-25
+O205,35,referees: opus x1,"Comparing Nahom with Lemuel, Laman and Shazer is unfair, since the party named those",1 Nephi 16:13,confirmed,fix: stated,2026-12-25
+O206,35,referees: glm x1,Part D presumes Smith knew the Hebrew root,,confirmed,"fix: the Nahum echo given, the intended fit conditional",2026-12-25
+O207,35,referees: glm x2,'Not unknown' overstates; no access shown; 'American libraries' should be 'some',Lindsay,confirmed,"fix: stated (premise, rating, short answer)",2026-12-25
+O208,35,referees: nemotron x1,A basic map shows that east from Nihm reaches the sea,the reply is to Lindsay's direction point; now narrowed,rejected,none,
+O209,36,referees: glm x5; nemotron x4; opus x4,"The shuffle test is the site's own procedure with a crude pun rule, stated as 'what chance gives'",,confirmed,fix: the rule and its limits stated (body and short answer),2026-12-25
+O210,36,referees: glm x1; opus x4,Oahspe is a weak single control; 'invented names do not produce' generalizes from it,,confirmed,"fix: 'the one control tested', its weakness stated (body, rating)",2026-12-25
+O211,36,referees: opus x2,"'Explains the name without Hebrew' is a proposal, as the yrš derivation is",,confirmed,fix: 'offers an explanation',2026-12-25
+O212,36,referees: opus x1,"The premise is qualified, not refuted; 'correlates' is fair",,confirmed,fix: stated,2026-12-25
+O213,36,referees: opus x1,"Lack of attestation weighs little, since almost no Book of Mormon name is attested",,confirmed,fix: stated,2026-12-25
+O214,36,referees: glm x1; opus x1,The soft-g reading of Gershon is unsupported,the text no longer makes it,resolved earlier,none,
+O215,36,referees: opus x1,The KJV rendering counts for naḥălâ and yᵉruššâ are near irrelevant to an ancient punner,"they answer the question's 'accurate reading', not the pun",rejected,none,
+O216,37,referees: glm x2; opus x4,'A reader absorbs the pattern' is asserted for an extended chiasm; no untrained composer example,,confirmed,"fix: limited to short patterns, the inference marked",2026-12-25
+O217,37,referees: opus x3,'Smith's later dictation shows the same patterns' contradicts the answer's own measurement,,confirmed,"fix: 'loose patterns, none of Alma 36's strength'",2026-12-25
+O218,37,referees: glm x2; opus x4,Setting aside the revelations comparison is special pleading,,confirmed,fix: the comparison counted for the believing side; Mosiah 5:10–12 noted,2026-12-25
+O219,37,referees: opus x3,"'A conversion naturally mirrors itself' explains a center, not the mirrored pairs",,confirmed,fix: stated,2026-12-25
+O220,37,referees: glm x1; opus x2,Wunderli's critique and the Edwards result are used both ways,,confirmed,fix: presented as alternative replies,2026-12-25
+O221,37,referees: nemotron x3,The Saxton measurement is the site's own on a small sample,"the text says it was scored for this answer, with the script linked",resolved earlier,none,
+O222,38,referees: glm x2; nemotron x2; opus x6,The 'one time in forty' rate uses every 'if' as denominator and assumes waw-apodosis is obligatory,,confirmed,"fix: the denominator and Hebrew baseline stated, the rate claim narrowed",2026-12-25
+O223,38,referees: glm x3; nemotron x1,'An English speaker who lost the thread would produce it about this often' is unmeasured,,confirmed,fix: stated,2026-12-25
+O224,38,referees: opus x3,'Only with difficulty' overstates the script argument,,confirmed,fix: 'Partly',2026-12-25
+O225,38,referees: glm x1; nemotron x2,'Most first-edition grammar is nonstandard English' conflates the claim; Skousen and Carmack argue Early Modern English,,confirmed,fix: short answer corrected; EModE named,2026-12-25
+O226,38,referees: glm x2,'Most items in such lists' asserted without a count,,confirmed,fix: marked as uncounted,2026-12-25
+O227,38,referees: opus x1,Genesis 1:3 is not a conditional,,confirmed,fix: stated,2026-12-25
+O228,39,referees: glm x4; nemotron x2; opus x3,'Too young' and 'unlikely owner' state a probabilistic point as settled,,confirmed,fix: the youth's possible title noted; short answer already says 'at most a teenager',2026-12-25
+O229,39,referees: glm x2; opus x1,'Each step is chosen to make the convergence' imputes motive,,confirmed,"fix: 'uncertain, joint probability low'",2026-12-25
+O230,39,referees: glm x2; opus x2,'A seal naming a known biblical man cannot attest' begs the question,,confirmed,fix: 'nothing independent links them',2026-12-25
+O231,40,referees: glm x2; nemotron x1; opus x3,"'It does not' is stronger than the body, which concedes the wood is dealt with afterwards",,confirmed,fix: short answer,2026-12-25
+O232,40,referees: glm x1; nemotron x2; opus x1,The Temple Scroll parallel is answered too quickly,Joshua 10:26; Esther 7:10,confirmed,"fix: the parallel conceded as closest, with its date",2026-12-25
+O233,40,referees: opus x2,'Three-page chapter' belittles; Welch's claim was modest,,confirmed,fix: removed; Welch's modesty noted,2026-12-25
+O234,40,referees: glm x1; opus x1,'Concern for the tree follows from Deuteronomy' stretches the verse,the text says the command concerns the body,resolved earlier,none,
+O235,41,referees: glm x6; opus x6,"'An author who knew olive culture first hand would not have made wild branches yield tame fruit' ignores that an allegory may bend nature, as Paul does; Jacob 5:18 credits the root",Romans 11:24; Jacob 5:18; Columella,confirmed,"fix: the error shows dependence on Paul, not ignorance; Columella's belief noted",2026-12-25
+O236,41,referees: opus x2,Columella's wild-into-tame practice is not general orchard knowledge,,confirmed,"fix: stated, with Romans 11 as the source",2026-12-25
+O237,41,referees: glm x1,"Root-crown regrowth, longevity and topmost grafting are olive-specific",the reply already treats these,resolved earlier,none,
+O238,41,referees: opus x1,Listing Hillhouse without evidence of availability adds little,the text says there is no evidence Smith read it and the allegory needs nothing from it,rejected,none,
+O239,42,referees: opus x6,'No battlefield has yielded remains on that scale' is an argument from silence presented as decisive,,confirmed,"fix: marked as modest evidence, with reasons",2026-12-25
+O240,42,referees: opus x2,'Exactly this kind' overstates; some of Clinton's forts were Iroquoian villages,,confirmed,fix: 'of this kind'; the Iroquoian identification noted,2026-12-25
+O241,42,referees: glm x5,'Most of the evidence for this equipment is later' is stated as settled,,confirmed,"fix: 'surviving evidence', earlier history uncertain",2026-12-25
+O242,42,referees: opus x1,The short answer leads with steel swords the war chapters do not name,the body says the war chapters name no material and gives the steel passages elsewhere,rejected,none,
+O243,42,referees: glm x2,'Iron was never smelted anywhere in the pre-Columbian Americas' ignores the Norse,the text no longer says this,resolved earlier,none,
+O244,42,referees: opus x2,Attributing the casualty point to a Reddit user is unnecessary,the site's source order includes others' Reddit; kept as attribution,rejected,none,
+O245,43,referees: glm x5; nemotron x2; opus x2,"'Among the quietest of the last 2,500 years' is a superlative the ice-core record does not rank",,confirmed,fix: 'little volcanic sulfate',2026-12-25
+O246,43,referees: opus x3,"The catalog is incomplete for moderate eruptions, dating ranges prevent ruling out as much as confirming, and a VEI 4 can devastate nearby",,confirmed,fix: stated,2026-12-25
+O247,43,referees: opus x3,"'A theological number, not a volcanological one' is asserted",Exodus 10:22–23,confirmed,"fix: the source stated, volcanic plausibility left open",2026-12-25
+O248,43,referees: glm x1,The failure of fires is handled by a vague appeal to theme,,confirmed,fix: the detail conceded as the best volcanic fit,2026-12-25
+O249,43,referees: opus x2,The Ngram is weak evidence,,confirmed,fix: marked as a rough measure,2026-12-25
+O250,43,referees: glm x2; nemotron x2; opus x3,'Every element of 3 Nephi 8 has a biblical source' overreaches,the text and short answer now say 'main elements',resolved earlier,none,
+O251,44,referees: opus x2,'Most historians' who hold Smith wrote the book also hold him sincere; Brodie and Vogel are variations,,confirmed,"fix: 'many', with the variations",2026-12-25
+O252,44,referees: opus x3,The concealment argument edges toward choosing P2,,confirmed,"fix: 'resembles', and concealment does not choose among the positions",2026-12-25
+O253,44,referees: glm x2; opus x1,The denials' narrow wording (Bennett's 'spiritual wifery') is not acknowledged; the concealment dates from the 1840s,,confirmed,fix: stated,2026-12-25
+O254,44,referees: opus x1,The manual's selection risks implying the Church hides the matter; its Gospel Topics essay acknowledges the secrecy,,confirmed,fix: the essay cited,2026-12-25
+O255,44,referees: glm x2,'Same capacity that produced the book' and 'borrowed from' asserted,,confirmed,"fix: 'on the model', 'drew on'",2026-12-25
+O256,44,referees: glm x1; opus x1,'Largely trinitarian' is contestable,the text says 'trinitarian or modalist',resolved earlier,none,
+O257,45,referees: glm x1,'Most historians' asserted without citation,,confirmed,fix: 'many',2026-12-25
+O258,45,referees: opus x4,'Two of its four positions avoid the tension' ignores that P3 also knowingly presents a stand-in,"the text now says Hiram does not tell P2, P3 and P4 apart",resolved earlier,none,
+O259,45,referees: glm x1; opus x2,Ellen White's hostility was mild,the short answer now names Ann Lee and Strang,resolved earlier,none,
+O260,46,referees: glm x3; opus x4,'Neither kindness nor harshness bears on the book's origin' is too flat; character bears weakly on Smith's credibility about the plates,,confirmed,"fix: 'directly', with the weak bearing stated (body and short answer)",2026-12-25
+O261,46,referees: opus x1,Forgiving a returning dissident is weak evidence of sincerity,,confirmed,fix: stated,2026-12-25
+O262,46,referees: glm x1,The P2 compatibility claim is asserted,,confirmed,fix: stated as absence of contrary evidence,2026-12-25
+O263,46,referees: opus x2,'Two of its four positions avoid the tension' should be one,"the text now says the forgiveness does not tell P2, P3 and P4 apart",resolved earlier,none,
+O264,47,referees: glm x5; nemotron x3; opus x6,"'Converged' and 'together these account for' paper over disagreements on method, intent, the plates, and contested features",,confirmed,"fix: convergence on authorship only; 'offer accounts of', with the differences named (body, rating, short answer)",2026-12-25
+O265,47,referees: glm x1; opus x3,'The one historians now hold' omits believing historians and Spalding–Rigdon defenders,,confirmed,"fix: 'prevailing view among historians outside the Church', exceptions named",2026-12-25
+O266,47,referees: opus x2,'Plausible is judged by the reader' contradicts the challenge's own definition,the challenge text's definitions,confirmed,fix: argued under Huston's definitions (body and short answer),2026-12-25
+O267,47,referees: glm x2; opus x2,'Most historians of religion outside the Church find adequate' rests on no survey,,confirmed,fix: limited to those who have addressed the question,2026-12-25
+O268,47,referees: opus x1,"The lack of an agreed alternative is weak evidence, not zero",,confirmed,fix: 'at most weakly',2026-12-25
+O269,47,referees: opus x2,'Each of these features has an answer in this response' is a promissory note,,confirmed,"fix: 'is addressed', with the open EModE debate noted",2026-12-25
+O270,48,referees: glm x3; opus x6,'Impossible to fail from outside' and 'not risky' go too far; D&C 9:8–9 gives a negative answer and some readers report no answer,,confirmed,"fix: 'hard to fail', 'little risk', the stupor of thought and leavers noted (body and short answer)",2026-12-25
+O271,48,referees: opus x1,"If the promise is low-risk, it is low-risk even for a P1 deceiver",,confirmed,fix: stated in the premise,2026-12-25
+O272,48,referees: opus x2,The elevation mechanism is a hypothesis,,confirmed,fix: marked as untested,2026-12-25
+O273,48,referees: glm x2; opus x2,'Any good feeling counts as the answer' caricatures teaching,the text no longer says this,resolved earlier,none,
+O274,49,referees: glm x5; opus x1,'Converts learn what to expect before they pray' is universal; some early converts were not instructed first,"Parley P. Pratt, 1830",confirmed,"fix: 'mostly', Pratt named (body and short answer)",2026-12-25
+O275,49,referees: glm x1; nemotron x1; opus x3,'In the same words' overstates,,confirmed,fix: 'similar words' (body and short answer),2026-12-25
+O276,49,referees: opus x1,'Well described as elevation' is a hypothesis,,confirmed,fix: marked as untested,2026-12-25
+O277,49,referees: glm x1,The suggestion claim rests on a self-citation,Luhrmann 2012,confirmed,fix: Luhrmann added,2026-12-25
+O278,49,referees: opus x4,Lasting life change is attributed to elevation,"the text attributes it to community, with elevation's effects short-term",resolved earlier,none,
+O279,50,referees: glm x4; nemotron x2; opus x6,'A natural control experiment' overstates a single unblinded anecdote; Johnson knew the text claimed to be Nephite,,confirmed,"fix: 'an illustrative case', its limits stated",2026-12-25
+O280,50,referees: glm x2; opus x2,'Known frauds' and 'falsity established' overstate the Mentinah evidence,FAIR finds no credible evidence of antiquity,confirmed,fix: 'unsupported claims' (rating),2026-12-25
+O281,50,referees: glm x2; opus x5,Identifying the witness with elevation presents a hypothesis as a finding; elevation concerns others' virtuous acts,,confirmed,fix: marked as proposed and untested (body and short answer),2026-12-25
+O282,50,referees: opus x2,"Believers reply that the Spirit confirmed Dunn's principles, not his stories",,confirmed,"fix: the reply stated, with its limit",2026-12-25
+O283,50,referees: glm x1; opus x2,The proposed blind test presupposes known-genuine texts and cannot be fully blinded,,confirmed,"fix: modern-authorship controls, blinding limit stated",2026-12-25
+O284,50,referees: opus x2,The 'send no feeling' test is a single anecdote,,confirmed,fix: stated,2026-12-25
+O285,50,referees: glm x1,The reply to 'dictating terms to God' ignores the personal-agent point,,confirmed,fix: addressed,2026-12-25
+O286,50,referees: glm x1,'Reported in the same terms' by other faiths lacks a citation,,confirmed,"fix: 'similar terms', cited",2026-12-25

@@ -1,7 +1,7 @@
 +++
 title = "The model behind the answers: a sincere believer, and a range of positions on props"
 path = "/new-bom-challenge/model/"
-updated = "2026-12-24"
+updated = "2026-12-27"
 description = "The explanation of the Book of Mormon's origin used in every answer to the New Book of Mormon Challenge: a sincere believer who composed the book, with Joseph Smith's use of props treated as a separate question."
 
 [extra]

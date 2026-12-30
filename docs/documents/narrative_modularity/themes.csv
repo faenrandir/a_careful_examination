@@ -1,0 +1,23 @@
+id,label,kind,mentions,first_print,first_dictation,books,span_print_share,longest_gap_dictation,longest_gap_dictation_label,verses
+brass_plates,The plates of brass,object,27,1 Nephi 3:3,Mosiah 1:3,6,0.798,56946,2.6 weeks,
+sword_of_laban,The sword of Laban,object,4,2 Nephi 5:14,Mosiah 1:16,4,0.141,229645,10.3 weeks,2 Nephi 5:14 Jacob 1:10 Words of Mormon 1:13 Mosiah 1:16
+director,The ball or director (Liahona),object,14,1 Nephi 16:10,Mosiah 1:16,4,0.5,133495,6.0 weeks,
+interpreters,The interpreters,object,9,Mosiah 8:13,Mosiah 8:13,3,0.641,99308,4.5 weeks,Mosiah 8:13 Mosiah 8:19 Mosiah 28:13 Mosiah 28:20 Alma 37:21 Alma 37:24 Ether 3:23 Ether 3:28 Ether 4:5
+twenty_four_plates,The twenty-four gold plates,object,3,Mosiah 8:9,Mosiah 8:9,3,0.628,96201,4.3 weeks,Mosiah 8:9 Alma 37:21 Ether 1:2
+title_of_liberty,The title of liberty,object,3,Alma 46:13,Alma 46:13,1,0.03,6896,2 days,Alma 46:13 Alma 46:36 Alma 51:20
+narrow_neck,The narrow neck or pass,place,7,Alma 22:32,Alma 22:32,3,0.467,53394,2.4 weeks,Alma 22:32 Alma 50:34 Alma 52:9 Alma 63:5 Mormon 2:29 Mormon 3:5 Ether 10:20
+the_twelve,The twelve disciples or apostles,group,18,1 Nephi 11:34,3 Nephi 12:1,4,0.942,23489,1.1 weeks,
+three_disciples,The three disciples who would not die,group,4,3 Nephi 28:12,3 Nephi 28:12,3,0.093,21882,7 days,3 Nephi 28:12 4 Nephi 1:14 4 Nephi 1:37 Ether 12:17
+stripling_warriors,"The stripling soldiers (the word ""stripling"")",group,2,Alma 53:22,Alma 53:22,1,0.016,4371,1 day,Alma 53:22 Alma 56:57
+secret_combinations,Secret combinations,theme,18,2 Nephi 9:9,Alma 37:30,6,0.841,42521,1.9 weeks,
+abominable_church,The great and abominable church,theme,13,1 Nephi 13:6,1 Nephi 13:6,2,0.148,18116,6 days,
+law_of_moses,The law of Moses,doctrine,33,1 Nephi 4:15,Mosiah 2:3,10,0.946,55042,2.5 weeks,
+baptism,Baptism,doctrine,112,1 Nephi 10:9,Mosiah 18:10,10,0.962,20686,7 days,
+infant_baptism,Baptism of little children,doctrine,8,Moroni 8:5,Moroni 8:5,1,0.002,209,under a day,Moroni 8:5 Moroni 8:9 Moroni 8:10 Moroni 8:11 Moroni 8:12 Moroni 8:13 Moroni 8:14 Moroni 8:20
+holy_ghost,The Holy Ghost,doctrine,85,1 Nephi 10:11,Alma 7:10,9,0.967,64027,2.9 weeks,
+resurrection,The resurrection,doctrine,56,2 Nephi 2:8,Mosiah 13:35,8,0.886,48221,2.2 weeks,
+atonement,The atonement,doctrine,31,2 Nephi 2:10,Mosiah 3:11,5,0.889,110007,4.9 weeks,
+fall,The fall of Adam,doctrine,14,2 Nephi 2:4,Mosiah 3:19,6,0.825,51417,2.3 weeks,
+plan,"The plan of salvation, redemption, or happiness",doctrine,26,2 Nephi 9:13,Alma 12:25,5,0.638,96655,4.3 weeks,
+holy_order,The high priesthood and holy order,doctrine,18,2 Nephi 6:2,Alma 4:20,3,0.84,92120,4.1 weeks,
+seer,Seers,doctrine,10,2 Nephi 3:6,Mosiah 8:13,2,0.256,198722,8.9 weeks,2 Nephi 3:6 2 Nephi 3:7 2 Nephi 3:11 2 Nephi 3:14 2 Nephi 27:5 Mosiah 8:13 Mosiah 8:15 Mosiah 8:16 Mosiah 8:17 Mosiah 28:16

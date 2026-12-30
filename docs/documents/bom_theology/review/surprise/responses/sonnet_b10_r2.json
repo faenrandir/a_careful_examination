@@ -1,0 +1,133 @@
+{
+ "model": "sonnet",
+ "batch": 10,
+ "repeat": 2,
+ "date": "2026-12-29",
+ "prompt_sha256": "b356b556bdfc99635834be13163e1219081324a80755d485cb7833b752598718",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 17638,
+    "stop_reason": "end_turn",
+    "session_id": "64f2b321-1990-4897-a357-ba2bd13dbe04",
+    "total_cost_usd": 0.0269628,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 385,
+     "cache_read_input_tokens": 2688,
+     "output_tokens": 2515,
+     "output_tokens_details": {
+      "thinking_tokens": 1887
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 385,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 2515,
+       "cache_read_input_tokens": 2688,
+       "cache_creation_input_tokens": 385,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 385
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 2515,
+      "cacheReadInputTokens": 2688,
+      "cacheCreationInputTokens": 385,
+      "webSearchRequests": 0,
+      "costUSD": 0.0269628,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1887,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 385,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "hg-descends-as-dove | 5 | no\njustice-and-mercy | 4 | partly\ngospel-open-to-all | 5 | no\nendure-to-end | 4 | partly\nprophets-sent-to-warn | 5 | no\nquotation-joshua-24 | 5 | no\nrestoration-of-deeds | 3 | partly\nrecords-are-true | 4 | partly\nend-of-earth | 4 | no\nlost-prophets-zenos | 1 | yes\ngod-holy-no-unclean | 4 | no\nrighteous-spared-judgment | 4 | no\nquotation-matthew-5 | 5 | no\nclean-garments | 4 | partly\nquotation-micah-5 | 4 | no\nchrist-passion | 5 | no\nrepay-debts | 4 | no\nquotation-isaiah-9 | 5 | no\ndevil-chains-captivity | 3 | partly\nprophets-speak-from-god | 5 | no\nhell-endless-torment | 4 | no\nsins-on-heads-of-causers | 3 | no\nisrael-scattered | 4 | no\nresurrection-universal | 5 | no\nbaptism-church-membership | 5 | no\ngentiles-owe-jews | 3 | partly\nsigns-christ-birth | 1 | yes\nreal-intent | 4 | no\njews-scattered-until-believe | 4 | no\nquotation-isaiah-12 | 3 | no\ngod-impartial | 5 | no\nangels-subject-to-christ | 4 | no\nquotation-isaiah-8 | 3 | no\nsacrament-prayers | 3 | partly\ngod-speaks-to-all-nations | 1 | yes\nconfess-judgments-just | 4 | no\nteach-children | 5 | no\nspirit-transports-body | 3 | no\nmedicinal-plants | 2 | no\nrevelation-in-plainness | 3 | partly",
+    "ttft_ms": 15185,
+    "type": "result",
+    "duration_ms": 17836,
+    "uuid": "cba6a4eb-0d91-480a-996d-9bff5aa5743e",
+    "ttft_stream_ms": 661,
+    "time_to_request_ms": 198,
+    "first_content_frame_ms": 662,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 18
+  }
+ ],
+ "session_id": "64f2b321-1990-4897-a357-ba2bd13dbe04"
+}

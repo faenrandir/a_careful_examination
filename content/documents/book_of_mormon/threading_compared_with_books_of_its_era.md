@@ -1,7 +1,7 @@
 +++
 title = "Is the Book of Mormon Threaded More Tightly Than Other Long Books? Fifteen Texts Compared"
 path = "/book-of-mormon-threading-compared-with-books-of-its-era/"
-updated = "2026-12-28"
+updated = "2026-12-27"
 description = "The narrative threading of the Book of Mormon measured against imitation scripture, novels, chronicles, and a dictated revelation of its era and earlier, on equal-length windows, from a reproducible script."
 [taxonomies]
 categories = [

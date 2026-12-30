@@ -445,7 +445,7 @@ refs = ["Jacob 2:29", "Enos 1:10", "Helaman 12:18-19", "Helaman 13:17", "Helaman
 found_by = "readers A and B"
 grade = "C"
 relation = "components"
-note = "KJV: land and store cursed for disobedience, riches flying away, the land healed on repentance. Treasures hidden in the earth slipping away was searched for and not found."
+note = "KJV: land and store cursed for disobedience, riches flying away, the land healed on repentance. Irving and Franklin: buried treasure slips or sinks away from diggers by the devil's trick or a guardian spirit. None ties its loss to a people's iniquity."
 subject = "the book's own story"
 kjv = ["Deuteronomy 28:15-18", "Proverbs 23:5", "2 Chronicles 7:14"]
 
@@ -458,6 +458,26 @@ circulation = "American edition before 1830"
 url = "https://www.gutenberg.org/ebooks/10"
 file = "kjv_bible.txt"
 quote = "if thou wilt not hearken unto the voice of the LORD thy God ... Cursed shall be thy basket and thy store. ... Cursed shall be the fruit of thy body, and the fruit of thy land"
+
+[[doctrine.parallel]]
+author = "Washington Irving"
+title = "Tales of a Traveller, vol. 2"
+year = 1824
+edition = "Paris 1824"
+circulation = "edition quoted printed outside the United States"
+url = "https://archive.org/details/talesoftraveller002irvi"
+file = "irving_tales_traveller_v2.txt"
+quote = "Still he was ever prone to play the money-diggers some slippery trick. Some would dig so far as to come to an iron chest, when some baffling circumstance was sure to take place."
+
+[[doctrine.parallel]]
+author = "Benjamin Franklin"
+title = "The Busy-Body, No. VIII (in Essays and Letters)"
+year = 1729
+edition = "New York 1821"
+circulation = "American edition before 1830"
+url = "https://archive.org/details/essaysandletter01frangoog"
+file = "franklin_essays_letters_1821.txt"
+quote = "Then they conclude, that through some mistake in the procedure, some rash word spoke, or some rule of art neglected, the guardian spirit had power to sink it deeper into the earth, and convey it out of their reach."
 
 [[doctrine.parallel]]
 author = "(King James Version)"

@@ -1,0 +1,13 @@
+heaven-with-god | C | partly | Parallels separately provide kingdom, patriarchs, mansions, prepared place, and 'go no more out,' but not 'never-ending happiness'; ideas are not joined in one source.
+gravity-of-sins | D | yes | Sources agree some sins are more heinous and name murderers, whoremongers, sorcerers, liars for judgment, but none ranks sexual sin after murder or says deliberate murder is hardly forgiven.
+spirit-in-form-of-man | B | yes | KJV has God speaking 'as a man speaketh unto his friend,' matching the human manner of speech, but does not explicitly say the Spirit appeared in a man's form.
+plain-precious-removed | D | yes | Paley and Edwards describe mutilation and a corrupt church; Revelation warns against removing words, but none joins a pure Jewish record with an abominable church removing plain parts.
+defensive-war-justified | D | yes | Nehemiah and Boudinot endorse defensive fighting for family and homes, and Philadelphia allows just war, but none specifies liberty and religion as defensive causes or divine aid to defenders.
+seer | D | yes | Sources show seers, Urim and Thummim, and divine inquiry, but none connects seer stones to translating records or makes a commanded seer greater than a prophet.
+sealing-power | A | yes | Matthew 16:19 and 18:18 teach that earthly binding/loosing is ratified in heaven, essentially the same doctrine in near-equivalent terms.
+liberty-defense | D | yes | The Shakers praise civil and religious liberty under providence, and Romans authorizes the sword against evildoers, but neither links destroying liberty to capital punishment.
+oath-no-bloodshed | B | yes | Shaker sources describe refusing to bear arms or shed blood for faith and being beheaded, matching the pacifist martyrdom but lacking the covenant, buried weapons, and soul-danger elements.
+nephite-extinction | D | yes | Ethan Smith describes a civilized people destroyed in wars with savage brethren, matching extinction through warfare but lacking the three-generation peace, 400-year limit, and Lamanite identity.
+god-speaks-to-all-nations | C | yes | Revelation sends the gospel to every nation and tongue, Acts reports hearing in one's own language, and Smith says Indians once had God's book, but none joins all three.
+land-of-liberty | C | yes | Ethan Smith calls America a land of liberty, Campbell notes no kings, and Watts describes Jehovah as the land's defence, but no source combines all three.
+retain-remission | D | yes | Daniel links showing mercy to the poor with turning from sin, and Fletcher warns pardon can be forfeited, but neither mentions remembering God's greatness or daily prayer.

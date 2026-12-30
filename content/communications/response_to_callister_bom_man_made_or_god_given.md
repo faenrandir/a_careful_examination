@@ -1,7 +1,7 @@
 +++
 title = "Response to Tad Callister’s talk “The Book of Mormon: Man-Made or God-Given?”"
 path = "/response-to-callister-bom-manmade-or-godgiven/"
-updated = "2026-11-16"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

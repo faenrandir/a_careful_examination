@@ -1,7 +1,7 @@
 +++
 title = "Summarizing the best arguments against chiasmus as evidence of ancientness"
 path = "/best-arguments-against-chiasmus-as-evidence-of-ancientness/"
-updated = "2024-01-19"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

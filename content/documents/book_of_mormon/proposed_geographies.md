@@ -1,7 +1,7 @@
 +++
 title = "Proposed Book of Mormon Geographies: A Catalogue of the Models"
 path = "/proposed-book-of-mormon-geographies/"
-updated = "2026-12-26"
+updated = "2026-12-27"
 description = "Believing writers have proposed dozens of real-world settings for the Book of Mormon, from New York to Mesoamerica, South America, Baja California, and the Malay Peninsula. This page counts them from the catalogue kept by FAIR, with a reproducible script."
 [taxonomies]
 categories = [

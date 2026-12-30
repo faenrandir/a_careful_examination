@@ -1,7 +1,7 @@
 +++
 title = "How Could Joseph Smith Have Made the Plates? Materials, Skills, and a Documented Fabrication"
 path = "/how-could-joseph-smith-created-plates/"
-updated = "2026-12-25"
+updated = "2026-12-27"
 description = "What the records show about the materials, tools, and trades available to Joseph Smith in 1827–1829 for making a set of engraved metal plates, the weight such plates would have, and the Kinderhook plates of 1843, a set of engraved plates made by three Illinois men, one of them a blacksmith."
 [taxonomies]
 categories = [

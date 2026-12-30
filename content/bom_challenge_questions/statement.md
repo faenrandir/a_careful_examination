@@ -1,7 +1,7 @@
 +++
 title = "A statement from the respondent"
 path = "/new-bom-challenge/statement/"
-updated = "2026-12-21"
+updated = "2026-12-27"
 description = "Why bwv549 answered the New Book of Mormon Challenge: how a book he loved came to look modern to him, how he then studied how it could have been produced, and what he proposes to do with the prize."
 
 [extra]

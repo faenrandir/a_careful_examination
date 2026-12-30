@@ -1,7 +1,7 @@
 +++
 title = "Scholar Survey: King James Version translation errors in Book of Mormon Isaiah passages"
 path = "/scholar-survey-kjv-translation-errors-in-bom-isaiah/"
-updated = "2024-04-03"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

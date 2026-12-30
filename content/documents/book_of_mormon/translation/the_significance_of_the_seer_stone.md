@@ -1,7 +1,7 @@
 +++
 title = "The significance of the seer stone for LDS truth-claims"
 path = "/the-significance-of-the-seer-stone/"
-updated = "2024-10-24"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

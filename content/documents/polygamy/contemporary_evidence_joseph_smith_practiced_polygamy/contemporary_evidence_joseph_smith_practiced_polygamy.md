@@ -1,7 +1,7 @@
 +++
 title = "Contemporary evidence that Joseph Smith practiced polygamy"
 path = "/contemporary-evidence-that-joseph-smith-practiced-polygamy/"
-updated = "2026-11-18"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

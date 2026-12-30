@@ -1,0 +1,331 @@
+id,question,origin,finding,verification,verdict,action,applied
+P001,1,referees: opus x6,William Davis listed among historians holding the sincere-composer view,"Davis, Visions in a Seer Stone (2020), sets aside the question of the book's origin and studies its method",confirmed,fix: Davis removed from the list,2026-12-24
+P002,1,referees: opus x4; glm x2,'Most historians' hold the sincere-composer view: no survey supports 'most',no survey cited; Brodie's view remains influential,confirmed (overstated),fix: 'Many historians',2026-12-24
+P003,1,referees: glm x3,"Revelation named Toronto, not Kingston","JSP, Revelation, circa early 1830 (Revelation Book 1, pp. 30-31), directs the men to Kingston; Toronto is from David Whitmer's later account",rejected,none,2026-12-24
+P004,1,referees: opus x3,"JS-H 1:34 is an 1838 account, late for Smith's view in 1823",JS-H was composed 1838-39,confirmed,fix: 'as he told it in 1838',2026-12-24
+P005,1,referees: glm x3; opus x1,"Davis's book dictated 1845-1847, not 1847",the-principles-of-nature-challenge page; publication 1847,confirmed,fix: 1845-1847,2026-12-24
+P006,1,referees: opus x4,"Strang's sincerity is disputed, so he is not a clean example of sincere belief",Voree plates article; later associate's account that Strang made the plates,confirmed (overstated),fix: 'though historians disagree about whether he believed them',2026-12-24
+P007,1,referees: opus x1,"Model: 1832 history not wholly in Smith's hand, and 'not intended for wide publication' is unsupported","JSP: 1832 history is in Smith's and Frederick G. Williams's hands, never published in his lifetime",confirmed,fix on model page: 'partly in his own hand and never published in his lifetime',2026-12-24
+P008,2,referees: opus x5,'An author who believes he is writing scripture does not weigh the risk of exposure' is contradicted by D&C 10,D&C 10 reasons about enemies altering the lost 116 pages,confirmed,fix: claim narrowed and D&C 10 cited,2026-12-24
+P009,2,referees: opus x3,"Davis did not produce his book 'in the same way': about 15 months, a magnetizer present, a scribe who edited",the-principles-of-nature-challenge page; Fishbough's editing,confirmed (overstated),"fix: 'dictated similar volumes as revelation', slower, with an editing scribe",2026-12-24
+P010,2,referees: opus x6; glm x5,Deutero-Isaiah dating stated as fact,"critical consensus, disputed by believing scholars",confirmed (overstated),fix: 'chapters that critical scholarship dates after',2026-12-24
+P011,2,referees: opus x5,'Dead king' at Mosiah 21:28 is contested,"Mosiah 6:5, 7:1; Sharp and Bowen 2017; q25",confirmed (overstated),"fix: 'names Benjamin where the narrative calls for Mosiah, readings the editors of 1837 treated as slips'",2026-12-24
+P012,2,referees: glm x2,65 working days covers only the 1829 dictation,the answer's figures concern the 1829 dictation,rejected,none,2026-12-24
+P013,3,referees: opus x5,"Campbell's review is the Millennial Harbinger, Feb 1831; Delusions is the Boston 1832 reprint","archive.org metadata: delusionsanalysi01camp, Boston 1832",confirmed,fix: both dates given,2026-12-24
+P014,3,referees: glm x1,'ordination' inserted into the Campbell quotation,"the linked 1832 text (archive.org full text) reads 'infant baptism, ordination, the trinity'",rejected,none,2026-12-24
+P015,3,referees: glm x4; opus x5,1824 Quaker book unnamed,"common-religious-issues page: Penn and Whitehead, The Christian Quaker, 1674, reprinted Philadelphia 1824 (archive.org)","confirmed; also the list dates from 1674, not 1824","fix: named, with original date; 'then' removed",2026-12-24
+P016,3,referees: opus x3,'Broadly Methodist': Methodists baptized infants; the book condemns infant baptism and requires immersion,Moroni 8; 3 Nephi 11:26,confirmed,fix: Arminian revival theology joined to Baptist and restorationist positions on baptism,2026-12-24
+P017,3,referees: opus x2,Condemning infant baptism is not anti-Calvinist; both camps practiced it,as above,confirmed,fix: 'against Calvinists and Methodists alike',2026-12-24
+P018,3,referees: opus x3,3 Nephi's new episodes do not follow the KJV; only the sermons do,"3 Nephi 11, 15-19 have no KJV source",confirmed,fix: sermons follow the KJV; the episodes re-enact Gospel scenes,2026-12-24
+P019,3,referees: opus x3; glm x1,Callister 2016 statement unverifiable,"BYU devotional, 1 Nov 2016 (response page)",rejected,fix: venue added,2026-12-24
+P020,3,referees: glm x6; opus x5,Bushman quotation unsourced,site page quotes it from an interview,rejected,fix: 'said in an interview',2026-12-24
+P021,3,referees: opus x3; glm x2,Skousen's own conclusion (revealed English text) omitted,Skousen 2018,confirmed (understated),fix: his conclusion stated,2026-12-24
+P022,4,referees: opus x6; glm x2,"The Anthon 'match' rests on Smith's 1838 account, which Anthon's letters contradict",Anthon to Howe 1834; Anthon to Coit 1841; deception page section 2,confirmed (overstated),fix: source named and Anthon's denial noted,2026-12-24
+P023,4,referees: opus x2,Urantia Book names no human channel,standard description of the book,confirmed,fix,2026-12-24
+P024,5,referees: opus x3,'Nephi sees Columbus': the text says 'a man among the Gentiles',1 Nephi 13:12,confirmed,"fix: text quoted, identification attributed",2026-12-24
+P025,5,referees: opus x5,Title page addresses the Lamanites first,title page of the Book of Mormon,confirmed (understated),fix: title page noted,2026-12-24
+P026,5,referees: glm x2; opus x1,'Burned-over district' is a later label,"standard historiographic term, used descriptively",rejected,none,2026-12-24
+P027,6,referees: opus x6,"Alma 44:12-14: the scalping is by a Nephite soldier, not a Lamanite custom",Alma 44:12-14,confirmed,fix: removed from the Lamanite list; restated as an image of warfare,2026-12-24
+P028,6,referees: opus x4,"Alma 3:4's red mark is tied to the curse in the text, not presented as war paint",Alma 3:13-19,confirmed (overstated),"fix: the text's framing given, war paint as resemblance",2026-12-24
+P029,6,referees: opus x4,"'Corn' as maize is also ancient American, so it cuts both ways",Mosiah 9:9,confirmed (one-sided),fix: sentence added,2026-12-24
+P030,6,referees: opus x1,'Redskin' was not 1820s frontier slang; it entered English from Native speech,"Goddard, European Review of Native American Studies 19:2 (2005)",confirmed,fix: origin stated with citation,2026-12-24
+P031,6,referees: opus x3,"'Feathers' is a KJV word, so register does not explain its absence",Psalm 91:4,confirmed,fix: sentence added,2026-12-24
+P032,6,referees: glm x1,Enos 1:20 lacks 'short' in 'short skin girdle',Enos 1:20 reads 'a short skin girdle about their loins',rejected,none,2026-12-24
+P033,6,referees: opus x1,A believing proposal links 'sheum' to Akkadian,not a factual error in the text; omitted believing argument,not acted on,listed for the author,2026-12-24
+P034,7,referees: opus x6,"Spalding was a Dartmouth graduate and minister, not an untrained author",standard biography of Solomon Spalding,confirmed,fix: Spalding's education stated; comparison narrowed,2026-12-24
+P035,7,referees: opus x4,'Readers noticed the effect from the start' is supported only by Twain in 1872,Roughing It (1872),confirmed,fix: 'Later readers ... in 1872',2026-12-24
+P036,7,referees: opus x1,"D&C 10 says the men had altered the words, not 'might have been'",D&C 10:10-13,confirmed,fix,2026-12-24
+P037,7,referees: opus x5; glm x2,"Small plates dictated last is a reconstruction, not a recorded fact","Mosiah-first reconstruction (Welch, Skousen)",confirmed (overstated),fix: 'on the generally accepted reconstruction',2026-12-24
+P038,7,referees: opus x2,"1 Nephi does retell the Lehi period in detail, so 'could not afford to retell' is too broad",1 Nephi 1-18,confirmed,fix: narrowed to the later history,2026-12-24
+P039,7,referees: glm x1,"Twain's passage is in chapter 17, not 16","Roughing It, chapter XVI",rejected,none,2026-12-24
+P040,8,referees: glm x4; opus x4,'Eighteen chapters of Isaiah in 1 and 2 Nephi': seventeen whole chapters plus part of Isaiah 52 and an adaptation of Isaiah 29,"1 Ne 20-21; 2 Ne 7-8, 12-24, 27",confirmed,fix: counting stated,2026-12-24
+P041,8,referees: glm x1,Isaiah 65:2 is not in Jacob 5:47,Jacob 5:47 has 'stretched forth mine hand almost all the day long',rejected,none,2026-12-24
+P042,8,referees: opus x4,'Most Isaiah scholars' date 2:1-5 late: that date is contested (Micah 4 parallel),standard commentaries,confirmed (overstated),fix: 'on some accounts 2:1-5',2026-12-24
+P043,8,referees: opus x1,"Isaiah 54 in 3 Nephi 22 is quoted by Jesus in AD 34, so it is no anachronism",3 Nephi 22,confirmed,fix: list limited to chapters presented as from the brass plates,2026-12-24
+P044,8,referees: opus x4,Spencer's believing framework omitted,Spencer 2020,confirmed (understated),fix: 'who accepts the translation as inspired',2026-12-24
+P045,8,referees: opus x3,Short answer overstates Hardy ('do not support' vs 'do not provide much support') and 'about a third' conflates Skousen's 29% with Spencer's 37%,Hardy excerpt; Skousen 1998,confirmed,fix to the short answer in challenge.toml,2026-12-24
+P046,8,referees: glm x3; opus x3,'No published rebuttal of Townsend is known' is time-sensitive,negative claim,confirmed,fix: dated to December 2026,2026-12-24
+P047,8,referees: opus x2,'Not the readers of 1830': early critics objected to the borrowings,Campbell's text does not single out the King James borrowing; claim softened anyway,partly confirmed,fix: 'the readers who accepted it',2026-12-24
+P048,8,referees: opus x2,2 Nephi 12:16 agrees with the Septuagint against the KJV; the believing case's best datum is omitted,"omission, not an error; the proposed rebuttal (Adam Clarke) could not be confirmed in Clarke's note on Isaiah 2:16",not acted on,listed for the author,2026-12-24
+P049,9,referees: opus x5; glm x1,"Moroni 7:45: the problem is transmission, not 'six centuries after Lehi'","Moroni 7 is Mormon's sermon, about AD 400",confirmed,fix,2026-12-24
+P050,9,referees: opus x6,"Lucy Mack Smith's account of the dream dates from 1844-45, after the book","Lucy Mack Smith's history, dictated 1844-45",confirmed (understated),fix: date and direction of influence noted,2026-12-24
+P051,9,referees: opus x3; glm x2,Simon's Hope of Israel was published in London; better local examples exist,"archive.org metadata: London, 1829, on American aborigines",confirmed,fix: place given; View of the Hebrews added,2026-12-24
+P052,9,referees: opus x4,The 'seam' at Jacob 5:41 is overstated: the vineyard appears from verse 3,Jacob 5:3,confirmed,fix: 'its phrasing shifts',2026-12-24
+P053,9,referees: opus x2,Hillhouse's essay was published in Paris,"archive.org metadata: Paris, L. T. Cellot, 1820",confirmed,fix,2026-12-24
+P054,9,referees: glm x2; opus x5,Hess's apple-orchard observation unverified,Hess illustrates tame and wild plants with apple trees in Utah,partly confirmed,fix: wording matched to Hess,2026-12-24
+P055,9,referees: opus x4,Zenos is cited in more than four places,Alma 34:7; Helaman 15:11,confirmed,fix: 'the places that quote him',2026-12-24
+P056,9,referees: opus x1; nemotron x1,"Zenos passages span about two months, not 'a few weeks'",dictation April-June 1829,confirmed,fix,2026-12-24
+P057,9,referees: opus x3,Grafting is older than Paul; only the theological figure is first attested in Paul,Theophrastus; Columella,confirmed,fix,2026-12-24
+P058,9,referees: opus x1,The Ngram graph reflects corpus growth,Ngram plots relative frequency,rejected,none,2026-12-24
+P059,10,referees: glm x4,Canada copyright episode rests only on late recollections,"JSP, Revelation, circa early 1830: copied about March 1831 in Revelation Book 1, pp. 30-31, naming Kingston",rejected,none,2026-12-24
+P060,11,referees: glm x2; opus x4,'The previous fifteen years' (as of 1839) works only from 1823,1823-1839,confirmed,fix: 'the sixteen years since the angel's first visit in 1823',2026-12-24
+P061,11,referees: opus x4,"Liberty Jail imprisonment was on charges from the 1838 Missouri conflict, not for the book","Bushman, Rough Stone Rolling, ch. 20",confirmed (understated),fix: charges stated,2026-12-24
+P062,11,referees: opus x3,"'A beating in 1832' understates the Hiram attack (beaten, choked, tarred and feathered)",standard accounts of 24-25 March 1832,confirmed,fix in Q11 and on the model page,2026-12-24
+P063,11,referees: opus x1; glm x1,"Strang was killed by disaffected followers, not persecuted for the plates",standard accounts,confirmed (understated),fix,2026-12-24
+P064,11,referees: opus x1,Model: 'fifteen years after the book appeared' (1830-1844 is fourteen),arithmetic,confirmed,fix on the model page,2026-12-24
+P065,12,referees: opus x1,'Only P1 would require him to hide doubt' ignores that P2 and P3 conceal knowledge about the object,model positions table,confirmed (imprecise),fix: doubt about the book distinguished from knowledge about the object,2026-12-24
+P066,12,referees: opus x4; glm x1,Premise 'never expressed doubt' accepted without noting hostile affidavits (Ingersoll's sand story),"Howe, Mormonism Unvailed (1834), 235-236 (archive.org text)",confirmed (understated),fix: Ingersoll noted and placed in the model,2026-12-24
+P067,12,referees: opus x1,Strang listed as a sincere revelator though Q11 calls his sincerity disputed,q11,confirmed,fix: 'perhaps ... whose sincerity is disputed',2026-12-24
+P068,13,referees: opus x6,History of critical theories wrong: attribution to Smith dates from Campbell (1831) and Brodie (1945); Spalding declined after 1884,"Campbell, Delusions ('Smith, its real author'); Brodie 1945; Spalding manuscript found 1884",confirmed,fix: paragraph rewritten,2026-12-24
+P069,13,referees: opus x2,William Davis listed among historians who reject an ancient origin,as for Q1,confirmed,fix: Davis described as studying the method,2026-12-24
+P070,13,referees: opus x5,"Skousen misrepresented: his 'translator' is not Smith, and he keeps the tight-control view",Skousen 2018; site page on creative translation,confirmed,fix: his view stated in the believing reply, and the inference limited to what the manuscript can show,2026-12-24
+P071,13,referees: opus x3,Self-corrections 'are not the errors of someone engraving plates' is contested,believing argument in q16,confirmed (overstated),fix: believing answer noted with link to q16,2026-12-24
+P072,13,referees: glm x3,Alma 10:5 misquoted ('never have known'),Alma 10:5 reads 'I never have known much of the ways of the Lord',rejected,none,2026-12-24
+P073,13,referees: glm x3; opus x1,Bunyan and Baxter attribution to Davis unverified,site page quotes Davis naming Baxter and Bunyan,rejected,none,2026-12-24
+P074,14,referees: opus x2,'By every account they did' share his belief: Harris sought confirmation,Anthon visit; 116 pages,confirmed (overstated),fix,2026-12-24
+P075,14,referees: opus x5,"Scribe list incomplete (Reuben Hale, Samuel Smith, John Whitmer)",Emma Smith 1879; Lucy Mack Smith; original manuscript hands,confirmed,fix,2026-12-24
+P076,14,referees: opus x2,"Cowdery's own accounts speak of interpreters, not a hat",Cowdery 1834 (Messenger and Advocate),confirmed,fix,2026-12-24
+P077,14,referees: glm x1; opus x4,Metcalfe attribution for consulting the manuscript unverified,site page metcalfe-joseph-and-oliver-consulted-manuscript,rejected,none,2026-12-24
+P078,15,referees: opus x2,Essay's 'according to these accounts' frame dropped,Gospel Topics essay text,confirmed,fix,2026-12-24
+P079,15,referees: opus x2,Hale quotation cut mid-sentence,"Howe 1834, 264",confirmed,fix: continuation quoted,2026-12-24
+P080,15,referees: opus x2,'Eyewitnesses agree' overstates: Cowdery and Smith spoke of interpreters,Cowdery 1834,confirmed (overstated),fix,2026-12-24
+P081,15,referees: opus x3,Not using the stone for the 116 pages omits that the instruments were taken for a time,D&C 3; Lucy Mack Smith,confirmed (understated),fix,2026-12-24
+P082,15,referees: opus x5,'The book's own explanation (D&C 10)': D&C 10 is not the Book of Mormon,D&C 10; 1830 preface,confirmed,fix,2026-12-24
+P083,15,referees: opus x3,Aaron's rod and brass serpent may not be in the essay,"the essay names the rod of Aaron, a brass serpent, and dirt mixed with saliva",rejected,none,2026-12-24
+P084,15,referees: nemotron x1; opus x2,The stone did find things (Harris's pin; Stowell's hiring),the sentence concerns treasures; the pin is not one,rejected,none,2026-12-24
+P085,16,referees: opus x3,'The text has said that Benjamin died before Ammon's expedition' overstates Mosiah 6:5 and 7:1,Mosiah 6:5; 7:1; Sharp and Bowen 2017,confirmed,fix: chronology stated as unclear,2026-12-24
+P086,16,referees: opus x3,Ether 4:1 also read 'king Benjamin' and was changed,Sharp and Bowen 2017: changed by Orson Pratt in 1849,confirmed (omission),fix in Q16; Q2's 'editors of 1837' corrected to 1837 and 1849,2026-12-24
+P087,16,referees: opus x1,'Smith's change shows that he read it as an error': the 1837 edition was prepared with Cowdery,1837 edition,confirmed (overstated),fix,2026-12-24
+P088,16,referees: opus x1,"Long repeats called formulas, but Alma 36:22 repeats 1 Nephi 1:8 across weeks","site repeats page, section 5",confirmed (omission),fix: the announced quotation named,2026-12-24
+P089,16,referees: opus x1,'A substantial revision' goes beyond what is known of the lost pages,116 pages lost,confirmed (overstated),fix,2026-12-24
+P090,16,referees: opus x2,Only about a quarter of the original manuscript survives,Skousen's figures,confirmed (omission),fix,2026-12-24
+P091,16,referees: opus x1,Words of Mormon is not part of the small plates,Words of Mormon 1:3-7,confirmed,fix,2026-12-24
+P092,16,referees: opus x1,'Normal form of dictated religious texts' is an unsupported generalization,,confirmed (overstated),fix,2026-12-24
+P093,16,referees: opus x1,"Međedović retold a traditional tale, not an original work","Lord, The Singer of Tales",confirmed (omission),fix,2026-12-24
+P094,16,referees: opus x2,Short answer 'one draft' hides Fishbough's editing,scribe's introduction 1847,confirmed (short answer),fix in challenge.toml,2026-12-24
+P095,16,referees: glm x6; opus x5,Count of 11 'or rather' unverified,Gutenberg text of the Book of Mormon: 11 occurrences,rejected,none,2026-12-24
+P096,16,referees: glm x3; opus x2,Metcalfe quotation unverified,site Metcalfe page contains both quoted phrases,rejected,none,2026-12-24
+P097,17,referees: opus x1,Davis did not dictate 'at about Smith's daily pace' (157 sittings over 15 months),the answer's own figures,confirmed,"fix: per sitting only, not sustained",2026-12-24
+P098,17,referees: opus x2,'The evidence suggests ... reread the manuscript' is contested by Emma's 1879 statement,q22; Emma 1879,confirmed (overstated),"fix: attributed to Metcalfe, Emma noted",2026-12-24
+P099,17,referees: opus x1,"'Storytelling for years' extrapolates Lucy, who narrates the recitals in 1823-24","Lucy Mack Smith, ch. 19 (Gutenberg text)",confirmed (overstated),"fix in Q17, Q20 and the Q17 short answer",2026-12-24
+P100,17,referees: glm x3; nemotron x1,Mosiah-first order stated as fact,,confirmed (overstated),fix: 'prevailing reading',2026-12-24
+P101,17,referees: opus x1; glm x2,"Lucy's history dates from 1844-45, not only 1853",,confirmed (omission),fix,2026-12-24
+P102,17,referees: opus x4,65 working days may be high (Welch lower),labelled an estimate from the documented dates,rejected (argument unaffected),none,2026-12-24
+P103,18,referees: opus x6,"Job 19:24 is an inscription in rock, not metal; Exodus 28:36 omitted",KJV; the 1818 manual reads Job 19:24 as plates of lead,confirmed,"fix: Exodus 28:36 added, Job given with the 1818 reading",2026-12-24
+P104,18,referees: opus x1,Iguvine Tablets (1444) and Indian copper grants (published 1780s) were not 'found after 1830',standard histories,confirmed,fix: 'most of them found or published after 1830',2026-12-24
+P105,18,referees: glm x2,Spaulding manuscript 'not found until 1884': Hurlbut collected it in 1833; identity with 'Manuscript Found' disputed,standard histories,confirmed,fix,2026-12-24
+P106,18,referees: opus x2,"Spaulding's record is parchment, not metal",site excerpt: twenty-eight rolls of parchment in an earthen box,confirmed (omission),fix,2026-12-24
+P107,18,referees: glm x1,'Most people who handled the plates did so through a cloth' contradicts the Eight Witnesses,Testimony of Eight Witnesses,confirmed,fix: limited to before June 1829,2026-12-24
+P108,18,referees: opus x1,'None is a narrative history on bound leaves' too strong: Indian ringed copper-plate sets,,confirmed (overstated),fix: grants named as the nearest case,2026-12-24
+P109,18,referees: opus x5,Anthon characters of 1828 not mentioned beside 'no report of characters before June 1829',Anthon visit,confirmed (omission),fix,2026-12-24
+P110,18,referees: opus x1,Mound Builder 'record buried in a mound' premise overstated,,confirmed (overstated),fix,2026-12-24
+P111,18,referees: opus x1,Darius tablets attest the metal-plus-stone-box combination after 1830,,confirmed (understated),fix: conceded,2026-12-24
+P112,18,referees: opus x1,Western Farmer plates not said to be inscribed,"Brodie 1945, 35, via site page",confirmed (omission),fix,2026-12-24
+P113,18,referees: glm x1,'Three rings' may not be in the Wentworth letter,Wentworth letter: 'three rings running through the whole',rejected,none,2026-12-24
+P114,18,referees: glm x6; opus x4; nemotron x1,"1818 manual, Western Farmer, Trent Told unverified","site pages cite the manual (Google Books), Brodie, and Told's prototype",rejected,none,2026-12-24
+P115,19,referees: opus x3,"Anderson's remark vouches for Tucker's acquaintance, not his claims",Anderson 1969,confirmed (overstated),fix,2026-12-24
+P116,19,referees: opus x3,Source of the Arabian Nights recollection unclear,Carmack via site page: Philetus Spear; Anna Ruth Eaton 1881,confirmed (vague),fix: sources named,2026-12-24
+P117,19,referees: opus x2,Robert Paul's Manchester library study omitted,"Paul, BYU Studies 22:3 (1982): Smith did not use the library",confirmed (omission),fix,2026-12-24
+P118,19,referees: opus x1,Wright's italics argument contested,"Spencer, Interpreter 38 (2020): agrees on the pattern, attributes it to Smith and a second person",partly confirmed,fix: Spencer added,2026-12-24
+P119,19,referees: glm x2,Dictation locations stated as fact,,confirmed (overstated),fix,2026-12-24
+P120,19,referees: opus x1,Emma's 'could not have concealed it from me' should be quoted,q14,confirmed (omission),fix,2026-12-24
+P121,19,referees: opus x4,Hyrum at Moor's (about 1811) is irrelevant to the 1820s,,confirmed (relevance),fix: date given,2026-12-24
+P122,19,referees: glm x4; opus x3,Tucker wording unverified,archive.org text of Tucker 1867,rejected,none,2026-12-24
+P123,19,referees: glm x1,Lucy's 'never read the Bible through' may not be in the 1853 edition,"Gutenberg text, ch. 19",rejected,none,2026-12-24
+P124,20,referees: opus x3,"The 1828 dictation is within Smith's claimed translation, not 'before'","D&C 3, 10; 1830 preface",confirmed,fix,2026-12-24
+P125,20,referees: opus x2; glm x3,Lucy's history is late (1844-45),,confirmed (omission),fix,2026-12-24
+P126,20,referees: opus x1,"Lucy reports descriptions, not narratives; Q17 concedes the book says little of dress",q17,confirmed,fix,2026-12-24
+P127,20,referees: opus x2,Reuben Hale also a scribe in 1828,Emma Smith 1879,confirmed (omission),fix,2026-12-24
+P128,20,referees: opus x1,'Years of evening stories' extrapolates,as Q17,confirmed,fix,2026-12-24
+P129,21,referees: opus x5,Burnett quoted selectively: Harris also said the Eight 'never saw them' and were persuaded to sign,"Burnett to Johnson, 15 April 1838, JSP Letterbook 2, 64 (quoted on the witnesses page)",confirmed,"fix: full clause quoted, Harris's denial noted",2026-12-24
+P130,21,referees: opus x4,Burnett was not 'outside the circle' but a member then leaving,witnesses page,confirmed,fix,2026-12-24
+P131,21,referees: opus x5; glm x1; nemotron x1,'None reported a conspiracy' passes over Ingersoll's 1833 affidavit,"Howe 1834, 235-236",confirmed (omission),fix: Ingersoll addressed,2026-12-24
+P132,21,referees: opus x1; glm x1,'Those who left continued to defend the book' holds only for the witnesses,"Burnett, Parrish and others rejected the book",confirmed,fix,2026-12-24
+P133,21,referees: opus x4; glm x1; nemotron x1,'Most handling was through a cloth' does not fit the Eight's statement,Testimony of Eight Witnesses,confirmed,"fix: limited to before June 1829, the Eight referred",2026-12-24
+P134,21,referees: opus x1,'Smith dictated in the open' ignores 1828 curtain accounts,"Anthon 1834, 1841 (EMD 4:379, 384), via the documentary record page",confirmed (overstated),fix,2026-12-24
+P135,21,referees: glm x4; opus x4,'Told's reconstruction' unidentifiable,site page on Trent Told's tin prototype,partly confirmed (vague citation),fix: named in the link text,2026-12-24
+P136,21,referees: glm x1,Emma 'felt the plates through a cloth' over-specified,Emma 1879: traced their outline through the linen cloth,rejected,none,2026-12-24
+P137,22,referees: opus x4; glm x2,'States this layout in a single passage' too strong; Alma 22 summarizes geography already in use,Alma 43-62; Helaman 3:8,confirmed (overstated),fix,2026-12-24
+P138,22,referees: opus x1; nemotron x1,'The book seldom gives distances' ignores travel times in days,Mosiah 23:3; Alma 22:32,confirmed (imprecise),fix,2026-12-24
+P139,22,referees: opus x3; glm x4,"Metcalfe quotations are from an online exchange, not the 1993 essay",site Metcalfe page (Reddit exchange),confirmed,"fix in Q16, Q22, Q25",2026-12-24
+P140,22,referees: opus x4; glm x1,"Cowdery's Articles show the manuscript was read, chiefly 3 Nephi and Moroni, not that Smith reread earlier pages",JSP Articles of the Church of Christ,confirmed (overstated),"fix in Q22, Q24 and both short answers",2026-12-24
+P141,22,referees: opus x1,Emma's statement is not limited to the sessions she wrote: she lived in Harmony through May 1829,,confirmed,fix in Q22 and Q24,2026-12-24
+P142,22,referees: opus x3; glm x3,Lucy's history is late; 'rehearsed for years' goes beyond her text,as Q17,confirmed,fix,2026-12-24
+P143,22,referees: opus x3,"Emma's wording is 'would', not 'could'",site transcription of the 1879 interview reads 'could',rejected,none,2026-12-24
+P144,22,referees: glm x2; opus x1,Pratt 1840 may not name Darien,JSP transcription names the Isthmus of Darien,rejected,none,2026-12-24
+P145,23,referees: glm x6; opus x6,'First set the narrative in the Great Lakes region' is an oversimplification; early readings were hemispheric with Cumorah in New York,Cowdery 1835; Pratt 1840,confirmed,fix,2026-12-24
+P146,23,referees: opus x1,'By the 1830s' Panama is documented only by Pratt 1840,,confirmed,fix,2026-12-24
+P147,23,referees: opus x2,1842 Times and Seasons editorials omitted,,confirmed (omission),fix,2026-12-24
+P148,23,referees: opus x1,"Williams document places a landing, not a fit of the whole map",,confirmed (short answer),fix in challenge.toml,2026-12-24
+P149,23,referees: opus x1,Heartland critiques attributed to Sorenson and Clark,the answer makes no such attribution,rejected,none,2026-12-24
+P150,24,referees: opus x3; glm x5,'About five weeks' depends on an interpolated calendar,,confirmed (precision),fix: labelled an estimate,2026-12-24
+P151,24,referees: opus x1,The 116 pages also told Lehi's story and may have held the phrase,,confirmed (omission),fix,2026-12-24
+P152,24,referees: opus x2,Emma's statement softened ('did not need'); her words speak against reading back,Emma 1879,confirmed,fix: quoted,2026-12-24
+P153,24,referees: opus x1,Sentence 'which a speaker who knows his story does not' is garbled,,confirmed,fix,2026-12-24
+P154,24,referees: opus x1,Welch chapter title and venue mismatched,"Book of Mormon Central PDF: Opening the Heavens, 2nd ed. (2017), 78-125",confirmed (date),"fix in Q17, Q24 and the repeats page",2026-12-24
+P155,24,referees: glm x6; nemotron x4; opus x1,Repeat counts are the author's own measurement,method and code on the repeats page,rejected,none,2026-12-24
+P156,25,referees: opus x5,'By that point in the story Benjamin was dead' overstates Mosiah 6-7; Mosiah 8:14 is the better evidence,Mosiah 6:5; 7:1; 8:14 (Gutenberg text),confirmed,fix,2026-12-24
+P157,25,referees: opus x1,"1837 correction was by Smith and Cowdery, not 'later editors'",1837 edition,confirmed,fix,2026-12-24
+P158,25,referees: opus x2; glm x1,'Dictated the opening once already in 1828' imprecise: the 116 pages were the Book of Lehi,,confirmed,fix,2026-12-24
+P159,25,referees: opus x1,Omni 1:20-22 (Mosiah I interprets a Jaredite stone) supports Sharp and Bowen on Ether 4:1,Omni 1:20,confirmed (omission),fix: added to the believing argument,2026-12-24
+P160,25,referees: opus x1,Hardy sets historicity aside,Hardy 2010,confirmed (omission),fix,2026-12-24
+P161,25,referees: glm x1,"Helaman 2:13 is self-contained, not a forward reference",Helaman 2:13-14: 'in the end of this book ye shall see',rejected,none,2026-12-24
+P162,25,referees: glm x4,3 Nephi 18:37 wording unverified,3 Nephi 18:37 and Moroni 2:3 match the text,rejected,none,2026-12-24
+P163,26,referees: opus x5,"Short answer 'Strang's witnesses testified the same way': they parallel the Eight, not the Three",q27 body,confirmed (short answer),fix in challenge.toml,2026-12-24
+P164,26,referees: opus x2,Premise 'all eleven saw and handled' not corrected: the Three claim no handling,Testimony of Three Witnesses,confirmed (omission),fix,2026-12-24
+P165,26,referees: opus x4; glm x4,'No report of characters before June 1829' garbled and silent on the 1828 Anthon characters and Mary Whitmer,witnesses page table,confirmed,fix,2026-12-24
+P166,26,referees: opus x3,'Most historians who reject the ancient origin' uncited,,confirmed (overstated),fix: 'many ... such as Vogel and Taves',2026-12-24
+P167,26,referees: opus x1,"Whitmer ellipsis omits 'no man can behold the face of an angel, except in a spiritual view'",Whitmer to Metcalf 1887 (witnesses page),confirmed,fix: restored,2026-12-24
+P168,26,referees: opus x1,Burnett used for Harris but not for the Eight,Burnett 1838 (JSP),confirmed (selective),fix,2026-12-24
+P169,26,referees: opus x2,Burnett called a 'hostile hearer'; he was a disaffected member,,confirmed,fix,2026-12-24
+P170,26,referees: glm x2; opus x1,Whitmers 'housed the dictation' only in June; Page did not,,confirmed,fix,2026-12-24
+P171,26,referees: opus x2,"Research sentence garbled, no named source, and silent on a shared vision",witnesses page: Luhrmann 2011,confirmed,fix,2026-12-24
+P172,26,referees: nemotron x1,Graham and Post signed denials,witnesses page: reports late or unsourced,rejected,none,2026-12-24
+P173,27,referees: opus x6,'Harris denied this': no source for a denial of Burnett's report,Burnett 1838 (JSP): Harris affirmed the book in the same meeting,confirmed,"fix in Q21, Q27 and the witnesses page",2026-12-24
+P174,27,referees: opus x4,"'Of the devil' was a revelation of Smith's own, reported by Whitmer","Whitmer, Address (1887), archive.org text",confirmed,fix in Q27 and the short answer,2026-12-24
+P175,27,referees: opus x5,Clark pencil-case quotation omits 'covered over with a cloth',"Clark 1842, 256-57",confirmed,fix,2026-12-24
+P176,27,referees: opus x3,Short answer says seven Strang witnesses left; body says some,,confirmed (short answer),fix,2026-12-24
+P177,27,referees: opus x1,Whitmer names Toronto; others say Kingston,"JSP revelation, ca. early 1830, names Kingston",confirmed,fix,2026-12-24
+P178,27,referees: opus x1,'Whitmer founded a church' loose,,confirmed,fix,2026-12-24
+P179,28,referees: glm x4,Harris 'back in the church in Kirtland by the early 1840s' doubtful,JSP biography (via Wikipedia): rebaptized 1842,rejected; wording sharpened,fix: 'rebaptized in Kirtland in 1842',2026-12-24
+P180,28,referees: opus x5,"Cowdery was in Wisconsin from 1847, not only Ohio",,confirmed,fix,2026-12-24
+P181,28,referees: opus x2,Part B can cover all witnesses who outlived Smith,,confirmed (omission),fix,2026-12-24
+P182,28,referees: opus x1,Short answer: Cowdery did not 'long' outlive Smith,Cowdery d. 1850,confirmed,fix,2026-12-24
+P183,29,referees: opus x4,'The source survives' (Book of Abraham) is the contested inference,Gospel Topics essay,confirmed (overstated),fix,2026-12-24
+P184,29,referees: opus x4,Letters of 1829-30 postdate the dictation and some are copies; 'contradicted' too strong,,confirmed (overstated),fix,2026-12-24
+P185,29,referees: opus x3,Briggs's 1856 report omitted from the list of Emma's accounts,,confirmed,fix,2026-12-24
+P186,29,referees: opus x2; glm x3,'Long periods' when Emma could not observe overstated,,confirmed (overstated),fix,2026-12-24
+P187,29,referees: opus x2,"Polygamy denial truncated before 'that I have now, or ever had any knowledge of'",site transcription of the 1879 interview,confirmed,fix,2026-12-24
+P188,29,referees: opus x1,"Emma's 1870 letter: Urim and Thummim for the lost pages, stone afterward","Emma to Emma Pilgrim, 1870",confirmed (omission),fix,2026-12-24
+P189,29,referees: opus x1,1879 interview published after her death,Saints' Herald 1879,confirmed (omission),fix,2026-12-24
+P190,29,referees: opus x4,"Lucy reads 'among them', not 'with them'",1853 edition (archive.org text) reads 'with them',rejected,none,2026-12-24
+P191,29,referees: opus x1,Davis on accounts playing down education unverified,"site page cites Davis dissertation, 62-65",rejected,none,2026-12-24
+P192,30,referees: opus x3,'Which was called' rebuttal misfires: the formula marks names not given by the party,Mosiah 18:4; count of 13 other places in the text,confirmed,fix: reply rewritten,2026-12-24
+P193,30,referees: opus x1,"'Existence and course' of the trade: the Bible gives the trade, not its course",,confirmed,fix,2026-12-24
+P194,30,referees: opus x1,'The shape of Arabia dictates' too strong: interior routes existed,,confirmed (overstated),fix in the answer and the short answer,2026-12-24
+P195,30,referees: opus x1,Thomas is a blog series listed under scholarship,,confirmed,fix: labelled,2026-12-24
+P196,30,referees: opus x1; glm x4,Pliny wording ('stages' vs 'days' journey by camel'),"Perseus, Bostock and Riley 12.32",rejected,none,2026-12-24
+P197,30,referees: nemotron x1,1 Nephi 17:12 gives concealment as the reason,1 Nephi 17:12: 'I will make thy food become sweet',rejected,none,2026-12-24
+P198,31,referees: opus x5,Question's 'eastern coast' uncorrected: Dhofar is on the southern coast,geography,confirmed (omission),fix,2026-12-24
+P199,31,referees: opus x4; glm x1,"Niebuhr's 'extremely fertile' hills describe Hadramaut in general, from report, not the Dhofar coast","Niebuhr 1792, vol. 2, 104-9 (archive.org text)",confirmed,"fix in the answer, the reply and the short answer",2026-12-24
+P200,31,referees: opus x1,"'Hadramaut, which lies east of Yemen' true only of Niebuhr's Yemen",,confirmed,fix,2026-12-24
+P201,31,referees: opus x2,'Nearly eastward' at 16°N meets the coast in al-Mahra,coordinates,confirmed (imprecise),fix,2026-12-24
+P202,31,referees: opus x2,Khor Rori proposers unnamed; Sumhuram postdates Lehi,Potter and Wellington,confirmed (omission),fix,2026-12-24
+P203,31,referees: opus x1,"Believing requirements incomplete (bellows skins, ship timber, deep water)","1 Nephi 17:11, 48; 18:1",confirmed (omission),fix,2026-12-24
+P204,31,referees: opus x1,Deuteronomy 8 template looser than presented,,confirmed (overstated),fix,2026-12-24
+P205,31,referees: glm x1,1 Nephi 17:9 mentions 'fountains of fresh water',no such phrase in the text (Gutenberg search),rejected,none,2026-12-24
+P206,31,referees: glm x4,"Conder dated 1825, not 1824; Morse and Conder quotations unverified",Thomas's post gives 1824 and the quoted wording,rejected,none,2026-12-24
+P207,32,referees: glm x6; nemotron x3,3 Nephi 9 count wrong (sixteen cities; six sunk or buried),"3 Nephi 9:3-10: six burned, four under water, six sunk or buried",rejected,none,2026-12-24
+P208,32,referees: opus x6; glm x1,Archaeologist is Sonia Medrano,KnoWhy spells Sonya,confirmed,fix: both spellings,2026-12-24
+P209,32,referees: opus x4,'Several shoreline sites are now under water' rests on an unpublished survey; volcanic cause is the KnoWhy's,,confirmed (overstated),fix,2026-12-24
+P210,32,referees: opus x2,"Samabaj was an island, not a lakeshore city",KnoWhy: 30-acre island,confirmed,fix,2026-12-24
+P211,32,referees: opus x1,Waters of Mormon are 'a fountain of pure water' (Mosiah 18:5),Mosiah 18:5,confirmed (omission),fix,2026-12-24
+P212,32,referees: opus x3,Submerged remains may have been reported before 1985 (Lothrop),not verified,no change (unverified),none,2026-12-24
+P213,33,referees: opus x4,'Tens of millions of Jaredites' is Roylance's inference,Ether 15:2,confirmed,fix,2026-12-24
+P214,33,referees: opus x3,Babel 'timeline' mismatch depends on a conventional date,,confirmed,fix,2026-12-24
+P215,33,referees: opus x3,'Before the Nephite era' imprecise: Coriantumr found by the people of Zarahemla,Omni 1:21,confirmed,fix,2026-12-24
+P216,33,referees: glm x1,"Swine, sheep and goats not in Ether's animal list",the answer does not list them,rejected,none,2026-12-24
+P217,34,referees: glm x2,"Korah was swallowed by the earth, not struck dumb","Numbers 16; Alma 30:50, 59",confirmed (ambiguous wording),fix,2026-12-24
+P218,34,referees: glm x3,'Pacumeni combines Pachus and Cumeni' stated as fact,,confirmed (overstated),"fix: 'may combine', dictated earlier",2026-12-24
+P219,34,referees: glm x3,Pahoran citation and 'one verse' garbled,Alma 50:39-40; Helaman 1:3,confirmed,fix,2026-12-24
+P220,34,referees: opus x4,Anthon's dictionary dated 1841; names given are not Book of Mormon names,"site page uses Anthon's 1827 Lemprière; Memnon for Mormon, Cremera for Cumorah",confirmed (vague),fix,2026-12-24
+P221,34,referees: opus x3,Nibley also compared Paanchi with the Kushite Piankhi (now Piye),,confirmed (omission),fix,2026-12-24
+P222,34,referees: opus x2,"Herihor begins with ḥ, not k",,confirmed (omission),fix,2026-12-24
+P223,34,referees: glm x1,'Gid' not a standalone name,Alma 51:26 (city of Gid); Alma 57:28 (captain Gid),rejected,none,2026-12-24
+P224,34,referees: opus x1; glm x3,'A published test' overstates a site analysis,,confirmed (short answer),fix in challenge.toml,2026-12-24
+P225,35,referees: opus x4,"Body says the mourning sense does not carry over, yet concedes a plain-h root rendered 'mourn'",Proverbs 5:11; Ezekiel 24:23,confirmed (inconsistent),fix in the answer and the short answer,2026-12-24
+P226,35,referees: opus x2,Part D ignores 'the place which was called Nahom',1 Nephi 16:34,confirmed (omission),fix,2026-12-24
+P227,35,referees: opus x2,"Altars dated around, not before, Lehi's time",,confirmed,fix,2026-12-24
+P228,35,referees: opus x1,Rappleye and Smoot (2014) omitted,Interpreter 8 (2014),confirmed (omission),fix: added to sources,2026-12-24
+P229,35,referees: opus x5; glm x2,"Brown title 'Nice Try, But No Cigar' unverified",Interpreter article URL on site page,rejected,fix: full title given,2026-12-24
+P230,35,referees: nemotron x2,Plain-h nhm is not rendered 'mourn' in the KJV,Proverbs 5:11; Ezekiel 24:23 (nhm),rejected,none,2026-12-24
+P231,36,referees: all panels,The counts and shuffle results are the author's own and unverified,Site analysis with data and script (static/documents/coincidence_base_rates); counts reproduced from stats.json,rejected,none: measurements are linked,2026-12-24
+P232,36,referees: opus x1,"Oahspe's Jehovih is seven letters and one letter from Jehovah, contrary to 'none of the 102'",oahspe_names.csv lists Jehovih; kjv_names.csv lacked Jehovah because the extraction skipped words the KJV prints only in capitals,confirmed,fix: extraction corrected and rerun (Oahspe 105 of 372; 1 of 102 long names); Q36 and base-rates page updated with Fisher p = 0.054,2026-12-24
+P233,36,referees: opus x2; glm x1,'read with the soft g an English reader may give it' is unsupported,Usual English pronunciation of Gershon has a hard g,confirmed,fix: pronunciation sentence replaced by the one-letter spelling difference,2026-12-24
+P234,36,referees: opus x3,Genesis 46 'the land they will occupy' implies an inheritance link that Egypt is not,"Genesis 46:4, 11",confirmed,fix: phrase removed; cites Genesis 46:11 only,2026-12-24
+P235,36,referees: opus x2,Alma 27:26 says the converts 'took possession of the land of Jershon',"Gutenberg Book of Mormon, Alma 27:26",confirmed,fix: verse cited in the possess count,2026-12-24
+P236,36,referees: opus x1,"yārash is rendered 'inherit' often, not 'sometimes'",Strong's H3423 renderings,confirmed,"fix: 'often inherit, especially of land, and also drive out'; H3423 cited",2026-12-24
+P237,36,referees: opus x1,"Personal names from yrš are attested (Jerusha, 2 Kings 15:33)",2 Kings 15:33; standard derivation,confirmed,fix: noted in the reply,2026-12-24
+P238,36,referees: opus x3,The answer corrects a translation claim Huston did not make ('correlates'),Challenge text says 'correlates' and 'an accurate reading of that word in Hebrew',partly confirmed,fix: 'places the name beside the word but does not define or translate it',2026-12-24
+P239,36,referees: opus x1,Short answer 'chance gives the strongest of the book's names a pun this strong' is garbled,Short answer text,confirmed,fix: short answer rewritten (about half of shuffles),2026-12-24
+P240,36,referees: opus x1; glm x1,Ricks may not have co-proposed the yrš derivation,KnoWhy: 'As explained by Latter-day Saint scholars Stephen D. Ricks and Matthew L. Bowen',rejected,none,2026-12-24
+P241,36,referees: glm x2,Strong's numbers H5159 and H3425 may be wrong,biblehub: H5159 nachalah; H3425 yerushah,rejected,none,2026-12-24
+P242,36,referees: glm x2; opus x1,qārāh does not mean 'light upon' or 'speed'; 'speedily' may not be in Alma 30:57,Strong's H7136 'light upon … send good speed'; Alma 30:57 'speedily repent',rejected,none,2026-12-24
+P243,37,referees: opus x3; glm x2,William Davis's finding of chiasms in A. J. Davis's Principles of Nature is unsourced,"Crossref: William L. Davis, Dialogue 53, no. 3 (2020): 73-104; site chiasmus page",confirmed (citation missing),fix: article cited inline and in sources,2026-12-24
+P244,37,referees: opus x4; glm x4,Chiasms in D&C 76 and the 1838 letter to Emma lack a source,Site chiasmus page cites Gorton (archived) and Edwards and Edwards (USU); USU PDF not reachable from here,confirmed (citation missing),fix: both linked inline; Edwards's judgment that the Emma letter structure could be unintentional added,2026-12-24
+P245,37,referees: opus x4,"Rule 2 may come from the 2010 Edwards article, not 2004",2004 article text: 'elements satisfying Rule 2' (appendices),rejected,none,2026-12-24
+P246,37,referees: opus x4; glm x1,Mosiah 3:18-19 was not an Edwards 'control' chiasm,2004 article and chiasm.py: Mosiah 3:18-19 is one of Edwards's strong examples (positive control),partly confirmed,fix: 'the chiasms Edwards scored as strong',2026-12-24
+P247,37,referees: opus x1,Quote 'could easily have emerged from random rearrangements' unverified,2004 article p. 111,rejected,none,2026-12-24
+P248,37,referees: glm x4; opus x2,Wunderli's 'more than 80 percent' unverified,Wunderli 2005 PDF: 'more than 80 percent of it—Welch has ignored',rejected,none,2026-12-24
+P249,37,referees: opus x2,"Jebb (1820) and Boys (1824) described inverted parallelism before 1829, so 'not a recognized mark of antiquity' needs qualifying",Standard history of biblical parallelism; Horne draws on Jebb,confirmed,fix: Jebb named; sentence says it was described but not used as evidence of antiquity,2026-12-24
+P250,37,referees: opus x1,"The Book of Abraham is narrative, weakening 'did not build as narratives'","Edwards's strongest BoA chiasm is Abraham 3:26-28, a discourse",partly confirmed,fix: reply names the revelations and Abraham 3:26-28,2026-12-24
+P251,37,referees: glm x2; opus x1,Quinn's Horne advertisement dates unverified,Site page on Quinn's note 108,rejected,none: attributed to Quinn,2026-12-24
+P252,38,referees: opus x4,"Mormon 9:32-33 concerns script, not language; a change of script does not change syntax",Mormon 9:32-33,confirmed,fix: script point conceded; argument rests on the stated alteration of the Hebrew; short answer and rating updated,2026-12-24
+P253,38,referees: opus x2; glm x1,"Preserved in Translation is Parry's book, cited as if Skousen's","RSC page: Donald W. Parry, 'Conditional Clauses', lists six examples citing Skousen",confirmed,fix: Skousen identified them; Parry gives six,2026-12-24
+P254,38,referees: opus x1,Not all if-and cases are command-and-result (Moroni 10:4),"Parry's six: Mosiah 2:21, Alma 32:41, Helaman 10:8, 10:9, 12:13, Moroni 10:4",confirmed,fix: 'half of Parry's examples'; Moroni 10:4 and Mosiah 2:21 named as unexplained,2026-12-24
+P255,38,referees: opus x2,About 650 'if' includes 'as if' and is the wrong denominator,"Gutenberg count: 669 'if', 50 'as if'",confirmed,"fix: about 670, about 620 outside 'as if'; under three percent",2026-12-24
+P256,38,referees: glm x1,Mosiah 29:36 may not read 'they was expressly repugnant',1830 OCR (McGill): 'that they was expressly repugnant',rejected,none,2026-12-24
+P257,38,referees: glm x3; nemotron x2,OCR counts unverified,1830 OCR: had ought 16; were 1809 vs 2018 current,rejected,none,2026-12-24
+P258,38,referees: opus x1,Brian Stubbs first proposed the if-and Hebraism,Not checked,not verified,none,2026-12-24
+P259,39,referees: opus x4,'Gives the Nephites a line of Davidic kings' is wrong; Mosiah I was Nephite,Omni 1:12-19,confirmed,fix: gives the people of Zarahemla a royal origin in Judah,2026-12-24
+P260,39,referees: opus x4; glm x4,The seal's provenance is not stated (antiquities market),Chadwick 2003: first appeared in a 1991 Numismatic Fine Arts catalogue; Lemaire questioned it; Avigad accepted it,confirmed,fix: provenance added to the premise; short answer updated,2026-12-24
+P261,39,referees: opus x3,"Chadwick was skeptical of the identification, and Robert F. Smith first proposed it",Chadwick 2003: 'It appears that the seal of Mulek has been found'; Smith 1984 proposal,partly confirmed,fix: Smith credited; Chadwick kept as believing source and his teenage-prince argument added with a reply,2026-12-24
+P262,39,referees: glm x2,"The artifact is a bulla, not a stamp seal","Chadwick 2003: stamp seal of malachite, 15 by 11 mm",rejected,none,2026-12-24
+P263,39,referees: glm x1,"Helaman 8:21 reads 'save it were', not 'all except it were'",Gutenberg: 'all except it were Mulek',rejected,none,2026-12-24
+P264,39,referees: glm x2; nemotron x1,A son born before accession could be older,"Zedekiah 21 at accession, about 32 at the siege (2 Kings 24:18)",rejected,fix: age at the siege stated,2026-12-24
+P265,40,referees: opus x4,Joshua 8:29 is ambiguous; Esther 7:10 says 'gallows' in the KJV,Joshua 8:29; Esther 7:10 KJV,confirmed,fix: reply says Haman on the gallows and Ai with no earlier killing mentioned,2026-12-24
+P266,40,referees: opus x3,Cite Sanhedrin 46b directly; the baraita bears on the tree,Sefaria Sanhedrin 46b: excludes a tree 'still attached to the ground and … lacking both cutting down and burial',confirmed,fix: Talmud quoted and linked; it runs opposite to Welch's inference,2026-12-24
+P267,40,referees: opus x1,'Concern for the tree follows from Deuteronomy' is a stretch,Deuteronomy 21:23 concerns the body; rabbis derive the wood rule from it,confirmed,fix: reply rewritten,2026-12-24
+P268,40,referees: glm x2,Jewish Encyclopedia wording unverified,"JE 'Capital Punishment': 'must not be a natural or permanent one, like a tree … buried out of sight'",rejected,none,2026-12-24
+P269,40,referees: glm x1,Minority rabbinic views exist,Sanhedrin 46b: R. Yosei (leaning beam); not a living tree,rejected,none,2026-12-24
+P270,41,referees: opus x4,'The one detail specific to the olive's biology' is wrong: a scion bearing its own fruit is true of all grafting,Hess 1990: a graft keeps its own genetics; general rule of grafting,confirmed,fix: reply says the rule holds for every grafted fruit tree,2026-12-24
+P271,41,referees: opus x3,Paul does not say the wild branch bears tame fruit; Jacob 5:18 adds it from 'the strength of the root',Romans 11:17-24; Jacob 5:18,confirmed,fix: Jacob 5:18 quoted; Paul's image distinguished,2026-12-24
+P272,41,referees: opus x2; glm x1,'Reverse of what the allegory describes' omits Columella's wild-slip remedy and other grafts in Jacob 5,Columella; Jacob 5,confirmed,fix: Columella's exception noted,2026-12-24
+P273,41,referees: opus x1,'Central event' overstates; tame fruit is one episode,Jacob 5:17-18 vs later bad fruit,confirmed,fix: 'first grafting episode',2026-12-24
+P274,41,referees: opus x1,Root-crown regrowth is more characteristic of olives than apples,Grafted apples sprout rootstock,partly confirmed,fix: concedes it is marked in the olive; Job 14:7-9 as KJV source,2026-12-24
+P275,41,referees: opus x2,'Smith grew up among orchards' is undocumented,Lucy Mack Smith 1853 mentions apple trees on the Manchester farm,partly confirmed,fix: Vermont and New York farms; Lucy cited,2026-12-24
+P276,41,referees: opus x3,The Knowing Why quotation is third-hand; original is probably Hess et al. 1994,Peterson's post: 'an article by several professional botanists' (163),not verified,none: attribution as Peterson gives it,2026-12-24
+P277,41,referees: glm x5,Hillhouse quotations unverified,Hillhouse 1820 OCR: 'manured at least once in three or four years'; 'Every mode of grafting is successfully practised'; 'remaining part of the cultivation of the Olive is pruning',rejected,none,2026-12-24
+P278,41,referees: glm x3,Hess quotations unverified,"RSC text: 'Interpretations that Seem to Violate Botanical Rules'; 'will remain wild and will produce only wild or small-seeded, bitter fruit'",rejected,none,2026-12-24
+P279,41,referees: glm x1,No English Columella before the Loeb edition,"Of Husbandry, London: A. Millar, 1745",rejected,none,2026-12-24
+P280,42,referees: all panels,Macuahuitl depiction 'about AD 378' is unsourced or over-precise,Wikipedia Macuahuitl: Teotihuacan-style mural c. 378 shows 'an earlier form of the weapon',confirmed (over-precise),fix: 'earliest image proposed … may be an earlier form',2026-12-24
+P281,42,referees: opus x4; glm x2,Iron smelting 'never anywhere in the pre-Columbian Americas' ignores the Norse at L'Anse aux Meadows,L'Anse aux Meadows bog-iron smelting c. AD 1000,confirmed,fix: 'No Indigenous American culture'; Norse noted,2026-12-24
+P282,42,referees: opus x3,"Mesoamerican metalworking begins AD 600-800, not 'only around 800'",Wikipedia cites 800 CE; specialists 600-800,partly confirmed,fix: 'second half of the first millennium AD',2026-12-24
+P283,42,referees: opus x2; glm x1,"Pyrite mosaics were mostly back shields, not breastplate ornaments",Wikipedia: tezcacuitlapilli and breastplate ornaments,partly confirmed,fix: both named,2026-12-24
+P284,42,referees: opus x1,'Cankered with rust' does not imply iron in KJV usage,James 5:3,confirmed,fix: noted,2026-12-24
+P285,42,referees: opus x1,The 1826 account is not named,"Site page source: Timothy Flint, Recollections of the Last Ten Years (1826)",confirmed,fix: named,2026-12-24
+P286,42,referees: glm x1,Canandaigua is 13-16 miles from the farm,Straight-line about 11 miles,partly confirmed,fix: 'about eleven miles in a straight line',2026-12-24
+P287,42,referees: opus x5; glm x3,"Clinton's Memoir was printed 1818, not 1820","Reprint title page: Albany, E. & E. Hosford, 1820 (letter dated 1817)",rejected,none,2026-12-24
+P288,43,referees: opus x1,"3 Nephi 8:20's thick darkness is verbatim Exodus 10:22 (three days), not Matthew 27:45",KJV Exodus 10:22-23,confirmed,fix: Exodus 10:22 added to table and reply,2026-12-24
+P289,43,referees: opus x4,'Each element has a biblical source' ignores sunk and buried cities and the failure of fire,"3 Nephi 8:9-10, 14, 21",confirmed,fix: 'main elements'; Revelation 16:18-20 row; fire conceded,2026-12-24
+P290,43,referees: opus x3,Revelation 6:12 and 16:18-20 also join darkness and earthquake,KJV Revelation,confirmed,fix: 'the one event the Gospels mark',2026-12-24
+P291,43,referees: opus x3; glm x3,Ice cores record only sulfur-rich large eruptions and cannot rule out a regional event,Eruption page method note,confirmed,fix: qualifier added,2026-12-24
+P292,43,referees: opus x1,"'VEI 4, the most common size in the record' is wrong for the whole catalogue (VEI 2)",GVP Mesoamerica: overall VEI 2 most common; 3000 BC-AD 421 VEI 4 most common known,confirmed,fix: period specified in Q43 and on the eruption page,2026-12-24
+P293,43,referees: opus x1,Kowallis may not say the account was compiled from reports,Kowallis 1997: the writer 'must have waited and accumulated information from around the land',rejected,none,2026-12-24
+P294,43,referees: glm x3,Pinkerton's Philadelphia 1812 edition unverified,Philadelphia edition 1810-1812 (Kimber and Conrad),rejected,none,2026-12-24
+P295,43,referees: glm x5,Eruption catalogue figures unverified,Site analysis with GVP and eVolv2k data,rejected,none: linked,2026-12-24
+P296,44,referees: opus x5; glm x2,Mary Baker Eddy did not write 'far more' than Smith,Corpus comparison,confirmed,fix: claim limited to White,2026-12-24
+P297,44,referees: opus x4; glm x4,'Largely trinitarian' is contested (modalist),Scholarly readings differ,confirmed,fix: 'which readers variously call trinitarian or modalist',2026-12-24
+P298,44,referees: opus x4,Manual introduction may not name consecration,Manual introduction: 'does not discuss … consecration as applied to stewardship of property … also does not discuss plural marriage',rejected,none,2026-12-24
+P299,44,referees: opus x1,'Most historians' should be 'many',Consistent with Q11 as triaged,not changed,none,2026-12-24
+P300,45,referees: opus x6; glm x2,"'Smith himself acknowledged ""some revelations are of man""' is Whitmer's 1887 report","Whitmer, Address (1887)",confirmed,fix: attributed to Whitmer's report,2026-12-24
+P301,45,referees: opus x6; glm x2,Emma's 1879 last testimony may not contain the open door and relapse,"Site transcription: 'left the door open when they went out with him, the child relapsed and died'",rejected,none,2026-12-24
+P302,45,referees: opus x2; glm x3,'Scarfied' should be 'scarified',JSP A-1 p. 208: 'scarfied',rejected,none,2026-12-24
+P303,45,referees: opus x2; glm x1,Mob size 'a dozen' unsourced,JSP A-1 p. 205: 'about a dozen men',rejected,fix: quoted,2026-12-24
+P304,45,referees: opus x2; glm x1,Death from exposure is Emma's attribution; the twin had measles,JSP A-1: twins 'sick of the meazles',confirmed,fix: measles and attribution noted,2026-12-24
+P305,45,referees: opus x1,'Generosity toward an enemy' is unexplained,Not in the question or answer,confirmed,fix: replaced by the courage at Hiram,2026-12-24
+P306,45,referees: opus x1,Ellen White is a weak example of persecution; Ann Lee is better,Ann Lee mobbed in Massachusetts 1781-83,confirmed,fix: Ann Lee replaces White; short answer updated,2026-12-24
+P307,46,referees: opus x3,P3 does not avoid the tension: the model's table groups P3 with P2 ('handled a stand-in he believed justified'),Model page table,confirmed,fix: 'one avoids the tension while another eases it' in Q46 and the same sentence in Q45,2026-12-24
+P308,46,referees: opus x5,"Short answer singles out the Three Witnesses from a list of five dissenters, out of its prison setting","JSP letter of 16 December 1838: McLellin, John Whitmer, D. Whitmer, Cowdery, Harris",confirmed,fix: context added in body and short answer; JSP linked,2026-12-24
+P309,46,referees: glm x4; opus x2,Wesley attribution of the couplet unverified,"JSP note 14: Charles Wesley, 'An Epistle to the Reverend Mr. George Whitefield'",rejected,fix: poem named,2026-12-24
+P310,46,referees: glm x3,The 'too mean to mention' letter may be March 1839 or name only McLellin,JSP: 16 December 1838 letter names all five,rejected,none,2026-12-24
+P311,47,referees: opus x5,'Since Brodie (1945)' dates Smith's authorship too late; Campbell argued it in 1831,"Campbell, 'Delusions' (1831); consistent with Q13 as triaged",confirmed,"fix: Campbell 1831, Spalding (Hurlbut and Howe 1834), Brodie made it standard; short answer updated",2026-12-24
+P312,47,referees: opus x4,Convergence is not universal; Spalding-Rigdon advocacy persists (Jockers et al. 2008),"Jockers, Witten and Criddle 2008; Schaalje et al. 2011",confirmed,fix: 'though a few still defend it'; 'most historians',2026-12-24
+P313,47,referees: opus x1,Davis and Taves bracket divine origin,Their stated methods,confirmed,fix: noted,2026-12-24
+P314,47,referees: opus x1,Ellen White's writings are not Adventist scripture,Adventist position,confirmed,fix: 'founding revelations … the visions of Ellen G. White',2026-12-24
+P315,47,referees: opus x2,That the challenger judges is unsourced,Challenge text: 'paid when I am satisfied that a theory adequately addresses every question',rejected,fix: quoted and linked,2026-12-24
+P316,47,referees: glm x1,Spalding manuscript recovered by Hurlbut in 1834; 1884 is the reappearance,Found in Honolulu among L. L. Rice's papers in 1884,rejected,none,2026-12-24
+P317,48,referees: opus x5,"James 1:5 is in the 1838 account, after the Book of Mormon; the 1832 account does not cite it",JSP History circa 1832: 'searching the scriptures' and 'cried unto the Lord for mercy'; no James,confirmed,fix: both accounts named and dated; short answer updated,2026-12-24
+P318,48,referees: opus x2,Mentinah called 'fraudulent' asserts intent not shown,Q50 and FAIR: no credible evidence of antiquity,confirmed,fix: 'a modern text presented as a Nephite record',2026-12-24
+P319,48,referees: opus x1,'Any good feeling counts as the answer' overgeneralizes,New Era 2014 and Preach My Gospel range of feelings and thoughts,confirmed,fix: short answer reworded,2026-12-24
+P320,48,referees: opus x1,Moroni's promise in missionary work is a twentieth-century emphasis,Not checked,not verified,none,2026-12-24
+P321,49,referees: opus x6,Alston concluded diversity lowers but does not remove justification; the answer states its own conclusion as his,"Alston, Perceiving God, ch. 7 (per referees; consistent with standard summaries)",confirmed,fix: Alston's conclusion stated; the answer's stronger conclusion marked as its own; Plantinga engaged,2026-12-24
+P322,49,referees: opus x2,Elevation's documented effects are short-term; lasting change is better documented for community,Elevation literature,confirmed,fix: reworded,2026-12-24
+P323,49,referees: opus x3,Youth-magazine quotation needs its primary source (possibly Bednar 2011),"New Era, June 2014, 'What if I don't feel a burning in the bosom'",partly confirmed,fix: New Era linked; quotation corrected to 'you may not even consciously recognize it',2026-12-24
+P324,49,referees: glm x4; opus x2,The informal survey is self-collected and weak,Site page,confirmed,"fix: labelled 'informal, self-reported collection'",2026-12-24
+P325,50,referees: opus x6; glm x3,Heaven's Gate did not use a Moroni-style prayer test,"Site page quotes Applewhite: go 'into the privacy of your closet … say, ""What about this? Is this for real?""'",rejected,none,2026-12-24
+P326,50,referees: opus x5,'Falsity established' and 'known frauds' overstate the Mentinah case,FAIR: no credible evidence of antiquity,confirmed,fix: 'no credible evidence that it is ancient'; description and short answer updated,2026-12-24
+P327,50,referees: opus x1,Richards report reads 'flowing into you',Teachings of Presidents: Joseph Smith ch. 10: 'flowing into you',confirmed,fix: corrected,2026-12-24
+P328,50,referees: glm x3,'Produced reliably in a laboratory' overstates,Replication record of elevation inductions,confirmed,fix: 'can be induced',2026-12-24
+P329,50,referees: opus x3,'Many members testified they felt the Spirit' with Dunn is sourced only to the site,"Site quotes Donald Cohen, Examining Church Claims",partly confirmed,fix: attributed to Cohen,2026-12-24
+P330,50,referees: opus x1,The answer does not report the author's own test,Not a factual claim,rejected,none,2026-12-24

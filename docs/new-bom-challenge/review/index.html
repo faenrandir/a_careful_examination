@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blind review of the answers by a panel of AI models | A Careful Examination</title>
+  
+  <meta name="description" content="A panel of AI models, from more than one vendor and told to read as neutral, believing, or skeptical referees, rated the fifty answers to the New Book of Mormon Challenge without seeing the site&#39;s ratings. The protocol, every prompt, and every reply are published so that anyone can rerun it at no cost.">
+  
+  
+  <link rel="canonical" href="/a_careful_examination/new-bom-challenge/review/">
+  
+  <link rel="stylesheet" href="/a_careful_examination/main.css">
+  
+  <link type="application/atom+xml" rel="alternate" href="/a_careful_examination/atom.xml" title="A Careful Examination">
+  
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-125187615-1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'UA-125187615-1');
+  </script>
+</head>
+
+<body>
+  <header class="site-header" role="banner">
+  <div class="wrapper">
+    <a class="site-title" rel="author" href="/a_careful_examination/">A Careful Examination</a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/a_careful_examination/about/">About</a>
+      <a href="/a_careful_examination/recommended/">Recommended</a>
+      <a href="/a_careful_examination/browse/">Browse</a>
+    </nav>
+
+    <form class="header-search" action="/a_careful_examination/search/" role="search" aria-label="Site search">
+      <input type="search" name="q" placeholder="Search..." autocomplete="off">
+      <button type="submit" class="search-submit" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </button>
+    </form>
+  </div>
+</header>
+
+  <main class="page-content" aria-label="Content">
+    <div class="wrapper">
+      
+<article class="post">
+  
+  
+
+  <header class="post-header">
+    <p class="collection-link"><a href="/a_careful_examination/new-bom-challenge">&larr; A response to the New Book of Mormon Challenge</a></p>
+    
+    
+      <h1 class="post-title">Blind review of the answers by a panel of AI models</h1>
+    
+
+    <div class="article-meta">
+      
+      <span class="resource-type">analysis</span>
+      
+      
+      
+      
+      <time class="resource-updated" datetime="2026-12-28">
+        Updated Dec 28, 2026
+      </time>
+      
+    </div>
+
+    
+  </header>
+
+  
+  <details class="toc" open>
+    <summary>Contents</summary>
+    <nav aria-label="Table of contents">
+      <ul>
+      
+        <li><a href="#1-question">1. Question</a></li>
+      
+        <li><a href="#2-methods">2. Methods</a></li>
+      
+        <li><a href="#3-results">3. Results</a></li>
+      
+        <li><a href="#4-conclusions">4. Conclusions</a></li>
+      
+        <li><a href="#5-notes">5. Notes</a></li>
+      
+        <li><a href="#6-reproducing">6. Reproducing</a></li>
+      
+      </ul>
+    </nav>
+  </details>
+  <script>
+    // Open beside the article on wide screens; start collapsed above it otherwise.
+    if (!window.matchMedia('(min-width: 1400px)').matches) {
+      document.currentScript.previousElementSibling.removeAttribute('open');
+    }
+  </script>
+  
+
+  <div class="post-content">
+    <p><strong>In brief.</strong> The fifty answers were reviewed twice by a panel of AI models that never saw the site’s strength ratings. Each referee rated every answer on the site’s scale (strong, adequate, partial, weak), judged it against Jamie Huston’s own criteria, and listed factual concerns, overstatements, bias, and ways to strengthen it. A separate fact-checking run with web access checked the answers’ factual claims against their sources.</p>
+<p>In the final round (phase 3), which measured the revised answers with the prompts frozen in advance, 180 referee runs from three vendors gave the site’s rating 75 percent of the time, and the panel’s mean score was 0.12 points below the site’s on a four-point scale. The panel’s median rating equalled the site’s on 46 of the fifty questions. It was lower on question 18 (partial against adequate), which was then revised and measured again in five rounds by Opus 5.5 alone, whose median reached adequate in two of them, after which the site lowered its rating to partial; a sixth round on the final wording, with a second free model, gave a median of adequate (<a href="/a_careful_examination/new-bom-challenge/review/#rechecks-of-question-18">the rechecks</a>), the runs split evenly between strong and adequate on questions 7 and 34, which the site rates strong, and it was higher on question 25 (strong against adequate). In 89 percent of ratings the referee judged that the answer met all four of Huston’s criteria.</p>
+<p>The first round (phase 1) served as a critique. Its 61 valid referee runs gave the site’s rating 73 percent of the time, and when they disagreed they rated lower: the mean panel score was 0.20 points below the site’s on a four-point scale. The panel’s median was below the site’s rating on twelve questions. After phase 1, 55 verified factual corrections were made, five ratings were lowered from strong to adequate (questions 20, 28, 31, 36, and 37), and the answers the panel rated lower were revised.</p>
+<h2 id="1-question">1. Question</h2>
+<p>Jamie Huston’s challenge asks for answers that are comprehensive, plausible, and consistent with one alternative explanation. The site rates each of its fifty answers on its own scale (strong, adequate, partial, weak). This analysis asks whether referees who never saw those ratings, drawn from more than one vendor and told to read as neutral, believing, or skeptical scholars, rate the answers as the site does, and whether they judge that the answers meet Huston’s criteria. It also collects the referees’ factual concerns and other criticisms, so that each can be checked and, where it holds, corrected.</p>
+<h2 id="2-methods">2. Methods</h2>
+<p>A panel of AI models from three vendors rated the fifty answers on the site’s scale without seeing the site’s ratings, each run reading as a neutral, believing, or skeptical referee. A first round (phase 1) served as a critique, and the answers were corrected and revised from it. The prompts were then frozen, and a second round (phase 3) measured the revised answers. Question 18, the one answer whose phase 3 median fell below the site’s rating, was revised and measured again in six recheck rounds. Every flag the phase 3 referees raised was grouped into findings, and each finding was checked by hand against its source.</p>
+<ol>
+<li><code>analysis/challenge_review/build_packets.py</code> assembles each round’s prompts from the answers and the hand-written instructions, and writes <code>packets/batch_NN.md</code> and <code>prompts.sha256</code>.</li>
+<li><code>analysis/challenge_review/run_review.py</code> sends each prompt to one model as its only message, validates the reply with <code>check.py</code>, and writes <code>responses/&lt;model&gt;_&lt;stance&gt;_bNN.md</code> and <code>run_log.csv</code>. These runs call language models and are not repeated by <code>all.sh</code>; their replies are the recorded inputs of the next two steps.</li>
+<li><code>analysis/challenge_review/aggregate.py</code> reads one round’s replies and the site’s ratings as they stood when the round ran (<code>site_ratings.csv</code>), and writes <code>results.csv</code>, <code>flags.csv</code>, <code>stats.json</code>, <code>fig_ratings.svg</code>, <code>variance.csv</code> for rounds with repeats, and <code>figures.sha256</code>.</li>
+<li><code>analysis/challenge_review/triage_factcheck.py</code> writes the verdicts on the phase 1 fact-check findings to <code>phase1/triage.csv</code>. The phase 3 triage files were written by hand.</li>
+<li><code>analysis/challenge_review/summarize.py</code> counts the triage verdicts and the question 18 rounds and writes <code>summary.json</code>, <code>tables/triage.md</code>, <code>tables/recheck_q18.md</code>, and <code>outputs.sha256</code>.</li>
+</ol>
+<p>The <a href="/a_careful_examination/documents/challenge_review/protocol.md">protocol</a> was written before the first run, and its departures are recorded in it with dates. In outline:</p>
+<ul>
+<li><strong>Material.</strong> The fifty answers in ten batches of five, in question order. Each prompt holds the instructions, one stance paragraph, Huston’s definitions of “alternative explanation,” “plausible,” and “comprehensive” in his words, the site’s rating scale, the <a href="/a_careful_examination/new-bom-challenge/model/">model</a> the answers defend, and the five answers.</li>
+<li><strong>Blinding.</strong> The referees saw no rating, no scorecard, and no rating counts. They were not told that the answers were drafted by an AI model, and the author’s username was replaced by “the author.” The site’s ratings were compared with theirs only afterwards.</li>
+<li><strong>Referees.</strong> Claude Opus 5.5 (Anthropic), run through the Claude Code command line from an empty directory with no settings, memory, instruction files, or tools; and Nemotron 3 Ultra (NVIDIA) and GLM 5.3 (Z.ai), run through OpenRouter’s free tier, with a request price cap of zero. GLM’s free service refused nearly every request during phase 1, which therefore has one GLM run. In phase 3 its runs were retried until all sixty completed.</li>
+<li><strong>Stances.</strong> Each batch went to a neutral academic referee, a moderately believing Latter-day Saint scholar, and a moderately skeptical scholar. The stance paragraph is the only difference between the three prompts.</li>
+<li><strong>Criteria.</strong> A run judges that an answer meets Huston’s criteria when it says yes to all four of: every lettered part answered, an answer of substance, a plausible explanation, and consistency with the single model.</li>
+</ul>
+<p><strong>Between the rounds.</strong> A referee’s opinion alone changed nothing. A change required a verified error, a verified overstatement or understatement, or wording a fair reader would call loaded, and every change to a rating or a substantive claim was decided by the site’s author. The <a href="/a_careful_examination/documents/challenge_review/phase1/decisions.md">decision log</a> records each decision and what it changed, and <a href="/a_careful_examination/documents/challenge_review/phase1/triage.csv"><code>triage.csv</code></a> lists each fact-check finding with what the check of the source found.</p>
+<ul>
+<li><strong>Factual corrections.</strong> All 55 findings of the fact-checking runs were checked against their sources and corrected.</li>
+<li><strong>Ratings.</strong> Questions 20 and 28 were lowered to adequate because, on the site’s rubric, the evidence on them does not favor either origin. Questions 31, 36, and 37 were revised and then lowered to adequate after new sources or measurements did not support strong. For question 37 the chiasms proposed for Joseph Smith’s 1833 letter to Noah Saxton were scored on the Edwards measure; none came close to Alma 36.</li>
+<li><strong>New measurements.</strong> Internal quotations with their dictation intervals (question 24), the narrator’s forward references and their outcomes (question 25), the base rate for the Jershon pun (question 36), and the Saxton letter’s chiasms (question 37). Each is published with its script and the hashes of its sources.</li>
+<li><strong>Revisions.</strong> The other answers the panel rated lower (questions 16, 17, 19, 23, 24, 30, and 34) were revised along the referees’ suggestions where the sources supported them. Statements that there was “no fraud” were limited to the book, since several positions on the plates in the model allow that Smith knowingly presented a made object. The strongest believing replies were extended wherever a referee named believing evidence they left out.</li>
+</ul>
+<h2 id="3-results">3. Results</h2>
+<h3 id="phase-1-critique">Phase 1: critique</h3>
+<table class="csv-table"><thead><tr><th>Question</th><th>Site's rating then</th><th>Runs</th><th>Strong</th><th>Adequate</th><th>Partial</th><th>Weak</th><th>Median score</th><th>Share agreeing</th><th>Panel minus site</th><th>Meets Huston's criteria</th></tr></thead><tbody><tr><td>1</td><td>strong</td><td>7</td><td>7</td><td>0</td><td>0</td><td>0</td><td>4</td><td>1.0</td><td>0</td><td>0.71</td></tr><tr><td>2</td><td>strong</td><td>7</td><td>4</td><td>3</td><td>0</td><td>0</td><td>4</td><td>0.57</td><td>-0.43</td><td>0.86</td></tr><tr><td>3</td><td>strong</td><td>7</td><td>6</td><td>1</td><td>0</td><td>0</td><td>4</td><td>0.86</td><td>-0.14</td><td>0.71</td></tr><tr><td>4</td><td>strong</td><td>7</td><td>4</td><td>3</td><td>0</td><td>0</td><td>4</td><td>0.57</td><td>-0.43</td><td>1.0</td></tr><tr><td>5</td><td>strong</td><td>7</td><td>5</td><td>2</td><td>0</td><td>0</td><td>4</td><td>0.71</td><td>-0.29</td><td>1.0</td></tr><tr><td>6</td><td>strong</td><td>6</td><td>5</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>0.83</td></tr><tr><td>7</td><td>strong</td><td>6</td><td>5</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>0.83</td></tr><tr><td>8</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td></tr><tr><td>9</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td></tr><tr><td>10</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td></tr><tr><td>11</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>0.83</td></tr><tr><td>12</td><td>strong</td><td>6</td><td>5</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>0.67</td></tr><tr><td>13</td><td>strong</td><td>6</td><td>4</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.67</td><td>-0.33</td><td>0.67</td></tr><tr><td>14</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>0.67</td></tr><tr><td>15</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td></tr><tr><td>16</td><td>strong</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>3.5</td><td>0.5</td><td>-0.5</td><td>0.67</td></tr><tr><td>17</td><td>strong</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>3.5</td><td>0.5</td><td>-0.5</td><td>1.0</td></tr><tr><td>18</td><td>adequate</td><td>6</td><td>3</td><td>0</td><td>3</td><td>0</td><td>3.0</td><td>0.0</td><td>0</td><td>0.67</td></tr><tr><td>19</td><td>strong</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>3.5</td><td>0.5</td><td>-0.5</td><td>0.5</td></tr><tr><td>20</td><td>strong</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>3.5</td><td>0.5</td><td>-0.5</td><td>1.0</td></tr><tr><td>21</td><td>strong</td><td>6</td><td>4</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.67</td><td>-0.33</td><td>0.67</td></tr><tr><td>22</td><td>adequate</td><td>6</td><td>0</td><td>6</td><td>0</td><td>0</td><td>3.0</td><td>1.0</td><td>0</td><td>1.0</td></tr><tr><td>23</td><td>strong</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>3.5</td><td>0.5</td><td>-0.5</td><td>1.0</td></tr><tr><td>24</td><td>strong</td><td>6</td><td>2</td><td>3</td><td>1</td><td>0</td><td>3.0</td><td>0.33</td><td>-0.83</td><td>0.83</td></tr><tr><td>25</td><td>adequate</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>3.5</td><td>0.5</td><td>0.5</td><td>1.0</td></tr><tr><td>26</td><td>adequate</td><td>6</td><td>2</td><td>3</td><td>1</td><td>0</td><td>3.0</td><td>0.5</td><td>0.17</td><td>0.83</td></tr><tr><td>27</td><td>strong</td><td>6</td><td>5</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>1.0</td></tr><tr><td>28</td><td>strong</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>3.5</td><td>0.5</td><td>-0.5</td><td>0.67</td></tr><tr><td>29</td><td>strong</td><td>6</td><td>5</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>1.0</td></tr><tr><td>30</td><td>strong</td><td>6</td><td>3</td><td>2</td><td>1</td><td>0</td><td>3.5</td><td>0.5</td><td>-0.67</td><td>0.5</td></tr><tr><td>31</td><td>strong</td><td>6</td><td>2</td><td>4</td><td>0</td><td>0</td><td>3.0</td><td>0.33</td><td>-0.67</td><td>0.5</td></tr><tr><td>32</td><td>strong</td><td>6</td><td>5</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>0.67</td></tr><tr><td>33</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>0.67</td></tr><tr><td>34</td><td>strong</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>3.5</td><td>0.5</td><td>-0.5</td><td>0.83</td></tr><tr><td>35</td><td>adequate</td><td>6</td><td>3</td><td>3</td><td>0</td><td>0</td><td>3.5</td><td>0.5</td><td>0.5</td><td>0.83</td></tr><tr><td>36</td><td>strong</td><td>6</td><td>2</td><td>4</td><td>0</td><td>0</td><td>3.0</td><td>0.33</td><td>-0.67</td><td>0.67</td></tr><tr><td>37</td><td>strong</td><td>6</td><td>1</td><td>4</td><td>1</td><td>0</td><td>3.0</td><td>0.17</td><td>-1</td><td>0.33</td></tr><tr><td>38</td><td>strong</td><td>6</td><td>4</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.67</td><td>-0.33</td><td>0.83</td></tr><tr><td>39</td><td>strong</td><td>6</td><td>5</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>0.83</td></tr><tr><td>40</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td></tr><tr><td>41</td><td>strong</td><td>6</td><td>5</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>0.83</td></tr><tr><td>42</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>0.83</td></tr><tr><td>43</td><td>strong</td><td>6</td><td>5</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>1.0</td></tr><tr><td>44</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>0.83</td></tr><tr><td>45</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td></tr><tr><td>46</td><td>strong</td><td>6</td><td>5</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>0.83</td></tr><tr><td>47</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td></tr><tr><td>48</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>0.83</td></tr><tr><td>49</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td></tr><tr><td>50</td><td>strong</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td></tr></tbody></table>
+<p>Scores are weak 1, partial 2, adequate 3, strong 4. Opus rated lower than the site more often than Nemotron did (mean difference −0.32 against −0.09), and the believing and neutral stances rated lower than the skeptical one (−0.27 and −0.25 against −0.09). In 83 percent of ratings the referee judged that the answer met all four of Huston’s criteria. The <a href="/a_careful_examination/documents/challenge_review/phase1/stats.json">phase 1 figures and data</a> and <a href="/a_careful_examination/documents/challenge_review/phase1/flags.csv">every flag the referees raised</a> are published unedited.</p>
+<h3 id="phase-3-measurement">Phase 3: measurement</h3>
+<p>Phase 3 ran from 22 to 24 December 2026 on the prompts frozen on 22 December, whose hashes are listed in <a href="/a_careful_examination/documents/challenge_review/phase3/prompts.sha256"><code>phase3/prompts.sha256</code></a>; every one of the 180 runs used a frozen prompt. Each of the three models rated each batch twice under each stance, so each question has eighteen ratings. GLM’s free service refused most requests (HTTP 429), and its last run completed after about two days of retries, so the round has the full design.</p>
+<table class="csv-table"><thead><tr><th>Question</th><th>Site's rating</th><th>Runs</th><th>Strong</th><th>Adequate</th><th>Partial</th><th>Weak</th><th>Median score</th><th>Share agreeing</th><th>Panel minus site</th><th>Meets Huston's criteria</th><th>Opus mean</th><th>GLM mean</th><th>Nemotron mean</th></tr></thead><tbody><tr><td>1</td><td>strong</td><td>18</td><td>14</td><td>4</td><td>0</td><td>0</td><td>4.0</td><td>0.78</td><td>-0.22</td><td>0.83</td><td>4</td><td>3.5</td><td>3.83</td></tr><tr><td>2</td><td>strong</td><td>18</td><td>10</td><td>8</td><td>0</td><td>0</td><td>4.0</td><td>0.56</td><td>-0.44</td><td>0.78</td><td>3.33</td><td>3.5</td><td>3.83</td></tr><tr><td>3</td><td>strong</td><td>18</td><td>13</td><td>4</td><td>1</td><td>0</td><td>4.0</td><td>0.72</td><td>-0.33</td><td>0.89</td><td>3.33</td><td>3.67</td><td>4</td></tr><tr><td>4</td><td>strong</td><td>18</td><td>12</td><td>6</td><td>0</td><td>0</td><td>4.0</td><td>0.67</td><td>-0.33</td><td>1.0</td><td>3.67</td><td>3.5</td><td>3.83</td></tr><tr><td>5</td><td>strong</td><td>18</td><td>13</td><td>5</td><td>0</td><td>0</td><td>4.0</td><td>0.72</td><td>-0.28</td><td>1.0</td><td>3.5</td><td>3.67</td><td>4</td></tr><tr><td>6</td><td>strong</td><td>18</td><td>16</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.89</td><td>-0.11</td><td>0.94</td><td>3.67</td><td>4</td><td>4</td></tr><tr><td>7</td><td>strong</td><td>18</td><td>9</td><td>9</td><td>0</td><td>0</td><td>3.5</td><td>0.5</td><td>-0.5</td><td>0.67</td><td>3.17</td><td>3.33</td><td>4</td></tr><tr><td>8</td><td>strong</td><td>18</td><td>18</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td><td>4</td><td>4</td><td>4</td></tr><tr><td>9</td><td>strong</td><td>18</td><td>17</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.94</td><td>-0.06</td><td>1.0</td><td>4</td><td>3.83</td><td>4</td></tr><tr><td>10</td><td>strong</td><td>18</td><td>17</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.94</td><td>-0.06</td><td>1.0</td><td>4</td><td>4</td><td>3.83</td></tr><tr><td>11</td><td>strong</td><td>18</td><td>11</td><td>7</td><td>0</td><td>0</td><td>4.0</td><td>0.61</td><td>-0.39</td><td>0.94</td><td>3.33</td><td>3.83</td><td>3.67</td></tr><tr><td>12</td><td>strong</td><td>18</td><td>11</td><td>7</td><td>0</td><td>0</td><td>4.0</td><td>0.61</td><td>-0.39</td><td>0.78</td><td>3.33</td><td>3.83</td><td>3.67</td></tr><tr><td>13</td><td>strong</td><td>18</td><td>16</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.89</td><td>-0.11</td><td>0.89</td><td>3.83</td><td>4</td><td>3.83</td></tr><tr><td>14</td><td>strong</td><td>18</td><td>10</td><td>8</td><td>0</td><td>0</td><td>4.0</td><td>0.56</td><td>-0.44</td><td>0.78</td><td>3.5</td><td>3.67</td><td>3.5</td></tr><tr><td>15</td><td>strong</td><td>18</td><td>16</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.89</td><td>-0.11</td><td>1.0</td><td>3.83</td><td>4</td><td>3.83</td></tr><tr><td>16</td><td>strong</td><td>18</td><td>11</td><td>7</td><td>0</td><td>0</td><td>4.0</td><td>0.61</td><td>-0.39</td><td>1.0</td><td>3.33</td><td>3.5</td><td>4</td></tr><tr><td>17</td><td>strong</td><td>18</td><td>13</td><td>5</td><td>0</td><td>0</td><td>4.0</td><td>0.72</td><td>-0.28</td><td>1.0</td><td>3.5</td><td>3.67</td><td>4</td></tr><tr><td>18</td><td>adequate</td><td>18</td><td>6</td><td>2</td><td>10</td><td>0</td><td>2.0</td><td>0.11</td><td>-0.22</td><td>0.5</td><td>2.17</td><td>2.17</td><td>4</td></tr><tr><td>19</td><td>strong</td><td>18</td><td>16</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.89</td><td>-0.11</td><td>0.94</td><td>3.67</td><td>4</td><td>4</td></tr><tr><td>20</td><td>adequate</td><td>18</td><td>6</td><td>11</td><td>1</td><td>0</td><td>3.0</td><td>0.61</td><td>0.28</td><td>0.94</td><td>3</td><td>2.83</td><td>4</td></tr><tr><td>21</td><td>strong</td><td>18</td><td>14</td><td>4</td><td>0</td><td>0</td><td>4.0</td><td>0.78</td><td>-0.22</td><td>1.0</td><td>4</td><td>3.67</td><td>3.67</td></tr><tr><td>22</td><td>adequate</td><td>18</td><td>4</td><td>14</td><td>0</td><td>0</td><td>3.0</td><td>0.78</td><td>0.22</td><td>1.0</td><td>3</td><td>3</td><td>3.67</td></tr><tr><td>23</td><td>strong</td><td>18</td><td>15</td><td>3</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>1.0</td><td>3.83</td><td>3.83</td><td>3.83</td></tr><tr><td>24</td><td>strong</td><td>18</td><td>15</td><td>3</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>1.0</td><td>3.83</td><td>4</td><td>3.67</td></tr><tr><td>25</td><td>adequate</td><td>18</td><td>13</td><td>5</td><td>0</td><td>0</td><td>4.0</td><td>0.28</td><td>0.72</td><td>1.0</td><td>3.17</td><td>4</td><td>4</td></tr><tr><td>26</td><td>adequate</td><td>18</td><td>5</td><td>10</td><td>3</td><td>0</td><td>3.0</td><td>0.56</td><td>0.11</td><td>0.78</td><td>2.5</td><td>3.17</td><td>3.67</td></tr><tr><td>27</td><td>strong</td><td>18</td><td>12</td><td>6</td><td>0</td><td>0</td><td>4.0</td><td>0.67</td><td>-0.33</td><td>1.0</td><td>3.83</td><td>3.5</td><td>3.67</td></tr><tr><td>28</td><td>adequate</td><td>18</td><td>5</td><td>13</td><td>0</td><td>0</td><td>3.0</td><td>0.72</td><td>0.28</td><td>0.78</td><td>3</td><td>3.17</td><td>3.67</td></tr><tr><td>29</td><td>strong</td><td>18</td><td>11</td><td>7</td><td>0</td><td>0</td><td>4.0</td><td>0.61</td><td>-0.39</td><td>0.94</td><td>3.67</td><td>3.5</td><td>3.67</td></tr><tr><td>30</td><td>strong</td><td>18</td><td>11</td><td>7</td><td>0</td><td>0</td><td>4.0</td><td>0.61</td><td>-0.39</td><td>1.0</td><td>3.83</td><td>3.67</td><td>3.33</td></tr><tr><td>31</td><td>adequate</td><td>18</td><td>4</td><td>14</td><td>0</td><td>0</td><td>3.0</td><td>0.78</td><td>0.22</td><td>0.67</td><td>3</td><td>3.33</td><td>3.33</td></tr><tr><td>32</td><td>strong</td><td>18</td><td>15</td><td>3</td><td>0</td><td>0</td><td>4.0</td><td>0.83</td><td>-0.17</td><td>0.61</td><td>3.83</td><td>4</td><td>3.67</td></tr><tr><td>33</td><td>strong</td><td>18</td><td>18</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>0.67</td><td>4</td><td>4</td><td>4</td></tr><tr><td>34</td><td>strong</td><td>18</td><td>9</td><td>9</td><td>0</td><td>0</td><td>3.5</td><td>0.5</td><td>-0.5</td><td>0.56</td><td>3.33</td><td>3.5</td><td>3.67</td></tr><tr><td>35</td><td>adequate</td><td>18</td><td>6</td><td>12</td><td>0</td><td>0</td><td>3.0</td><td>0.67</td><td>0.33</td><td>0.94</td><td>3</td><td>3.17</td><td>3.83</td></tr><tr><td>36</td><td>adequate</td><td>18</td><td>6</td><td>12</td><td>0</td><td>0</td><td>3.0</td><td>0.67</td><td>0.33</td><td>0.83</td><td>3</td><td>3.5</td><td>3.5</td></tr><tr><td>37</td><td>adequate</td><td>18</td><td>3</td><td>11</td><td>4</td><td>0</td><td>3.0</td><td>0.61</td><td>-0.06</td><td>0.83</td><td>2.33</td><td>3</td><td>3.5</td></tr><tr><td>38</td><td>strong</td><td>18</td><td>13</td><td>5</td><td>0</td><td>0</td><td>4.0</td><td>0.72</td><td>-0.28</td><td>0.94</td><td>3.83</td><td>3.5</td><td>3.83</td></tr><tr><td>39</td><td>strong</td><td>18</td><td>16</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.89</td><td>-0.11</td><td>1.0</td><td>4</td><td>3.67</td><td>4</td></tr><tr><td>40</td><td>strong</td><td>18</td><td>18</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td><td>4</td><td>4</td><td>4</td></tr><tr><td>41</td><td>strong</td><td>18</td><td>18</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td><td>4</td><td>4</td><td>4</td></tr><tr><td>42</td><td>strong</td><td>18</td><td>16</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.89</td><td>-0.11</td><td>0.83</td><td>3.83</td><td>4</td><td>3.83</td></tr><tr><td>43</td><td>strong</td><td>18</td><td>16</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.89</td><td>-0.11</td><td>1.0</td><td>3.67</td><td>4</td><td>4</td></tr><tr><td>44</td><td>strong</td><td>18</td><td>16</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.89</td><td>-0.11</td><td>0.94</td><td>4</td><td>3.67</td><td>4</td></tr><tr><td>45</td><td>strong</td><td>18</td><td>16</td><td>2</td><td>0</td><td>0</td><td>4.0</td><td>0.89</td><td>-0.11</td><td>0.78</td><td>4</td><td>3.67</td><td>4</td></tr><tr><td>46</td><td>strong</td><td>18</td><td>13</td><td>5</td><td>0</td><td>0</td><td>4.0</td><td>0.72</td><td>-0.28</td><td>0.78</td><td>3.5</td><td>3.67</td><td>4</td></tr><tr><td>47</td><td>strong</td><td>18</td><td>14</td><td>4</td><td>0</td><td>0</td><td>4.0</td><td>0.78</td><td>-0.22</td><td>0.83</td><td>3.5</td><td>3.83</td><td>4</td></tr><tr><td>48</td><td>strong</td><td>18</td><td>18</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>1.0</td><td>4</td><td>4</td><td>4</td></tr><tr><td>49</td><td>strong</td><td>18</td><td>17</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>0.94</td><td>-0.06</td><td>1.0</td><td>4</td><td>3.83</td><td>4</td></tr><tr><td>50</td><td>strong</td><td>18</td><td>18</td><td>0</td><td>0</td><td>0</td><td>4.0</td><td>1.0</td><td>0</td><td>0.89</td><td>4</td><td>4</td><td>4</td></tr></tbody></table>
+<p><img src="/documents/challenge_review/phase3/fig_ratings.svg" alt="Stacked bars showing, for each of the fifty questions, the share of the eighteen phase 3 referee runs that rated it weak, partial, adequate, or strong, with the site’s rating beside each bar" /></p>
+<p><em>Figure 1. Share of the eighteen phase 3 runs giving each rating to each question, with the site’s rating at the right.</em></p>
+<ul>
+<li><strong>Agreement.</strong> The panel gave the site’s rating in 75 percent of the 900 ratings (73 percent in phase 1). Its mean score was 0.12 points below the site’s (0.20 below in phase 1).</li>
+<li><strong>Questions where the median differs.</strong> In phase 1 the panel’s median was below the site’s rating on twelve questions. In phase 3 it is below on one, question 18, where it is partial against the site’s adequate. On questions 7 and 34, which the site rates strong, the runs split nine and nine between strong and adequate. On question 25 the median is strong against the site’s adequate.</li>
+<li><strong>Models.</strong> Opus rated lowest (mean difference from the site −0.25), then GLM (−0.15), and Nemotron rated slightly above the site (+0.04). The disagreement on question 18 is between models: all six Nemotron runs rated it strong, and ten of the twelve Opus and GLM runs rated it partial.</li>
+<li><strong>Stances.</strong> The believing referees rated lowest (−0.27), the neutral ones next (−0.11), and the skeptical ones about level with the site (+0.01), the same order as in phase 1.</li>
+<li><strong>Sources of variation.</strong> Pooled over the questions, the referee model accounts for 34 percent of the variance of the scores, the stance for 17 percent, their interaction for 18 percent, and the difference between the two runs of the same prompt for 32 percent (<a href="/a_careful_examination/documents/challenge_review/phase3/variance.csv"><code>variance.csv</code></a>).</li>
+<li><strong>Huston’s criteria.</strong> In 89 percent of ratings the referee judged that the answer met all four criteria (83 percent in phase 1). In the general assessment that closes each run, 84 percent of runs judged the answers comprehensive and 85 percent judged them consistent with one another. The rest said “partly,” and none said no.</li>
+</ul>
+<h3 id="triage-of-the-phase-3-flags">Triage of the phase 3 flags</h3>
+<p>The runs raised 3,760 flags: factual concerns, overstatements, understatements, charges of bias, other suggestions, and suggestions of what would make an answer strong. They are published unedited in <a href="/a_careful_examination/documents/challenge_review/phase3/flags.csv"><code>flags.csv</code></a>, with the <a href="/a_careful_examination/documents/challenge_review/phase3/stats.json">statistics</a>. The flags of each kind were grouped into distinct findings, and each finding was checked against its source and against the answer as it then stood. Table 1 counts the verdicts.</p>
+<!-- BEGIN table:triage -->
+<table><thead><tr><th>Kind of flag</th><th>Flags</th><th>Findings</th><th>Confirmed in whole or in part</th><th>Already addressed</th><th>Not adopted</th><th>Rejected</th><th>Not verified</th><th>Deferred</th><th>No bias found</th></tr></thead><tbody>
+<tr><td>Factual concerns</td><td>644</td><td>330</td><td>248</td><td>0</td><td>3</td><td>75</td><td>4</td><td>0</td><td>0</td></tr>
+<tr><td>Overstatements</td><td>745</td><td>286</td><td>218</td><td>34</td><td>0</td><td>29</td><td>3</td><td>2</td><td>0</td></tr>
+<tr><td>Understatements</td><td>755</td><td>281</td><td>113</td><td>87</td><td>40</td><td>9</td><td>30</td><td>2</td><td>0</td></tr>
+<tr><td>Charges of bias</td><td>616</td><td>210</td><td>68</td><td>79</td><td>44</td><td>11</td><td>1</td><td>0</td><td>7</td></tr>
+<tr><td>Other suggestions</td><td>673</td><td>125</td><td>44</td><td>56</td><td>10</td><td>14</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>What would make an answer strong</td><td>327</td><td>50</td><td>7</td><td>28</td><td>11</td><td>0</td><td>0</td><td>4</td><td>0</td></tr>
+<tr><td><strong>All</strong></td><td><strong>3760</strong></td><td><strong>1282</strong></td><td><strong>698</strong></td><td><strong>284</strong></td><td><strong>108</strong></td><td><strong>138</strong></td><td><strong>38</strong></td><td><strong>9</strong></td><td><strong>7</strong></td></tr>
+</tbody></table>
+<!-- END table:triage -->
+<p><em>Table 1. Phase 3 flags by kind, the distinct findings they were grouped into, and the verdict on each finding. “Already addressed” means resolved by an earlier correction, by the rechecks of question 18, or already made in the answer. Every verdict, with the source checked and the change made, is in <a href="/a_careful_examination/documents/challenge_review/phase3/triage.csv"><code>triage.csv</code></a> (factual concerns), <a href="/a_careful_examination/documents/challenge_review/phase3/triage_overstated.csv"><code>triage_overstated.csv</code></a>, <a href="/a_careful_examination/documents/challenge_review/phase3/triage_understated.csv"><code>triage_understated.csv</code></a>, <a href="/a_careful_examination/documents/challenge_review/phase3/triage_bias.csv"><code>triage_bias.csv</code></a>, <a href="/a_careful_examination/documents/challenge_review/phase3/triage_other.csv"><code>triage_other.csv</code></a>, and <a href="/a_careful_examination/documents/challenge_review/phase3/triage_path_to_strong.csv"><code>triage_path_to_strong.csv</code></a>.</em></p>
+<ul>
+<li><strong>Factual concerns.</strong> The confirmed findings were corrected in the answers.</li>
+<li><strong>Overstatements and understatements.</strong> Confirmed overstatements were narrowed. Confirmed understatements, points the referees judged an answer could make more strongly, were added to the answers. Understatements that could not be verified were left out.</li>
+<li><strong>Bias.</strong> Of the 616 charges of bias, 164 begin by reporting none, most often none beyond the answer’s stated position. The confirmed charges were met most often by stating a believing argument the answer had left out or by rewording a loaded phrase. Several of the rejected charges objected to citing Reddit comments, which the site’s source policy allows with attribution.</li>
+<li><strong>Other suggestions and paths to strong.</strong> The confirmed suggestions most often asked the answers to answer Huston’s parts A to D under their own labels. One deferred suggestion asks whether the author has taken the test of question 50, and four deferred paths to strong call for measurements not yet made.</li>
+</ul>
+<h3 id="rechecks-of-question-18">Rechecks of question 18</h3>
+<p>Question 18 was the one answer whose phase 3 median fell below the site’s rating, so it was revised from the referees’ reports and measured again in recheck rounds, each with its own frozen prompts in a folder of its own (<code>recheck1</code> to <code>recheck6</code>; the <a href="/a_careful_examination/documents/challenge_review/protocol.md">protocol</a> lists what changed before each). A round reran the batch that holds question 18 (questions 16 to 20) six times: three stances, twice each. The first five rounds used Opus 5.5 only, because the free Nemotron 3 Ultra service failed every request on 25 December with a provider error, and GLM’s free service had needed two days for phase 3. The sixth added NVIDIA Nemotron 3.5 Super VL, a different and smaller free model whose ratings are not comparable with the phase 3 Nemotron ratings. Opus was the strictest of the three models in phase 3, so a round measures the answer against its strictest referee and not against the full panel.</p>
+<!-- BEGIN table:recheck_q18 -->
+<table><thead><tr><th>Round</th><th>Partial</th><th>Adequate</th><th>Opus mean</th><th>Opus median</th></tr></thead><tbody>
+<tr><td>Phase 3 (Opus runs only)</td><td>5</td><td>1</td><td>2.17</td><td>partial</td></tr>
+<tr><td><code>recheck1</code></td><td>3</td><td>3</td><td>2.50</td><td>between</td></tr>
+<tr><td><code>recheck2</code></td><td>2</td><td>4</td><td>2.67</td><td>adequate</td></tr>
+<tr><td><code>recheck3</code></td><td>2</td><td>4</td><td>2.67</td><td>adequate</td></tr>
+<tr><td><code>recheck4</code></td><td>4</td><td>2</td><td>2.33</td><td>partial</td></tr>
+<tr><td><code>recheck5</code></td><td>3</td><td>3</td><td>2.50</td><td>between</td></tr>
+<tr><td><code>recheck6</code> (12 runs)</td><td>3</td><td>9</td><td>2.75</td><td>adequate</td></tr>
+</tbody></table>
+<!-- END table:recheck_q18 -->
+<p><em>Table 2. Opus 5.5 ratings of question 18 (adequate = 3, partial = 2) in phase 3 and in each recheck round. The site rated it adequate until after <code>recheck5</code>, partial during <code>recheck6</code>, and adequate again after it; the referees do not see the site’s ratings. <code>recheck6</code> has twelve Opus runs because two more repeats of each stance were added to it. Each round’s <code>results.csv</code> holds the full tables.</em></p>
+<p>The first revision, which added the evidence on <a href="/a_careful_examination/how-could-joseph-smith-created-plates/">how the plates could have been made</a>, raised the Opus mean from 2.17 to 2.50, and the median reached adequate in the second and third rounds. The later revisions, which narrowed claims the referees found stronger than their evidence, left the mean between 2.33 and 2.67. Every run in the later rounds judged that part B, which asks who made the plates, when, and where they went, cannot be rated above adequate on existing evidence, because no document records any of these on either account. The partial ratings came mostly from the believing referees, whose remaining objection is that the answer shows a blank stack of plates to have been within the household’s skills and tools but cannot estimate the labor of engraving it. The other four questions in the batch kept their ratings in every round. After <code>recheck5</code>, two sentences of the answer were corrected for consistency with its own caveats, and the site’s rating of question 18 was lowered from adequate to partial: across the five rounds Opus rated it partial in 14 of 30 runs and below adequate in its median in three rounds of five, and the gap it named in part B is one that no revision of the wording can close.</p>
+<p>The sixth round, <code>recheck6</code>, measured that final wording, first with the usual two repeats of each stance and then with two more, so that each model has twelve runs. Opus rated question 18 partial three times and adequate nine times (mean 2.75, median adequate); three of the four Opus runs with the believing stance gave partial. Nemotron 3.5 Super VL rated it partial once, adequate ten times, and strong once (mean 3.00). On the final wording the 24 runs therefore give a median of adequate, one level above the site’s lowered rating, and Opus’s share of adequate ratings (9 of 12) is higher than in any earlier round. After this round the site’s author restored the rating of adequate, the median of the 24 runs on the final wording.</p>
+<h3 id="recheck-of-all-fifty-answers">Recheck of all fifty answers</h3>
+<p>After the revisions of 28 December 2026 (the strongest-reply audit, which changed questions 7 and 34, and the theology catalogue, which changed questions 3 and 44), every answer had changed since the phase 3 packets, so a seventh round, <code>recheck7</code>, reran all ten batches with the phase 3 prompts: three stances, twice each, on Opus 5.5 and NVIDIA Nemotron 3.5 Super VL, 120 runs in all, 12 for each answer.</p>
+<!-- BEGIN table:recheck7 -->
+<table><thead><tr><th>Question</th><th>Site</th><th>Phase 3 median</th><th>Recheck7 median</th><th>Opus 5.5</th><th>Nemotron 3.5 Super VL</th><th>Runs</th></tr></thead><tbody>
+<tr><td>2</td><td>strong</td><td>strong</td><td>adequate</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>4</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>6</td><td>strong</td><td>strong</td><td>adequate</td><td>between</td><td>adequate</td><td>12</td></tr>
+<tr><td>7</td><td>strong</td><td>between</td><td>adequate</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>10</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>11</td><td>strong</td><td>strong</td><td>adequate</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>12</td><td>strong</td><td>strong</td><td>adequate</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>13</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>14</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>16</td><td>strong</td><td>strong</td><td>adequate</td><td>adequate</td><td>adequate</td><td>12</td></tr>
+<tr><td>17</td><td>strong</td><td>strong</td><td>adequate</td><td>adequate</td><td>adequate</td><td>12</td></tr>
+<tr><td>18</td><td>adequate</td><td>partial</td><td>adequate</td><td>partial</td><td>adequate</td><td>12</td></tr>
+<tr><td>19</td><td>strong</td><td>strong</td><td>adequate</td><td>adequate</td><td>adequate</td><td>12</td></tr>
+<tr><td>21</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>23</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>24</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>25</td><td>adequate</td><td>strong</td><td>adequate</td><td>adequate</td><td>adequate</td><td>12</td></tr>
+<tr><td>27</td><td>strong</td><td>strong</td><td>adequate</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>29</td><td>strong</td><td>strong</td><td>adequate</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>30</td><td>strong</td><td>strong</td><td>adequate</td><td>between</td><td>adequate</td><td>12</td></tr>
+<tr><td>32</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>34</td><td>strong</td><td>between</td><td>adequate</td><td>adequate</td><td>adequate</td><td>12</td></tr>
+<tr><td>37</td><td>adequate</td><td>adequate</td><td>partial</td><td>partial</td><td>adequate</td><td>12</td></tr>
+<tr><td>38</td><td>strong</td><td>strong</td><td>between</td><td>between</td><td>between</td><td>12</td></tr>
+<tr><td>46</td><td>strong</td><td>strong</td><td>adequate</td><td>between</td><td>adequate</td><td>12</td></tr>
+<tr><td>48</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>49</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>50</td><td>strong</td><td>strong</td><td>adequate</td><td>partial</td><td>adequate</td><td>12</td></tr>
+</tbody></table>
+<!-- END table:recheck7 -->
+<p><em>Table 3. The answers whose pooled median in <code>recheck7</code> differs from the site’s rating or from the phase 3 median (strong = 4, adequate = 3, partial = 2; “between” is a median halfway between two levels). The model columns give each model’s median over its six runs.</em></p>
+<p>Pooled, the round’s median equals the site’s rating for 24 answers and falls below it for 26, and it is lower than the phase 3 median for 27. That comparison mixes two panels. Nemotron 3.5 Super VL, which replaced the phase 3 Nemotron and GLM, rated 80% of its answers adequate and almost none strong, so it pulls every strong answer’s pooled median down by itself. The comparison that holds the referee fixed is Opus against its own phase 3 ratings: its median is unchanged for 35 answers, higher for 7 (questions 2, 3, 7, 11, 12, 14, and 47, including two of the four answers revised in this round), and lower for 8 (questions 6, 17, 19, 26, 30, 35, 38, and 50), and its mean rating over all answers is 3.56 against 3.55 in phase 3. Question 50 is a placeholder awaiting the author’s answer, so its lower rating is expected. The other seven answers whose Opus median fell are candidates for revision under the rule above.</p>
+<h3 id="recheck-of-the-seven-revised-answers">Recheck of the seven revised answers</h3>
+<p>The seven answers whose Opus median fell in <code>recheck7</code> (questions 6, 17, 19, 26, 30, 35, and 38) were revised from that round’s flags: claims the referees found unsupported were corrected or sourced, conjectures were labelled as such, and the strongest believing replies they named were added with answers. An eighth round, <code>recheck8</code>, then reran the five batches that hold them (batches 2, 4, 6, 7, and 8, questions 6 to 10, 16 to 20, and 26 to 40) with the same prompts, models, and repeats as <code>recheck7</code>: 60 runs, 12 for each of 25 answers.</p>
+<!-- BEGIN table:recheck8 -->
+<table><thead><tr><th>Question</th><th>Site</th><th>Phase 3 median</th><th>Recheck8 median</th><th>Opus 5.5</th><th>Nemotron 3.5 Super VL</th><th>Runs</th></tr></thead><tbody>
+<tr><td>7</td><td>strong</td><td>between</td><td>adequate</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>10</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>16</td><td>strong</td><td>strong</td><td>adequate</td><td>adequate</td><td>adequate</td><td>12</td></tr>
+<tr><td>17</td><td>strong</td><td>strong</td><td>adequate</td><td>adequate</td><td>adequate</td><td>12</td></tr>
+<tr><td>18</td><td>adequate</td><td>partial</td><td>between</td><td>partial</td><td>adequate</td><td>12</td></tr>
+<tr><td>19</td><td>strong</td><td>strong</td><td>adequate</td><td>adequate</td><td>adequate</td><td>12</td></tr>
+<tr><td>27</td><td>strong</td><td>strong</td><td>adequate</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>29</td><td>strong</td><td>strong</td><td>adequate</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>30</td><td>strong</td><td>strong</td><td>adequate</td><td>adequate</td><td>adequate</td><td>12</td></tr>
+<tr><td>32</td><td>strong</td><td>strong</td><td>adequate</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>34</td><td>strong</td><td>between</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+<tr><td>37</td><td>adequate</td><td>adequate</td><td>partial</td><td>partial</td><td>partial</td><td>12</td></tr>
+<tr><td>38</td><td>strong</td><td>strong</td><td>adequate</td><td>adequate</td><td>adequate</td><td>12</td></tr>
+<tr><td>39</td><td>strong</td><td>strong</td><td>between</td><td>strong</td><td>adequate</td><td>12</td></tr>
+</tbody></table>
+<!-- END table:recheck8 -->
+<p><em>Table 4. The answers whose pooled median in <code>recheck8</code> differs from the site’s rating or from the phase 3 median, on the scale of Table 3.</em></p>
+<p>The revisions did not raise Opus’s ratings. Against its own <code>recheck7</code> ratings, Opus’s median rose for questions 6 and 35, both revised, and 34, which was not; it fell for questions 30 and 38, both revised; and it was unchanged for the other 20. Summed over Opus’s six runs of each answer (strong = 4, adequate = 3, partial = 2), the seven revised answers changed by +2 (question 6), −1 (17), 0 (19), −1 (26), −3 (30), +1 (35), and −3 (38). The 18 answers in the same batches that were not revised changed by between −2 and +3, and 6 of them changed at all, so every change in the revised answers lies within the variation between two rounds of the same text. Opus’s mean over the 25 answers was 3.34 in <code>recheck7</code> and 3.30 in <code>recheck8</code>, against 3.43 in phase 3.</p>
+<p>The referees’ reasons for withholding “strong” from questions 30 and 38 point to the evidence, not to the wording. For question 30 they judged that the route’s one specific element, the eastward turn at Nahom, belongs to question 35 and caps question 30 at adequate until that is weighed. For question 38 they asked for two measurements the answer says have not been made: how often the if-and construction occurs in Smith’s other dictated texts or in English of the period, and how often Biblical Hebrew conditionals take <em>and</em> before the result clause. After this round both ratings were lowered to adequate. Question 30’s rating now follows question 35’s, and question 38’s follows the answer’s own conclusion that the evidence on the cases with no King James model does not clearly favor either origin; the frozen site ratings of <code>recheck8</code> keep the earlier ratings.</p>
+<h2 id="4-conclusions">4. Conclusions</h2>
+<ul>
+<li><strong>Agreement.</strong> On the revised answers the panel’s median equalled the site’s rating on 46 of the fifty questions. Where the panel and the site differ, the panel more often rates lower: its mean score was 0.20 points below the site’s in phase 1 and 0.12 below in phase 3.</li>
+<li><strong>Sources of disagreement.</strong> The referee model mattered about twice as much as the stance, and the same prompt given twice to the same model often received different ratings. A single run’s rating of a single question is therefore a noisy measurement, and the disagreement on question 18 is mainly between models.</li>
+<li><strong>Question 18.</strong> The differences among the recheck rounds are within the variation between repeats of the same prompt, so the rounds do not show that any one of the later revisions moved the rating. They cannot separate a small improvement in the final wording from that variation, and over all six rounds Opus’s median was below adequate as often as at adequate. The restored rating of adequate rests on the larger sample of runs on the final wording, not on a shown effect of the last revisions.</li>
+<li><strong>Huston’s criteria.</strong> In 89 percent of phase 3 ratings the referee judged that the answer met all four of Huston’s criteria. That judgment is reported apart from the rating, so Huston’s standard can be read without the site’s scale.</li>
+</ul>
+<h2 id="5-notes">5. Notes</h2>
+<h3 id="choices-that-fix-a-result">Choices that fix a result</h3>
+<ul>
+<li>Scores are weak 1, partial 2, adequate 3, strong 4, and a median halfway between two levels is reported as “between”.</li>
+<li>A run judges that an answer meets Huston’s criteria only when it says yes to all four parts of the test.</li>
+<li>Each round is compared with the site’s ratings as they stood when it ran, frozen in its <code>site_ratings.csv</code>, so that later revisions of the ratings do not change what a round is compared with.</li>
+<li><code>summarize.py</code> maps each hand-written triage verdict to one class of Table 1 (<code>VERDICT_CLASSES</code>), and counts a bias flag as reporting none when its text begins with “none”.</li>
+</ul>
+<h3 id="confounds-and-controls">Confounds and controls</h3>
+<ul>
+<li>The answers were drafted by a model from the same vendor as one of the referees. The referees were not told this, but a shared style could make Opus more favorable to the answers. In phase 1 Opus was the stricter of the two main referees, and in phase 3 it was the strictest of the three.</li>
+<li>Phase 3 measures answers that were revised in response to phase 1. Its agreement with the site’s ratings is therefore not an independent test of the original answers; phase 1 is published so the two can be compared.</li>
+</ul>
+<p>Phase 3 measured the answers as frozen on 22 December 2026. The following changes were made after the freeze, and phase 3 does not measure them. All but the last were made while phase 3 was running, before its results were examined:</p>
+<ul>
+<li>new falsifiers for questions 1 and 29, and a reply in question 29 to Emma Smith’s account of Joseph asking whether Jerusalem had walls;</li>
+<li>the believing arguments in every answer synthesized and set out as pairs of argument and reply;</li>
+<li>a new page of <a href="/a_careful_examination/new-bom-challenge/deception/">instances of arguable deception</a> in Smith’s record, linked from eleven answers;</li>
+<li>on the <a href="/a_careful_examination/new-bom-challenge/model/">model</a> page, references to that record in the descriptions of positions P2 and P3;</li>
+<li>after phase 3 ended, the corrections from the triage of its factual flags, in all fifty answers, their short answers, the model and witnesses pages, and three supporting pages. One of them corrected a measurement: the list of biblical names behind the <a href="/a_careful_examination/base-rates-for-book-of-mormon-name-coincidences/">base rates for name coincidences</a> had missed the names the King James Bible prints only in capitals (Jehovah, Jah), so one of Oahspe’s long invented names, Jehovih, is one letter from a biblical name, not none.</li>
+<li>after phase 3 ended, the narrowing of overstated wording from the triage of its overstatement flags, in all fifty answers and many of their short answers.</li>
+</ul>
+<h3 id="negative-results-and-corrections">Negative results and corrections</h3>
+<ul>
+<li>Until 27 December 2026 the page said that “about 150” of the 616 charges of bias reported none beyond the answer’s stated position. That was an estimate made during triage. The count by the rule above is 164.</li>
+</ul>
+<h3 id="what-this-design-cannot-establish">What this design cannot establish</h3>
+<ul>
+<li>The referees are language models. They can share blind spots, they may recognize well-known arguments about the Book of Mormon, and their ratings reflect their training as much as the answers. Using models from two or three vendors and three stances limits, but does not remove, this source of error.</li>
+<li>The site’s rating scale is the site’s own, and the referees were asked to apply it. Huston’s criteria are reported separately so that his standard can be read without the site’s scale.</li>
+<li>The same prompt given twice to the same model often received different ratings: the difference between repeats is about a third of the variance of the scores. A single run’s rating of a single question is therefore a noisy measurement, and the tables report the eighteen runs per question together.</li>
+<li>The fact-checker reads web pages through a tool that summarizes them with a smaller model, so a quotation it reports may come from that summary. Every correction was checked against the source before it was made.</li>
+</ul>
+<h3 id="amendments">Amendments</h3>
+<ul>
+<li>27 December 2026: the page was restructured under the site’s analysis standard. The long paragraph of triage counts became Table 1, written by the new <code>summarize.py</code>, and the question 18 table is now written by the same script. Rerunning <code>aggregate.py</code> on the earlier rounds reproduced every value; their <code>results.csv</code> files gained an empty column for the model added in <code>recheck6</code>.</li>
+</ul>
+<h2 id="6-reproducing">6. Reproducing</h2>
+<blockquote>
+<p><strong>Verified</strong> 2026-12-27 · recomputed from the recorded replies; the model runs are not repeated · 5 s</p>
+</blockquote>
+<pre><code data-lang="bash">bash analysis/challenge_review/all.sh
+</code></pre>
+<p><code>all.sh</code> runs <code>aggregate.py</code> for every round and then <code>summarize.py</code>, with <code>uv run</code> in the analysis’s own environment (<code>analysis/challenge_review/pyproject.toml</code> and <code>uv.lock</code>), and copies the generated tables into this page. It recomputes every table, figure, and statistic from the recorded replies. The referee runs themselves are the step that calls language models; each round’s folder records their prompts’ hashes, and the figures of the phase 1 round and of each recheck round are published beside its results (<a href="/a_careful_examination/documents/challenge_review/phase1/fig_ratings.svg">phase 1</a>, <a href="/a_careful_examination/documents/challenge_review/recheck1/fig_ratings.svg"><code>recheck1</code></a>, <a href="/a_careful_examination/documents/challenge_review/recheck2/fig_ratings.svg"><code>recheck2</code></a>, <a href="/a_careful_examination/documents/challenge_review/recheck3/fig_ratings.svg"><code>recheck3</code></a>, <a href="/a_careful_examination/documents/challenge_review/recheck4/fig_ratings.svg"><code>recheck4</code></a>, <a href="/a_careful_examination/documents/challenge_review/recheck5/fig_ratings.svg"><code>recheck5</code></a>, <a href="/a_careful_examination/documents/challenge_review/recheck6/fig_ratings.svg"><code>recheck6</code></a>, <a href="/a_careful_examination/documents/challenge_review/recheck7/fig_ratings.svg"><code>recheck7</code></a>, <a href="/a_careful_examination/documents/challenge_review/recheck8/fig_ratings.svg"><code>recheck8</code></a>).</p>
+<p>The review costs nothing to rerun. Every prompt is published, with its SHA-256 in <a href="/a_careful_examination/documents/challenge_review/phase3/prompts.sha256"><code>phase3/prompts.sha256</code></a>. To rerun one batch without code, open a new chat in any model with memory, custom instructions, and web search turned off, paste one prompt as the only message, and save the reply. The script <code>check.py</code> in the <a rel="external" href="https://github.com/faenrandir/a_careful_examination/tree/main/analysis/challenge_review">code folder</a> validates a reply, and <code>aggregate.py</code> computes the tables from a folder of replies. The protocol gives the exact command used for each model.</p>
+<p>The site’s author offers to run the protocol again with prompts, stances, models, or criteria that Jamie Huston chooses, and to publish the results whatever they are.</p>
+<table><thead><tr><th>File</th><th>Contents</th></tr></thead><tbody>
+<tr><td><a href="/a_careful_examination/documents/challenge_review/protocol.md"><code>protocol.md</code></a></td><td>The protocol, fixed before any run, with its deviations and the phase 3 freeze</td></tr>
+<tr><td><a rel="external" href="https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/challenge_review/phase1"><code>phase1/</code></a></td><td>Phase 1 packets, replies, run log, results, flags, triage, and decisions</td></tr>
+<tr><td><a rel="external" href="https://github.com/faenrandir/a_careful_examination/tree/main/static/documents/challenge_review/phase3"><code>phase3/</code></a></td><td>Phase 3 replies, run log, results, flags, the variance split, and the triage of the factual flags</td></tr>
+<tr><td><a rel="external" href="https://github.com/faenrandir/a_careful_examination/tree/main/analysis/challenge_review"><code>analysis/challenge_review/</code></a></td><td>The scripts that build the prompts, run the referees, check the replies, and compute the results</td></tr>
+</tbody></table>
+<p class="provenance" data-page="review">This page was drafted by an AI model (Claude, Anthropic) from the sources it cites, and last reviewed by bwv549 on 2026-12-26. The <a href="/a_careful_examination/new-bom-challenge/methods#use-of-an-ai-model">methods page</a> describes how the response was made.</p>
+
+  </div>
+</article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer h-card">
+    <data class="u-url" href="/a_careful_examination/"></data>
+    <div class="wrapper">
+      <div class="footer-col-wrapper">
+        <div class="footer-col footer-col-1">
+          <ul class="contact-list">
+            <li class="p-name">bwv549</li>
+            <li><a class="u-email" href="mailto:faenrandir@gmail.com">faenrandir@gmail.com</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-col-3">
+          <p>Resources, research, and thoughts related to the truth-claims, teachings, and culture of The Church of Jesus Christ of Latter-day Saints (aka the Mormon Church).</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function() {
+    'use strict';
+
+    // Load taxonomy index and render tag clouds on homepage
+    async function loadTaxonomyIndex() {
+      try {
+        const base = '/a_careful_examination';
+        const response = await fetch(base + '/taxonomy_index.json');
+        if (!response.ok) throw new Error('Failed to load taxonomy index');
+        const data = await response.json();
+        renderTagClouds(data);
+      } catch (err) {
+        console.error('Failed to load taxonomy index:', err);
+      }
+    }
+
+    function renderTagClouds(data) {
+      const base = '/a_careful_examination';
+      
+      // Render categories tag cloud
+      const categoriesCloud = document.getElementById('tag-cloud-categories');
+      if (categoriesCloud && data.categories) {
+        categoriesCloud.innerHTML = data.categories.map(term => 
+          '<a href="' + base + '/categories/' + term.slug + '/" class="tag-pill tag-category">' +
+          escapeHtml(term.name) + (term.count ? ' <span class="tag-count">(' + term.count + ')</span>' : '') +
+          '</a>'
+        ).join('');
+      }
+
+      // Render tags tag cloud
+      const tagsCloud = document.getElementById('tag-cloud-tags');
+      if (tagsCloud && data.tags) {
+        tagsCloud.innerHTML = data.tags.map(term => 
+          '<a href="' + base + '/tags/' + term.slug + '/" class="tag-pill tag-tag">' +
+          escapeHtml(term.name) + (term.count ? ' <span class="tag-count">(' + term.count + ')</span>' : '') +
+          '</a>'
+        ).join('');
+      }
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    // Load taxonomy for browse page
+    function loadBrowseTaxonomy() {
+      const categoriesList = document.getElementById('categories-list');
+      const tagsList = document.getElementById('tags-list');
+      if (!categoriesList && !tagsList) return;
+
+      const base = '/a_careful_examination';
+      fetch(base + '/taxonomy_index.json')
+        .then(response => response.json())
+        .then(data => {
+          if (data.categories) {
+            document.getElementById('categories-list').innerHTML = data.categories.map(term => 
+              '<li><a href="' + base + '/categories/' + term.slug + '/">' + escapeHtml(term.name) + ' (' + term.count + ')</a></li>'
+            ).join('');
+          }
+          if (data.tags) {
+            document.getElementById('tags-list').innerHTML = data.tags.map(term => 
+              '<li><a href="' + base + '/tags/' + term.slug + '/">' + escapeHtml(term.name) + ' (' + term.count + ')</a></li>'
+            ).join('');
+          }
+        })
+        .catch(err => {
+          console.error('Failed to load taxonomy index:', err);
+          document.getElementById('categories-list').innerHTML = '<li>Failed to load categories</li>';
+          document.getElementById('tags-list').innerHTML = '<li>Failed to load topics</li>';
+        });
+    }
+
+    // Fix absolute links that don't have the base_url prefix
+    function fixAbsoluteLinks() {
+      const base = '/a_careful_examination';
+      const links = document.querySelectorAll('a[href^="/"]');
+      links.forEach(link => {
+        const href = link.getAttribute('href');
+        if (href && href.startsWith('/') && !href.startsWith('/a_careful_examination/')) {
+          link.setAttribute('href', base + href);
+        }
+      });
+    }
+
+    // Initialize on DOM ready
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', () => {
+        loadTaxonomyIndex();
+        fixAbsoluteLinks();
+      });
+    } else {
+      loadTaxonomyIndex();
+      fixAbsoluteLinks();
+    }
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+{
+ "model": "sonnet",
+ "batch": 5,
+ "repeat": 2,
+ "date": "2026-12-29",
+ "prompt_sha256": "75ecbea1b91baf648af52c7e9a9b75c47ccc5f48f7074b5694b2b0d26c102dbd",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 23397,
+    "stop_reason": "end_turn",
+    "session_id": "db2776f5-586b-4def-82c2-194056800956",
+    "total_cost_usd": 0.034340899999999994,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 386,
+     "cache_read_input_tokens": 2929,
+     "output_tokens": 3250,
+     "output_tokens_details": {
+      "thinking_tokens": 2618
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 386,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 3250,
+       "cache_read_input_tokens": 2929,
+       "cache_creation_input_tokens": 386,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 386
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 3250,
+      "cacheReadInputTokens": 2929,
+      "cacheCreationInputTokens": 386,
+      "webSearchRequests": 0,
+      "costUSD": 0.034340899999999994,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2618,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 386,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "spirit-ceases-striving | 4 | no\nrevelation-withdrawn-from-wicked | 2 | partly\ngod-establishes-church | 2 | partly\nmelchizedek | 3 | no\nkingdom-before-riches | 5 | no\nindustry-labor | 5 | no\nreligious-liberty | 5 | no\nsacrament-unworthily | 4 | no\nunconditional-election-false | 3 | partly\ngrace-sufficient | 5 | no\ndoctrine-of-christ | 3 | partly\nguilt-torment-conscience | 4 | no\nbaptismal-words | 4 | no\nearth-moves-not-sun | 2 | no\nmissionary-duty | 5 | no\npride-riches | 5 | no\nlaws-given-by-lord | 3 | no\ngreater-light-greater-condemnation | 4 | no\ndevil-possession | 4 | no\njudged-out-of-books | 4 | no\nmen-know-good-evil | 4 | partly\nword-established-by-witnesses | 4 | no\nworship-not-formal | 5 | no\nangels-minister | 4 | partly\nsecret-combinations | 1 | yes\nequal-political-liberty | 5 | no\nquotation-isaiah-3 | 3 | no\nchrist-draws-all-to-judgment | 5 | no\nlord-directs-by-revelation | 4 | partly\nfaith-unveils | 1 | yes\nmore-scripture-than-bible | 1 | yes\nlove-neighbor | 5 | no\nwicked-reject-prophets | 4 | no\nworld-scorn-falling-away | 4 | partly\nplan-of-redemption | 4 | partly\ngod-hears-prayer | 5 | no\nhg-gift-to-seekers | 4 | no\nlamanite-curse-lifted | 1 | yes\njudgment-perfect-remembrance | 3 | partly\nhigh-priest | 2 | partly",
+    "ttft_ms": 20862,
+    "type": "result",
+    "duration_ms": 23514,
+    "uuid": "b015000b-806f-4547-8c6f-d46ced9b1955",
+    "ttft_stream_ms": 601,
+    "time_to_request_ms": 115,
+    "first_content_frame_ms": 601,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 24
+  }
+ ],
+ "session_id": "db2776f5-586b-4def-82c2-194056800956"
+}

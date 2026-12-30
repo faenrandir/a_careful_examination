@@ -10,13 +10,13 @@
   },
   "with_bible_parallel": 394,
   "a_on_bible": 212,
-  "with_other_parallel": 244,
+  "with_other_parallel": 245,
   "bible_parallels": 768,
   "graded": 428,
   "found_by_claims_check": 16,
-  "parallels": 1157,
-  "parallel_authors": 46,
-  "american_edition_parallels": 1140,
+  "parallels": 1159,
+  "parallel_authors": 48,
+  "american_edition_parallels": 1141,
   "claims": 337,
   "claims_by_verdict": {
     "no specific doctrine: the claim is general": 17,
@@ -36,10 +36,10 @@
   "partial_or_kind": 95,
   "partial_about_story": 43,
   "partial_about_doctrine": 52,
-  "corpus_texts": 51,
-  "corpus_words": 13942621,
-  "corpus_american": 43,
-  "searches": 1098,
+  "corpus_texts": 53,
+  "corpus_words": 14071871,
+  "corpus_american": 44,
+  "searches": 1105,
   "inventory_rows": {
     "A": 3078,
     "B": 3126
@@ -84,6 +84,76 @@
     }
   },
   "challenge_objections": 31,
+  "surprise": {
+    "rated": 428,
+    "cuts": {
+      "main": [
+        2.5,
+        3.5
+      ],
+      "strict": [
+        2.0,
+        3.0
+      ],
+      "loose": [
+        3.0,
+        4.0
+      ]
+    },
+    "ratings_per_doctrine": 4,
+    "by_label": {
+      "high": 34,
+      "moderate": 119,
+      "low": 263,
+      "none": 12
+    },
+    "by_cuts": {
+      "main": {
+        "high": 34,
+        "moderate": 119,
+        "low": 263,
+        "none": 12
+      },
+      "strict": {
+        "high": 26,
+        "moderate": 91,
+        "low": 299,
+        "none": 12
+      },
+      "loose": {
+        "high": 77,
+        "moderate": 179,
+        "low": 160,
+        "none": 12
+      }
+    },
+    "unfamiliar": 95,
+    "lds_yes": 53,
+    "high_ab": 34,
+    "agreement": {
+      "runs": 44,
+      "doctrines": 428,
+      "fully_rated": 428,
+      "alpha_all_runs": 0.817,
+      "alpha_between_models": 0.816,
+      "f_median_counts": {
+        "1.0": 43,
+        "1.5": 8,
+        "2.0": 26,
+        "2.5": 18,
+        "3.0": 58,
+        "3.5": 29,
+        "4.0": 103,
+        "4.5": 26,
+        "5.0": 117
+      },
+      "l_counts": {
+        "yes": 53,
+        "partly": 106,
+        "no": 269
+      }
+    }
+  },
   "audit_entries": 130,
   "audit_low": 70,
   "audit_random": 60,

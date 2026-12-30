@@ -1,0 +1,133 @@
+{
+ "model": "sonnet",
+ "batch": 7,
+ "repeat": 2,
+ "date": "2026-12-29",
+ "prompt_sha256": "76356ceedb23496a0601efc1a347e17bfe2dca8321060b145a4332646e189664",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 24508,
+    "stop_reason": "end_turn",
+    "session_id": "ab0382c4-ac3d-4bd4-b7af-e56794a5a193",
+    "total_cost_usd": 0.036636699999999994,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 386,
+     "cache_read_input_tokens": 2987,
+     "output_tokens": 3479,
+     "output_tokens_details": {
+      "thinking_tokens": 2821
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 386,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 3479,
+       "cache_read_input_tokens": 2987,
+       "cache_creation_input_tokens": 386,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 386
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 3479,
+      "cacheReadInputTokens": 2987,
+      "cacheCreationInputTokens": 386,
+      "webSearchRequests": 0,
+      "costUSD": 0.036636699999999994,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2821,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 386,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "repentance-required | 5 | no\nmary-mother-son-of-god | 5 | no\nwitness-after-trial | 3 | no\ncharity-bestowed-by-prayer | 3 | no\nchrist-suffers-pains-of-all | 3 | partly\ndevil-enemy-of-god | 5 | no\nchrists-seed | 2 | partly\nquotation-isaiah-5 | 3 | no\ngentiles-nursing-fathers | 3 | partly\nfaith-nature | 4 | partly\natonement-without-law | 4 | no\nspirit-in-form-of-man | 3 | partly\npatriarchal-blessing | 2 | partly\ngreat-spirit-is-god | 2 | partly\nolive-tree-allegory | 3 | partly\nquotation-malachi-3 | 4 | no\ntrust-not-flesh | 5 | no\nrecords-preserve-law-faith | 3 | partly\ngentiles-unrepentant-judged | 2 | partly\nlittle-children-saved | 4 | no\nslavery-forbidden | 5 | no\nwicked-spirits-outer-darkness | 3 | partly\nzion-enemies-destroyed | 3 | partly\ngodly-sorrow | 4 | no\nlatter-records-confirm-bible | 1 | yes\nland-of-liberty | 4 | partly\nsaved-by-grace | 5 | partly\nbelievers-saved | 5 | no\nno-little-sin | 4 | no\nsoul-immortal | 5 | no\ntwo-churches | 2 | partly\nmelchizedek-king-of-peace | 3 | partly\nserpent-beguiled-parents | 5 | no\nchrist-god-of-israel | 5 | no\nlaw-of-moses-kept | 4 | no\ndevil-fallen-angel | 5 | no\nhg-testifies-of-christ | 5 | no\ngod-cannot-lie | 5 | no\nlehi-seed-preserved | 1 | yes\nfalse-churches-for-gain | 4 | partly",
+    "ttft_ms": 21829,
+    "type": "result",
+    "duration_ms": 24618,
+    "uuid": "51b26949-8e68-45af-a791-b7525f67f3d0",
+    "ttft_stream_ms": 488,
+    "time_to_request_ms": 109,
+    "first_content_frame_ms": 489,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 25
+  }
+ ],
+ "session_id": "ab0382c4-ac3d-4bd4-b7af-e56794a5a193"
+}

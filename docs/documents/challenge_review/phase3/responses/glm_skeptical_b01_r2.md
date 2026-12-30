@@ -1,0 +1,77 @@
+### Q1
+rating: strong
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: (1) "Most historians who do not accept the book as ancient, including Dan Vogel, John Hamer, and William Davis, hold some version of this view" is stated more strongly than warranted. The sincere-composition view is a leading position among contemporary scholars, but the conscious-fraud reading (Brodie and her successors) remains influential; "most" may be right, but it should be sourced or hedged. Moderate confidence this is an overgeneralization. (2) Andrew Jackson Davis "dictated *The Principles of Nature* (1847)": dictation began in 1845 and the book was published in 1847; the phrasing implies a 1847 dictation (the answer to Q2 gets this right, 1845–1847). Minor. (3) The Canadian copyright revelation: the existence of an early-1830 revelation about selling a copyright in Kingston is well documented, and Cowdery and Page are plausibly among those named, but I cannot verify the specific persons from memory; if wrong it is a minor error. (4) "In 1827–1829 he had no following beyond his family and a few friends" is roughly right but could be challenged in light of the Whitmer household's involvement by 1829; the hedge "a few friends" probably covers it.
+overstated: "The book was the calling itself" is interpretation stated as fact, though it is careful interpretation of the documented 1832 history and JS–History. The "most historians" claim, as above.
+understated: The documented fact that the book did not pay — initial sales faltered and Harris ultimately lost the farm he mortgaged — is stronger evidence against profit as the motive than the answer's more even-handed treatment; the failed Canadian copyright venture could also have been used. Deferring some of this to Q10 is acceptable, but the evidence could be pressed further here.
+bias: Mild. The characterization "Huston's questions mostly assume that a naturalistic explanation must be a hoax" is slightly uncharitable to a question that opens conditionally ("If you think the Book of Mormon is a hoax"), though Huston's framing does largely treat the alternatives as cons, so the reading is defensible. The handling of profit is notably even-handed. No other bias beyond the stated position.
+path_to_strong: already strong
+other: The "strongest believing reply" section is fair and unusually honest in conceding that P1–P3 involve deception about the plates; but a stronger believing reply exists — that sincere belief explains Smith's persistence but not why a book of this nature was produced at all, which the answer only reaches indirectly. A sentence acknowledging that the belief-composition claim rests on comparative cases (Davis, Strang) rather than direct evidence of Smith's inner state would raise the answer's credibility.
+
+### Q2
+rating: strong
+confidence: 0.55
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: (1) The arithmetic checks out: roughly 270,000 words (a standard figure) over about 65 working days is about 4,150 words a day; at an assumed 15 words a minute, that is about 4.7 hours; "some four and a half hours" is fine. (2) "Its 1769 wording" (the Blayney revision of the KJV) is the standard critical claim about the book's Bible quotations and is defensible. (3) "Quotes Isaiah chapters written after Lehi is said to have left Jerusalem" states the majority critical dating of Second Isaiah as fact without noting that believing scholars reject the dating; it is a scholarly position, not a documentable error in the text. (4) The dead-king error ("king Benjamin" for Mosiah in the 1830 text) is correct and is a genuine textual fact. (5) The anachronism claim (horses, steel) is the mainstream position; believing contestation exists but the statement is accurate as far as it goes.
+overstated: Part B lists KJV errors, Isaiah dating, and anachronisms as "mistakes" without flagging that believing scholars contest each; in a unified answer that defers these to Questions 8, 25, and 33, a brief acknowledgment of contestation would have been fairer. "An author who believes he is writing scripture does not weigh the risk of exposure" is asserted without support, though it is plausible.
+understated: The 116 lost pages were dictated in 1828, so total dictation time exceeded the 65 days; the answer treats them only as "practice," which underplays both the workload and (for the model) the opportunity for rehearsal. The scribes' own accounts of the pace and manner of dictation (documented, even if late) could have been cited directly rather than deferred.
+bias: Mild one-sidedness in presenting contested items as plain "mistakes"; otherwise the answer is fair and, unusually, concedes that the question's expectation about errors is "borne out" rather than dodging it.
+path_to_strong: already strong
+other: The "strongest believing reply" section is the weakest part of this answer: it simply defers to other questions without stating the believing case (e.g., that sustained, high-quality dictation without notes or revision, including the earlier 116 pages, is what believers find miraculous). Within a fifty-question format deferral is defensible, but the section label promises more than it delivers.
+
+### Q3
+rating: strong
+confidence: 0.5
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: (1) Campbell's *Delusions* (1831) and the "decides all the great controversies" passage are real and the listed items match my recollection of the pamphlet, though I cannot verify the quotation word for word. (2) "A Quaker book published in Philadelphia in 1824" listing Protestant controversies: I cannot identify or verify this item; it rests on the author's own site essay. (3) Thomas Burnet on the postmortal spirit world: I cannot verify that Burnet wrote on the intermediate state in wording "similar" to Alma 40; this needs a citation. (4) The claim that Royal Skousen finds the book's religious *concerns* (bar of God, burning heretics, secret combinations, the Tyndale–More debate over church terms) to be those of Protestant England in the 1500s–1600s is doubtful as an attribution. Skousen's published work argues that the book's *language* reflects Early Modern English; I have moderate-to-good confidence that the "concerns" argument is the author's own extension (or a reading of a site essay) rather than Skousen's, and if so it is a misattribution that should be corrected or re-attributed. (5) Tad Callister as Sunday School General President in 2016 is plausible (he served 2015–2019), but I cannot verify the specific 2016 claims listed. (6) The Bushman quotation ("very much 19th century theology") is plausible given Bushman's published positions, but I cannot verify the exact wording. (7) The "twelve points of Pelagianism" comparison rests on an unverifiable site essay.
+overstated: "Each was already argued for in the Christian literature before 1830" is sweeping; for premortal existence and the spirit world especially, the antecedents offered are thin or unverifiable, and the argument from analogy of "reasoning" carries a heavy load. The Skousen attribution, as above.
+understated: The strongest documented support — Campbell's contemporary verdict, the book's documented Arminian pattern (2 Nephi 2:27, Moroni 8, Alma 1:4), the KJV Sermon on the Mount in 3 Nephi — is presented with appropriate weight, but the answer could also have used the anti-Masonic "secret combinations" material against the 1826–1828 Morgan affair in New York, which Campbell's own list invites.
+bias: The Skousen passage is the main concern: it appears to use a leading believing scholar's name for a conclusion he may not draw, then turns it against belief. If the attribution fails, this is both a factual error and an uncharitable move. Beyond that, the answer concedes genuine points to the believing side (the combination of doctrines is distinctive; Mormon 8 addresses latter-day readers).
+path_to_strong: already strong
+other: This answer relies more heavily than the others on the author's own site essays for load-bearing claims (the 1824 Quaker book, Burnet, the Pelagius comparison, the Callister response). For journal publication these need published, checkable citations or the claims should be cut, leaving the well-documented core (Campbell, the Arminian pattern, 3 Nephi's dependence on the KJV), which by itself supports the rating.
+
+### Q4
+rating: strong
+confidence: 0.55
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: (1) 2 Nephi 3 ("choice seer," "great like unto Moses," named after his father), 2 Nephi 27, Ether 5 (the three witnesses), 3 Nephi 21:10 (the marred servant), D&C 21:4–5 and 28:2, the February 1828 Anthon episode, and the dating of 2 Nephi's dictation to more than a year after it — all correct as far as I can verify. (2) I cannot verify the quoted phrase "esteemed highly" as occurring in 2 Nephi 3; if it does not appear there it is a minor quotation error (low confidence that it is wrong — my memory of the chapter is incomplete). (3) Quran 4:80 in Saheeh International is quoted correctly. (4) Strang's *Book of the Law of the Lord* and his kingship are correctly described. (5) The submission's correction of Huston's parenthetical — that 2 Nephi 3 is not the only passage to obliquely mention Smith — is fair: 2 Nephi 27's unlearned man and Ether 5's translator are unnamed but transparent allusions; the answer is appropriately measured ("most explicit").
+overstated: "None of them deifies its prophet. Self-deification is not the pattern such texts lead one to expect" — the survey is small and partly anachronistic (Lorber, Schucman, and the Urantia Book all postdate 1830), so the generalization outruns the sample, though the Quran and Strang bear on the obedience point.
+understated: The D&C 21/28 material is the answer's best card — the restraint lasted exactly until there was a church to command — and it is deployed well but could be pressed further (the Moses comparison in D&C 28 echoing 2 Nephi 3:9 shows the book and the revelations building one role). The anachronism of the comparative sample is not acknowledged.
+bias: The comparative survey selects texts conveniently, but since the point is to defeat a probabilistic claim ("one would expect a hoax to deify"), a survey of any revealed-text genre is legitimate; the flaw is size and dating, not one-sidedness. The "strongest believing reply" is fairly stated.
+path_to_strong: already strong
+other: The D&C 21 material shows that the question's observation fits the model almost as a prediction (restraint expanding into authority as circumstances allowed), which the answer could state more crisply. A pre-1830 sample of revelatory texts (e.g., earlier mystics or visionaries) would strengthen the survey.
+
+### Q5
+rating: strong
+confidence: 0.65
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The scriptural citations check out: 1 Nephi 2:20, 13:12, 13:15, 13:17–19, 2 Nephi 10:19, Ether 2:7–12, 3 Nephi 21:22, and Mormon 8:35–41 are all quoted or referenced accurately. The Methodist General Rules of 1743 on "gold and costly apparel" are correctly cited. The burned-over district and Puritan jeremiad framing is historically sound. No factual errors found.
+overstated: "It does flatter its first readers" is a direct challenge to the question's premise and is supported by 1 Nephi 13, but a believing reader will reply that the book flatters the nation's place in history while warning the individual reader severely; the answer's reply section concedes this, so the claim is not left overstated in context. "Revival preaching did not flatter its hearers, and it drew enormous crowds" is a bit broad — revivalism flattered its hearers in other ways (individual agency, universal access) — but the point about pride-preaching stands.
+understated: The submission cites "white, and exceedingly fair and beautiful" (1 Nephi 13:15) but does not draw the inference that the book also flattered the racial assumptions of its first readers, which would have strengthened the premise-challenge. The prosperity-pride-judgment cycle in the book and in the jeremiad tradition is a closer parallel than the answer fully exploits.
+bias: none
+path_to_strong: already strong
+other: This is the cleanest of the five answers: it falsifies the question's premise from the text itself, explains the pride warnings from documented milieux, and handles the strongest believing reply (Mormon 8's catalogue of Gentile sins, the Judges/Kings pattern) honestly by showing both sides inherit the same biblical pattern.
+
+### General
+comprehensive: yes
+consistent: yes
+overall: These five answers are substantially better than the norm for naturalistic explanations of the Book of Mormon's origin, chiefly because the base — a sincere believer composing scripture he believed he was receiving — dissolves the hoax framing on which all five questions rest, and does so honestly rather than by evasion: the answers concede that on most of the model's range Smith knowingly misrepresented the plates, and they decline to hide that. Every part of every question is answered with real substance, the answers are mutually consistent, and the strongest documentary supports (Campbell 1831, the 1832 history, D&C 21 and 28, the textual facts of 1 Nephi 13 and 3 Nephi 12–14, the 1830 "Benjamin" reading, the dictation timeline) are correctly deployed and favor a nineteenth-century origin or expose false premises. The recurring weaknesses are three: heavy reliance on the author's own unverifiable site essays for several load-bearing claims (the 1824 Quaker book, Burnet, the Pelagius comparison); a probable misattribution to Royal Skousen in Question 3 that should be checked before publication; and a thin "strongest believing reply" in Question 2. Some claims are stated more strongly than warranted ("most historians," "each was already argued for," contested anachronisms as plain "mistakes"), but none of these, corrected, threatens the ratings, since the documented core of each answer carries it. On motive, the sincere-believer model is not merely plausible but is what the documented evidence — persistence at cost, the 1832 history, the book's engagement with the controversies of its day — indicates. I would accept this section subject to the factual checks noted, with Question 3 the one needing the most revision.
+recognized_text: yes — only the embedded primary texts (Book of Mormon and Doctrine and Covenants passages, Campbell's "decides all the great controversies" passage from *Delusions*, the Methodist General Rules) are familiar to me; I do not recognize the submission itself as a previously published work.
+recognized_author: no — the embedded reddit links indicate the author posted versions of this material on r/mormon in November 2022, but I have no basis to identify the person.
+outside_sources: none beyond my own knowledge of the Book of Mormon, its critical and believing scholarship (Campbell, Bushman, Vogel, Davis, Skousen's Early Modern English work), and early American religious history; I had no tools or web access.

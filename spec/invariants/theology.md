@@ -51,3 +51,16 @@ neither links to the whole work. `bom_links.csv` has a row for every Book of Mor
 the catalogue, linking to verses that exist.
 
 Test: tests/test_bom_theology.py::test_quotations_and_references_link_to_their_place
+
+### V64 — The surprise labels, the companion page, and the slides follow the data
+
+`review/surprise.csv` rates every doctrine of the catalogue, from at least two runs of each of two
+models, and `catalogue.csv` gives every doctrine the surprise label that `build.py`'s rule derives
+from its grade and ratings: "none" exactly for grades D and N, and "high" only for grades A and B.
+The companion page `/book-of-mormon-theology-catalogue/` holds the generated catalogue and
+challenge tables and links back to the analysis page, which links to it and to the slides. Every
+split-screen slide in `deck.toml` names a doctrine of the catalogue and parallels it has, and every
+quotation on a slide occurs in the verse or verified parallel it is drawn from (`deck.py` refuses to
+build otherwise).
+
+Test: tests/test_bom_theology.py::test_surprise_companion_and_slides_follow_the_data

@@ -1,0 +1,282 @@
+id,question,origin,finding,verification,verdict,action,applied
+U001,1,referees: glm x3; opus x2,"The book did not pay: the Canadian copyright failed, sales were slow, and Harris sold land to pay the printer","JSP Martin Harris (151 acres, deed 7 Apr. 1831)",confirmed,added,2026-12-25
+U002,1,referees: opus x1,Smith's 1832 history says he first sought the plates 'to obtain riches',"JSP History, circa summer 1832, p. 5",confirmed,added,2026-12-25
+U003,1,referees: opus x2,"The premise that visions alone drew followers reverses the order: the First Vision was published in 1840, the church followed the book",Orson Pratt 1840 (JSP),confirmed,added,2026-12-25
+U004,1,referees: opus x2,The 'women' motive is answered by timing and Jacob 2,Jacob 2:27–30; Gospel Topics essay,confirmed,added,2026-12-25
+U005,1,referees: glm x1; opus x2,The Indian-origins debate could be documented (View of the Hebrews),linked to the Mound Builder page; Q18 and Q9 cite View of the Hebrews,rejected,none,
+U006,1,referees: opus x1,D&C 3's rebuke of Smith is odd for a con,the model makes no con claim; covered in question 10,deferred,see question 10,
+U007,2,referees: glm x1; opus x6,Lucy Mack Smith's recitals are the documentary support for preparation and are omitted,"Lucy Mack Smith 1853, 84–85",confirmed,added,2026-12-25
+U008,2,referees: glm x1; nemotron x2,The 65 days exclude the 116 pages dictated in 1828,,confirmed,added,2026-12-25
+U009,2,referees: glm x2; opus x2,The KJV dependence should lead part B,it already leads part B,resolved earlier,none,
+U010,2,referees: nemotron x2,The dictation pace is remarkable,covered in questions 16 and 17,deferred,see question 17,
+U011,3,referees: opus x2,Campbell's fuller sentence ('every error and almost every truth discussed in N. York') is the sharper witness,"Campbell, Delusions",confirmed,added,2026-12-25
+U012,3,referees: opus x1,"The controversies are built into the plot (Nehor, Korihor, Moroni 8)",Alma 1; Alma 30; Moroni 8,confirmed,"added, with the believing reply",2026-12-25
+U013,3,referees: opus x2,The 1837 changes to the Christology of 1 Nephi 11 show the theology within Smith's development,"1 Nephi 11:18, 21 (1830 and 1837)",confirmed,added,2026-12-25
+U014,3,referees: opus x1,2 Nephi 29 ('A Bible! A Bible!') answers the 'heretical' point,,confirmed,added,2026-12-25
+U015,3,referees: opus x3,"Later persecution arose chiefly from politics, economics, and plural marriage",,confirmed,"added, linking question 11",2026-12-25
+U016,3,referees: glm x4; nemotron x1,Campbell's 1831 review deserves more weight; anti-Masonry could be developed,Campbell is quoted and the freemasonry item named,resolved earlier,none,
+U017,3,referees: nemotron x4,The combination of doctrines is distinctive,the answer already says the combination is distinctive,resolved earlier,none,
+U018,3,referees: opus x2,"Earlier premortal existence (Origen, More, Wordsworth)","Origen, Glanvill and More are cited",resolved earlier,none,
+U019,4,referees: glm x1; opus x3,Huston's parenthetical ('the only part... even obliquely') is false and should be said plainly,the challenge text,confirmed,added,2026-12-25
+U020,4,referees: glm x1; opus x3,Prophecies of the book's own production fit composition after the event,,confirmed,"added, with the believing reading",2026-12-25
+U021,4,referees: opus x1,Mosiah 8:13–16 describes the seer's office Smith held,,confirmed,added,2026-12-25
+U022,4,referees: opus x1,JST Genesis 50 repeats the self-placement in a text of undisputed modern origin,JST Genesis 50:33,confirmed,added,2026-12-25
+U023,4,referees: nemotron x3,The name specificity is cited by believers as evidence for authenticity,the answer reads it as the author writing himself in; the believing reading is now stated,confirmed in part,covered by the added sentence,2026-12-25
+U024,4,referees: glm x2,The escalation could be traced past 1830,outside the question's scope,rejected,none,
+U025,5,referees: glm x5; nemotron x1; opus x1,The book's racial framing flattered its readers and is not developed,"2 Nephi 5:21; 2 Nephi 30:6 (1830, 1840)",confirmed,added,2026-12-25
+U026,5,referees: opus x3,"Hatch's populist point (priestcraft, the learned, costly churches) is cited but not used",2 Nephi 9:28–29; 26:29–31; 28,confirmed,added,2026-12-25
+U027,5,referees: opus x4,Bercovitch's American Jeremiad documents the pattern,,confirmed,added,2026-12-25
+U028,5,referees: opus x3,"Barlow's Columbiad, View of the Hebrews and Boudinot as analogues",not checked for the extent of the parallel,not verified,none,
+U029,5,referees: glm x1; nemotron x4,The condemnation of Gentile pride could be weighed more,"Mormon 8:35–41 and 3 Nephi 16, 21 are already cited",resolved earlier,none,
+U030,6,referees: glm x2; opus x6,"Smith and his associates identified the Lamanites with living Indians (1830 mission, 1834 letter, 1842 Wentworth letter)",D&C 28:8; 32:2; JSP letter to Emma 4 June 1834; JSP Church History 1842 p. 707,confirmed,added,2026-12-25
+U031,6,referees: glm x2; nemotron x1,'Corn' could be pressed as an anachronism,the answer already notes it fits either origin if maize; not adopted,rejected,none,
+U032,6,referees: opus x2,"'Teepee' and 'redskin' were not current in 1829, so part of the premise is anachronistic",first attestations not checked,not verified,none,
+U033,6,referees: opus x2; glm x1,"Period ethnography (Atwater 1820, Adair, Boudinot) and Silverberg could document the stereotypes",Vogel and the Mound Builder page are cited,not adopted,none,
+U034,6,referees: opus x2,The Late War (1816) would document the register argument,its vocabulary not checked,not verified,none,
+U035,7,referees: opus x2,The premise fails even for a deliberate fabricator of scripture,,confirmed,added,2026-12-25
+U036,7,referees: opus x2,Parley P. Pratt's first reading shows early readers were not bored,"Pratt, Autobiography, ch. 5 (Gutenberg 44896)",confirmed,added,2026-12-25
+U037,7,referees: glm x2; opus x3,'For a wise purpose' (1 Nephi 9:5; Words of Mormon 1:7) fits the loss more closely than 2 Nephi 5,,confirmed,added with the believing reading,2026-12-25
+U038,7,referees: opus x1,Huston's 'never to be revisited' overstates; the conflict is mentioned later,2 Nephi 5:34; Jacob 1:10,confirmed,added,2026-12-25
+U039,7,referees: glm x1,The Isaiah chapters falling in the replacement section could be stated as fact,"stated in question 8, part B",resolved earlier,none,
+U040,7,referees: opus x1,Smith removed many 'it came to pass' phrases in 1837,extent not checked,not verified,none,
+U041,7,referees: nemotron x1,'Boring' is subjective; dictation speed is remarkable,dictation speed in questions 16 and 17,resolved earlier,none,
+U042,8,referees: glm x1; opus x3,Name specific retained KJV errors,"site survey (Isaiah 3:3, 11:3, 13:22)",confirmed,added,2026-12-25
+U043,8,referees: opus x1,The 'significant' in Huston's premise is largely false,Hardy's description,confirmed,added,2026-12-25
+U044,8,referees: opus x1,2 Nephi 27 adapts Isaiah 29 to the Anthon episode,question 4,confirmed,added,2026-12-25
+U045,8,referees: opus x1,The italics evidence implies a printed Bible in view and must be reconciled with Emma and Whitmer,site pages on Bible use and the upstairs room,confirmed,added,2026-12-25
+U046,8,referees: glm x1; nemotron x2,A few variants agree with the Septuagint or Dead Sea Scrolls (2 Nephi 12:16),Pike and Seely via the site survey,confirmed,added as a believing argument with reply,2026-12-25
+U047,8,referees: opus x3,Deutero-Isaiah is the strongest point and could lead,order kept; the point is stated in full,not adopted,none,
+U048,8,referees: opus x1,'Red Sea' added at 2 Nephi 19:1,not checked against a source in this pass,not verified,none,
+U049,8,referees: glm x1,Spencer is a Latter-day Saint,already stated,resolved earlier,none,
+U050,8,referees: glm x1,'Raca' in 3 Nephi 12:22,"belongs to the Sermon on the Mount, outside Isaiah",not adopted,none,
+U051,9,referees: glm x4; opus x1,The Romans 11 structural dependence should be foregrounded,already in the main section and reply,resolved earlier,none,
+U052,9,referees: opus x1,Luke 13:6-9 is a structural parallel,"Luke 13:6-9; Jacob 5:26-27, 49-51",confirmed,added,2026-12-25
+U053,9,referees: opus x1,1 Nephi 10:14 uses Paul's olive-tree terms,,confirmed,added,2026-12-25
+U054,9,referees: opus x2,"American works (Boudinot, View of the Hebrews) better than Simon",both already cited,resolved earlier,none,
+U055,9,referees: opus x2,The premise refutation could be stated in one line,stated in the premise section,resolved earlier,none,
+U056,9,referees: glm x1,Davis's oral-expansion technique explains the length,covered in questions 16 and 17,not adopted,none,
+U057,9,referees: glm x1,1 Nephi 8 dating of Lucy's account,already stated,resolved earlier,none,
+U058,10,referees: glm x1; opus x5,"Strang had plates, witnesses and Martin Harris's support",Wikipedia Voree plates; Martin Harris,confirmed,added,2026-12-25
+U059,10,referees: opus x3,Paid treasure seeking and D&C 19's instruction on the printer's debt belong in the account of motive,JS-H 1:56; D&C 19:35; Bushman page,confirmed,added,2026-12-25
+U060,10,referees: opus x1,Liberty Jail letters as private evidence of belief,not added; belief is the model's base,not adopted,none,
+U061,10,referees: glm x2; opus x1,Smith died in debt,not checked in this pass,not verified,none,
+U062,10,referees: nemotron x1,Critics argue mixed motives (P2),the model's sidecar covers it,resolved earlier,none,
+U063,11,referees: opus x5,Recanting would not have freed Smith; the Liberty charges arose from the 1838 conflict,already stated,resolved earlier,none,
+U064,11,referees: glm x3; nemotron x1,The jail letters' anguish and continued revelation,D&C 121:1,confirmed,added,2026-12-25
+U065,11,referees: opus x2,Broaden the comparison beyond Strang,Strang suffices; others in question 10,not adopted,none,
+U066,11,referees: opus x1,Strang's plates were later said to be manufactured,the claim not checked,not verified,none,
+U067,12,referees: glm x4,The premise of no regret ignores D&C 3 and the 1828 despair,D&C 3:6-8; Lucy Mack Smith,confirmed,added,2026-12-25
+U068,12,referees: opus x5,Lucy Mack Smith's recitals are non-circular evidence of narrative facility,"Lucy Mack Smith 1853, 84-85",confirmed,added,2026-12-25
+U069,12,referees: opus x1,Luhrmann documents non-pathological hearing of God,When God Talks Back (2012),confirmed,added,2026-12-25
+U070,12,referees: opus x1,The question's dichotomy is false; deceivers need not waver,already stated,resolved earlier,none,
+U071,12,referees: nemotron x2,Anderson and Brodie proposed psychopathology,the model rejects the claim; omission minor,not adopted,none,
+U072,13,referees: opus x2,Chapter numbers added later fit a composer marking breaks,Skousen 1998 (JBMS 7/1),confirmed,added,2026-12-25
+U073,13,referees: opus x3,The 'lack of corrections' premise is partly false,original manuscript; 1837 edition,confirmed,added,2026-12-25
+U074,13,referees: glm x2; opus x2; nemotron x1,Name a KJV error and the italics,question 8,confirmed,added,2026-12-25
+U075,13,referees: opus x1,3 Nephi 13:13 includes the late doxology of the Lord's Prayer,"Metzger, Textual Commentary, Matthew 6:13",confirmed,added,2026-12-25
+U076,13,referees: glm x2,Skousen's concession of translator intervention could be pressed,already quoted in part and in the reply,resolved earlier,none,
+U077,13,referees: nemotron x1,Spelling names letter by letter is strong evidence for tight control,an author dictating invented names must also spell them; already in the reply,rejected,none,
+U078,13,referees: opus x2,Ostler's expansion theory and Gardner's functional translation,Gardner and Skousen's looser translation already named,resolved earlier,none,
+U079,13,referees: opus x2,The Late War and Shalev on pseudo-biblical style; critiques of Carmack,not checked in this pass,not verified,none,
+U080,13,referees: opus x1,Book of Abraham and Kinderhook plates as later 'translations',outside the question's scope,not adopted,none,
+U081,14,referees: opus x2,Smith's 1832 letter to Phelps on the 'prison' of pen and ink,"JSP letter to Phelps, 27 Nov 1832, p. 4",confirmed,added,2026-12-25
+U082,14,referees: glm x1; opus x2,"The believing account also needs a scribe, so scribes do not discriminate",,confirmed,added,2026-12-25
+U083,14,referees: glm x1; opus x1,Estranged scribes never described a fraud,,confirmed,added,2026-12-25
+U084,14,referees: opus x2,Plates covered or 'hid in the woods' during dictation,Hale 1834 via question 15,confirmed,added,2026-12-25
+U085,14,referees: opus x2,Smith's lifelong reliance on scribes,JSP editors already quoted,resolved earlier,none,
+U086,14,referees: opus x1,Jeremiah dictated to Baruch,not adopted; the habit of dictation suffices,not adopted,none,
+U087,14,referees: nemotron x2,Emma's 1879 statement is late and interested,already stated,resolved earlier,none,
+U088,15,referees: opus x4; glm x1,Believing historians accept the continuity with treasure seeking,Bushman page; Church essay,confirmed,added,2026-12-25
+U089,15,referees: opus x1,The book's own interpreters and Gazelem stone supply a precedent,Mosiah 8:13-19; Ether 3:23-28; Alma 37:23,confirmed,added,2026-12-25
+U090,15,referees: opus x1,Dee and Kelley received texts through a scrying stone,,confirmed,added,2026-12-25
+U091,15,referees: glm x2; opus x3,The 1826 Bainbridge hearing called Smith a 'glass looker',JSP search found no such document; not checked further,not verified,none,
+U092,15,referees: glm x2,The failure record of the stone could lead,stated in the reply,resolved earlier,none,
+U093,15,referees: nemotron x1,Phenomenology changed from buried objects to words,P4 covers it,not adopted,none,
+U094,16,referees: opus x3,Smith's content revisions of his revelations (1833 to 1835) show he treated dictated text as revisable,Book of Commandments 4:2; D&C 5:4,confirmed,added,2026-12-25
+U095,16,referees: glm x3; nemotron x1; opus x1,The 1837 Benjamin and 1 Nephi 11 changes could be pressed harder,"both stated, with the Sharp and Bowen reply",resolved earlier,none,
+U096,16,referees: opus x1,Ether 4:1 also reads Benjamin,already stated (Pratt 1849),resolved earlier,none,
+U097,16,referees: opus x3,Patience Worth's Sorry Tale is a closer single-draft analogue,Wikipedia does not state it was unrevised; Nickell cites editing,not verified,none,
+U098,16,referees: opus x2,Scott dictated novels; Trollope's quota,Scott dictated only the end of The Bride of Lammermoor,rejected,none,
+U099,16,referees: opus x1,Davis's 'laying down heads' technique,covered in question 17's sources,not adopted,none,
+U100,16,referees: opus x1,Limited survival of the original manuscript,already stated,resolved earlier,none,
+U101,17,referees: opus x4,Orsamus Turner's 'passable exhorter',Turner 1851; site page,confirmed,added,2026-12-25
+U102,17,referees: nemotron x2,The 65-day estimate is a reconstruction,already stated as Welch's estimate,resolved earlier,none,
+U103,17,referees: nemotron x1,KJV quotations reduce the composition load,already stated,resolved earlier,none,
+U104,17,referees: glm x1,JS-History 1:53-54 four-year window,covered in question 20,not adopted,none,
+U105,17,referees: opus x1,Trollope's documented daily output,not checked,not verified,none,
+U106,18,referees: opus x5; glm x1,"View of the Hebrews, Pittsfield, the buried book, the Masonic Enoch legend",already in the answer,resolved earlier,none,
+U107,18,referees: opus x2,"Exodus 28:36, Kinderhook plates, weights",already in the answer,resolved earlier,none,
+U108,18,referees: opus x1,Ketef Hinnom answered directly,already in the answer,resolved earlier,none,
+U109,18,referees: glm x1; opus x2,"Treasure-seeking motifs in the discovery accounts (Chase, Knight)",not checked in this pass,not verified,none,
+U110,18,referees: glm x1,The fourth option (an ancient artifact Smith found) is silently excluded,the model judges it poorly fitting; noted in the model page,not adopted,none,
+U111,19,referees: opus x5,Orsamus Turner on the debating club and exhorting,Turner 1851; site page,confirmed,added,2026-12-25
+U112,19,referees: opus x4,The italics pattern leans toward a Bible at hand,,confirmed,added with the believing reply,2026-12-25
+U113,19,referees: glm x2; nemotron x2,Foreground the KJV evidence,already a full paragraph,resolved earlier,none,
+U114,19,referees: opus x1,Lucifer and the 3 Nephi 13:13 doxology,added to question 13,resolved earlier,see question 13,
+U115,20,referees: opus x1,Lucy's secrecy instruction explains the neighbors' silence,Lucy's 1845 manuscript via EMD 1:294-296,confirmed,added,2026-12-25
+U116,20,referees: glm x4; nemotron x4,The 1828 dictation deserves more weight,already a full section,resolved earlier,none,
+U117,20,referees: opus x1,Lucy's 1845 manuscript predates the 1853 print,already stated,resolved earlier,none,
+U118,20,referees: opus x1,Hostile affidavits show no rehearsal of narratives,already stated,resolved earlier,none,
+U119,21,referees: glm x5; opus x2,Hurlbut and Howe sought damaging testimony and obtained no participant's confession,Howe 1834,confirmed,added,2026-12-25
+U120,21,referees: opus x1,"The Spalding-Rigdon theory was an opponents' reconstruction, abandoned by historians",question 13,confirmed,added,2026-12-25
+U121,21,referees: opus x1,David Whitmer's 1887 Address condemns Smith while affirming the book,,confirmed,added,2026-12-25
+U122,21,referees: opus x1,The Eight were Smith and Whitmer family members,,confirmed,added,2026-12-25
+U123,21,referees: opus x3,Turley's 1839 report of John Whitmer ('supernatural power') and Warren Parrish,not checked in this pass,not verified,none,
+U124,21,referees: opus x2; nemotron x1,The financial-incentive premise is weak,already addressed,resolved earlier,none,
+U125,21,referees: nemotron x1,Bennett and Law accused Smith but alleged no book conspiracy,not checked in this pass,not verified,none,
+U126,21,referees: nemotron x1,The Eight's sensory claims and the estranged witnesses' persistence,deferred to questions 26 to 28,not adopted,see questions 26 to 28,
+U127,22,referees: opus x3,Most interlocking geography lies in a short span of dictation,"site measurement (Alma 43-62, about 1.3 weeks)",confirmed,added,2026-12-25
+U128,22,referees: opus x1,Ether 10:20 agrees with Alma 22 across weeks,site measurement (5.6 weeks),confirmed,added,2026-12-25
+U129,22,referees: opus x4,Clark's 'contradicts what Joseph believed' has a naturalistic reading; the early hemispheric reading,question 6 (1834 letter),confirmed,added,2026-12-25
+U130,22,referees: glm x3; nemotron x1,List Metcalfe's aporias or specific geographic cruxes,not adopted; question 25 gives the Benjamin slips,not adopted,none,
+U131,22,referees: opus x1,D&C 18:3-4 directs the scribe to the manuscript,added to question 24,resolved earlier,see question 24,
+U132,22,referees: nemotron x1,Seasonal and climatic markers argued for Mesoamerica,belongs to question 23,not adopted,none,
+U133,23,referees: opus x6; glm x1,Sorenson's model rotates 'northward',Sorenson 1985,confirmed,added,2026-12-25
+U134,23,referees: opus x1,Coe 1973: no independent confirmation,"Dialogue 8, no. 2",confirmed,added,2026-12-25
+U135,23,referees: opus x3; nemotron x1,Smith's circle read the map hemispherically with Cumorah in New York,Cowdery 1835 and Pratt 1840 already cited,confirmed in part,added one sentence,2026-12-25
+U136,23,referees: glm x3,No place name or inscription confirmed,already stated,resolved earlier,none,
+U137,23,referees: opus x1,Mormon's Codex (2013) should be engaged,not adopted in this pass,not adopted,none,
+U138,23,referees: opus x2,Casualty figures and flora and fauna as further constraints,flora and fauna in question 6 and 33,not adopted,none,
+U139,24,referees: opus x4,The lost 116 pages may have contained Lehi's vision,already stated,resolved earlier,none,
+U140,24,referees: opus x3,The throne formula draws on 1 Kings 22:19,already stated,resolved earlier,none,
+U141,24,referees: opus x1,D&C 18:3-4 directs Cowdery to the manuscript,D&C 18:3-4,confirmed,added,2026-12-25
+U142,24,referees: glm x2,Believing textual scholars accept the dictation order,noted in question 22 and the model,not adopted,none,
+U143,24,referees: opus x1,Whitmer's accounts of the Fayette sessions,not checked in this pass,not verified,none,
+U144,24,referees: opus x1,Internal citations are loose paraphrases,not checked in this pass,not verified,none,
+U145,25,referees: opus x2,"The Mosiah 21:28 slip came within days of Mosiah 8:14, so rereading was occasional",site measurement (0.6 weeks),confirmed,added,2026-12-25
+U146,25,referees: glm x2; nemotron x1; opus x2,Smith himself made the 1837 correction,already stated,resolved earlier,none,
+U147,25,referees: opus x2,Mosiah 8:13-18 and Mosiah 28 narrow Sharp and Bowen's room,already stated,resolved earlier,none,
+U148,25,referees: opus x2,The original 'Chapter III' heading at Mosiah 1,not checked in this pass,not verified,none,
+U149,25,referees: opus x1,Words of Mormon and Mosiah 1 on Benjamin's reign,not a contradiction on reading,rejected,none,
+U150,25,referees: nemotron x1,"The Benjamin readings are the only clear contradictions, which underscores consistency",not shown,rejected,none,
+U151,26,referees: opus x5,Turley's 1839 report of John Whitmer ('shown to me by a supernatural power'),EMD 5:240,confirmed,added,2026-12-25
+U152,26,referees: opus x3,Burnett's full report ('as he saw a city through a mountain'),EMD 2:291,confirmed,added,2026-12-25
+U153,26,referees: opus x2; glm x1,The Eight's testimony is one drafted statement,,confirmed,added,2026-12-25
+U154,26,referees: opus x1,"The Three claimed sight, not handling; Huston's premise errs",already stated,resolved earlier,none,
+U155,26,referees: opus x3; glm x1,Press the Strang parallel for the Eight,already stated with the Plates of Laban,resolved earlier,none,
+U156,26,referees: opus x2,Late reports that Strang made his plates from a kettle,not checked,not verified,none,
+U157,26,referees: opus x1,Whitmer's table with the sword of Laban and Liahona,on the witnesses page,not adopted,none,
+U158,26,referees: nemotron x3,Witnesses' sensory language complicates the visionary reading,the statements that hold both are quoted,resolved earlier,none,
+U159,26,referees: glm x1,No account from 1829-30 describes the showing,already implied by 'decades later',resolved earlier,none,
+U160,27,referees: opus x2,"John Whitmer affirmed in 1839, after his break, in visionary terms",EMD 5:240,confirmed,added,2026-12-25
+U161,27,referees: glm x3; opus x2,Whitmer's Address separates the book from Smith,already stated,resolved earlier,none,
+U162,27,referees: opus x1,The 1838 dissenters never accused Smith of fabricating plates,in the believing reply,resolved earlier,none,
+U163,27,referees: nemotron x1,Burnett's hostility in 1838,already described as a disaffected member,resolved earlier,none,
+U164,27,referees: nemotron x1,Deathbed reaffirmations,in question 28,not adopted,none,
+U165,28,referees: opus x3,"The plates were returned to the angel, so no later re-examination",JS-History 1:60,confirmed,added,2026-12-25
+U166,28,referees: opus x2,Harris's 1846 Strangite mission to England,Wikipedia Martin Harris,confirmed,added,2026-12-25
+U167,28,referees: nemotron x4,Hyrum's 1839 statement deserves more weight,already the lead believing argument,resolved earlier,none,
+U168,28,referees: glm x2,Five of the seven died early or were kin,already stated,resolved earlier,none,
+U169,28,referees: glm x1; opus x1,Cowdery's years as a Methodist lawyer; Harris destitute in Utah,not checked in this pass,not verified,none,
+U170,29,referees: opus x4,Emma never uncovered the plates because she was 'satisfied that it was the work of God',Emma Smith 1879 (site page),confirmed,added,2026-12-25
+U171,29,referees: opus x3,The plates lay wrapped on the table,Emma Smith 1879,confirmed,added,2026-12-25
+U172,29,referees: opus x1,Both readings predict what Emma saw,,confirmed,added,2026-12-25
+U173,29,referees: glm x2; nemotron x1,Interview by her son; RLDS and property interests,already discussed as context,resolved earlier,none,
+U174,29,referees: glm x1,'Pliable like thick paper' sits badly with the reported weight,not adopted,not adopted,none,
+U175,29,referees: opus x1,Hale's 'hid in the woods',in question 15,resolved earlier,see question 15,
+U176,29,referees: nemotron x1,Emma's 1870 statement is earlier and less mediated,already cited,resolved earlier,none,
+U177,30,referees: opus x1,Genesis 37:25 spice caravan,KJV,confirmed,added,2026-12-25
+U178,30,referees: opus x1,The text makes the journey an Exodus type,1 Nephi 17:23-44,confirmed,added,2026-12-25
+U179,30,referees: glm x5; opus x2,"The silence on camels, towns and traders should be pressed",already stated,resolved earlier,none,
+U180,30,referees: nemotron x4; opus x3,Cite school geographies (Morse) and Niebuhr directly,in question 31,not adopted,see question 31,
+U181,30,referees: opus x1,The 'river continually running' sits awkwardly,not adopted,not adopted,none,
+U182,30,referees: nemotron x1,"The joint probability of direction, Nahom and Bountiful",treated in question 31,resolved earlier,see question 31,
+U183,31,referees: opus x3; glm x1,The plot requires a fertile coast; answers part D,,confirmed,added,2026-12-25
+U184,31,referees: opus x1,The text is silent about frankincense and the monsoon,,confirmed,added,2026-12-25
+U185,31,referees: glm x2; opus x1,Morse's geographies were widely used,Morse already quoted,resolved earlier,none,
+U186,31,referees: opus x3; nemotron x2,"The believing combination of timber, ore, flint and cliffs",Aston's criteria already listed in the believing reply,resolved earlier,none,
+U187,31,referees: opus x2,Local timber suitability for an ocean-going ship is disputed,not checked,not verified,none,
+U188,31,referees: opus x1,The candidates were found by Latter-day Saint explorers searching for a fit,not adopted,not adopted,none,
+U189,32,referees: opus x4,Ezekiel 26:19 is the King James model for 3 Nephi 9:7,KJV,confirmed,added,2026-12-25
+U190,32,referees: opus x2,Alma 21:2 calls Jerusalem 'a great city',Alma 21:2,confirmed,added,2026-12-25
+U191,32,referees: opus x3,"Samabaj was a small island site, not a great city",not checked against the excavation reports,not verified,none,
+U192,32,referees: opus x2; glm x1,Atitlan's level fluctuates as a closed basin,already stated,resolved earlier,none,
+U193,32,referees: nemotron x2; glm x1,Sorenson's placement was post hoc within a chosen geography,already stated in the reply,resolved earlier,none,
+U194,32,referees: opus x1,New Madrid earthquakes of 1811-12,not adopted,not adopted,none,
+U195,33,referees: opus x5; glm x2,The Olmecs were unknown in 1829 (first head 1862); the model needs only a generic correspondence,,confirmed,added,2026-12-25
+U196,33,referees: opus x1,La Venta's decline was a transformation; Tres Zapotes continued,,confirmed,added,2026-12-25
+U197,33,referees: opus x3,The Mound Builder template could be documented,linked to the site's page,resolved earlier,none,
+U198,33,referees: opus x2,"Believers' loan-shift readings of horses, elephants and steel",already stated,resolved earlier,none,
+U199,33,referees: nemotron x3,Sorenson's correlation includes geography and cultural trajectory,Roylance's article addresses these,not adopted,none,
+U200,34,referees: opus x4,"KJV Egyptian-derived names (Phinehas, Pashur) and Pa- place names",KJV,confirmed,added; cuts both ways,2026-12-25
+U201,34,referees: glm x3; opus x1,Herihor and Piankh date five centuries before Lehi,,confirmed,added,2026-12-25
+U202,34,referees: opus x2,"Herihor begins with h, not k; Piankhy is now Piye",already stated,resolved earlier,none,
+U203,34,referees: glm x2,The book's claimed Egyptian (1 Nephi 1:2) motivates exotic names,already stated,resolved earlier,none,
+U204,34,referees: opus x1,Quantify Nibley's selection from Ranke's onomasticon,not adopted,not adopted,none,
+U205,35,referees: opus x2,The KJV passive ('was called Marah') names a place for an event,Exodus 15:23,confirmed,added,2026-12-25
+U206,35,referees: glm x2; opus x1,Believers read 'was called' as a pre-existing name,already stated,resolved earlier,none,
+U207,35,referees: nemotron x4; glm x1,"The convergence of name, place, period and turn",stated in the believing reply,resolved earlier,none,
+U208,35,referees: opus x1,Search western New York library records for Niebuhr,not done,not verified,none,
+U209,36,referees: opus x3,"Read with g, the name gives a second pun on grs 'drive out' (Alma 35:14)",,confirmed,added,2026-12-25
+U210,36,referees: opus x2,The Gershonite Levites received cities from other tribes' inheritances (Joshua 21:6),,confirmed,"added, as equally post hoc",2026-12-25
+U211,36,referees: glm x2; opus x1,The pun was proposed long after publication,added in general terms,confirmed in part,added,2026-12-25
+U212,36,referees: opus x2; glm x1,'Possess' is the better test; report the excess as modest,already reported (7 of 17 against 28%),resolved earlier,none,
+U213,36,referees: nemotron x5; glm x2,The -on ending is a regular Hebrew toponymic suffix; the pun is intentional for Ricks and Bowen,already in the believing reply,resolved earlier,none,
+U214,36,referees: opus x1,Jershon is presented as an existing land name (Alma 27:22),the verse names it at the grant; not adopted,not adopted,none,
+U215,37,referees: opus x3,Alma 36 is built from KJV Acts phrases and earlier text,Acts 26:14; 9:9; 8:23; 1 Nephi 1:8,confirmed,added,2026-12-25
+U216,37,referees: opus x2,Ring composition is documented in oral traditions (Douglas 2007),,confirmed,added,2026-12-25
+U217,37,referees: opus x2,Jebb and Boys as further sources,Jebb already cited,resolved earlier,none,
+U218,37,referees: glm x3; nemotron x1,The Edwards measure depends on element selection,not added; Wunderli's point is cited,not adopted,none,
+U219,37,referees: opus x2,"Look-elsewhere correction for Alma 36 within a 270,000-word text",not tested,not verified,none,
+U220,37,referees: nemotron x3; glm x1,Alma 36 is an outlier even in Smith's corpus,already conceded,resolved earlier,none,
+U221,38,referees: opus x3; nemotron x4,"Believing scholars attribute the grammar to Early Modern English, against the premise",already stated,resolved earlier,none,
+U222,38,referees: opus x2,Helaman 12:13-21 cluster of command-and-result if-and forms,not checked against Skousen's list,not verified,none,
+U223,38,referees: glm x2; opus x2,Test Smith's other dictations for if-and,not done,not verified,none,
+U224,38,referees: glm x1,Smith edited the 1837 edition that removed the forms,already stated,resolved earlier,none,
+U225,38,referees: opus x2,Plural 'was' in American vernacular,Davis's explanation already given,resolved earlier,none,
+U226,39,referees: opus x1,Jeremiah 39:6 and 52:10 repeat the slaying of the sons,,confirmed,added,2026-12-25
+U227,39,referees: opus x1; glm x1,A teenage son would be an unlikely seal owner,,confirmed,added,2026-12-25
+U228,39,referees: glm x2; nemotron x3; opus x2,The seal is unprovenanced,already stated (1991 sale catalogue),resolved earlier,none,
+U229,39,referees: opus x2,Pashur son of Malchiah (Jeremiah 21:1; 38:1) may be the same Malchiah,speculative identification,not adopted,none,
+U230,39,referees: nemotron x1,Hypocoristics are often unattested,not adopted,not adopted,none,
+U231,40,referees: opus x2,Deuteronomy 21:23 and Galatians 3:13 tie hanging to a curse,KJV,confirmed,added,2026-12-25
+U232,40,referees: opus x1,Felling the tree brings the body down before night,Deuteronomy 21:23,confirmed,added,2026-12-25
+U233,40,referees: opus x2; nemotron x1; glm x1,The Temple Scroll postdates Lehi,already stated,resolved earlier,none,
+U234,40,referees: opus x1,Sanhedrin 46b forbids a growing tree,already stated,resolved earlier,none,
+U235,40,referees: glm x2,The rabbinic rule applied only to blasphemers and idolaters,already in the table,resolved earlier,none,
+U236,41,referees: opus x2; glm x1,"Paul's sequence (natural branches broken off, regrafted) matches Jacob 5","Romans 11:21, 24; Jacob 5:52-68",confirmed,added,2026-12-25
+U237,41,referees: glm x1; opus x1,Luke 13:8 verbatim; Job 14:7-9; Jacob 5:18,already in the answer,resolved earlier,none,
+U238,41,referees: opus x3,Document the Smith family's orchard,not checked,not verified,none,
+U239,41,referees: opus x1,Gee and Peterson's chapter on ancient olive culture,not engaged in this pass,not adopted,none,
+U240,41,referees: opus x1,Jeremiah 11:16 and Hosea 14:6,question 9 lists Old Testament imagery,resolved earlier,see question 9,
+U241,42,referees: opus x4,"Ditch, rampart and picket were contemporary military practice (Fort Meigs 1813)",,confirmed,added,2026-12-25
+U242,42,referees: glm x4; opus x2,Huston's 'no one noticed' is false for the mounds (1834 letter),question 6,confirmed,added,2026-12-25
+U243,42,referees: opus x2,Lucy's 'mode of warfare',Lucy Mack Smith 1853,confirmed,added,2026-12-25
+U244,42,referees: opus x3,Atwater 1820 and View of the Hebrews on forts,Clinton already cited; not added,not adopted,none,
+U245,42,referees: opus x1,Title of liberty and king-men reflect early-republic rhetoric,not adopted in this pass,not adopted,none,
+U246,42,referees: opus x1,Clavigero (1787) described obsidian swords and cotton armor,not checked,not verified,none,
+U247,42,referees: nemotron x1,'Cimeter' as an Old World term,not adopted,not adopted,none,
+U248,43,referees: opus x4,Pliny's Vesuvius letters describe darkness and lightning-like flashes,Melmoth translation (Gutenberg 2811),confirmed,added,2026-12-25
+U249,43,referees: opus x2,Wisdom of Solomon 17:5 parallels the fires that would not light,Gutenberg 124,confirmed,added; corrects 'no biblical model',2026-12-25
+U250,43,referees: opus x5,Exodus 10:22-23 supplies the three days,already stated,resolved earlier,none,
+U251,43,referees: glm x3,Tambora and the 1816 year without a summer,the link to Tambora was not known at the time,rejected,none,
+U252,43,referees: opus x3,"Revelation 6:12-14, Psalm 18, Exodus 19",Revelation 16 and Isaiah 29 already cited,not adopted,none,
+U253,44,referees: opus x2; glm x1,Much of the corpus is clerks' reconstruction; King Follett amalgamated,,confirmed,added,2026-12-25
+U254,44,referees: opus x2,"Antecedents in his culture (Dick, Campbell, Rigdon)",Messenger and Advocate 1836,confirmed,added,2026-12-25
+U255,44,referees: opus x1,The Gospel Topics essay on carefully worded denials,already quoted,resolved earlier,none,
+U256,44,referees: opus x2,Swedenborg and D&C 76; Lectures on Faith and Rigdon,debated; not adopted,not adopted,none,
+U257,44,referees: opus x1,The con-man-or-madman dilemma is false by scholarly consensus,already stated,resolved earlier,none,
+U258,45,referees: opus x3; glm x2,"The mob's local motives (Ryder, Booth, consecration); Rigdon attacked",,confirmed,added,2026-12-25
+U259,45,referees: glm x2; opus x1,The late Johnson allegation,weakly sourced; left out,rejected,none,
+U260,46,referees: opus x4; glm x1,"Smith reconciled with other dissenters (Orson Hyde, restored 1839)",,confirmed,added,2026-12-25
+U261,46,referees: glm x2; opus x2; nemotron x1,"Phelps was useful on his return (General Smith's Views, 1844)",,confirmed,added,2026-12-25
+U262,46,referees: glm x1,The Charles Wesley couplet,already quoted,resolved earlier,none,
+U263,46,referees: opus x1,The 1844 polygamy denials bear on P2,covered in question 44,resolved earlier,none,
+U264,47,referees: opus x5,"'Public and well documented' is false: dictation private, accounts late",,confirmed,added,2026-12-25
+U265,47,referees: glm x3,"Naturalistic explanations existed from 1831 (Campbell, Howe)",already stated,resolved earlier,none,
+U266,47,referees: opus x2,Plausible by the challenge's own definition,already stated,resolved earlier,none,
+U267,47,referees: opus x1,The Qur'an's inimitability challenge (2:23),not adopted,not adopted,none,
+U268,48,referees: opus x5,Wesley's doctrine of the witness of the Spirit (Romans 8:16),,confirmed,added,2026-12-25
+U269,48,referees: opus x1; glm x1,"D&C 9:8 burning in the bosom, April 1829",,confirmed,added,2026-12-25
+U270,48,referees: glm x2,Moroni 10:4 echoes James 1:5-6,already stated,resolved earlier,none,
+U271,48,referees: opus x3,Moroni 10:4 became the central missionary text only in the twentieth century,not checked,not verified,none,
+U272,49,referees: opus x5; glm x1,Conversion follows social networks (Lofland and Stark 1965; Stark and Bainbridge 1980),Crossref,confirmed,added,2026-12-25
+U273,49,referees: opus x3,Selection: the count omits those who received no answer or left,,confirmed,added,2026-12-25
+U274,49,referees: glm x5; nemotron x1,Published comparative studies instead of an informal survey,James 1902 added,confirmed,added,2026-12-25
+U275,49,referees: opus x4; nemotron x1,Luhrmann 2012,already cited,resolved earlier,none,
+U276,49,referees: opus x1,Stark and Bainbridge's specific conversion rates,not checked,not verified,none,
+U277,50,referees: opus x2,"Ferguson et al., Social Neuroscience 2018",Crossref,confirmed,added,2026-12-25
+U278,50,referees: opus x2,Cryptomnesia: Flournoy on Helene Smith,,confirmed,added,2026-12-25
+U279,50,referees: opus x3; glm x2,"Luhrmann, Taves and James for the thoughts",cited in question 49,resolved earlier,none,
+U280,50,referees: opus x1,Alston's 'epistemic imperialism' reply,not engaged in this pass,not adopted,none,
+U281,50,referees: opus x2,A documented source for the Dunn case,not checked,not verified,none,

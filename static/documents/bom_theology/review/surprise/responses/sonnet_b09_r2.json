@@ -1,0 +1,133 @@
+{
+ "model": "sonnet",
+ "batch": 9,
+ "repeat": 2,
+ "date": "2026-12-29",
+ "prompt_sha256": "0f42eac0b179b1a8cf3a5312384bfd672400bf30146640f7ae436d190fa7adb0",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 27191,
+    "stop_reason": "end_turn",
+    "session_id": "91f08013-e9ac-4541-a3e7-e7e25839d515",
+    "total_cost_usd": 0.038355099999999996,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 386,
+     "cache_read_input_tokens": 2971,
+     "output_tokens": 3651,
+     "output_tokens_details": {
+      "thinking_tokens": 3032
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 386,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 3651,
+       "cache_read_input_tokens": 2971,
+       "cache_creation_input_tokens": 386,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 386
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 3651,
+      "cacheReadInputTokens": 2971,
+      "cacheCreationInputTokens": 386,
+      "webSearchRequests": 0,
+      "costUSD": 0.038355099999999996,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 3032,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 386,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "signs-christ-death | 1 | yes\nchrist-prophet-like-moses | 3 | no\nfall-two-deaths | 4 | no\nquotation-isaiah-49 | 3 | no\ninfinite-atonement | 3 | no\nfirst-resurrection | 2 | partly\ngravity-of-sins | 2 | partly\nall-prophets-testify-christ | 4 | no\npower-of-the-word | 5 | no\ntrinity-one-god | 5 | no\nsin-in-heart | 5 | no\ntruth-known-by-holy-ghost | 2 | yes\napostates-worse | 4 | no\npower-authority-word | 3 | no\nlearned-pride | 4 | no\nrecord-witnesses-christ | 4 | partly\nact-or-be-acted-upon | 2 | partly\nredemption-makes-free | 5 | no\nsee-god-be-like-him | 4 | no\ntake-name-of-christ | 3 | partly\ngod-love-condescension | 5 | no\ngod-empowers-servants | 5 | no\nrecord-faults-human | 4 | partly\nchurch-named-for-christ | 3 | partly\nchrist-breaks-bands-of-death | 5 | no\nlaw-fulfilled-in-christ | 5 | no\nthree-nephites | 1 | yes\njerusalem-destruction | 5 | no\nunpaid-ministry | 3 | partly\ngentile-colonization | 3 | partly\ngod-incarnate | 5 | no\nprophet-knows-hidden-things | 3 | no\nunspeakable-things-not-written | 3 | no\nsealed-revelation-in-due-time | 2 | partly\nchurch-meets-often | 5 | no\nliberty-defense | 3 | no\nwresting-scripture | 4 | no\nchrist-baptized-example | 5 | no\nno-king | 3 | no\nall-things-common | 4 | no",
+    "ttft_ms": 24732,
+    "type": "result",
+    "duration_ms": 27348,
+    "uuid": "5aa58a27-243e-451d-b614-c909163845d5",
+    "ttft_stream_ms": 653,
+    "time_to_request_ms": 159,
+    "first_content_frame_ms": 653,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 28
+  }
+ ],
+ "session_id": "91f08013-e9ac-4541-a3e7-e7e25839d515"
+}

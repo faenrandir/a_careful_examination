@@ -1,0 +1,78 @@
+# Topics, claims, and the claim pairs that cannot both be true as stated (analysis/bom_origin_record).
+# A conflict's "proposed" field gives the reconciliation offered for it, or is empty when none is known.
+
+[[topic]]
+id = "messenger"
+event_year = 1823
+title = "The first visit of the messenger"
+claims = { dream = "came in a dream", not_dream = "was not a dream", angel = "an angel", guardian = "a guardian of buried treasure", year_1822 = "in 1822", year_1823 = "in 1823", name_nephi = "named Nephi", name_moroni = "named Moroni" }
+conflicts = [
+  { a = "dream", b = "not_dream", proposed = "a night vision can be described as a dream" },
+  { a = "guardian", b = "angel", proposed = "the same being, described in the vocabulary of treasure seeking" },
+  { a = "year_1822", b = "year_1823", proposed = "a slip in the 1832 history" },
+  { a = "name_nephi", b = "name_moroni", proposed = "a clerk's error in the 1839 history" },
+]
+
+[[topic]]
+id = "conditions"
+event_year = 1823
+title = "What was required before he could take the plates"
+claims = { bring_brother = "bring his oldest brother", marry_first = "marry first", wait_child = "wait until his first child was two", sept_1827 = "obtained them in September 1827" }
+conflicts = [
+  { a = "bring_brother", b = "marry_first", proposed = "the requirement changed after Alvin died in November 1823" },
+  { a = "wait_child", b = "sept_1827", proposed = "" },
+]
+
+[[topic]]
+id = "instrument"
+event_year = 1828
+title = "The instrument used to dictate the text"
+claims = { spectacles = "spectacles found with the plates", spectacles_hat = "the spectacles placed in a hat", stone_hat = "a seer stone in a hat", stone_after_116 = "the stone after the lost pages", both = "both, the stone for convenience", ut_plates = "the Urim and Thummim found with the plates", ut_hat = "the Urim and Thummim in a hat" }
+conflicts = [
+  { a = "ut_plates", b = "stone_hat", proposed = "the name Urim and Thummim was later applied to the seer stone as well" },
+  { a = "ut_plates", b = "stone_after_116", proposed = "the name Urim and Thummim was later applied to the seer stone as well" },
+  { a = "spectacles", b = "stone_hat", proposed = "the spectacles were used first and the stone later" },
+  { a = "spectacles_hat", b = "stone_hat", proposed = "the spectacles were used first and the stone later" },
+  { a = "ut_hat", b = "stone_hat", proposed = "the name Urim and Thummim was later applied to the seer stone as well" },
+]
+
+[[topic]]
+id = "plates_use"
+event_year = 1828
+title = "Whether he looked at the plates while dictating"
+claims = { read_plates = "read the characters on the plates", curtain = "worked behind a curtain", no_curtain = "no curtain between him and the scribe", plates_away = "dictated from the stone, plates covered or away" }
+conflicts = [
+  { a = "curtain", b = "no_curtain", proposed = "a curtain was used in 1828 only" },
+  { a = "read_plates", b = "plates_away", proposed = "the plates were consulted only in the first months" },
+]
+
+[[topic]]
+id = "anthon"
+event_year = 1828
+title = "What Charles Anthon said about the characters"
+claims = { certified = "certified them, then tore the certificate on hearing of the angel", tore_refused = "tore his note when refused the original", hoax_declined = "called it a hoax and declined to write", hoax_wrote = "called it a hoax and wrote that opinion" }
+conflicts = [
+  { a = "certified", b = "hoax_declined", proposed = "Anthon later had reason to deny his part" },
+  { a = "certified", b = "hoax_wrote", proposed = "Anthon later had reason to deny his part" },
+  { a = "certified", b = "tore_refused", proposed = "" },
+  { a = "hoax_declined", b = "hoax_wrote", proposed = "" },
+]
+
+[[topic]]
+id = "witnesses"
+event_year = 1829
+title = "How the witnesses saw the plates"
+claims = { natural = "with natural eyes, and handled them", spiritual = "only with spiritual eyes or in vision", covered = "covered with a cloth" }
+conflicts = [
+  { a = "natural", b = "spiritual", proposed = "spiritual eyes are physical eyes quickened by the Spirit, and Harris spoke of the three, not the eight" },
+  { a = "natural", b = "covered", proposed = "different occasions" },
+]
+
+[[topic]]
+id = "process"
+event_year = 1829
+title = "How the words came"
+claims = { words_appeared = "the words appeared and stayed until written correctly", study_mind = "the words had to be studied out in the mind" }
+conflicts = [
+  { a = "words_appeared", b = "study_mind", proposed = "the revelation concerned Cowdery's attempt, not Smith's method" },
+]

@@ -1,0 +1,3372 @@
+# Published claims that teachings of the Book of Mormon were new, restored, distinctive, or clarified (§T.37).
+# Each claim names the catalogue doctrines it concerns; its verdict is set from their grades by claims_build.
+
+[[claim]]
+id = "s1:callister-doctrine-1a"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Much Book of Mormon doctrine was contrary to the religious beliefs of its time."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s1:callister-doctrine-1b"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "The Fall was a positive step, against contemporary Christianity's view of it as negative."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:callister-doctrine-2a"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "A premortal existence, contrary to contemporary beliefs."
+doctrines = ["holy-order", "premortal-calling"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:callister-doctrine-2b"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "A postmortal spirit world, contrary to contemporary beliefs."
+doctrines = ["intermediate-state", "paradise", "wicked-spirits-outer-darkness"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s1:callister-doctrine-2c"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Premortal existence, the spirit world and the Fall were truths contrary to the teachings of the time."
+doctrines = ["fall-necessary", "intermediate-state", "holy-order", "premortal-calling"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:callister-doctrine-2d"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Alma 32's sermon on faith, which Joseph Smith could not have produced."
+doctrines = ["faith-nature"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:callister-doctrine-2e"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "King Benjamin's sermon on the atonement is among the greatest in scripture."
+doctrines = ["christ-suffers-pains-of-all", "born-again", "atonement-without-law", "little-children-saved"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:callister-doctrine-2f"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "The allegory of the olive tree has complexity and doctrinal richness beyond Joseph Smith."
+doctrines = ["olive-tree-allegory"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s1:callister-doctrine-2g"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Joseph Smith could not have dictated these sermons with no notes."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s1:callister-doctrine-3"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "restored"
+claim = "The Book of Mormon restores plain and precious things lost from the Bible."
+doctrines = ["plain-precious-removed", "latter-records-confirm-bible"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s1:callister-doctrine-4"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Baptism is essential for salvation, unlike much of Christianity."
+doctrines = ["baptism-required"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s1:callister-doctrine-5a"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Baptism must be by immersion, not sprinkling or pouring."
+doctrines = ["baptism-immersion"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s1:callister-doctrine-5b"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Baptism requires authority."
+doctrines = ["authority-to-baptize"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s1:callister-doctrine-5c"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Covenants are made at baptism, and the book states what they are."
+doctrines = ["baptism-covenant"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s1:callister-doctrine-5d"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Infants should not be baptized."
+doctrines = ["infant-baptism-condemned", "little-children-saved"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:callister-doctrine-6"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Joseph Smith knew the answers about baptism by revelation while the Christian world was confused."
+doctrines = ["baptism-required", "baptism-immersion", "authority-to-baptize", "infant-baptism-condemned"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:callister-doctrine-7"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "The atonement taught with a clarity and expansiveness beyond the Bible."
+doctrines = ["infinite-atonement", "christ-suffers-pains-of-all", "atonement-justice-mercy", "fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:callister-doctrine-8a"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "2 Nephi 2 on the relationship between the Fall and the atonement."
+doctrines = ["fall-necessary", "opposition-in-all-things", "agency-free-to-choose", "salvation-only-through-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:callister-doctrine-8b"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "The Fall, with the atonement, was a giant step forward, not backward."
+doctrines = ["fall-necessary", "salvation-only-through-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:callister-doctrine-9"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "2 Nephi 9:7 introduces for the first time the phrase \"an infinite atonement\"."
+doctrines = ["infinite-atonement"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s1:callister-doctrine-10a"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "King Benjamin's sermon shows the depth of Christ's suffering."
+doctrines = ["christ-suffers-pains-of-all"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s1:callister-doctrine-10b"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "The atonement is retroactive as well as prospective."
+doctrines = ["faith-before-christ", "atonement-without-law"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:callister-doctrine-10c"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "The atonement has power to remove guilt as well as sin."
+doctrines = ["hg-sanctifies", "repeated-forgiveness", "remission-peace-conscience"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s1:callister-doctrine-11"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Christ suffered not only for sins but for pains, afflictions and temptations of every kind."
+doctrines = ["christ-suffers-pains-of-all"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s1:callister-doctrine-12"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "3 Nephi 11 is the most powerful witness of the resurrected Lord."
+doctrines = ["christ-tangible-body", "christ-visit-americas"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s1:callister-doctrine-13"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "The Bible teaches Christ can make us clean; the Book of Mormon that he can also make us perfect."
+doctrines = ["grace-sufficient"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s1:callister-doctrine-14"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "No creative genius in 1,800 years produced similar doctrines."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s1:callister-doctrine-15a"
+source = "Tad R. Callister"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister_book-mormon-man-made-god-given/"
+kind = "new"
+claim = "Composing a coherent book of majestic doctrine in one draft in under ninety days is implausible."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s1:callister-gc-2017"
+source = "Tad R. Callister"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/gods-compelling-witness-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Profound doctrine, much of which clarifies or contradicts the Christian beliefs of Joseph Smith's time."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s1:huston-q03"
+source = "Jamie Huston"
+year = "2020"
+url = "https://docs.google.com/document/d/1sGMzRWQr5zyN0b06tXVggmJlPLUZWKVvpj0qflRaOBc/edit"
+kind = "new"
+claim = "The book's theology is so original that its novelty earned Smith persecution."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s1:huston-q44"
+source = "Jamie Huston"
+year = "2020"
+url = "https://docs.google.com/document/d/1sGMzRWQr5zyN0b06tXVggmJlPLUZWKVvpj0qflRaOBc/edit"
+kind = "new"
+claim = "Smith's hundreds of pages of original spiritual teachings could not come from a con man or madman."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s1:believers-q44"
+source = "Latter-day Saint believers (as summarized on site)"
+year = ""
+url = ""
+kind = "new"
+claim = "Degrees of glory, temple sealing, the Word of Wisdom and the King Follett discourse are original and lasting."
+doctrines = []
+verdict = "not taught: the Book of Mormon does not contain the claimed teaching"
+
+[[claim]]
+id = "s1:welch-q03"
+source = "John W. Welch (as summarized on site)"
+year = ""
+url = ""
+kind = "new"
+claim = "The covenant framework for Israel, theology of grace and temple setting of 3 Nephi 11-18 go beyond revival debates."
+doctrines = ["lord-remembers-israel", "abrahamic-covenant-fulfilled", "saved-by-grace", "temples-synagogues", "temple-assemblies"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:millet-fall"
+source = "Robert Millet (per site; video shows a BYU professor)"
+year = ""
+url = "https://www.youtube.com/watch?v=qOQt0366eQ4"
+kind = "new"
+claim = "Joseph Smith's fortunate Fall was unique and would have been radical in the 19th century."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s1:reddit-incapp8"
+source = "u/CountrySingle4850"
+year = "2022"
+url = "https://www.reddit.com/r/mormon/comments/x7gatt/_/incapp8/"
+kind = "new"
+claim = "God would cease to be God if justice were destroyed, found nowhere but the Book of Mormon."
+doctrines = ["justice-and-mercy"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s1:reddit-ind9ab1"
+source = "u/brother_of_jeremy"
+year = "2022"
+url = "https://www.reddit.com/r/mormon/comments/x7gatt/_/ind9ab1/"
+kind = "new"
+claim = "Eve made the right choice and the Fall had to happen."
+doctrines = ["fall-necessary"]
+verdict = "not taught: the Book of Mormon does not contain the claimed teaching"
+
+[[claim]]
+id = "s1:reddit-incs1i7"
+source = "unknown r/mormon user (comment not returned by PullPush)"
+year = "2022"
+url = "https://www.reddit.com/r/mormon/comments/x7gatt/_/incs1i7/"
+kind = "new"
+claim = "Moroni's Promise: no other text invites the reader to ask God of its truth."
+doctrines = ["truth-known-by-holy-ghost"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s1:reddit-inctnb2"
+source = "unknown r/mormon user (comment not returned by PullPush)"
+year = "2022"
+url = "https://www.reddit.com/r/mormon/comments/x7gatt/_/inctnb2/"
+kind = "new"
+claim = "Opposition in all things."
+doctrines = ["opposition-in-all-things"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s1:reddit-7z6jg3-q"
+source = "unnamed questioner quoted by Brent Metcalfe"
+year = "2018"
+url = "https://www.reddit.com/r/exmormon/comments/7z6jg3/"
+kind = "new"
+claim = "The atonement took place largely in Gethsemane and Jesus experienced everything each person experiences."
+doctrines = ["christ-suffers-pains-of-all"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s1:reddit-iwupzuy"
+source = "u/Rabannah"
+year = "2022"
+url = "https://www.reddit.com/r/mormon/comments/yy93xe/_/iwupzuy/"
+kind = "new"
+claim = "A unique blend of existing ideas into one cohesive system counts as original theology."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s1:givens-premortal"
+source = "Terryl Givens"
+year = ""
+url = "https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=4357&context=byusq"
+kind = "new"
+claim = "No historical version of the premortal soul matches Joseph Smith's conception."
+doctrines = ["holy-order", "premortal-calling"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C001"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "new"
+claim = "The Fall was a positive step forward, against contemporary Christianity's view of it as negative."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C002"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "new"
+claim = "A premortal existence, contrary to contemporary beliefs."
+doctrines = ["holy-order", "premortal-calling"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C003"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "new"
+claim = "A postmortal spirit world, contrary to the prevailing teachings of the time."
+doctrines = ["intermediate-state", "paradise", "wicked-spirits-outer-darkness"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C004"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "clarified"
+claim = "Baptism is essential for salvation."
+doctrines = ["baptism-required"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C005"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "clarified"
+claim = "Baptism by immersion, not sprinkling or pouring."
+doctrines = ["baptism-immersion"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C006"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "restored"
+claim = "Baptism requires authority, involves covenants, and is not for infants."
+doctrines = ["authority-to-baptize", "baptism-covenant", "infant-baptism-condemned"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C007"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "clarified"
+claim = "The atonement taught with greater clarity and expansiveness than in the Bible."
+doctrines = ["infinite-atonement", "christ-suffers-pains-of-all", "atonement-justice-mercy", "fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C008"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "new"
+claim = "The Fall coupled with the atonement is a step forward."
+doctrines = ["fall-necessary", "salvation-only-through-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C009"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "distinctive"
+claim = "2 Nephi 9:7 introduces for the first time the phrase \"an infinite atonement\"."
+doctrines = ["infinite-atonement"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C010"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "clarified"
+claim = "The atonement is retroactive as well as prospective and removes guilt as well as sins."
+doctrines = ["faith-before-christ", "atonement-without-law", "hg-sanctifies", "remission-peace-conscience"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C011"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "clarified"
+claim = "Christ suffered our pains, afflictions and temptations as well as our sins."
+doctrines = ["christ-suffers-pains-of-all"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C012"
+source = "Tad R. Callister, The Book of Mormon—Man-Made or God-Given? (BYU devotional, 1 Nov. 2016)"
+year = "2016"
+url = "https://speeches.byu.edu/talks/tad-r-callister/book-mormon-man-made-god-given/"
+kind = "clarified"
+claim = "Through the atonement Christ can make us perfect, not only clean."
+doctrines = ["grace-sufficient"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C013"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "restored"
+claim = "The Godhead is one, with three separate members each bearing record of the others."
+doctrines = ["trinity-one-god", "godhead-mutual-witness"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C014"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "restored"
+claim = "The premortal Christ had a spirit body in the form of his later flesh."
+doctrines = ["christ-premortal", "spirit-body-likeness"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C015"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "restored"
+claim = "Insight into the character and personality of the resurrected Christ ministering to mortals."
+doctrines = ["christ-visit-americas", "christ-tangible-body", "christ-heals-blesses-children"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s4:C016"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "restored"
+claim = "The Holy Ghost is a personage in the form of a man."
+doctrines = ["spirit-in-form-of-man"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C017"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "restored"
+claim = "A plan of salvation prepared before the foundation of the world."
+doctrines = ["plan-of-redemption"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C018"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "restored"
+claim = "Those appointed to priesthood callings were foreordained in premortal life according to God's foreknowledge."
+doctrines = ["holy-order"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C019"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "restored"
+claim = "The Fall was necessary for progress and posterity."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C020"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "restored"
+claim = "Agency: individuals are free to choose liberty or captivity."
+doctrines = ["agency-free-to-choose"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C021"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "clarified"
+claim = "Christ took on our pains, sicknesses and infirmities as well as our sins."
+doctrines = ["christ-suffers-pains-of-all"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C022"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "clarified"
+claim = "An intermediate state of spirits, in happiness or darkness, before the resurrection."
+doctrines = ["intermediate-state", "paradise", "wicked-spirits-outer-darkness"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C023"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "clarified"
+claim = "A literal, universal resurrection restoring every limb and joint to its perfect frame."
+doctrines = ["resurrection-restores-body", "resurrection-universal"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C024"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "restored"
+claim = "Explicit pre-Christian prophecies naming Jesus Christ and his mother Mary."
+doctrines = ["messiah-details-foretold"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C025"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "distinctive"
+claim = "Israel gathers to two places, the old holy land and a New Jerusalem in the Americas."
+doctrines = ["israel-gathered", "new-jerusalem-america", "jews-scattered-until-believe"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C026"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "restored"
+claim = "Church organization and ordinances: bestowing the Holy Ghost, ordination, sacrament prayers."
+doctrines = ["hg-laying-on-hands", "ordination-laying-hands", "sacrament-prayers", "church-officers-order"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C027"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "clarified"
+claim = "Jesus is the Son of God the Father; the Messiah is the Son of God."
+doctrines = ["christ-son-only-begotten"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C028"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #293, What Unique Doctrines Did the Lord Reveal through the Book of Mormon?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "clarified"
+claim = "Mankind was created in the image of the premortal Jehovah's spirit body, and Jehovah is Jesus Christ."
+doctrines = ["christ-premortal", "christ-god-of-israel", "man-image-of-god"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C029"
+source = "Joseph Fielding McConkie and Robert L. Millet (quoted in KnoWhy #293), Doctrinal Commentary on the Book of Mormon, 1:77 (quoted in KnoWhy #293)"
+year = "1987"
+url = "https://scripturecentral.org/knowhy/what-unique-doctrines-did-the-lord-reveal-through-the-book-of-mormon"
+kind = "distinctive"
+claim = "The Holy Ghost makes a personal appearance to a man, in the form of a man."
+doctrines = ["spirit-in-form-of-man"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C030"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "restored"
+claim = "The plan of redemption was laid out in premortal life, where all spirits had equal standing; foreordination to priesthood."
+doctrines = ["plan-of-redemption", "holy-order", "premortal-calling"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C031"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "new"
+claim = "The Fall was purposeful and necessary, not an accident or tragedy."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C032"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "restored"
+claim = "Human weakness is given to turn us to Christ."
+doctrines = ["grace-sufficient"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C033"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "restored"
+claim = "Agency and opposition are essential to eternal growth; this life is a state of probation."
+doctrines = ["opposition-in-all-things", "agency-free-to-choose", "repent-now", "tree-of-life-guarded"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C034"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "restored"
+claim = "Agency and its effects require an atonement."
+doctrines = ["atonement-justice-mercy", "atonement-necessary", "fall-two-deaths", "justice-and-mercy"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C035"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "clarified"
+claim = "The light of Christ is given to every man to judge good from evil."
+doctrines = ["men-know-good-evil"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C036"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "restored"
+claim = "The doctrine of Christ was taught before the meridian of time."
+doctrines = ["strait-narrow-path", "preach-christ-repentance", "baptism-fire-holy-ghost", "faith-before-christ"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C037"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "clarified"
+claim = "The breadth, depth and scope of the atonement."
+doctrines = ["infinite-atonement", "christ-suffers-pains-of-all", "atonement-justice-mercy"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C038"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "clarified"
+claim = "Christ took our pains, sicknesses and infirmities to know how to succor us."
+doctrines = ["christ-suffers-pains-of-all"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C039"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "restored"
+claim = "Christ's redemptive power over little children; no infant baptism."
+doctrines = ["little-children-saved", "infant-baptism-condemned"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C040"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "clarified"
+claim = "Grace and works: saved by grace after all we can do."
+doctrines = ["saved-by-grace", "faith-and-works"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C041"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "clarified"
+claim = "Faith, repentance, baptism and the gift of the Holy Ghost, and their relationship, taught before Christ."
+doctrines = ["baptism-required", "baptism-fire-holy-ghost", "repentance-required", "baptism-unto-repentance"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C042"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "restored"
+claim = "Church organization: Holy Ghost bestowed by authority, ordination, sacrament prayers, baptism requirements, membership records."
+doctrines = ["hg-laying-on-hands", "ordination-laying-hands", "sacrament-prayers", "baptism-church-membership"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C043"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "restored"
+claim = "Personal revelation for all; the heavens still open."
+doctrines = ["mysteries-unfolded-to-seekers", "truth-known-by-holy-ghost", "gifts-continue", "hg-guides-comforts"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C044"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "clarified"
+claim = "The role and ministry of angels, in detail not found in the Bible."
+doctrines = ["angels-minister", "angels-subject-to-christ"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C045"
+source = "Clyde J. Williams, Plain and Precious Truths Restored (Ensign, Oct. 2006)"
+year = "2006"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "restored"
+claim = "Satan was an angel who fell; his identity and methods."
+doctrines = ["devil-fallen-angel", "devil-power-over-hearts", "devil-carnal-security", "devil-enemy-of-god"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C046"
+source = "B. H. Roberts (quoted by Clyde J. Williams), The Seventy’s Course in Theology, Fourth Year: The Atonement, 113–14 (quoted in Ensign, Oct. 2006)"
+year = "1911"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "distinctive"
+claim = "The atonement is unconditional for Adam's transgression and conditional for personal sins."
+doctrines = ["all-return-to-presence", "atonement-conditional", "atonement-without-law", "little-children-saved"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C047"
+source = "Jeffrey R. Holland (quoted by Clyde J. Williams), Christ and the New Covenant, 6–7 (quoted in Ensign, Oct. 2006)"
+year = "1997"
+url = "https://www.churchofjesuschrist.org/study/ensign/2006/10/plain-and-precious-truths-restored?lang=eng"
+kind = "restored"
+claim = "Clear declarations of Christ's mission and his foreordained role as Messiah."
+doctrines = ["all-prophets-testify-christ", "messiah-details-foretold", "christ-atones-for-sins", "plan-of-redemption"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C048"
+source = "Ensign (unsigned Come, Follow Me sidebar), What Plain and Precious Truths Were Restored by the Book of Mormon? (Ensign, Jan. 2020)"
+year = "2020"
+url = "https://www.churchofjesuschrist.org/study/ensign/2020/01/what-plain-and-precious-truths-were-restored-by-the-book-of-mormon?lang=eng"
+kind = "restored"
+claim = "The Fall was part of Heavenly Father's plan."
+doctrines = ["fall-necessary", "plan-of-redemption"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C049"
+source = "Ensign (unsigned Come, Follow Me sidebar), What Plain and Precious Truths Were Restored by the Book of Mormon? (Ensign, Jan. 2020)"
+year = "2020"
+url = "https://www.churchofjesuschrist.org/study/ensign/2020/01/what-plain-and-precious-truths-were-restored-by-the-book-of-mormon?lang=eng"
+kind = "restored"
+claim = "We existed as spirits before this life, preparing for mortality."
+doctrines = ["holy-order", "premortal-calling"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C050"
+source = "Ensign (unsigned Come, Follow Me sidebar), What Plain and Precious Truths Were Restored by the Book of Mormon? (Ensign, Jan. 2020)"
+year = "2020"
+url = "https://www.churchofjesuschrist.org/study/ensign/2020/01/what-plain-and-precious-truths-were-restored-by-the-book-of-mormon?lang=eng"
+kind = "restored"
+claim = "Christ visited the ancient Americas and established his church there."
+doctrines = ["christ-visit-americas", "twelve-disciples", "church-named-for-christ"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s4:C051"
+source = "Ensign (unsigned Come, Follow Me sidebar), What Plain and Precious Truths Were Restored by the Book of Mormon? (Ensign, Jan. 2020)"
+year = "2020"
+url = "https://www.churchofjesuschrist.org/study/ensign/2020/01/what-plain-and-precious-truths-were-restored-by-the-book-of-mormon?lang=eng"
+kind = "restored"
+claim = "Infants need no baptism because they are not accountable."
+doctrines = ["infant-baptism-condemned", "little-children-saved", "atonement-without-law"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C052"
+source = "The Church of Jesus Christ of Latter-day Saints (Seminaries and Institutes), 1 Nephi 13:20–42: Plain and Precious Truths, Book of Mormon Seminary Student Manual (2024)"
+year = "2024"
+url = "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-student-manual-2024/05-1-nephi-11-15/053-student?lang=eng"
+kind = "restored"
+claim = "The atonement of Jesus Christ as a restored plain and precious truth."
+doctrines = ["christ-suffers-pains-of-all", "christ-atones-for-sins"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C053"
+source = "The Church of Jesus Christ of Latter-day Saints (Seminaries and Institutes), 1 Nephi 13:20–42: Plain and Precious Truths, Book of Mormon Seminary Student Manual (2024)"
+year = "2024"
+url = "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-student-manual-2024/05-1-nephi-11-15/053-student?lang=eng"
+kind = "restored"
+claim = "The sacrament and its prayers."
+doctrines = ["sacrament-prayers", "sacrament-instituted"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C054"
+source = "The Church of Jesus Christ of Latter-day Saints (Seminaries and Institutes), 1 Nephi 13:20–42: Plain and Precious Truths, Book of Mormon Seminary Student Manual (2024)"
+year = "2024"
+url = "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-student-manual-2024/05-1-nephi-11-15/053-student?lang=eng"
+kind = "restored"
+claim = "The gospel or doctrine of Jesus Christ."
+doctrines = ["no-more-or-less-than-doctrine", "baptism-required", "strait-narrow-path", "christ-draws-all-to-judgment"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C055"
+source = "The Church of Jesus Christ of Latter-day Saints (Seminaries and Institutes), 1 Nephi 13:20–42: Plain and Precious Truths, Book of Mormon Seminary Student Manual (2024)"
+year = "2024"
+url = "https://www.churchofjesuschrist.org/study/manual/book-of-mormon-seminary-student-manual-2024/05-1-nephi-11-15/053-student?lang=eng"
+kind = "restored"
+claim = "The Book of Mormon restores plain and precious truths that testify of Christ."
+doctrines = ["plain-precious-removed", "latter-records-confirm-bible", "record-witnesses-christ"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s4:C056"
+source = "Ezra Taft Benson, The Book of Mormon—Keystone of Our Religion (general conference, Oct. 1986)"
+year = "1986"
+url = "https://www.churchofjesuschrist.org/study/general-conference/1986/10/the-book-of-mormon-keystone-of-our-religion?lang=eng"
+kind = "clarified"
+claim = "Christ's divinity, virgin birth, perfect life and resurrection, against Christian doubt."
+doctrines = ["virgin-birth", "god-incarnate", "christ-baptized-example", "christ-breaks-bands-of-death"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C057"
+source = "Ezra Taft Benson, The Book of Mormon—Keystone of Our Religion (general conference, Oct. 1986)"
+year = "1986"
+url = "https://www.churchofjesuschrist.org/study/general-conference/1986/10/the-book-of-mormon-keystone-of-our-religion?lang=eng"
+kind = "clarified"
+claim = "The most complete explanation of the atonement."
+doctrines = ["infinite-atonement", "atonement-justice-mercy", "christ-suffers-pains-of-all", "atonement-conditional"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C058"
+source = "Ezra Taft Benson, The Book of Mormon—Keystone of Our Religion (general conference, Oct. 1986)"
+year = "1986"
+url = "https://www.churchofjesuschrist.org/study/general-conference/1986/10/the-book-of-mormon-keystone-of-our-religion?lang=eng"
+kind = "clarified"
+claim = "Doctrines of salvation taught more plainly than in other scripture."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s4:C059"
+source = "Ezra Taft Benson, The Teachings of Ezra Taft Benson (1988), 56, as quoted in Teachings of Presidents of the Church: Ezra Taft Benson (2014), ch. 9"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-ezra-taft-benson/chapter-9-the-book-of-mormon-keystone-of-our-religion?lang=eng"
+kind = "clarified"
+claim = "The Fall, physical and spiritual death, atonement, justice and mercy, and first principles explained most completely."
+doctrines = ["fall-necessary", "fall-two-deaths", "atonement-justice-mercy", "baptism-required"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C060"
+source = "Ezra Taft Benson, A New Witness for Christ (general conference, Oct. 1984)"
+year = "1984"
+url = "https://www.churchofjesuschrist.org/study/general-conference/1984/10/a-new-witness-for-christ?lang=eng"
+kind = "restored"
+claim = "The Book of Mormon clarifies the Bible and restores plain and precious things."
+doctrines = ["latter-records-confirm-bible", "plain-precious-removed"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s4:C061"
+source = "Bruce R. McConkie (quoted by Ezra Taft Benson), Address at Book of Mormon Symposium, BYU, 18 Aug. 1978 (quoted in A New Witness for Christ, Oct. 1984)"
+year = "1978"
+url = "https://www.churchofjesuschrist.org/study/general-conference/1984/10/a-new-witness-for-christ?lang=eng"
+kind = "clarified"
+claim = "Doctrines of salvation are better understood through the Book of Mormon than the Bible."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s4:C062"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "restored"
+claim = "A named plan of salvation, a framework missing from the Bible."
+doctrines = ["plan-of-redemption"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C063"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "restored"
+claim = "Christ existed premortally as a personage separate from the Father, and Christ is Jehovah."
+doctrines = ["christ-premortal", "christ-god-of-israel", "christ-eternal-father"]
+verdict = "not taught: the Book of Mormon does not contain the claimed teaching"
+
+[[claim]]
+id = "s4:C064"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "clarified"
+claim = "Individuals were foreordained in premortal life to callings."
+doctrines = ["holy-order"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C065"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "clarified"
+claim = "Spirits had agency in premortal life; a council in heaven."
+doctrines = ["holy-order", "devil-fallen-angel", "premortal-calling"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C066"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "clarified"
+claim = "The spirit body has the same form as the physical body; spirits are not immaterial."
+doctrines = ["christ-premortal", "spirit-body-likeness"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C067"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "clarified"
+claim = "Spirit paradise and prison between death and resurrection; resurrection reunites spirit and body."
+doctrines = ["paradise", "wicked-spirits-outer-darkness", "intermediate-state", "resurrection-restores-body"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C068"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "clarified"
+claim = "First and second spiritual deaths."
+doctrines = ["fall-two-deaths", "second-death"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C069"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "clarified"
+claim = "An infinite and eternal atonement, performed by an infinite being."
+doctrines = ["infinite-atonement", "god-incarnate"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C070"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "clarified"
+claim = "The atonement is effective for those who lived before Christ."
+doctrines = ["faith-before-christ"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C071"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "clarified"
+claim = "Christ defines his gospel as atonement, resurrection and judgment, plus human responsibilities."
+doctrines = ["christ-draws-all-to-judgment", "strait-narrow-path", "baptism-required", "endure-to-end"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C072"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "clarified"
+claim = "The process of building faith by experimenting on the word."
+doctrines = ["faith-nature"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C073"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "clarified"
+claim = "The gift of the Holy Ghost is given by laying on of hands by those with authority."
+doctrines = ["hg-laying-on-hands"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C074"
+source = "Merrill J. Bateman, The Coming Forth of the Book of Mormon to Restore Plain and Precious Truths, in The Coming Forth of the Book of Mormon (RSC, 2015)"
+year = "2015"
+url = "https://rsc.byu.edu/coming-forth-book-mormon/coming-forth-book-mormon-restore-plain-precious-truths"
+kind = "restored"
+claim = "Preexistence of God's spirit children; premortality and foreordination of Christ; infinite atonement."
+doctrines = ["christ-premortal", "holy-order", "infinite-atonement", "premortal-calling"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C075"
+source = "Lori Driggs, Nephi’s Vision and the Loss and Restoration of Plain and Precious Truths, in The Things Which My Father Saw (RSC, 2011)"
+year = "2011"
+url = "https://rsc.byu.edu/things-which-my-father-saw/nephis-vision-loss-restoration-plain-precious-truths"
+kind = "restored"
+claim = "Angels ministered among people during Christ's mortal ministry."
+doctrines = ["angels-minister"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C076"
+source = "Lori Driggs, Nephi’s Vision and the Loss and Restoration of Plain and Precious Truths, in The Things Which My Father Saw (RSC, 2011)"
+year = "2011"
+url = "https://rsc.byu.edu/things-which-my-father-saw/nephis-vision-loss-restoration-plain-precious-truths"
+kind = "restored"
+claim = "Christ's post-resurrection ministry in the Americas."
+doctrines = ["christ-visit-americas"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s4:C077"
+source = "Lori Driggs, Nephi’s Vision and the Loss and Restoration of Plain and Precious Truths, in The Things Which My Father Saw (RSC, 2011)"
+year = "2011"
+url = "https://rsc.byu.edu/things-which-my-father-saw/nephis-vision-loss-restoration-plain-precious-truths"
+kind = "clarified"
+claim = "The Lord's covenants: scattering and gathering of Israel, Jews and Lehi's seed; land of promise; Millennium."
+doctrines = ["israel-scattered", "israel-gathered", "promised-land-choice", "christ-future-reign"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C078"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "clarified"
+claim = "Christ was conceived by the Eternal Father after the manner of the flesh."
+doctrines = ["virgin-birth", "christ-son-only-begotten", "mary-mother-son-of-god"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C079"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "restored"
+claim = "The Messiah is the Son of God, taught in pre-Christian scripture such as Zenos and Zenock."
+doctrines = ["christ-son-only-begotten", "lost-prophets-zenos", "all-prophets-testify-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C080"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "restored"
+claim = "Knowledge of Christ and his church before the meridian of time."
+doctrines = ["all-prophets-testify-christ", "god-establishes-church", "church-named-for-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C081"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "clarified"
+claim = "Unambiguous messianic prophecies: virgin of Nazareth, the name Mary, miracles, bleeding from every pore."
+doctrines = ["virgin-birth", "messiah-details-foretold", "christ-ministry-miracles", "christ-suffers-pains-of-all"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C082"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "clarified"
+claim = "Without the Fall there would be no change, no posterity and no progression."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C083"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "restored"
+claim = "A named, ordered and eternal plan of salvation."
+doctrines = ["plan-of-redemption"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C084"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "distinctive"
+claim = "An eternal plan requiring a fall from an immortal, bloodless state, and a blood atonement."
+doctrines = ["fall-necessary", "fall-two-deaths", "plan-of-redemption", "christ-atones-for-sins", "no-fall-no-change"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C085"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "clarified"
+claim = "Why Christ suffered, and the same atonement doctrine across Old and New Testament eras."
+doctrines = ["christ-atones-for-sins", "all-return-to-presence", "faith-before-christ", "all-prophets-testify-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C086"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "clarified"
+claim = "Resurrection is the bodily reuniting of spirit and body in perfect frame."
+doctrines = ["resurrection-restores-body"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C087"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "restored"
+claim = "The spirit world: paradise and outer darkness between death and resurrection."
+doctrines = ["intermediate-state", "paradise", "wicked-spirits-outer-darkness"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C088"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "clarified"
+claim = "Baptism and ordinances are necessary; even the sinless Christ needed baptism."
+doctrines = ["baptism-required", "christ-baptized-example"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C089"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "clarified"
+claim = "Judgment according to works and the law of restoration, against faith alone."
+doctrines = ["final-judgment-by-works", "restoration-of-deeds"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C090"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "distinctive"
+claim = "Scripture is not inerrant; its faults are the mistakes of men."
+doctrines = ["record-faults-human", "weak-words-made-strong"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C091"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "distinctive"
+claim = "Continuing revelation, an open canon, and miracles and angels that have not ceased."
+doctrines = ["gifts-continue", "more-scripture-than-bible", "angels-minister"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C092"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "clarified"
+claim = "Son of God, Christ, spirit world, resurrection, plan of salvation, church organization, baptism and Holy Ghost taught clearly."
+doctrines = ["christ-son-only-begotten", "intermediate-state", "plan-of-redemption", "church-officers-order"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C093"
+source = "Joseph Fielding McConkie, A Comparison of Book of Mormon, Bible, and Traditional Teachings on the Doctrines of Salvation, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/comparison-book-mormon-bible-traditional-teachings-doctrines-salvation"
+kind = "distinctive"
+claim = "Latter-day Saint doctrinal positions are established by the Book of Mormon, not the Bible."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s4:C094"
+source = "Noel B. Reynolds, The Plan of Salvation and the Book of Mormon, Religious Educator 21, no. 1 (2020)"
+year = "2020"
+url = "https://rsc.byu.edu/vol-21-no-1-2020/plan-salvation-book-mormon"
+kind = "new"
+claim = "The plan of salvation as a named, coherent divine plan."
+doctrines = ["plan-of-redemption"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C095"
+source = "Noel B. Reynolds, The Plan of Salvation and the Book of Mormon, Religious Educator 21, no. 1 (2020)"
+year = "2020"
+url = "https://rsc.byu.edu/vol-21-no-1-2020/plan-salvation-book-mormon"
+kind = "distinctive"
+claim = "The plan of salvation, never explained as a coherent plan in the Bible."
+doctrines = ["plan-of-redemption"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C096"
+source = "Noel B. Reynolds, The Plan of Salvation and the Book of Mormon, Religious Educator 21, no. 1 (2020)"
+year = "2020"
+url = "https://rsc.byu.edu/vol-21-no-1-2020/plan-salvation-book-mormon"
+kind = "restored"
+claim = "The plan of salvation, restored from the brass-plates Genesis."
+doctrines = ["plan-of-redemption", "brass-plates-contents"]
+verdict = "no parallel found before 1830 (N)"
+
+[[claim]]
+id = "s4:C097"
+source = "Noel B. Reynolds, The Plan of Salvation and the Book of Mormon, Religious Educator 21, no. 1 (2020)"
+year = "2020"
+url = "https://rsc.byu.edu/vol-21-no-1-2020/plan-salvation-book-mormon"
+kind = "clarified"
+claim = "The gospel or doctrine of Christ clearly articulated, against lack of New Testament consensus."
+doctrines = ["strait-narrow-path", "baptism-fire-holy-ghost", "no-more-or-less-than-doctrine", "christ-draws-all-to-judgment"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C098"
+source = "Noel B. Reynolds, The Plan of Salvation and the Book of Mormon, Religious Educator 21, no. 1 (2020)"
+year = "2020"
+url = "https://rsc.byu.edu/vol-21-no-1-2020/plan-salvation-book-mormon"
+kind = "distinctive"
+claim = "The plan of salvation is distinguished from the gospel of Jesus Christ."
+doctrines = ["plan-of-redemption", "strait-narrow-path"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C099"
+source = "Noel B. Reynolds, The Plan of Salvation and the Book of Mormon, Religious Educator 21, no. 1 (2020)"
+year = "2020"
+url = "https://rsc.byu.edu/vol-21-no-1-2020/plan-salvation-book-mormon"
+kind = "distinctive"
+claim = "The Creation grounds human freedom, responsibility and future judgment."
+doctrines = ["god-created-all", "agency-free-to-choose", "final-judgment-by-works", "redemption-makes-free"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C100"
+source = "Noel B. Reynolds, The Plan of Salvation and the Book of Mormon, Religious Educator 21, no. 1 (2020)"
+year = "2020"
+url = "https://rsc.byu.edu/vol-21-no-1-2020/plan-salvation-book-mormon"
+kind = "distinctive"
+claim = "A consistent, unitary atonement teaching, against competing Christian theories."
+doctrines = ["infinite-atonement", "atonement-justice-mercy", "christ-atones-for-sins"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C101"
+source = "Noel B. Reynolds, The Plan of Salvation and the Book of Mormon, Religious Educator 21, no. 1 (2020)"
+year = "2020"
+url = "https://rsc.byu.edu/vol-21-no-1-2020/plan-salvation-book-mormon"
+kind = "clarified"
+claim = "The state of the soul between death and resurrection, in paradise or outer darkness."
+doctrines = ["intermediate-state", "paradise", "wicked-spirits-outer-darkness"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C102"
+source = "Noel B. Reynolds, The Plan of Salvation and the Book of Mormon, Religious Educator 21, no. 1 (2020)"
+year = "2020"
+url = "https://rsc.byu.edu/vol-21-no-1-2020/plan-salvation-book-mormon"
+kind = "clarified"
+claim = "Final judgment according to works."
+doctrines = ["final-judgment-by-works"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C103"
+source = "Noel B. Reynolds, The Gospel of Jesus Christ as Taught by the Nephite Prophets, BYU Studies 31, no. 3 (1991)"
+year = "1991"
+url = "https://scripturecentral.org/archive/periodicals/journal-article/the-gospelofjesuschristastaughtbythenephiteprophets"
+kind = "clarified"
+claim = "A six-point gospel formula: faith, repentance, baptism, Holy Ghost, enduring, being saved at the last day."
+doctrines = ["strait-narrow-path", "baptism-fire-holy-ghost", "endure-to-end", "lifted-up-last-day"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C104"
+source = "Noel B. Reynolds, “This Is the Way,” Religious Educator 14, no. 3 (2013)"
+year = "2013"
+url = "https://rsc.byu.edu/vol-14-no-3-2013/way-0"
+kind = "clarified"
+claim = "The fulness of the gospel authoritatively defines what one must do to be saved."
+doctrines = ["strait-narrow-path", "baptism-required", "endure-to-end", "no-more-or-less-than-doctrine"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C105"
+source = "Noel B. Reynolds, “This Is the Way,” Religious Educator 14, no. 3 (2013)"
+year = "2013"
+url = "https://rsc.byu.edu/vol-14-no-3-2013/way-0"
+kind = "clarified"
+claim = "Gospel, doctrine and way are linked synonyms for the path to salvation."
+doctrines = ["strait-narrow-path"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C106"
+source = "Tad R. Callister, A Case for the Book of Mormon (FAIR Conference address, Aug. 2019)"
+year = "2019"
+url = "https://www.fairlatterdaysaints.org/conference_home/2019-2015-fair-conferences/august-2019_fair_conference/a-case-for-the-book-of-mormon"
+kind = "new"
+claim = "Book of Mormon doctrine contrary to or clarifying the beliefs of Joseph Smith's time."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s4:C107"
+source = "Tad R. Callister, A Case for the Book of Mormon (FAIR Conference address, Aug. 2019)"
+year = "2019"
+url = "https://www.fairlatterdaysaints.org/conference_home/2019-2015-fair-conferences/august-2019_fair_conference/a-case-for-the-book-of-mormon"
+kind = "clarified"
+claim = "The Fall was not a tragic step backwards; without it Adam and Eve would have stayed innocent and childless."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C108"
+source = "Tad R. Callister, A Case for the Book of Mormon (FAIR Conference address, Aug. 2019)"
+year = "2019"
+url = "https://www.fairlatterdaysaints.org/conference_home/2019-2015-fair-conferences/august-2019_fair_conference/a-case-for-the-book-of-mormon"
+kind = "clarified"
+claim = "Man can be perfected in Christ, against the view that man cannot become like God."
+doctrines = ["grace-sufficient", "see-god-be-like-him"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C109"
+source = "Tad R. Callister, A Case for the Book of Mormon (FAIR Conference address, Aug. 2019)"
+year = "2019"
+url = "https://www.fairlatterdaysaints.org/conference_home/2019-2015-fair-conferences/august-2019_fair_conference/a-case-for-the-book-of-mormon"
+kind = "clarified"
+claim = "Christ's church must be called in his name."
+doctrines = ["church-named-for-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C110"
+source = "Tad R. Callister, A Case for the Book of Mormon (Deseret Book), chapter on unique doctrines (not freely available)"
+year = "2019"
+url = "https://www.fairlatterdaysaints.org/blog/2019/06/06/book-review-a-case-for-the-book-of-mormon"
+kind = "distinctive"
+claim = "Unique doctrines not in the Bible (book chapter; contents not seen)."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s4:C111"
+source = "Amy Easton-Flake, Infant Salvation: Book of Mormon Theology in a Nineteenth-Century Context, in Abinadi: He Came Among Them in Disguise (RSC, 2018)"
+year = "2018"
+url = "https://rsc.byu.edu/abinadi/infant-salvation"
+kind = "distinctive"
+claim = "Little children are incapable of sin and saved through Christ without baptism."
+doctrines = ["little-children-saved", "infant-baptism-condemned"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C112"
+source = "Amy Easton-Flake, Infant Salvation: Book of Mormon Theology in a Nineteenth-Century Context, in Abinadi: He Came Among Them in Disguise (RSC, 2018)"
+year = "2018"
+url = "https://rsc.byu.edu/abinadi/infant-salvation"
+kind = "distinctive"
+claim = "Infant salvation, with a concise rationale centred on Christ's grace."
+doctrines = ["little-children-saved", "infant-baptism-condemned"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C113"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "restored"
+claim = "The book expands and clarifies plain and precious truths lost from the Bible."
+doctrines = ["plain-precious-removed", "latter-records-confirm-bible"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s4:C114"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "clarified"
+claim = "The fullest and most authoritative understanding of the atonement."
+doctrines = ["christ-suffers-pains-of-all", "infinite-atonement", "atonement-justice-mercy"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C115"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "clarified"
+claim = "What it means to be born again."
+doctrines = ["born-again", "baptism-fire-holy-ghost"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C116"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "new"
+claim = "No infant baptism, against false religious tradition."
+doctrines = ["infant-baptism-condemned"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C117"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "new"
+claim = "Individual goodness is not enough to return to God; ordinances and covenants are needed; no happiness in wickedness."
+doctrines = ["baptism-required", "salvation-only-through-christ", "baptism-covenant", "wickedness-never-happiness"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C118"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "new"
+claim = "Revelation did not end with the Bible; the heavens are not sealed."
+doctrines = ["gifts-continue", "more-scripture-than-bible"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C119"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "distinctive"
+claim = "The individual identity of the Father and of the Son."
+doctrines = ["godhead-mutual-witness", "christ-ascends-intercedes", "christ-prays-to-father"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C120"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "distinctive"
+claim = "The necessity of the Fall and the wisdom of Eve, that men might have joy."
+doctrines = ["fall-necessary"]
+verdict = "not taught: the Book of Mormon does not contain the claimed teaching"
+
+[[claim]]
+id = "s4:C121"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "new"
+claim = "The Fall did not taint mankind with original sin."
+doctrines = ["little-children-saved", "atonement-without-law", "mankind-lost-fallen"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C122"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "distinctive"
+claim = "The land of inheritance for Joseph's lineage is the Western Hemisphere."
+doctrines = ["promised-land-choice", "lehites-of-israel", "new-jerusalem-america"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C123"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "clarified"
+claim = "Our premortal existence."
+doctrines = ["holy-order", "premortal-calling"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C124"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "clarified"
+claim = "Death is a necessary part of God's plan of happiness."
+doctrines = ["death-appointed", "tree-of-life-guarded", "plan-of-redemption"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C125"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "clarified"
+claim = "Postmortal existence begins in paradise."
+doctrines = ["paradise"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C126"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "clarified"
+claim = "In the resurrection the body, reunited with its spirit, becomes an immortal soul."
+doctrines = ["resurrection-restores-body"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C127"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "clarified"
+claim = "Judgment according to deeds and the desires of the heart."
+doctrines = ["restoration-of-deeds", "final-judgment-by-works"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C128"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "clarified"
+claim = "How ordinances are properly performed: baptism, sacrament, conferring the Holy Ghost."
+doctrines = ["baptism-immersion", "authority-to-baptize", "sacrament-prayers", "hg-laying-on-hands", "baptismal-words"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C129"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "clarified"
+claim = "The important role of angels."
+doctrines = ["angels-minister"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C130"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "clarified"
+claim = "The eternal nature of priesthood."
+doctrines = ["holy-order"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C131"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "new"
+claim = "Baptisms were performed before Jesus Christ was born."
+doctrines = ["baptism-unto-repentance", "baptism-covenant", "baptism-before-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C132"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "new"
+claim = "The light of Christ is given to each person."
+doctrines = ["men-know-good-evil"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C133"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "new"
+claim = "Individual agency and the need for opposition in all things."
+doctrines = ["agency-free-to-choose", "opposition-in-all-things"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C134"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "new"
+claim = "Plain and precious parts of the Bible have been lost."
+doctrines = ["plain-precious-removed"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C135"
+source = "Russell M. Nelson, The Book of Mormon: What Would Your Life Be Like without It? (general conference, Oct. 2017), with list President Nelson’s Book of Mormon Lists"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/the-book-of-mormon-what-would-your-life-be-like-without-it?lang=eng"
+kind = "new"
+claim = "Joseph of Egypt foresaw the prophetic role of Joseph Smith."
+doctrines = ["latter-day-seer"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s4:C136"
+source = "Tad R. Callister, God’s Compelling Witness: The Book of Mormon (general conference, Oct. 2017)"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/gods-compelling-witness-the-book-of-mormon?lang=eng"
+kind = "new"
+claim = "The Fall of Adam was a positive step forward, contrary to most Christian beliefs."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C137"
+source = "Tad R. Callister, God’s Compelling Witness: The Book of Mormon (general conference, Oct. 2017)"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/gods-compelling-witness-the-book-of-mormon?lang=eng"
+kind = "restored"
+claim = "The covenants made at baptism, not addressed in the Bible."
+doctrines = ["baptism-covenant"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C138"
+source = "Tad R. Callister, God’s Compelling Witness: The Book of Mormon (general conference, Oct. 2017)"
+year = "2017"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2017/10/gods-compelling-witness-the-book-of-mormon?lang=eng"
+kind = "new"
+claim = "Profound doctrine, much of which clarifies or contradicts the Christian beliefs of Joseph Smith's time."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s4:C139"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "restored"
+claim = "The Book of Mormon restores lost plain truths about Christ."
+doctrines = ["plain-precious-removed", "record-witnesses-christ", "all-prophets-testify-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C140"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "new"
+claim = "The atonement covers those who die without law, including unbaptized little children."
+doctrines = ["atonement-without-law", "little-children-saved", "infant-baptism-condemned"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C141"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "new"
+claim = "Christ's death brought a universal resurrection regardless of belief or performance."
+doctrines = ["resurrection-universal", "christ-breaks-bands-of-death"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C142"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "The resurrection is physical, not merely spiritual."
+doctrines = ["resurrection-restores-body", "see-god-be-like-him"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C143"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Christ literally bled from every pore."
+doctrines = ["christ-suffers-pains-of-all"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C144"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "The atonement satisfied the demands of justice."
+doctrines = ["atonement-justice-mercy"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C145"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "new"
+claim = "The atonement is part of an eternal plan that includes the Fall, which was no tragedy."
+doctrines = ["fall-necessary", "plan-of-redemption"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C146"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "distinctive"
+claim = "The Fall and the atonement are named as parts of a plan."
+doctrines = ["plan-of-redemption", "fall-necessary", "tree-of-life-guarded"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C147"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Without the atonement all would be subject to Satan."
+doctrines = ["atonement-necessary", "devil-fallen-angel", "spirits-subject-to-devil"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C148"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "The Lord's love extends to all races, black and white."
+doctrines = ["god-impartial", "equality-of-persons"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C149"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Conscience is the Spirit or light of Christ given to every man."
+doctrines = ["men-know-good-evil"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C150"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "distinctive"
+claim = "Opposition in all things is necessary for agency."
+doctrines = ["opposition-in-all-things", "agency-free-to-choose"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C151"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "distinctive"
+claim = "The Americas are a promised land, free if its inhabitants serve Christ."
+doctrines = ["land-serve-god-or-swept", "land-of-liberty", "promised-land-choice"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C152"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Both grace and works are necessary."
+doctrines = ["faith-and-works", "saved-by-grace", "salvation-only-through-christ"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C153"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Jesus Christ is the God of the Old Testament."
+doctrines = ["christ-god-of-israel"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C154"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Christ's premortal spirit looked like his mortal body."
+doctrines = ["christ-premortal", "spirit-body-likeness"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C155"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "new"
+claim = "Christ ministered to the \"other sheep\" in America."
+doctrines = ["other-sheep-nephites", "christ-visit-americas"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s4:C156"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Why the sinless Christ was baptized; baptism was practised before Christ."
+doctrines = ["christ-baptized-example", "baptism-immersion", "baptism-before-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C157"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Clarifications of the Sermon on the Mount."
+doctrines = ["quotation-matthew-5", "nephite-beatitudes"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C158"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "An eternal high priesthood after the order of the Son, shared with men; Melchizedek had a father."
+doctrines = ["holy-order", "melchizedek", "melchizedek-king-of-peace"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C159"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "new"
+claim = "Revelation continues."
+doctrines = ["gifts-continue", "more-scripture-than-bible"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C160"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Details of the latter-day restoration of Christ's church."
+doctrines = ["marvelous-work", "latter-day-seer", "sealed-book-to-unlearned", "three-witnesses-of-book"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s4:C161"
+source = "Gilbert W. Scharffs, Unique Insights on Christ from the Book of Mormon (Ensign, Dec. 1988)"
+year = "1988"
+url = "https://www.churchofjesuschrist.org/study/ensign/1988/12/unique-insights-on-christ-from-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Christ's church must bear his name."
+doctrines = ["church-named-for-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C162"
+source = "Bruce R. McConkie, What Think Ye of the Book of Mormon? (general conference, Oct. 1983)"
+year = "1983"
+url = "https://www.churchofjesuschrist.org/study/general-conference/1983/10/what-think-ye-of-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "The atonement, as taught by Lehi and Jacob, excelling Paul."
+doctrines = ["christ-atones-for-sins", "atonement-justice-mercy", "fall-necessary", "infinite-atonement"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C163"
+source = "Bruce R. McConkie, What Think Ye of the Book of Mormon? (general conference, Oct. 1983)"
+year = "1983"
+url = "https://www.churchofjesuschrist.org/study/general-conference/1983/10/what-think-ye-of-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Alma's sermons on faith and on being born again surpass the Bible."
+doctrines = ["faith-nature", "born-again"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C164"
+source = "Bruce R. McConkie, What Think Ye of the Book of Mormon? (general conference, Oct. 1983)"
+year = "1983"
+url = "https://www.churchofjesuschrist.org/study/general-conference/1983/10/what-think-ye-of-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "The scattering and gathering of Israel."
+doctrines = ["israel-scattered", "israel-gathered"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C165"
+source = "Bruce R. McConkie, What Think Ye of the Book of Mormon? (general conference, Oct. 1983)"
+year = "1983"
+url = "https://www.churchofjesuschrist.org/study/general-conference/1983/10/what-think-ye-of-the-book-of-mormon?lang=eng"
+kind = "clarified"
+claim = "Faith, hope and charity."
+doctrines = ["charity-love"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C166"
+source = "Bruce R. McConkie, What Think Ye of the Book of Mormon? (general conference, Oct. 1983)"
+year = "1983"
+url = "https://www.churchofjesuschrist.org/study/general-conference/1983/10/what-think-ye-of-the-book-of-mormon?lang=eng"
+kind = "restored"
+claim = "The truths of salvation restored in plainness and perfection."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s4:C167"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #28, What Are the Origins of Lehi’s Understanding of the Fall?"
+year = "2016"
+url = "https://scripturecentral.org/knowhy/what-are-the-origins-of-lehis-understanding-of-the-fall"
+kind = "clarified"
+claim = "The Fall of Adam and Eve taught with clarity."
+doctrines = ["fall-necessary", "serpent-beguiled-parents", "devil-fallen-angel"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C168"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #28, What Are the Origins of Lehi’s Understanding of the Fall?"
+year = "2016"
+url = "https://scripturecentral.org/knowhy/what-are-the-origins-of-lehis-understanding-of-the-fall"
+kind = "restored"
+claim = "A fuller doctrine of the Fall, restored rather than innovated."
+doctrines = ["fall-necessary", "plain-precious-removed"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C169"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #269, Why Did Lehi Teach that the Fall Was Necessary?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/why-did-lehi-teach-that-the-fall-was-necessary"
+kind = "restored"
+claim = "The Fall and opposition are necessary; men are that they might have joy."
+doctrines = ["fall-necessary", "opposition-in-all-things", "plain-precious-removed"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C170"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #269, Why Did Lehi Teach that the Fall Was Necessary?"
+year = "2017"
+url = "https://scripturecentral.org/knowhy/why-did-lehi-teach-that-the-fall-was-necessary"
+kind = "distinctive"
+claim = "All the essential details of the Fall in one place."
+doctrines = ["fall-necessary", "opposition-in-all-things", "mankind-lost-fallen", "devil-fallen-angel"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C171"
+source = "Book of Mormon Central (Scripture Central), KnoWhy #33, When Does the Book of Mormon First Talk about the Plan of Salvation?"
+year = "2016"
+url = "https://scripturecentral.org/knowhy/when-does-the-book-of-mormon-first-talk-about-the-plan-of-salvation"
+kind = "distinctive"
+claim = "The plan of salvation named and described."
+doctrines = ["plan-of-redemption"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C172"
+source = "Robert L. Millet, Alive in Christ: The Salvation of Little Children, in The Book of Mormon: Fourth Nephi through Moroni (RSC, 1995)"
+year = "1995"
+url = "https://rsc.byu.edu/book-mormon-fourth-nephi-through-moroni-zion-destruction/alive-christ-salvation-little-children"
+kind = "restored"
+claim = "Creation, Fall and atonement taught with clarity, against truths twisted from the biblical records."
+doctrines = ["god-created-all", "fall-necessary", "christ-atones-for-sins", "plain-precious-removed"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C173"
+source = "Robert L. Millet, Alive in Christ: The Salvation of Little Children, in The Book of Mormon: Fourth Nephi through Moroni (RSC, 1995)"
+year = "1995"
+url = "https://rsc.byu.edu/book-mormon-fourth-nephi-through-moroni-zion-destruction/alive-christ-salvation-little-children"
+kind = "restored"
+claim = "Salvation of little children and no infant baptism, with truths on agency, accountability and atonement."
+doctrines = ["little-children-saved", "infant-baptism-condemned", "atonement-without-law", "agency-free-to-choose"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C174"
+source = "Robert L. Millet, Alive in Christ: The Salvation of Little Children, in The Book of Mormon: Fourth Nephi through Moroni (RSC, 1995)"
+year = "1995"
+url = "https://rsc.byu.edu/book-mormon-fourth-nephi-through-moroni-zion-destruction/alive-christ-salvation-little-children"
+kind = "new"
+claim = "Infant baptism is a heresy rooted in misunderstanding the atonement."
+doctrines = ["infant-baptism-condemned", "little-children-saved"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C175"
+source = "Gerald N. Lund, The Fall of Man and His Redemption, in The Book of Mormon: Second Nephi, The Doctrinal Structure (RSC, 1989)"
+year = "1989"
+url = "https://rsc.byu.edu/book-mormon-second-nephi-doctrinal-structure/fall-man-his-redemption"
+kind = "distinctive"
+claim = "The Fall is a necessary part of the plan of redemption."
+doctrines = ["fall-necessary", "plan-of-redemption"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C176"
+source = "Mark A. Mathews, “Between the Time of Death and the Resurrection”: A Doctrinal Examination of the Spirit World, Religious Educator 21, no. 1 (2020)"
+year = "2020"
+url = "https://rsc.byu.edu/vol-21-no-1-2020/between-time-death-resurrection"
+kind = "restored"
+claim = "A postmortal spirit world, against lack of Christian consensus."
+doctrines = ["intermediate-state", "paradise", "wicked-spirits-outer-darkness"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C177"
+source = "Mark A. Mathews, “Between the Time of Death and the Resurrection”: A Doctrinal Examination of the Spirit World, Religious Educator 21, no. 1 (2020)"
+year = "2020"
+url = "https://rsc.byu.edu/vol-21-no-1-2020/between-time-death-resurrection"
+kind = "clarified"
+claim = "The spirit world, about which the Bible teaches little."
+doctrines = ["intermediate-state", "paradise", "wicked-spirits-outer-darkness"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C178"
+source = "Monte S. Nyman, The State of the Soul between Death and Resurrection, in The Book of Mormon: Alma, the Testimony of the Word (RSC, 1992)"
+year = "1992"
+url = "https://rsc.byu.edu/book-mormon-alma-testimony-word/state-soul-between-death-resurrection"
+kind = "distinctive"
+claim = "The spirit world, known better by Latter-day Saints than by any other people."
+doctrines = ["intermediate-state", "paradise"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C179"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "distinctive"
+claim = "God's plan named and developed."
+doctrines = ["plan-of-redemption"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C180"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "new"
+claim = "The Fall was foreseen and necessary; without it we would not be here."
+doctrines = ["fall-necessary", "plan-of-redemption", "god-omniscient"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C181"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "restored"
+claim = "Before Christ was born, people knew God had a Son, the Savior, named Christ."
+doctrines = ["all-prophets-testify-christ", "messiah-details-foretold", "christ-son-only-begotten"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C182"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "clarified"
+claim = "Christ as Father: creator, spiritual rebirth and divine investiture."
+doctrines = ["christ-eternal-father", "christ-creator", "born-again"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C183"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "clarified"
+claim = "The Holy Ghost is a member of the Godhead and was known in Old Testament times."
+doctrines = ["trinity-one-god", "hg-gift-to-seekers", "hg-testifies-of-christ"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C184"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "clarified"
+claim = "Why Jesus was baptized."
+doctrines = ["christ-baptized-example"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C185"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "restored"
+claim = "Baptism was a necessary ordinance from the beginning and was practised before Christ."
+doctrines = ["baptism-required", "baptism-unto-repentance", "baptism-before-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C186"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "clarified"
+claim = "Infant baptism is wrong; little children are alive in Christ."
+doctrines = ["infant-baptism-condemned", "little-children-saved"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C187"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "restored"
+claim = "Taking upon oneself the name of Christ at baptism."
+doctrines = ["take-name-of-christ", "baptism-covenant"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C188"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "clarified"
+claim = "The baptismal covenant."
+doctrines = ["baptism-covenant"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C189"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "clarified"
+claim = "Baptism by immersion."
+doctrines = ["baptism-immersion"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C190"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "clarified"
+claim = "Grace and works; justice and mercy; only the penitent are saved."
+doctrines = ["atonement-justice-mercy", "justice-and-mercy", "faith-and-works", "atonement-conditional"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C191"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "clarified"
+claim = "Christ saves people from their sins, not in their sins."
+doctrines = ["atonement-conditional"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C192"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "distinctive"
+claim = "The great and abominable church; the condescension of God; the loss of plain and precious truths."
+doctrines = ["two-churches", "god-love-condescension", "plain-precious-removed"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C193"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "distinctive"
+claim = "Physical resurrection is needed to avoid subjection to Satan in the hereafter."
+doctrines = ["atonement-necessary", "resurrection-universal", "devil-fallen-angel", "spirits-subject-to-devil"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C194"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "distinctive"
+claim = "Two spiritual deaths."
+doctrines = ["fall-two-deaths", "second-death"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C195"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "distinctive"
+claim = "An infinite atonement."
+doctrines = ["infinite-atonement"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C196"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "distinctive"
+claim = "The lost ten tribes have scriptures, and Christ visits them."
+doctrines = ["god-speaks-to-all-nations", "lost-tribes-led-away"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C197"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "restored"
+claim = "The sacrament is a covenant with set prayer words."
+doctrines = ["sacrament-prayers", "spirit-with-rememberers", "take-name-of-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C198"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "restored"
+claim = "Melchizedek and his priesthood; its holders were foreordained in premortal existence."
+doctrines = ["melchizedek", "holy-order"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C199"
+source = "Richard D. Gardner, The Book of Mormon Includes These Doctrines That the Bible Leaves Out (Meridian Magazine, 27 Oct. 2025; edited chapter of Beneficiaries of the Restoration, 2018)"
+year = "2018"
+url = "https://latterdaysaintmag.com/the-book-of-mormon-includes-these-doctrines-that-the-bible-leaves-out/"
+kind = "clarified"
+claim = "A New Jerusalem in America, distinct from the old Jerusalem."
+doctrines = ["new-jerusalem-america", "jews-scattered-until-believe"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C200"
+source = "Dennis L. Largey, The Book of Mormon as an Interpretive Guide to the New Testament, in Sperry Symposium Classics: The New Testament (RSC, 2006)"
+year = "2006"
+url = "https://rsc.byu.edu/sperry-symposium-classics-new-testament/book-mormon-interpretive-guide-new-testament"
+kind = "clarified"
+claim = "Christ's atoning suffering began in Gethsemane, not only on the cross."
+doctrines = ["christ-suffers-pains-of-all"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C201"
+source = "Dennis L. Largey, The Book of Mormon as an Interpretive Guide to the New Testament, in Sperry Symposium Classics: The New Testament (RSC, 2006)"
+year = "2006"
+url = "https://rsc.byu.edu/sperry-symposium-classics-new-testament/book-mormon-interpretive-guide-new-testament"
+kind = "distinctive"
+claim = "Judgment: confession at the bar, judgment by desires, from records; second death; hell as awful view of one's guilt."
+doctrines = ["confess-judgments-just", "restoration-of-deeds", "judged-out-of-books", "hell-as-guilt"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C202"
+source = "Dennis L. Largey, The Book of Mormon as an Interpretive Guide to the New Testament, in Sperry Symposium Classics: The New Testament (RSC, 2006)"
+year = "2006"
+url = "https://rsc.byu.edu/sperry-symposium-classics-new-testament/book-mormon-interpretive-guide-new-testament"
+kind = "restored"
+claim = "The spirit world, the law of restoration, and justice and mercy."
+doctrines = ["intermediate-state", "restoration-of-deeds", "atonement-justice-mercy", "justice-and-mercy"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C203"
+source = "Dennis L. Largey, The Book of Mormon as an Interpretive Guide to the New Testament, in Sperry Symposium Classics: The New Testament (RSC, 2006)"
+year = "2006"
+url = "https://rsc.byu.edu/sperry-symposium-classics-new-testament/book-mormon-interpretive-guide-new-testament"
+kind = "clarified"
+claim = "Melchizedek's being \"without father\" refers to the high priesthood, not the man."
+doctrines = ["holy-order", "melchizedek"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C204"
+source = "Robert J. Matthews, What the Book of Mormon Tells Us about Jesus Christ, in The Book of Mormon: The Keystone Scripture (RSC, 1988)"
+year = "1988"
+url = "https://rsc.byu.edu/book-mormon-keystone-scripture/what-book-mormon-tells-us-about-jesus-christ"
+kind = "distinctive"
+claim = "Christ's ministry extended beyond the Jews to America and the lost tribes."
+doctrines = ["christ-visit-americas", "other-sheep-nephites", "lost-tribes-led-away"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s4:C205"
+source = "Dallin H. Oaks, Free Agency and Freedom, in The Book of Mormon: Second Nephi, The Doctrinal Structure (RSC, 1989)"
+year = "1989"
+url = "https://rsc.byu.edu/book-mormon-second-nephi-doctrinal-structure/free-agency-freedom"
+kind = "clarified"
+claim = "Free agency in the gospel plan."
+doctrines = ["agency-free-to-choose"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C206"
+source = "Dallin H. Oaks, Free Agency and Freedom, in The Book of Mormon: Second Nephi, The Doctrinal Structure (RSC, 1989)"
+year = "1989"
+url = "https://rsc.byu.edu/book-mormon-second-nephi-doctrinal-structure/free-agency-freedom"
+kind = "clarified"
+claim = "Opposition in all things is required for testing and agency."
+doctrines = ["opposition-in-all-things", "agency-free-to-choose", "repent-now"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C207"
+source = "Dallin H. Oaks, Free Agency and Freedom, in The Book of Mormon: Second Nephi, The Doctrinal Structure (RSC, 1989)"
+year = "1989"
+url = "https://rsc.byu.edu/book-mormon-second-nephi-doctrinal-structure/free-agency-freedom"
+kind = "restored"
+claim = "Agency-related truths: premortal life, Satan's plan, the Fall, opposition."
+doctrines = ["agency-free-to-choose", "fall-necessary", "opposition-in-all-things", "holy-order", "premortal-calling"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C208"
+source = "Boyd K. Packer, The Book of Mormon: Another Testament of Jesus Christ—Plain and Precious Things (general conference, Apr. 2005)"
+year = "2005"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2005/04/the-book-of-mormon-another-testament-of-jesus-christ-plain-and-precious-things?lang=eng"
+kind = "restored"
+claim = "The Book of Mormon restores plain and precious things lost from the Testaments."
+doctrines = ["plain-precious-removed", "latter-records-confirm-bible"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s4:C209"
+source = "Boyd K. Packer, The Book of Mormon: Another Testament of Jesus Christ—Plain and Precious Things (general conference, Apr. 2005)"
+year = "2005"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2005/04/the-book-of-mormon-another-testament-of-jesus-christ-plain-and-precious-things?lang=eng"
+kind = "restored"
+claim = "The plan of salvation, or great plan of happiness."
+doctrines = ["plan-of-redemption"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C210"
+source = "Boyd K. Packer, The Book of Mormon: Another Testament of Jesus Christ—Plain and Precious Things (general conference, Apr. 2005)"
+year = "2005"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2005/04/the-book-of-mormon-another-testament-of-jesus-christ-plain-and-precious-things?lang=eng"
+kind = "restored"
+claim = "The doctrine of Christ and the atonement."
+doctrines = ["strait-narrow-path", "baptism-fire-holy-ghost", "no-more-or-less-than-doctrine", "christ-atones-for-sins"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C211"
+source = "Boyd K. Packer, The Book of Mormon: Another Testament of Jesus Christ—Plain and Precious Things (general conference, Apr. 2005)"
+year = "2005"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2005/04/the-book-of-mormon-another-testament-of-jesus-christ-plain-and-precious-things?lang=eng"
+kind = "restored"
+claim = "Why death is necessary."
+doctrines = ["death-appointed", "tree-of-life-guarded", "repent-now", "plan-of-redemption"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C212"
+source = "Boyd K. Packer, The Book of Mormon: Another Testament of Jesus Christ—Plain and Precious Things (general conference, Apr. 2005)"
+year = "2005"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2005/04/the-book-of-mormon-another-testament-of-jesus-christ-plain-and-precious-things?lang=eng"
+kind = "restored"
+claim = "Life after death in the spirit world."
+doctrines = ["intermediate-state", "paradise", "wicked-spirits-outer-darkness"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C213"
+source = "Boyd K. Packer, The Book of Mormon: Another Testament of Jesus Christ—Plain and Precious Things (general conference, Apr. 2005)"
+year = "2005"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2005/04/the-book-of-mormon-another-testament-of-jesus-christ-plain-and-precious-things?lang=eng"
+kind = "restored"
+claim = "The workings of the evil one."
+doctrines = ["devil-chains-captivity", "devil-enemy-of-god", "devil-power-over-hearts", "devil-carnal-security"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C214"
+source = "Boyd K. Packer, The Book of Mormon: Another Testament of Jesus Christ—Plain and Precious Things (general conference, Apr. 2005)"
+year = "2005"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2005/04/the-book-of-mormon-another-testament-of-jesus-christ-plain-and-precious-things?lang=eng"
+kind = "restored"
+claim = "The order of the priesthood."
+doctrines = ["holy-order", "high-priest", "church-officers-order"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C215"
+source = "Boyd K. Packer, The Book of Mormon: Another Testament of Jesus Christ—Plain and Precious Things (general conference, Apr. 2005)"
+year = "2005"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2005/04/the-book-of-mormon-another-testament-of-jesus-christ-plain-and-precious-things?lang=eng"
+kind = "restored"
+claim = "The sacramental prayers."
+doctrines = ["sacrament-prayers"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C216"
+source = "Boyd K. Packer, The Book of Mormon: Another Testament of Jesus Christ—Plain and Precious Things (general conference, Apr. 2005)"
+year = "2005"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2005/04/the-book-of-mormon-another-testament-of-jesus-christ-plain-and-precious-things?lang=eng"
+kind = "restored"
+claim = "The light of Christ as a sure way to judge good and evil."
+doctrines = ["men-know-good-evil", "good-from-god-evil-from-devil"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C217"
+source = "Boyd K. Packer, The Book of Mormon: Another Testament of Jesus Christ—Plain and Precious Things (general conference, Apr. 2005)"
+year = "2005"
+url = "https://www.churchofjesuschrist.org/study/general-conference/2005/04/the-book-of-mormon-another-testament-of-jesus-christ-plain-and-precious-things?lang=eng"
+kind = "restored"
+claim = "How to retain a remission of sins."
+doctrines = ["retain-remission"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C218"
+source = "Spencer J. Condie, The Fall and Infinite Atonement (Ensign, Jan. 1996)"
+year = "1996"
+url = "https://www.churchofjesuschrist.org/study/ensign/1996/01/the-fall-and-infinite-atonement?lang=eng"
+kind = "restored"
+claim = "The Fall was not evil or a grievous disappointment to God."
+doctrines = ["fall-necessary", "plain-precious-removed"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C219"
+source = "Spencer J. Condie, The Fall and Infinite Atonement (Ensign, Jan. 1996)"
+year = "1996"
+url = "https://www.churchofjesuschrist.org/study/ensign/1996/01/the-fall-and-infinite-atonement?lang=eng"
+kind = "restored"
+claim = "No original sin taints infants, so no infant baptism."
+doctrines = ["infant-baptism-condemned", "little-children-saved"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C220"
+source = "Spencer J. Condie, The Fall and Infinite Atonement (Ensign, Jan. 1996)"
+year = "1996"
+url = "https://www.churchofjesuschrist.org/study/ensign/1996/01/the-fall-and-infinite-atonement?lang=eng"
+kind = "clarified"
+claim = "The Fall was a necessary and foreseen part of the plan of happiness."
+doctrines = ["fall-necessary", "plan-of-redemption", "god-omniscient"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C221"
+source = "Spencer J. Condie, The Fall and Infinite Atonement (Ensign, Jan. 1996)"
+year = "1996"
+url = "https://www.churchofjesuschrist.org/study/ensign/1996/01/the-fall-and-infinite-atonement?lang=eng"
+kind = "distinctive"
+claim = "The principle of restoration, spiritual and physical, tied to the infinite atonement."
+doctrines = ["restoration-of-deeds", "resurrection-restores-body", "infinite-atonement"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C222"
+source = "Spencer J. Condie, The Fall and Infinite Atonement (Ensign, Jan. 1996)"
+year = "1996"
+url = "https://www.churchofjesuschrist.org/study/ensign/1996/01/the-fall-and-infinite-atonement?lang=eng"
+kind = "new"
+claim = "Saved by grace after all we can do, against grace alone and predestination."
+doctrines = ["saved-by-grace", "faith-and-works", "unconditional-election-false"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C223"
+source = "Spencer J. Condie, The Fall and Infinite Atonement (Ensign, Jan. 1996)"
+year = "1996"
+url = "https://www.churchofjesuschrist.org/study/ensign/1996/01/the-fall-and-infinite-atonement?lang=eng"
+kind = "clarified"
+claim = "An infinite atonement unbounded by time, ethnicity or geography."
+doctrines = ["infinite-atonement", "faith-before-christ", "god-impartial", "atonement-without-law"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C224"
+source = "Neal A. Maxwell, The Book of Mormon: A Great Answer to “The Great Question” (BYU Book of Mormon Symposium address, 10 Oct. 1986; repr. The Voice of My Servants, RSC, 2010)"
+year = "1986"
+url = "https://rsc.byu.edu/voice-my-servants/book-mormon-great-answer-great-question"
+kind = "restored"
+claim = "God not only lives but has a plan for mankind."
+doctrines = ["plan-of-redemption"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C225"
+source = "Neal A. Maxwell, The Book of Mormon: A Great Answer to “The Great Question” (BYU Book of Mormon Symposium address, 10 Oct. 1986; repr. The Voice of My Servants, RSC, 2010)"
+year = "1986"
+url = "https://rsc.byu.edu/voice-my-servants/book-mormon-great-answer-great-question"
+kind = "distinctive"
+claim = "The gospel has been known from Adam onward."
+doctrines = ["all-prophets-testify-christ"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s4:C226"
+source = "J. Peter Hansen, Salvation of Little Children: Comforting Doctrine Restored, in Joseph Smith and the Doctrinal Restoration (RSC, 2005)"
+year = "2005"
+url = "https://rsc.byu.edu/joseph-smith-doctrinal-restoration/salvation-little-children"
+kind = "new"
+claim = "Against original sin, infant baptism and annihilation of infants."
+doctrines = ["little-children-saved", "infant-baptism-condemned"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C227"
+source = "FAIR (unsigned wiki response), Response to Difficult Questions for Mormons: Influenced by happenings of early 19th century America (FAIR Answers wiki)"
+year = ""
+url = "https://www.fairlatterdaysaints.org/answers/Countercult_ministries/The_Interactive_Bible/Difficult_Questions_for_Mormons/Influenced_by_happenings_of_early_19th_century_America"
+kind = "clarified"
+claim = "Grace, infant baptism, ordination, authority, repentance, resurrection, eternal punishment, Fall and nature of man clarified."
+doctrines = ["saved-by-grace", "infant-baptism-condemned", "authority-to-baptize", "fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C228"
+source = "Larry C. Porter, I Have a Question: To what extent did Joseph Smith’s environment influence the theological developments of the Church? (Ensign, June 1992)"
+year = "1992"
+url = "https://scripturecentral.org/archive/periodicals/magazine-article/i-have-question-some-scholars-have-implied-book-mormon-and-lds-theology-are-products-joseph"
+kind = "clarified"
+claim = "Fall, atonement, repentance, infant baptism, comings of Christ and gifts of the Spirit clarified."
+doctrines = ["fall-necessary", "infant-baptism-condemned", "christ-future-reign", "gifts-continue"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s4:C229"
+source = "Larry C. Porter, I Have a Question: To what extent did Joseph Smith’s environment influence the theological developments of the Church? (Ensign, June 1992)"
+year = "1992"
+url = "https://scripturecentral.org/archive/periodicals/magazine-article/i-have-question-some-scholars-have-implied-book-mormon-and-lds-theology-are-products-joseph"
+kind = "restored"
+claim = "The book rectifies erroneous concepts and restores lost truths of ancient Christianity."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s4:C230"
+source = "John A. Tvedtnes, The Role of the Book of Mormon in the Restoration of the Church, in The Most Correct Book (Cornerstone, 1999)"
+year = "1999"
+url = "https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/tvedtnes/2016-09-01/44_the_role_of_the_book_of_mormon_in_the_restoration_of_the_church.pdf"
+kind = "clarified"
+claim = "A comprehensive explanation of the atonement."
+doctrines = ["infinite-atonement", "atonement-justice-mercy", "christ-atones-for-sins"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s4:C231"
+source = "John A. Tvedtnes, The Role of the Book of Mormon in the Restoration of the Church, in The Most Correct Book (Cornerstone, 1999)"
+year = "1999"
+url = "https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/tvedtnes/2016-09-01/44_the_role_of_the_book_of_mormon_in_the_restoration_of_the_church.pdf"
+kind = "restored"
+claim = "Church organization and practices: baptismal prayer, membership records, discipline, meetings."
+doctrines = ["church-discipline", "church-meets-often", "baptism-church-membership", "baptismal-words"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C01"
+source = "TheChaostician, comment on r/mormon thread 1foft81"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1foft81/_/https://www.reddit.com/r/mormon/comments/1foft81/_/ (claim is in the post body)/"
+kind = "new"
+claim = "Angels are resurrected or departed humans, Moroni being a former mortal prophet."
+doctrines = []
+verdict = "not taught: the Book of Mormon does not contain the claimed teaching"
+
+[[claim]]
+id = "s3:C02"
+source = "TheChaostician, comment on r/mormon thread 1foft81"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1foft81/_/https://www.reddit.com/r/mormon/comments/1foft81/_/ (claim is in the post body)/"
+kind = "new"
+claim = "Innocence is not goodness: Adam and Eve in Eden had no joy and did no good."
+doctrines = ["fall-necessary", "opposition-in-all-things"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C03"
+source = "TheChaostician, comment on r/mormon thread 1foft81"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1foft81/_/https://www.reddit.com/r/mormon/comments/1foft81/_/ (claim is in the post body)/"
+kind = "new"
+claim = "The Fall was good or fortunate: \"Adam fell that men might be\"."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C04"
+source = "TheChaostician, comment on r/mormon thread 1foft81"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1foft81/_/https://www.reddit.com/r/mormon/comments/1foft81/_/ (claim is in the post body)/"
+kind = "new"
+claim = "A double, mutual baptism to start a new line of authority."
+doctrines = ["authority-to-baptize", "baptism-immersion", "baptism-by-burial"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C05"
+source = "TheChaostician, comment on r/mormon thread 1foft81"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1foft81/_/https://www.reddit.com/r/mormon/comments/1foft81/_/ (claim is in the post body)/"
+kind = "new"
+claim = "A conscious state of joy or misery between death and resurrection, before judgment."
+doctrines = ["intermediate-state", "paradise", "wicked-spirits-outer-darkness"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C06"
+source = "TheChaostician, comment on r/mormon thread 1foft81"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1foft81/_/https://www.reddit.com/r/mormon/comments/1foft81/_/ (claim is in the post body)/"
+kind = "new"
+claim = "Goodness precedes godliness: God would cease to be God if mercy robbed justice."
+doctrines = ["justice-and-mercy"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C07"
+source = "TheChaostician, comment on r/mormon thread 1foft81"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1foft81/_/https://www.reddit.com/r/mormon/comments/1foft81/_/ (claim is in the post body)/"
+kind = "new"
+claim = "A spirit has a human-shaped body: the premortal Lord's spirit has a finger like flesh and blood."
+doctrines = ["christ-premortal", "spirit-body-likeness"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C08"
+source = "Tad Callister (quoted by jamesallred), comment on r/mormon thread 1ffxi6i"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1ffxi6i/_/https://www.reddit.com/r/mormon/comments/1ffxi6i/_/ (claim is in the post body)/"
+kind = "new"
+claim = "Infinite atonement was introduced for the first time in the Book of Mormon."
+doctrines = ["infinite-atonement"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C09"
+source = "tompainesbones (reporting an unnamed mission-tape speaker, possibly Rex Pinegar), comment on r/mormon thread x2or5a"
+year = "2022"
+url = "https://www.reddit.com/r/mormon/comments/x2or5a/_/https://www.reddit.com/r/mormon/comments/x2or5a/_/imlda6i//"
+kind = "new"
+claim = "No other book would teach that God could cease to be God if mercy robbed justice."
+doctrines = ["justice-and-mercy"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C10"
+source = "tompainesbones, comment on r/mormon thread 1944mq4"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1944mq4/_/https://www.reddit.com/r/mormon/comments/1944mq4/_/khdyrz8//"
+kind = "new"
+claim = "An atonement based on mercy and justice, not explicit in the Bible."
+doctrines = ["atonement-justice-mercy", "justice-and-mercy"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C11"
+source = "tompainesbones, comment on r/mormon thread 1944mq4"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1944mq4/_/https://www.reddit.com/r/mormon/comments/1944mq4/_/khdyrz8//"
+kind = "new"
+claim = "Opposition in all things; this life is a probation to prepare to meet God."
+doctrines = ["opposition-in-all-things", "repent-now"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C12"
+source = "Rabannah, comment on r/mormon thread 1944mq4"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1944mq4/_/https://www.reddit.com/r/mormon/comments/1944mq4/_/khe27oe//"
+kind = "new"
+claim = "Men are that they might have joy, with a purpose-of-life and suffering theology not in the Bible."
+doctrines = ["fall-necessary", "opposition-in-all-things", "repent-now"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C13"
+source = "retrofutur, comment on r/mormon thread 1944mq4"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1944mq4/_/https://www.reddit.com/r/mormon/comments/1944mq4/_/khljhdg//"
+kind = "new"
+claim = "The allegory of the olive tree in Jacob 5 is beyond Joseph Smith."
+doctrines = ["olive-tree-allegory"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C14"
+source = "TruthIsAntiMormon, comment on r/mormon thread 1f4yq52"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1f4yq52/_/https://www.reddit.com/r/mormon/comments/1f4yq52/_/ (claim is in the post body)/"
+kind = "new"
+claim = "Jesus personally visited the Native Americans."
+doctrines = ["christ-visit-americas"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s3:C15"
+source = "TruthIsAntiMormon, comment on r/mormon thread 1f4yq52"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1f4yq52/_/https://www.reddit.com/r/mormon/comments/1f4yq52/_/ (claim is in the post body)/"
+kind = "new"
+claim = "An elevated Eve who partook so that men might be."
+doctrines = ["fall-necessary"]
+verdict = "not taught: the Book of Mormon does not contain the claimed teaching"
+
+[[claim]]
+id = "s3:C16"
+source = "Brother_of_mahonri, comment on r/mormon thread 1f4yq52"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1f4yq52/_/https://www.reddit.com/r/mormon/comments/1f4yq52/_/lkqx5ej//"
+kind = "new"
+claim = "Unbaptized little children are innocent and do not go to hell."
+doctrines = ["infant-baptism-condemned", "little-children-saved"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C17"
+source = "bibe_hiker, comment on r/mormon thread 1f4yq52"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1f4yq52/_/https://www.reddit.com/r/mormon/comments/1f4yq52/_/lkpejce//"
+kind = "new"
+claim = "Polygamy."
+doctrines = ["monogamy"]
+verdict = "not taught: the Book of Mormon does not contain the claimed teaching"
+
+[[claim]]
+id = "s3:C18"
+source = "Parley_Pratts_Kin, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1f1g1m//"
+kind = "new"
+claim = "Infinite atonement."
+doctrines = ["infinite-atonement"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C19"
+source = "Parley_Pratts_Kin, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1f1g1m//"
+kind = "new"
+claim = "The Fall of Adam was a good thing."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C20"
+source = "Parley_Pratts_Kin, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1f1g1m//"
+kind = "new"
+claim = "No death before the Fall."
+doctrines = ["fall-two-deaths", "fall-necessary", "no-fall-no-change"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C21"
+source = "Parley_Pratts_Kin, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1f1g1m//"
+kind = "new"
+claim = "Men are that they might have joy."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C22"
+source = "Parley_Pratts_Kin, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1f1g1m//"
+kind = "new"
+claim = "A spirit world; all people are resurrected and brought before God."
+doctrines = ["intermediate-state", "resurrection-universal", "all-return-to-presence", "final-judgment-by-works"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C23"
+source = "Parley_Pratts_Kin, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1f1g1m//"
+kind = "new"
+claim = "Baptism by immersion."
+doctrines = ["baptism-immersion"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C24"
+source = "Parley_Pratts_Kin, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1f1g1m//"
+kind = "new"
+claim = "No infant baptism."
+doctrines = ["infant-baptism-condemned"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C25"
+source = "Parley_Pratts_Kin, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1f1g1m//"
+kind = "new"
+claim = "Sacrament prayers."
+doctrines = ["sacrament-prayers"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C26"
+source = "Parley_Pratts_Kin, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1f1g1m//"
+kind = "new"
+claim = "Authority is required to baptize."
+doctrines = ["authority-to-baptize"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C27"
+source = "makebigfootcainagain, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1ez7yv//"
+kind = "new"
+claim = "Sacrament prayers; the theology of infant baptism; the Fall of Adam an ultimate good."
+doctrines = ["sacrament-prayers", "infant-baptism-condemned", "fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C28"
+source = "makebigfootcainagain, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1ezfjj//"
+kind = "new"
+claim = "Divine command theory: things are good because God commands them, as in Nephi slaying Laban."
+doctrines = ["lord-slays-wicked"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C29"
+source = "Hirci74, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1leimd//"
+kind = "new"
+claim = "Most of the temple ceremony is outlined in King Benjamin's sermon and in Christ's visit."
+doctrines = ["take-name-of-christ", "covenant-to-obey", "temples-synagogues", "temple-assemblies"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C30"
+source = "Hirci74, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1leimd//"
+kind = "new"
+claim = "Calling and election."
+doctrines = ["holy-order", "lifted-up-last-day", "eternal-life-covenanted"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C31"
+source = "Hirci74, comment on r/mormon thread d96a14"
+year = "2019"
+url = "https://www.reddit.com/r/mormon/comments/d96a14/_/https://www.reddit.com/r/mormon/comments/d96a14/_/f1onmq6//"
+kind = "new"
+claim = "The corporeal nature of God: the brother of Jared sees the Lord's finger."
+doctrines = ["christ-premortal", "christ-tangible-body", "unconditional-election-false"]
+verdict = "not taught: the Book of Mormon does not contain the claimed teaching"
+
+[[claim]]
+id = "s3:C32"
+source = "Blake Ostler (quoted by bwv549), comment on r/mormon thread t4s4z1"
+year = "2022"
+url = "https://www.reddit.com/r/mormon/comments/t4s4z1/_/https://www.reddit.com/r/mormon/comments/t4s4z1/_/ (claim is in the post body)/"
+kind = "new"
+claim = "God extends mercy by delaying judgment and granting a probation."
+doctrines = ["tree-of-life-guarded", "repent-now", "god-merciful", "repent-or-perish"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C33"
+source = "Blake Ostler (quoted by bwv549), comment on r/mormon thread t4s4z1"
+year = "2022"
+url = "https://www.reddit.com/r/mormon/comments/t4s4z1/_/https://www.reddit.com/r/mormon/comments/t4s4z1/_/ (claim is in the post body)/"
+kind = "new"
+claim = "Mercy grounded in pardon and patience."
+doctrines = ["god-merciful", "repeated-forgiveness"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C34"
+source = "Blake Ostler (quoted by bwv549), comment on r/mormon thread t4s4z1"
+year = "2022"
+url = "https://www.reddit.com/r/mormon/comments/t4s4z1/_/https://www.reddit.com/r/mormon/comments/t4s4z1/_/ (claim is in the post body)/"
+kind = "new"
+claim = "Justice grounded in restoration to the choices one makes."
+doctrines = ["restoration-of-deeds"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C35"
+source = "Blake Ostler (quoted by bwv549), comment on r/mormon thread t4s4z1"
+year = "2022"
+url = "https://www.reddit.com/r/mormon/comments/t4s4z1/_/https://www.reddit.com/r/mormon/comments/t4s4z1/_/ (claim is in the post body)/"
+kind = "new"
+claim = "A \"very Jewish\" atonement: Adam as all humankind, banished by its own choice."
+doctrines = ["fall-two-deaths", "mankind-lost-fallen", "agency-free-to-choose"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C36"
+source = "Blake Ostler (quoted by flight_of_navigator), comment on r/mormon thread qi5xmj"
+year = "2021"
+url = "https://www.reddit.com/r/mormon/comments/qi5xmj/_/https://www.reddit.com/r/mormon/comments/qi5xmj/_/ (claim is in the post body)/"
+kind = "new"
+claim = "Mercy by delaying judgment and granting probation; mercy as pardon and patience; justice as restoration."
+doctrines = ["tree-of-life-guarded", "repent-now", "god-merciful", "restoration-of-deeds"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C37"
+source = "lanefromspain, comment on r/mormon thread qi5xmj"
+year = "2021"
+url = "https://www.reddit.com/r/mormon/comments/qi5xmj/_/https://www.reddit.com/r/mormon/comments/qi5xmj/_/hiitawe//"
+kind = "new"
+claim = "(Rebuttal) the Book of Mormon's infinite atonement."
+doctrines = ["infinite-atonement"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C38"
+source = "cronos844, comment on r/mormon thread 5dgo1o"
+year = "2016"
+url = "https://www.reddit.com/r/mormon/comments/5dgo1o/_/https://www.reddit.com/r/mormon/comments/5dgo1o/_/ (claim is in the post body)/"
+kind = "new"
+claim = "The soul survives the body, and its state before the resurrection."
+doctrines = ["intermediate-state", "soul-immortal", "resurrection-restores-body"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C39"
+source = "papaloppa (relaying a list from a believing subreddit), comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04oecy//"
+kind = "new"
+claim = "Infant baptism is not necessary."
+doctrines = ["infant-baptism-condemned"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C40"
+source = "papaloppa (relaying a list from a believing subreddit), comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04oecy//"
+kind = "new"
+claim = "Christ's infinite atonement as an infinite experience of pain and suffering."
+doctrines = ["infinite-atonement", "christ-suffers-pains-of-all"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C41"
+source = "papaloppa (relaying a list from a believing subreddit), comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04oecy//"
+kind = "new"
+claim = "Alma 13 gives more about Melchizedek than Genesis."
+doctrines = ["melchizedek", "holy-order", "melchizedek-king-of-peace"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C42"
+source = "papaloppa (relaying a list from a believing subreddit), comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04oecy//"
+kind = "new"
+claim = "There is more of God's word than the Bible; another witness of Christ."
+doctrines = ["more-scripture-than-bible", "record-witnesses-christ", "word-established-by-witnesses"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C43"
+source = "papaloppa (relaying a list from a believing subreddit), comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04oecy//"
+kind = "new"
+claim = "Temple ordinances available to everyone, not just priests."
+doctrines = []
+verdict = "not taught: the Book of Mormon does not contain the claimed teaching"
+
+[[claim]]
+id = "s3:C44"
+source = "papaloppa (relaying a list from a believing subreddit), comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04oecy//"
+kind = "new"
+claim = "Salvation is available to all, not just a few."
+doctrines = ["salvation-free-to-all", "unconditional-election-false", "god-impartial"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C45"
+source = "papaloppa (relaying a list from a believing subreddit), comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04oecy//"
+kind = "new"
+claim = "Jacob 2 gives clear instruction on polygamy."
+doctrines = ["monogamy"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C46"
+source = "papaloppa (relaying a list from a believing subreddit), comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04oecy//"
+kind = "new"
+claim = "The New Jerusalem will be built on the American continent."
+doctrines = ["new-jerusalem-america"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C47"
+source = "papaloppa (relaying a list from a believing subreddit), comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04oecy//"
+kind = "new"
+claim = "God is a perfect being with a tangible body of flesh and bone and is the Father of our spirits."
+doctrines = []
+verdict = "not taught: the Book of Mormon does not contain the claimed teaching"
+
+[[claim]]
+id = "s3:C48"
+source = "Emperor_Joyboy, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04rrkw//"
+kind = "new"
+claim = "Jesus named and his sacrifice described before his birth; baptism before Christ; more on post-mortal life."
+doctrines = ["messiah-details-foretold", "christ-atones-for-sins", "intermediate-state", "baptism-before-christ"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C49"
+source = "Rabannah, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04p9a3//"
+kind = "new"
+claim = "Combining dozens of doctrines into one cohesive, consistent theology is unique."
+doctrines = []
+verdict = "no specific doctrine: the claim is general"
+
+[[claim]]
+id = "s3:C50"
+source = "TheChaostician, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04xcj6//"
+kind = "new"
+claim = "Innocence is not goodness."
+doctrines = ["fall-necessary", "opposition-in-all-things"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C51"
+source = "TheChaostician, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04xcj6//"
+kind = "new"
+claim = "The Fall was actually OK."
+doctrines = ["fall-necessary"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C52"
+source = "TheChaostician, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04xcj6//"
+kind = "new"
+claim = "Goodness precedes godliness: God would cease to be God."
+doctrines = ["justice-and-mercy"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C53"
+source = "TheChaostician, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04xcj6//"
+kind = "new"
+claim = "Spirits have fingers: the premortal Lord's spirit body."
+doctrines = ["christ-premortal"]
+verdict = "parallel before 1830: the same doctrine in different terms (B)"
+
+[[claim]]
+id = "s3:C54"
+source = "PublicDue3295, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m0gm1pe//"
+kind = "new"
+claim = "The Book of Mormon mentions God having a physical body."
+doctrines = ["christ-premortal", "christ-tangible-body"]
+verdict = "not taught: the Book of Mormon does not contain the claimed teaching"
+
+[[claim]]
+id = "s3:C55"
+source = "TBMormon (pasting a FAIR list of 'plain and precious' doctrines), comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m04z3ny//"
+kind = "new"
+claim = "Christ offers himself to all with a broken heart and contrite spirit, redeems from sins not in them; why the sinless Christ was baptized."
+doctrines = ["broken-heart", "atonement-conditional", "christ-baptized-example", "salvation-free-to-all"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C56"
+source = "IndividualRow5667, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m0f4a21//"
+kind = "new"
+claim = "The Lord's own words condemning polygamy, not found in the Bible."
+doctrines = ["monogamy"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C57"
+source = "IndividualRow5667, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m0f4a21//"
+kind = "new"
+claim = "An everlasting decree that any nation on this land must worship Christ or be destroyed."
+doctrines = ["land-serve-god-or-swept"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C58"
+source = "IndividualRow5667, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m0f4a21//"
+kind = "new"
+claim = "Secret combinations, read as the Masonic oath, traced to Cain's covenant with Satan."
+doctrines = ["secret-combinations"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C59"
+source = "IndividualRow5667, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m0f4a21//"
+kind = "new"
+claim = "A unique understanding of paradise."
+doctrines = ["paradise", "intermediate-state"]
+verdict = "parallel before 1830: the same doctrine in similar terms (A)"
+
+[[claim]]
+id = "s3:C60"
+source = "achilles52309, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m1naf21//"
+kind = "new"
+claim = "The Three Nephites, personified Christian charity, a belief absent before the Book of Mormon."
+doctrines = ["three-nephites", "translated-beings"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C61"
+source = "aka_FNU_LNU, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m05q7fz//"
+kind = "new"
+claim = "Christ came to the Americas; the book was written to convert descendants of the lost tribes."
+doctrines = ["christ-visit-americas", "records-to-remnant", "remnant-restored-knowledge", "record-witnesses-christ"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s3:C62"
+source = "One_Information_7675, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m0e0s2m//"
+kind = "new"
+claim = "Christ appeared in America."
+doctrines = ["christ-visit-americas"]
+verdict = "only the kind of question before 1830 (D)"
+
+[[claim]]
+id = "s3:C63"
+source = "Some-Passenger4219, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m0pf8mf//"
+kind = "new"
+claim = "How to baptize; no infant baptism; the church to be named after Christ."
+doctrines = ["baptism-immersion", "infant-baptism-condemned", "church-named-for-christ", "authority-to-baptize", "baptismal-words"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C64"
+source = "netflixandchillen (linking Ensign 2006 'Plain and Precious Truths Restored'), comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m0sws1x//"
+kind = "new"
+claim = "Premortal existence; the Fall and suffering; agency; the atonement; first principles and ordinances; church organization."
+doctrines = ["holy-order", "fall-necessary", "agency-free-to-choose", "baptism-required", "premortal-calling"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"
+
+[[claim]]
+id = "s3:C65"
+source = "Lan098, comment on r/mormon thread 1h5aj1p"
+year = "2024"
+url = "https://www.reddit.com/r/mormon/comments/1h5aj1p/_/https://www.reddit.com/r/mormon/comments/1h5aj1p/_/m06upp2//"
+kind = "new"
+claim = "Explicit treatment of infant baptism, wealth inequality, paid preachers, wicked leaders and authoritarianism."
+doctrines = ["infant-baptism-condemned", "pride-riches", "unpaid-ministry", "no-king"]
+verdict = "partial parallel before 1830: one of the period's answers, or its parts (C)"

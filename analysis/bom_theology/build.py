@@ -5,7 +5,9 @@ teaching, with its verses, its grade, and its [[doctrine.parallel]] sources) and
 (one [[claim]] per published claim that a teaching of the book was new or ahead of its time),
 and writes, beside them:
 
-catalogue.csv   one row per doctrine: id, category, grade, number of verses and parallels
+catalogue.csv   one row per doctrine: id, category, grade, number of verses and parallels, and, once
+                review/surprise.csv exists (surprise.py), its familiarity today, LDS association, and
+                surprise label
 parallels.csv   one row per parallel: doctrine, author, title, year, circulation, relation, url
 claims.csv      one row per claim: id, source, claim, doctrines, verdict
 stats.json      the counts the page quotes
@@ -100,6 +102,32 @@ def table(header: list[str], rows: list[list]) -> str:
     return "\n".join(out) + "\n"
 
 
+# The surprise label (§T.39): how unexpected a teaching's presence in print before 1830 is to a
+# present-day reader. F is the median familiarity today (1 to 5) from review/surprise.csv, L whether
+# such a reader takes it for a Latter-day Saint teaching. CUTS gives the familiarity bands: F at or
+# below the first is unfamiliar, at or below the second is known to the theologically literate.
+CUTS = {"main": (2.5, 3.5), "strict": (2.0, 3.0), "loose": (3.0, 4.0)}
+
+
+def surprise_label(grade: str, f: float, lds: str, cuts: tuple[float, float] = CUTS["main"]) -> str:
+    if grade in ("D", "N"):
+        return "none"
+    unfamiliar, literate = f <= cuts[0], f <= cuts[1]
+    if grade in ("A", "B") and (unfamiliar or lds == "yes"):
+        return "high"
+    if (grade in ("A", "B") and literate) or (grade == "C" and (unfamiliar or lds == "yes")):
+        return "moderate"
+    return "low"
+
+
+def surprise() -> dict[str, dict]:
+    path = DATA / "review" / "surprise.csv"
+    if not path.exists():
+        return {}
+    return {r["id"]: {"f": float(r["f_median"]), "l": r["l_majority"]}
+            for r in csv.DictReader(open(path, encoding="utf-8")) if r["f_median"]}
+
+
 def main() -> int:
     cat = tomllib.loads((DATA / "catalogue.toml").read_text(encoding="utf-8"))["doctrine"]
     claims = tomllib.loads((DATA / "claims.toml").read_text(encoding="utf-8")).get("claim", [])
@@ -136,10 +164,15 @@ def main() -> int:
             w.writerows(rows)
         written.append(name)
 
-    write_csv("catalogue.csv", ["id", "category", "grade", "kjv", "refs", "verses", "parallels", "statement"],
+    sur = surprise()
+    label = {d["id"]: surprise_label(d["grade"], sur[d["id"]]["f"], sur[d["id"]]["l"]) for d in cat if d["id"] in sur}
+    write_csv("catalogue.csv", ["id", "category", "grade", "kjv", "refs", "verses", "parallels", "familiarity",
+                                "lds_today", "surprise", "statement"],
               [{"id": d["id"], "category": d["category"], "grade": d["grade"], "kjv": d.get("kjv", ""),
                 "refs": "; ".join(d["refs"]), "verses": sum(verses(r) for r in d["refs"]),
-                "parallels": len(d.get("parallel", [])), "statement": d["statement"]} for d in cat])
+                "parallels": len(d.get("parallel", [])), "familiarity": sur.get(d["id"], {}).get("f", ""),
+                "lds_today": sur.get(d["id"], {}).get("l", ""), "surprise": label.get(d["id"], ""),
+                "statement": d["statement"]} for d in cat])
     links = {(r["doctrine"], int(r["n"])): r for r in csv.DictReader(open(DATA / "links.csv", encoding="utf-8"))}
     write_csv("parallels.csv", ["doctrine", "n", "author", "title", "year", "edition", "circulation", "where",
                                 "link", "quote", "source"],
@@ -201,6 +234,19 @@ def main() -> int:
         "review": json.loads((DATA / "review" / "summary.json").read_text(encoding="utf-8")),
         "challenge_objections": sum(1 for d in cat if d.get("challenge_result")),
     })
+    if sur:
+        stats["surprise"] = {
+            "rated": len(label),
+            "cuts": {k: list(v) for k, v in CUTS.items()},
+            "ratings_per_doctrine": min(int(r["runs"]) for r in csv.DictReader(open(DATA / "review" / "surprise.csv", encoding="utf-8"))),
+            "by_label": {k: sum(1 for v in label.values() if v == k) for k in ("high", "moderate", "low", "none")},
+            "by_cuts": {name: {k: sum(1 for d in cat if surprise_label(d["grade"], sur[d["id"]]["f"], sur[d["id"]]["l"], c) == k)
+                               for k in ("high", "moderate", "low", "none")} for name, c in CUTS.items()},
+            "unfamiliar": sum(1 for v in sur.values() if v["f"] <= CUTS["main"][0]),
+            "lds_yes": sum(1 for v in sur.values() if v["l"] == "yes"),
+            "high_ab": sum(1 for d in cat if label.get(d["id"]) == "high"),
+            "agreement": json.loads((DATA / "review" / "surprise.json").read_text(encoding="utf-8")),
+        }
     write("stats.json", json.dumps(stats, indent=2) + "\n")
 
     SHOWN = [g for g in GRADES if by_grade.get(g) or len(g) == 1]  # drop "not yet searched" once none remain
@@ -243,9 +289,20 @@ def main() -> int:
          for d in sorted(cat, key=lambda d: ("NDC".find(d["grade"]), bool(d.get("subject")), CATEGORIES.index(d["category"])))
          if d["grade"] in ("C", "D", "N")]))
     write("tables/catalogue.md", table(
-        ["Category", "Doctrine", "Verses", "Grade", "Closest source before 1830", "Its quotation"],
-        [[CAT_TEXT[d["category"]], d["statement"], refs(d), d["grade"], source(d), quote(d)]
+        ["Category", "Doctrine", "Verses", "Grade", "Surprise today", "Closest source before 1830", "Its quotation"],
+        [[CAT_TEXT[d["category"]], d["statement"], refs(d), d["grade"], label.get(d["id"], "—"), source(d), quote(d)]
          for d in sorted(cat, key=lambda d: (CATEGORIES.index(d["category"]), GRADES.index(d["grade"]), d["id"]))]))
+    if sur:
+        names = {"main": "As used (unfamiliar: F ≤ 2.5; known to the literate: F ≤ 3.5)",
+                 "strict": "Stricter (F ≤ 2; F ≤ 3)", "loose": "Looser (F ≤ 3; F ≤ 4)"}
+        write("tables/surprise.md", table(
+            ["Familiarity bands", "High", "Moderate", "Low", "None (D or N)"],
+            [[names[n]] + [stats["surprise"]["by_cuts"][n][k] for k in ("high", "moderate", "low", "none")] for n in CUTS]))
+        high = sorted((d for d in cat if label.get(d["id"]) == "high"),
+                      key=lambda d: (sur[d["id"]]["f"], d["grade"], CATEGORIES.index(d["category"])))
+        write("tables/surprise_high.md", table(
+            ["Doctrine", "Verses", "Grade", "Familiarity today", "Taken for Latter-day Saint", "Closest source before 1830"],
+            [[d["statement"], refs(d), d["grade"], f"{sur[d['id']]['f']:g}", sur[d["id"]]["l"], source(d)] for d in high]))
     kinds = ["new", "distinctive", "restored", "clarified"]
     verdicts = sorted({c["verdict"] for c in claims}, key=lambda v: (v[-2:-1] if v.endswith(")") else "Z", v))
     write("tables/claims.md", table(
@@ -284,8 +341,27 @@ def main() -> int:
 
     sums = [f"{hashlib.sha256((DATA / n).read_bytes()).hexdigest()}  {n}" for n in sorted(set(written) | {"corpus.csv", "verify.csv", "links.csv", "bom_links.csv"})]
     (DATA / "outputs.sha256").write_text("\n".join(sums) + "\n", encoding="utf-8")
+    fill_companion()
     print(json.dumps(stats))
     return 0
+
+
+COMPANION = ROOT / "content" / "documents" / "book_of_mormon" / "theology_catalogue.md"
+COMPANION_TABLES = ("catalogue", "challenge")
+
+
+def fill_companion() -> None:
+    """Copy the companion page's tables into it, as analysis_standard.py fill-tables does for the
+    analysis page (the companion holds the catalogue and the completeness challenge)."""
+    text = COMPANION.read_text(encoding="utf-8")
+
+    def repl(m: re.Match) -> str:
+        body = (DATA / "tables" / f"{m.group(1)}.md").read_text(encoding="utf-8").strip()
+        return f"<!-- BEGIN table:{m.group(1)} -->\n\n{body}\n\n<!-- END table:{m.group(1)} -->"
+
+    names = "|".join(COMPANION_TABLES)
+    COMPANION.write_text(re.sub(rf"<!-- BEGIN table:({names}) -->.*?<!-- END table:\1 -->", repl, text, flags=re.S),
+                         encoding="utf-8")
 
 
 if __name__ == "__main__":

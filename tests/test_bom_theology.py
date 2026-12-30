@@ -1,4 +1,4 @@
-"""Tests for the theology catalogue (spec/invariants/theology.md, §V.58-§V.62)."""
+"""Tests for the theology catalogue (spec/invariants/theology.md, §V.58-§V.64)."""
 
 from __future__ import annotations
 
@@ -97,3 +97,36 @@ def test_quotations_and_references_link_to_their_place():
     for d in cat:
         for ref in d["refs"]:
             assert bom[ref]["check"] == "ok", ref
+
+
+def test_surprise_companion_and_slides_follow_the_data():
+    """§V.64: surprise labels from the ratings, the companion page's tables, and the slides' quotations."""
+    cat = {d["id"]: d for d in catalogue()}
+    rated = {r["id"]: r for r in csv.DictReader(open(DATA / "review" / "surprise.csv", encoding="utf-8"))}
+    assert set(rated) == set(cat)
+    for r in rated.values():
+        assert r["f_median"] and int(r["runs"]) >= 4, r["id"]
+        assert r["l_majority"] in ("yes", "partly", "no"), r["id"]
+    for r in csv.DictReader(open(DATA / "catalogue.csv", encoding="utf-8")):
+        assert r["surprise"] in ("high", "moderate", "low", "none"), r["id"]
+        assert (r["surprise"] == "none") == (r["grade"] in ("D", "N")), r["id"]
+        if r["surprise"] == "high":
+            assert r["grade"] in ("A", "B"), r["id"]
+    companion = (ROOT / "content" / "documents" / "book_of_mormon" / "theology_catalogue.md").read_text(encoding="utf-8")
+    page = (ROOT / "content" / "documents" / "book_of_mormon" / "theology_and_its_milieu.md").read_text(encoding="utf-8")
+    for name in ("catalogue", "challenge"):
+        block = re.search(rf"<!-- BEGIN table:{name} -->(.*?)<!-- END table:{name} -->", companion, re.S).group(1)
+        assert block.strip() == (DATA / "tables" / f"{name}.md").read_text(encoding="utf-8").strip()
+    assert "](/book-of-mormon-theology-and-its-milieu/" in companion
+    assert "](/book-of-mormon-theology-catalogue/" in page and "](/documents/bom_theology/deck/)" in page
+    assert "table:catalogue" not in page
+    deck = tomllib.loads((DATA / "deck.toml").read_text(encoding="utf-8"))
+    html = (DATA / "deck" / "index.html").read_text(encoding="utf-8")
+    pairs = [s for s in deck["slide"] if s["kind"] == "pair"]
+    assert pairs and html.count('class="slide ') == len(deck["slide"])
+    for s in pairs:
+        d = cat[s["doctrine"]]
+        for q in s.get("par", []):
+            assert 1 <= q["n"] <= len(d.get("parallel", [])), (s["doctrine"], q["n"])
+        assert s.get("par") or s.get("right"), s["doctrine"]
+        assert all(q["ref"] for q in s["bom"]), s["doctrine"]

@@ -1,0 +1,80 @@
+Volcano_Number,Volcano_Name,Country,Subregion,Primary_Volcano_Type,Latitude,Longitude,Elevation,Evidence_Category
+334020,Northern EPR at 17°N,Mexico,Northern East Pacific Rise Volcanic Province,Fissure vent(s),16.55,-105.32,-2700,Eruption Dated
+334021,Northern EPR at 16°N,Mexico,Northern East Pacific Rise Volcanic Province,Fissure vent(s),15.83,-105.43,-2300,Eruption Dated
+334040,Northern EPR at 10.7°N,Undersea Features,Northern East Pacific Rise Volcanic Province,Fissure vent(s),10.73,-103.58,-2900,Eruption Observed
+334050,Northern EPR at 9.8°N,Undersea Features,Northern East Pacific Rise Volcanic Province,Fissure vent(s),9.83,-104.3,-2500,Eruption Observed
+341024,Sanganguey,Mexico,Trans-Mexican Volcanic Arc,Stratovolcano,21.45,-104.73,2340,Evidence Credible
+341030,Ceboruco,Mexico,Trans-Mexican Volcanic Arc,Stratovolcano,21.125,-104.508,2280,Eruption Observed
+341031,Mascota Volcanic Field,Mexico,Trans-Mexican Volcanic Arc,Volcanic field,20.567,-104.817,2525,Evidence Credible
+341040,Colima,Mexico,Trans-Mexican Volcanic Arc,Stratovolcano(es),19.514,-103.62,3850,Eruption Observed
+341060,Michoacan-Guanajuato,Mexico,Trans-Mexican Volcanic Arc,Volcanic field,19.85,-101.75,3860,Eruption Observed
+341061,Zitacuaro-Valle de Bravo,Mexico,Trans-Mexican Volcanic Arc,Volcanic field,19.4,-100.25,3500,Eruption Dated
+341062,Jocotitlan,Mexico,Trans-Mexican Volcanic Arc,Stratovolcano,19.7383,-99.7579,3911,Eruption Dated
+341070,"Toluca, Nevado de",Mexico,Trans-Mexican Volcanic Arc,Stratovolcano,19.108,-99.758,4680,Eruption Dated
+341080,Chichinautzin,Mexico,Trans-Mexican Volcanic Arc,Volcanic field,19.139,-99.16,3938,Eruption Dated
+341082,Iztaccihuatl,Mexico,Trans-Mexican Volcanic Arc,Stratovolcano,19.179,-98.642,5230,Evidence Credible
+341090,Popocatepetl,Mexico,Trans-Mexican Volcanic Arc,Stratovolcano(es),19.023,-98.622,5393,Eruption Observed
+341091,"Malinche, La",Mexico,Trans-Mexican Volcanic Arc,Stratovolcano,19.231,-98.032,4461,Eruption Dated
+341092,Serdan-Oriental Volcanic Field,Mexico,Trans-Mexican Volcanic Arc,Volcanic field,19.27,-97.47,3485,Eruption Dated
+341093,"Humeros, Los",Mexico,Trans-Mexican Volcanic Arc,Caldera(s),19.68,-97.45,3150,Eruption Dated
+341095,Naolinco Volcanic Field,Mexico,Trans-Mexican Volcanic Arc,Volcanic field,19.635,-96.91,2000,Eruption Dated
+341100,"Orizaba, Pico de",Mexico,Trans-Mexican Volcanic Arc,Stratovolcano,19.03,-97.27,5564,Eruption Observed
+341110,San Martin,Mexico,Trans-Mexican Volcanic Arc,Volcanic field,18.5615,-95.1989,1660,Eruption Observed
+341120,"Chichon, El",Mexico,Chiapanecan Volcanic Arc,Lava dome(s),17.3602,-93.2297,1150,Eruption Observed
+341130,Tacana,Mexico-Guatemala,Central America Volcanic Arc,Stratovolcano,15.132,-92.109,4064,Eruption Observed
+342020,Tajumulco,Guatemala,Central America Volcanic Arc,Stratovolcano,15.043,-91.903,4203,Evidence Credible
+342030,Santa Maria,Guatemala,Central America Volcanic Arc,Stratovolcano,14.757,-91.552,3745,Eruption Observed
+342040,Almolonga,Guatemala,Central America Volcanic Arc,Stratovolcano,14.797,-91.519,3173,Eruption Observed
+342060,Atitlan,Guatemala,Central America Volcanic Arc,Stratovolcano(es),14.583,-91.186,3535,Eruption Observed
+342070,Toliman,Guatemala,Central America Volcanic Arc,Stratovolcano(es),14.612,-91.189,3158,Evidence Credible
+342080,Acatenango,Guatemala,Central America Volcanic Arc,Stratovolcano(es),14.501,-90.876,3976,Eruption Observed
+342090,Fuego,Guatemala,Central America Volcanic Arc,Stratovolcano(es),14.4748,-90.8806,3799,Eruption Observed
+342100,Agua,Guatemala,Central America Volcanic Arc,Stratovolcano,14.465,-90.743,3760,Evidence Credible
+342110,Pacaya,Guatemala,Central America Volcanic Arc,Complex,14.382,-90.601,2569,Eruption Observed
+342111,Cuilapa-Barbarena,Guatemala,Central America Volcanic Arc,Volcanic field,14.33,-90.4,1454,Evidence Credible
+342120,Tecuamburro,Guatemala,Central America Volcanic Arc,Stratovolcano,14.156,-90.407,1845,Eruption Dated
+342121,Jumaytepeque,Guatemala,Central America Volcanic Arc,Stratovolcano,14.34,-90.271,1802,Evidence Uncertain
+342130,Moyuta,Guatemala,Central America Volcanic Arc,Stratovolcano,14.03,-90.1,1662,Evidence Credible
+342170,Chingo,Guatemala-El Salvador,Central America Volcanic Arc,Stratovolcano,14.12,-89.73,1775,Evidence Credible
+343002,"Singuil, Cerro",El Salvador,Central America Volcanic Arc,Volcanic field,14.054,-89.631,926,Evidence Credible
+343010,Apaneca Range,El Salvador,Central America Volcanic Arc,Stratovolcano(es),13.872,-89.742,2028,Evidence Credible
+343020,Santa Ana,El Salvador,Central America Volcanic Arc,Stratovolcano,13.853,-89.63,2381,Eruption Observed
+343030,Izalco,El Salvador,Central America Volcanic Arc,Stratovolcano,13.813,-89.633,1950,Eruption Observed
+343041,Coatepeque Caldera,El Salvador,Central America Volcanic Arc,Caldera,13.87,-89.55,746,Evidence Credible
+343050,San Salvador,El Salvador,Central America Volcanic Arc,Stratovolcano,13.734,-89.294,1893,Eruption Observed
+343060,Ilopango,El Salvador,Central America Volcanic Arc,Caldera,13.672,-89.053,450,Eruption Observed
+343070,San Vicente,El Salvador,Central America Volcanic Arc,Stratovolcano,13.5969,-88.8375,2149,Evidence Credible
+343072,Taburete,El Salvador,Central America Volcanic Arc,Stratovolcano,13.435,-88.532,1172,Evidence Uncertain
+343080,Tecapa,El Salvador,Central America Volcanic Arc,Stratovolcano,13.494,-88.502,1593,Evidence Credible
+343081,Usulutan,El Salvador,Central America Volcanic Arc,Stratovolcano,13.419,-88.471,1449,Evidence Credible
+343082,"Tigre, El",El Salvador,Central America Volcanic Arc,Stratovolcano,13.47,-88.43,1640,Evidence Credible
+343090,Chinameca,El Salvador,Central America Volcanic Arc,Stratovolcano,13.478,-88.33,1300,Evidence Credible
+343100,San Miguel,El Salvador,Central America Volcanic Arc,Stratovolcano,13.434,-88.269,2130,Eruption Observed
+343101,"Aramuaca, Laguna",El Salvador,Central America Volcanic Arc,Maar,13.428,-88.105,181,Evidence Credible
+343130,"Tigre, Isla del",Honduras,Central America Volcanic Arc,Stratovolcano,13.274,-87.639,774,Evidence Credible
+343140,"Zacate Grande, Isla",Honduras,Central America Volcanic Arc,Stratovolcano,13.33,-87.63,640,Evidence Credible
+343150,"Yojoa, Lago",Honduras,Central America Volcanic Arc,Volcanic field,14.964,-87.983,1060,Eruption Dated
+344010,Cosiguina,Nicaragua,Central America Volcanic Arc,Stratovolcano,12.98,-87.57,872,Eruption Observed
+344020,San Cristobal,Nicaragua,Central America Volcanic Arc,Stratovolcano,12.702,-87.004,1745,Eruption Observed
+344040,Telica,Nicaragua,Central America Volcanic Arc,Stratovolcano(es),12.606,-86.84,1036,Eruption Observed
+344070,"Negro, Cerro",Nicaragua,Central America Volcanic Arc,Pyroclastic cone(s),12.506,-86.702,728,Eruption Observed
+344080,Las Pilas-El Hoyo Complex,Nicaragua,Central America Volcanic Arc,Complex,12.4922,-86.6786,1088,Eruption Observed
+344090,Momotombo,Nicaragua,Central America Volcanic Arc,Stratovolcano,12.423,-86.539,1270,Eruption Observed
+344091,Apoyeque,Nicaragua,Central America Volcanic Arc,Caldera,12.242,-86.342,518,Eruption Dated
+344092,Nejapa-Miraflores,Nicaragua,Central America Volcanic Arc,Fissure vent(s),12.12,-86.32,360,Eruption Dated
+344100,Masaya,Nicaragua,Central America Volcanic Arc,Caldera,11.9844,-86.1688,594,Eruption Observed
+344101,Granada,Nicaragua,Central America Volcanic Arc,Fissure vent(s),11.9,-85.979,250,Evidence Credible
+344110,Mombacho,Nicaragua,Central America Volcanic Arc,Stratovolcano,11.826,-85.968,1344,Unrest / Holocene
+344111,Zapatera,Nicaragua,Central America Volcanic Arc,Shield,11.73,-85.82,629,Evidence Credible
+344120,Concepcion,Nicaragua,Central America Volcanic Arc,Stratovolcano,11.538,-85.622,1700,Eruption Observed
+345010,Orosi,Costa Rica,Central America Volcanic Arc,Stratovolcano(es),10.98,-85.473,1659,Evidence Uncertain
+345020,Rincon de la Vieja,Costa Rica,Central America Volcanic Arc,Complex,10.8314,-85.3364,1729,Eruption Observed
+345030,Miravalles,Costa Rica,Central America Volcanic Arc,Stratovolcano,10.748,-85.153,2028,Eruption Observed
+345031,Tenorio,Costa Rica,Central America Volcanic Arc,Stratovolcano(es),10.673,-85.015,1916,Evidence Credible
+345033,Arenal,Costa Rica,Central America Volcanic Arc,Stratovolcano,10.463,-84.703,1670,Eruption Observed
+345034,Platanar,Costa Rica,Central America Volcanic Arc,Stratovolcano(es),10.3,-84.366,2267,Evidence Credible
+345040,Poas,Costa Rica,Central America Volcanic Arc,Stratovolcano,10.2,-84.233,2697,Eruption Observed
+345050,Barva,Costa Rica,Central America Volcanic Arc,Complex,10.135,-84.1,2906,Eruption Dated
+345060,Irazu,Costa Rica,Central America Volcanic Arc,Stratovolcano,9.979,-83.852,3436,Eruption Observed
+345070,Turrialba,Costa Rica,Central America Volcanic Arc,Stratovolcano,10.025,-83.767,3340,Eruption Observed
+346010,Baru,Panama,Central America Volcanic Arc,Stratovolcano,8.808,-82.543,3474,Eruption Observed

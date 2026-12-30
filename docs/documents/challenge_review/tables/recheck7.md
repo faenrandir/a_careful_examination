@@ -1,0 +1,30 @@
+| Question | Site | Phase 3 median | Recheck7 median | Opus 5.5 | Nemotron 3.5 Super VL | Runs |
+|---|---|---|---|---|---|---|
+| 2 | strong | strong | adequate | strong | adequate | 12 |
+| 4 | strong | strong | between | strong | adequate | 12 |
+| 6 | strong | strong | adequate | between | adequate | 12 |
+| 7 | strong | between | adequate | strong | adequate | 12 |
+| 10 | strong | strong | between | strong | adequate | 12 |
+| 11 | strong | strong | adequate | strong | adequate | 12 |
+| 12 | strong | strong | adequate | strong | adequate | 12 |
+| 13 | strong | strong | between | strong | adequate | 12 |
+| 14 | strong | strong | between | strong | adequate | 12 |
+| 16 | strong | strong | adequate | adequate | adequate | 12 |
+| 17 | strong | strong | adequate | adequate | adequate | 12 |
+| 18 | adequate | partial | adequate | partial | adequate | 12 |
+| 19 | strong | strong | adequate | adequate | adequate | 12 |
+| 21 | strong | strong | between | strong | adequate | 12 |
+| 23 | strong | strong | between | strong | adequate | 12 |
+| 24 | strong | strong | between | strong | adequate | 12 |
+| 25 | adequate | strong | adequate | adequate | adequate | 12 |
+| 27 | strong | strong | adequate | strong | adequate | 12 |
+| 29 | strong | strong | adequate | strong | adequate | 12 |
+| 30 | strong | strong | adequate | between | adequate | 12 |
+| 32 | strong | strong | between | strong | adequate | 12 |
+| 34 | strong | between | adequate | adequate | adequate | 12 |
+| 37 | adequate | adequate | partial | partial | adequate | 12 |
+| 38 | strong | strong | between | between | between | 12 |
+| 46 | strong | strong | adequate | between | adequate | 12 |
+| 48 | strong | strong | between | strong | adequate | 12 |
+| 49 | strong | strong | between | strong | adequate | 12 |
+| 50 | strong | strong | adequate | partial | adequate | 12 |

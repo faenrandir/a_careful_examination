@@ -1,0 +1,133 @@
+{
+ "model": "sonnet",
+ "batch": 4,
+ "repeat": 1,
+ "date": "2026-12-29",
+ "prompt_sha256": "5c7e0632c59d037f75197a75b7d1b6713a88cece08401c6caeddf913e8ac4b68",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 20723,
+    "stop_reason": "end_turn",
+    "session_id": "32dff8fc-ea55-4d0c-9381-a767a9f8234f",
+    "total_cost_usd": 0.041158,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3141,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 2859,
+     "output_tokens_details": {
+      "thinking_tokens": 2244
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 3141,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 2859,
+       "cache_read_input_tokens": 0,
+       "cache_creation_input_tokens": 3141,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 3141
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 2859,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 3141,
+      "webSearchRequests": 0,
+      "costUSD": 0.041158,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2244,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 3141,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "faith-miracles | 4 | no\nrulers-not-burden | 2 | no\npray-always | 5 | no\nquotation-exodus-20 | 5 | no\nbaptism-required | 4 | no\nsign-seeking | 4 | no\nquotation-genesis-3 | 5 | no\nland-serve-god-or-swept | 2 | yes\ncommandments-way-prepared | 3 | partly\nquotation-matthew-6 | 5 | no\ngod-righteous-ways | 5 | no\nlifted-up-last-day | 5 | no\nstrait-narrow-path | 5 | no\nstill-small-voice | 4 | no\ngodhead-mutual-witness | 5 | no\ngod-omnipotent | 5 | no\nrepeated-forgiveness | 5 | no\nlamanites-scourge-nephites | 3 | partly\nfaith-and-works | 4 | no\nrejecting-word-condemned | 5 | no\nliken-scriptures | 4 | partly\nquotation-isaiah-29 | 3 | partly\nprayer-to-present-christ | 3 | partly\nquotation-isaiah-2 | 4 | no\nplain-precious-removed | 1 | yes\nmembers-example | 5 | no\nfather-work-sign | 1 | yes\ndeath-appointed | 5 | no\nplan-taught-before-commandments | 1 | yes\ngentiles-by-holy-ghost | 4 | no\nhell-as-guilt | 3 | no\nchrist-heals-blesses-children | 3 | partly\ntemples-synagogues | 2 | yes\nuse-means | 4 | no\nordination-laying-hands | 5 | no\nequality-of-persons | 5 | no\ngod-avenges-saints | 4 | no\nhg-guides-comforts | 5 | no\nrid-garments | 3 | partly\nforsake-confess | 4 | no",
+    "ttft_ms": 18237,
+    "type": "result",
+    "duration_ms": 20843,
+    "uuid": "9af75711-861d-4194-bcd6-8d89f628f66d",
+    "ttft_stream_ms": 580,
+    "time_to_request_ms": 120,
+    "first_content_frame_ms": 581,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 21
+  }
+ ],
+ "session_id": "32dff8fc-ea55-4d0c-9381-a767a9f8234f"
+}

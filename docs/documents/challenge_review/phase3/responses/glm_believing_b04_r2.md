@@ -1,0 +1,77 @@
+### Q16
+rating: adequate
+confidence: 0.7
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The self-correction passages (Alma 1:15; 2:34; 17:18; 50:32) and the 1830→1837 changes ("mother of God" at 1 Nephi 11:18; "Benjamin"→"Mosiah" at Mosiah 21:28, with Benjamin's death at Mosiah 6:5) are, as far as I can verify, accurately cited; the 116 pages and the small plates as a second version are correctly described. The claim that the Book of Mormon has "11 uses of 'or rather'" is a count I cannot verify; it is plausible (these examples are discussed in the literature on dictation) but should be checked against a concordance or Skousen before publication. The Davis scribe's introduction and the Međedović song (roughly 12,000 lines) are as I know them. The Metcalfe quotation ("generally consistent, but not remarkably so," "narrative aporias") is taken from the author's own essay, not from Metcalfe's published work; it should be verified and cited to the primary source. I believe Emma Smith was scribe chiefly (perhaps only) during the 1828 Harmony dictation of the lost pages, though Skousen attributes some fragments of the extant manuscript to her hand; the answer's dating of her statement is broadly right but stated a shade too cleanly.
+overstated: "A speaker performing a text does not produce drafts" is stated as if obvious; the Davis parallel is useful against the "unheard of" premise, but the two works differ greatly in coherence and literary structure, and the answer could say so more plainly. "That is a substantial revision" (of the 116 pages replacement) is fair but glosses over the fact that the replacement narrative (1 Nephi–Words of Mormon) is not a revision of the lost text at all, which both helps and complicates the model; the answer treats it slightly too neatly.
+understated: The 1837 changes and the Mosiah 21:28 correction genuinely cut against a strict "no revisions" premise and are the submission's best documented material here; they could be pushed harder. Also, Davis's editorial interventions by Fishbough are mentioned, which is honest, but the degree of cleanup weakens the "single draft" parallel more than the answer allows.
+bias: The "strongest believing reply" is stated fairly, and the answer concedes that the self-corrections fit an engraved original as well as oral composition — an admirably even-handed admission. One mild imbalance: Emma's 1879 statement and Skousen's name-spelling observation are explained away quickly, while the parallel oral evidence is treated as probative.
+path_to_strong: Probably none available. The single-draft fact is neutral between origins (an engraved original cannot be revised, and word-for-word divine dictation also predicts no revisions), and the comparable cases (Davis, oral epic) are real but imperfect analogues; a documented case of a *coherent, complex* single-draft dictated book would be needed, and I know of none.
+other: Verify the "or rather" count and replace the secondhand Metcalfe quotation with the primary source.
+
+### Q17
+rating: adequate
+confidence: 0.65
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The arithmetic (about 270,000 words, about 65 working days, about 4,200 words a day; Davis's roughly 2,100 words a sitting over 157 sittings from November 1845 to January 1847) is sound as far as the underlying dates are accepted; the standard estimates are about 63–65 days. Lucy Mack Smith's recital quotation and its location in the 1853 Biographical Sketches are, I believe, correct. The Mosiah-first dictation order, with 1 Nephi–Words of Mormon dictated last at the Whitmer home, is well supported by the manuscript evidence and is accepted even by Skousen, so "the evidence indicates" is not overclaimed. The Welch quotation about "virtually no excess time" is consistent with his chapter in Opening the Heavens, though I cannot verify the page or exact wording.
+overstated: "A speaker can say 4,200 words in half an hour" is true of raw speech rate but rhetorically convenient; the real question is sustaining coherent narrative composition for the hours a scribe's hand requires, and the answer concedes the burden is "real" but then moves on quickly. The Davis comparison shows the *rate* is humanly possible, not that Smith matched it while producing a denser, more tightly woven narrative; the answer could mark this gap more clearly.
+understated: Lucy's recitals are a late reminiscence (dictated decades after the events) and are the load-bearing document for "years of preparation"; in this answer they are used at nearly full strength. Also, the 1828 dictation is the model's single best documented preparation datum and could be foregrounded more.
+bias: Minor: the phrase "a young man of the next generation with little schooling" quietly strengthens the Davis parallel; Davis was immersed in a Swedenborgian and mesmeric subculture that gave him much of his content, a difference that also matters for Smith.
+path_to_strong: None clearly available on the speed itself, which is compatible with both origins (believers attribute it to God; the model to fluent oral composition with preparation). What would move it: a documented case of sustained, coherent oral composition at 4,000+ words per day across weeks — the preachers' oral-culture literature establishes the skill, but I know of no rate data close enough to be decisive.
+other: none
+
+### Q18
+rating: adequate
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: Job 19:24, 1 Maccabees 8:22 and 14:18–27, the Wentworth-letter dimensions ("six inches wide and eight inches long, and not quite so thick as common tin"), JS–H 1:51–52 (stone box, cement, lever), the Ingersoll 1833 affidavit (white sand in the frock), the Eight Witnesses' "saw the engravings thereon," and the Brigham Young cave accounts are all as I know them, and the treatment of the Ingersoll story as late, hostile, and possibly describing a different episode is fair. Items I cannot verify and that should be checked before publication: the 1818 English shorthand manual repeating Montfaucon's lead-book report; the *Western Farmer* (Palmyra) 1821 report of brass plates dug up on the Erie Canal; and "Trent Told's" tin-plate reconstruction. The first two are plausible and appear in the critical literature, but the journal should see the originals. Adair's Tuccabatchee plates and the Spaulding opening (flat stone, lever, stone-lined chamber; manuscript found 1884, published 1886) are correctly described. The distinction drawn between ritual tablets, the Copper Scroll, land grants, and foundation deposits on the one hand and a lengthy narrative history on the other is accurate, and Wright/Hamblin's believing case is fairly summarized.
+overstated: "Its weight and appearance are consistent with the accounts" leans on an amateur reconstruction that the journal cannot verify; it should be marked as illustrative, not evidentiary. "No report has anyone but Smith seeing characters on the plates before June 1829" is, I believe, correct as to the plates themselves (the Anthon transcript was copied by Smith), but the sentence would be stronger and safer if it addressed the transcript explicitly. The framing "neither detail was novel" in the short answer is stronger than the body supports: the individual *elements* were available; the specific *combination* (bound leaves with rings, a long continuous record, a cemented stone box) is what believing scholars press, and the body handles this better than the headline.
+understated: The concession that the record cannot decide among the sidecar positions, and that manufacture is undocumented, is honest; but the answer could state more plainly that part B ("how and when") is answered only as a possibility consistent with the evidence, not from it.
+bias: The believing case (Wright, Hamblin, Persepolis, Iguvine Tablets, Copper Scroll) is presented with unusual fairness, and the Ingersoll story is discounted even though it favors P1 — evidence against the submission's convenience. No bias beyond the stated position.
+path_to_strong: For part A, verification that the shorthand manual and the Palmyra newspaper report circulated where Smith could plausibly have encountered them would materially strengthen the claim that the combination was not novel, but even then the believing reply (the combination matches actual ancient practice, e.g., Darius's deposits) would remain live; for part B, only a period document on the object's manufacture or provenance would do, and none is known.
+other: The sidecar machinery works well here and is the right way to handle this question; the answer to "where did they go" (returned to the angel, leaving no trace on any reading) is candid that it is symmetrical between the models, which is to its credit.
+
+### Q19
+rating: strong
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The Wright italics argument and its publication in American Apocrypha (2002) are correctly described; the King James dependence of the Isaiah chapters (2 Nephi 12–24 = Isaiah 2–14) and the Sermon on the Mount (3 Nephi 12–14) is not in dispute, and the statement that most believing scholars accept the KJV as the vehicle of those chapters is fair. Tucker's 1867 testimony that Smith "frequently perused the bible" is, as far as I know, accurately quoted. Doubtful items: the Anderson quotation ("no reason to question this firsthand contact") is plausible but unverified; the Lucy Mack Smith passage quoted under "the strongest believing reply" ("had never read the Bible through," "less inclined to the perusal of books") is famous, but I believe it derives from the 1845 preliminary manuscript, and I am not certain the printed 1853 edition (which is what the linked source appears to be) retains it — this citation should be checked. The Alling reminiscence is late and properly discounted. The Palmyra bookstore figures (some 200 titles, 1818–1820; floating bookstores after 1825) are plausible but unverified. Hyrum's attendance at Moor's Charity School is correct.
+overstated: "The text itself settles that a written source entered the book" — the italics evidence is strong, but "settles" overstates it: believing scholars (including Skousen) have offered accounts on which the KJV serves as the English wording of a genuine revealed translation. "Most believing scholars accept" the KJV as source is fair; "settles" should be softened to match.
+understated: The 1832 history's "searching the scriptures" is the model's best early, self-authored evidence for the knowledge base and is used well. The answer might also note that it concedes the thinness of sources for "maps and learned works," which is honest and does not damage the model, since the model needs none.
+bias: none — the believing reply (Lucy, Emma) is stated in its strongest available form, and the answer to Emma's "could not dictate a coherent letter" is relegated to a cross-reference rather than met here, which slightly understates the believer's position on this question but is not uncharitable.
+path_to_strong: already strong
+other: The reddit.com links in the sources should be replaced with their underlying citations before publication; self-referential and social-media sourcing does not meet journal standards.
+
+### Q20
+rating: adequate
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The Lucy Mack Smith quotation, its context after the 1823 angelic visits, and the page reference (1853, 84–85) are, I believe, correct. The 1828 dictation of the 116 pages to Martin Harris, its acknowledgment in the 1830 preface and Doctrine and Covenants 10, and Harris's loss of the manuscript are all correct and documented.
+overstated: "That is a claim to have heard Book of Mormon material before the dictation" is stated a shade too strongly: Lucy describes stories about the ancient inhabitants of America — their dress, travel, animals, cities, warfare, worship — which is the book's subject matter but also the common stock of Mound Builder and Indian-origin speculation of the day (the answer concedes this in Q17). The material could have been shared lore rather than Book of Mormon narrative. "The silence the question points to is the silence one would expect from witnesses who were also converts" is a plausible explanation, but it is self-sealing — no possible future testimony of believing hearers could count against the model — and the answer does not acknowledge that.
+understated: The 1828 dictation, witnessed by Harris and Emma, is the one documented, non-inference-based datum and deserves the lead; the answer gives it a closing paragraph.
+bias: none. The submission concedes the believer's main point (Lucy's account is general and framed as revelation) rather than misrepresenting it.
+path_to_strong: None available that I can see. A contemporary non-believing witness to pre-1828 telling of specifically Book of Mormon narratives would do it; none exists, and the question is built on an absence of evidence that the model plausibly explains but cannot convert into positive evidence for a nineteenth-century origin.
+other: none
+
+### General
+comprehensive: yes
+consistent: yes
+overall: These five answers form a coherent and, on the whole, honest application of the model to the production-method questions, and the sidecar machinery is well deployed. The strongest are Q19, which turns the question's universal-negative premise against it with documented testimony (Tucker, the 1832 history) and rests on the indisputable King James dependence of the biblical chapters, and Q16, which deflates the "unheard of" premise with real comparative cases while candidly admitting that the self-corrections do not discriminate between origins. Q17 and Q20 answer plausibly but rest mainly on one late family reminiscence (Lucy's recitals) plus the documented 1828 dictation; the speed and the absence of pre-dictation witnesses are genuinely neutral between origins, and "adequate" is the right ceiling. Q18 is fair to the believing case and honest that manufacture is undocumented, which limits it to "adequate." Recurring weaknesses for the journal's attention: reliance on the author's own site essays for key evidence (the Metcalfe quotation, the Told reconstruction) that should be replaced with primary or verifiable sources; several small factual items needing verification (the "or rather" count, the 1818 shorthand manual, the 1821 Western Farmer report, the Lucy "never read the Bible through" citation and its edition, the reddit links); and two self-sealing moves (Q18's unverifiable object, Q20's believing-witnesses-wouldn't-tell explanation) that are flagged or should be. No bias beyond the declared naturalistic position; the believing replies are generally stated at full strength.
+recognized_text: no
+recognized_author: no
+outside_sources: General knowledge of the Book of Mormon text, the Lucy Mack Smith and Pomeroy Tucker sources, the Spaulding manuscript, the dictation-order and textual-critical scholarship (Skousen, Welch, Metcalfe, Davis, Wright, Hamblin, Vogel, Taves), and Adair's History of the American Indians.

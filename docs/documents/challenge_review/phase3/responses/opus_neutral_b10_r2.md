@@ -1,0 +1,77 @@
+### Q46
+rating: adequate
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: The core facts appear correct. Phelps testified against Smith at the November 1838 Richmond hearing, wrote asking forgiveness in late June 1840, and Smith replied on 22 July 1840 with the quoted couplet. I believe the Wesley attribution is right: Charles Wesley's verse epistle to George Whitefield has, as I recall it, "Come on, my Whitefield! (since the strife is past,) / And friends at first are friends again at last" (fairly confident). The "too mean to mention" line is from the 16 December 1838 letter to the church in Caldwell County, which names McLellin, John Whitmer, David Whitmer, Cowdery and Harris (confident). The short answer's "calling the Three Witnesses 'too mean to mention'" is accurate, since all three are named, but it singles them out from a list of five dissenters. The letter should be cited from the Joseph Smith Papers, not from "this site."
+overstated: "Neither his kindness nor his harshness bears on the book's origin" is reasonable for a book whose origin turns on textual evidence. But the model makes Smith's sincerity central (B3) and uses character evidence elsewhere to weigh P1 against the other positions. The answer cannot fully disclaim the relevance of character evidence while relying on it in other answers.
+understated: The answer could note that Smith restored other 1838 dissenters, such as Orson Hyde in 1839, which shows the Phelps case was not isolated. It could also note, in neutral terms, that Phelps's return was useful to Smith: Phelps became a principal writer and editor in Nauvoo and drafted *General Smith's Views* (1844). That makes forgiveness compatible with several readings of Smith's character. Finally, the answer could state plainly that the inference from magnanimity to honesty is weak in general, whatever position on the props one takes.
+bias: Little. The pairing with "too mean to mention" is fair balance, but naming only the Three Witnesses in the short answer slightly tilts the selection. The steelman, that magnanimity counts against P2, is fair and honestly conceded.
+path_to_strong: The forgiveness evidence fits a sincere naturalistic author and the believing reading about equally, so the evidence route caps the answer at adequate. The only route to strong is the premise route: the question's "immoral fraud" is not the model's claim. That holds for P3 and P4. Under P2 Smith knowingly showed witnesses a stand-in, which many readers would call fraud, so the premise is false for only part of the model. Strong is not available without choosing a position on the props, which the instructions forbid for a single question.
+other: Avoid the phrase "the model agrees he's not a fraud" in the believing-reply section, since P2 keeps knowing deception. Say instead that the base does not require fraud.
+
+### Q47
+rating: adequate
+confidence: 0.55
+parts_answered: partly
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: (1) "Since Brodie (1945)" places the authorship view too late. Alexander Campbell attributed the book to Smith in 1831 (*Delusions*), before later turning to the Spalding theory, and I. Woodbridge Riley argued Smith's authorship in 1902 (confident). (2) "Historians ... hold that Smith was its author" is broadly true of academic historians. It omits the persistence of the Spalding–Rigdon theory, including a 2008 stylometric study by Jockers et al. in *Literary and Linguistic Computing* and its 2011 critique by Schaalje et al. (fairly confident). It also omits that some prominent non-Latter-day Saint historians, notably Jan Shipps, deliberately bracketed the origin question rather than asserting authorship (fairly confident). (3) The 1884 discovery of Spalding's "Manuscript Story" is correctly stated.
+overstated: (1) "Converged": the scholars agree on authorship but disagree on mechanism. Brodie, Vogel, Taves and Davis differ on deliberate composition, pious fraud, materialization and oral performance, so "together these account for" papers over real differences. (2) "Is the lack of an agreed alternative evidence? It would not be even if it were true." This is too strong. The failure of rival explanations is weak evidence at most, given the challenger's control over the criteria, but it is not zero evidence. (3) "An explanation that most historians of religion outside the Church find adequate" is plausible but unquantified. (4) "Each of these features has an answer in this response" defers to other answers I cannot assess. Early Modern English in particular is still actively debated.
+understated: (1) The question's clause "considering how public and well documented the events ... were" goes unanswered. The model itself states that the dictation was done privately, that the plates were shown under controlled conditions, and that most accounts are few, late and contradictory. That rebuts the clause directly and should be used. (2) The early appearance of the Smith-authorship view (Campbell 1831) answers the "many incompatible theories" reply: the oldest critical theory is also the current one. (3) Most competent historical reconstructions of a founding event leave some features contested, so "gaps" are the normal condition of historical explanation.
+bias: Mild. "The challenger is not a neutral judge" is true but borders on ad hominem and adds little. The believing reply is stated fairly, including the point about priors.
+path_to_strong: Answer the "public and well documented" clause from the model's own documentary assessment. Temper "converged" to "converged on authorship, with debate on mechanism," and cite Campbell and Riley. Restate the evidential claim as "weak evidence at most." With those changes the premise that "nobody has produced even a solid theory" is shown false from documented scholarship, and the answer would justify strong.
+other: Cite the specific Latter-day Saint scholars meant by "observations by Latter-day Saint scholars," not a page on the author's own site.
+
+### Q48
+rating: strong
+confidence: 0.65
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: (1) The account of praying after reading James 1:5 comes from the 1838–39 history (Joseph Smith–History). The 1832 account, the earliest, does not to my recollection cite James 1:5, so "by his own account his religious life began with the same method" rests on a later account. It postdates the Book of Mormon's dictation (fairly confident). (2) The Moroni 10:3–5 quotations are accurate. (3) The cross-reference to "a fraudulent Nephite record" asserts intent that has not been shown; see Q50.
+overstated: (1) "Impossible to fail from outside" and "any good feeling counts as the answer" go too far. Church teaching counsels patience and does not claim every feeling is an answer. Readers who pray and report no answer, or a negative one, are a public cost to the movement, so the risk is low but not zero. (2) "Not risky" should be "low-risk for a sincere author."
+understated: (1) Methodism's doctrine of the "witness of the Spirit" (Wesley; Romans 8:16) is a close, documented antecedent and would strengthen the claim that this is a nineteenth-century revivalist practice (B1). (2) Moroni 10:4–5 echoes the King James wording of James 1:5–6. (3) As I understand the scholarship, Moroni's promise became the central missionary proof text mainly in the twentieth century. Early missionaries leaned more on biblical prophecy, the printed witnesses and spiritual gifts. If so, Smith did not "stake" the book on the promise as the question supposes (moderate confidence; it should be verified before use).
+bias: Mild loaded wording: "explains its absence by the seeker's failings." The believing view that answers can come gradually or in God's timing is underrepresented. The stronger believing reply, that the conditions derive from James, is stated fairly.
+path_to_strong: already strong
+other: Replace self-citations ("issues with Moroni's promise," "too wide a net") with the primary Church sources they rely on.
+
+### Q49
+rating: strong
+confidence: 0.65
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: (1) The youth-magazine quotation ("immediately and intensely … subtly and gradually … so delicately …") may originate in an apostolic address, possibly David A. Bednar's "The Spirit of Revelation" (April 2011), reprinted in a youth magazine. The attribution should be checked (low confidence about the source, not about the wording's existence). (2) The Alston point is not quite fair to Alston. He did call religious diversity the most difficult problem for his view in *Perceiving God*, ch. 7. But he concluded that it remains rational for practitioners to keep forming beliefs in their practice, with somewhat reduced justification. The answer implies he conceded the practice "loses the presumption of reliability" (fairly confident).
+overstated: (1) "In the same words" and "with the same effects on their lives": the reports are similar at a general level, but the evidence offered is an informal survey and the author's own pages. (2) Attributing converts' long-term life changes to elevation goes beyond the research. Laboratory elevation effects are short-term, and the lasting changes are better attributed to community commitment, which the answer also mentions.
+understated: (1) Strong published evidence on non-independence is omitted. Tanya Luhrmann's *When God Talks Back* (2012) documents how evangelicals learn to recognize God's voice. Stark and Lofland, and later Stark on Latter-day Saint growth, found that conversion runs mainly through social networks of friends and family (fairly confident). (2) There is selection bias in the question: it counts those who report an experience, not those who prayed and received none, and many converts are not retained. Published retention estimates, such as David Stewart's, could be cited with appropriate caution.
+bias: The Alston representation is one-sided, as noted under facts. Otherwise the believing reply is stated fairly, and the answer explicitly grants the converts' sincerity and mental health.
+path_to_strong: already strong
+other: Replace the informal survey with published ethnography and comparative studies. The informal survey can stay as illustration.
+
+### Q50
+rating: strong
+confidence: 0.6
+parts_answered: yes
+substance: yes
+plausible: yes
+consistent_with_model: yes
+facts: (1) The quotations are accurate, as far as I recall: Richards's report of the 27 June 1839 discourse ("pure intelligence … sudden strokes of ideas"), D&C 8:2, and Nelson's April 2018 counsel to "write the thoughts that come to your mind." (2) Paul H. Dunn's dates (a General Authority 1964–1989) and his 1991 public apology are correct. That "many members testified they felt the Spirit" during his stories needs documentation. (3) I am not aware that Heaven's Gate used a pray-to-know test of this kind (moderate confidence that this is wrong or unsupported). (4) "Its falsity was established independently afterwards" and "books known to be false" overstate the Mentinah case. FAIR concludes that there is no credible evidence of antiquity, which is strong grounds to judge the texts modern, not proof of fraud. (5) I cannot verify the Duane Johnson account; it is a single video testimony.
+overstated: (1) Calling the Johnson case "a natural control experiment" overstates a single anecdote. It was not blinded, the text presented itself as a Nephite record with a Moroni-like promise, and the reader was a primed Latter-day Saint. It illustrates the point; it does not control for anything. (2) Elevation research concerns witnessing others' virtuous acts. That pondering God's mercy induces it is plausible but untested, and should be framed as a hypothesis. (3) The Dunn example: believers would say the Spirit confirmed the moral content, not the literal truth of the anecdotes, and the answer should meet that reply. (4) The proposed blind test presupposes that some texts are "known genuine," which is the point in dispute. It is also impractical, since readers cannot be blinded to the identity of the Bible or the Qur'an. A better design would use texts of documented modern authorship. (5) The Reddit "send no feeling" test is a single anecdote.
+understated: Better parallels exist than fringe groups: the Islamic istikhara prayer, Methodist assurance, Quaker discernment, Luhrmann's ethnography, and William James's *Varieties of Religious Experience*. These would make the comparative point more strongly and more fairly. The Alston/Plantinga reply about cross-checking is handled well and could note Alston's own discussion of "overrider systems."
+bias: Grouping Latter-day Saints with Heaven's Gate and the Divine Truth movement invites guilt by association and should be replaced with mainstream comparisons. Calling Mentinah "fraudulent" and "known to be false" is loaded wording. The answer heavily relies on self-citation and Reddit posts. The believing replies are otherwise stated fairly and answered on the merits.
+path_to_strong: already strong
+other: The answer does not engage Alma 22:18, which the question cites for readers who doubt that answers are possible; a sentence would close that part. Recast the controls section as a design proposal with its limits stated.
+
+### General
+comprehensive: partly
+consistent: yes
+overall: The answers are consistent with the single model and handle the character and conclusion questions competently. They state the believing replies with more charity than is common in this genre. Questions 48–50 make a sound, well-established epistemic point: experiences reported across contradictory traditions cannot discriminate between them. That point defeats the premises as posed. The main weaknesses are overstatement and sourcing, not reasoning. The answers lean on self-citation, Reddit anecdotes and an informal survey where strong published scholarship exists (Luhrmann, Stark, James, Wesleyan assurance). They overstate the "convergence" of naturalistic scholarship, treat the Mentinah anecdote as a "control experiment," and misstate Alston's conclusion. Question 47 omits the question's "public and well documented" clause, though the model's own documentary assessment answers it. Question 46 is fair but capped at adequate, because the evidence there does not discriminate and the model's inclusion of P2 keeps the premise partly true.
+recognized_text: yes — The own-site essay titles ("Laundry list of issues regarding Moroni's promise," "Testimony, spiritual experiences, and truth," "Surprise as a rubric…") resemble pages on the r/mormon subreddit wiki. I do not recognize this specific submission.
+recognized_author: yes — This is a low-confidence guess based only on the text: a maintainer of the r/mormon wiki, possibly the Reddit user u/bwv549, whom I associate with those titles. I have not tried to identify a real name.
+outside_sources: None consulted; all from memory. These include: Joseph Smith Papers documents; Charles Wesley's epistle to Whitefield; Campbell's *Delusions* (1831); Riley (1902); Jan Shipps; Jockers et al. (2008) and Schaalje et al. (2011); Alston, *Perceiving God* (1991); Luhrmann, *When God Talks Back* (2012); Stark and Lofland on conversion networks; Wesley on the witness of the Spirit; the istikhara prayer; Bednar (2011); and Stewart on retention.

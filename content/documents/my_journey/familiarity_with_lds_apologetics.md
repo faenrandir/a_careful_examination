@@ -1,7 +1,7 @@
 +++
 title = "Familiarity with LDS scholarship"
 path = "/familiarity-with-lds-scholarship/"
-updated = "2020-12-28"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

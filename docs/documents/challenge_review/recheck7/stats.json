@@ -1,0 +1,60 @@
+{
+ "phase": "recheck7",
+ "valid_runs": 120,
+ "ratings": 600,
+ "questions_rated": 50,
+ "agreement": 0.569,
+ "mean_diff": -0.432,
+ "mean_diff_by_model": {
+  "nemosuper": -0.62,
+  "opus": -0.24
+ },
+ "mean_diff_by_stance": {
+  "believing": -0.55,
+  "neutral": -0.46,
+  "skeptical": -0.28
+ },
+ "questions_panel_median_below_ours": [
+  2,
+  4,
+  6,
+  7,
+  10,
+  11,
+  12,
+  13,
+  14,
+  16,
+  17,
+  19,
+  21,
+  23,
+  24,
+  27,
+  29,
+  30,
+  32,
+  34,
+  37,
+  38,
+  46,
+  48,
+  49,
+  50
+ ],
+ "questions_panel_median_above_ours": [],
+ "meets_criteria_share": 0.948,
+ "general": {
+  "comprehensive_partly": 27,
+  "comprehensive_yes": 93,
+  "consistent_partly": 14,
+  "consistent_yes": 106
+ },
+ "flags": 2996,
+ "variance_share_pooled": {
+  "model": 0.507,
+  "stance": 0.186,
+  "interaction": 0.106,
+  "residual": 0.202
+ }
+}

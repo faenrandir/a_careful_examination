@@ -1,7 +1,7 @@
 +++
 title = "The Book of Mormon witnesses in their world"
 path = "/new-bom-challenge/witnesses/"
-updated = "2026-12-22"
+updated = "2026-12-27"
 description = "A resource for the New Book of Mormon Challenge: who the eleven witnesses were, what they said they experienced, how they described it later, and how witnesses to other plates compare."
 
 [extra]

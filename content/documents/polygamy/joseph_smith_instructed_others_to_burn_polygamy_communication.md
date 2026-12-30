@@ -1,7 +1,7 @@
 +++
 title = "Joseph Smith instructed others to destroy communication"
 path = "/joseph-smith-instructed-others-to-burn-communication/"
-updated = "2023-09-19"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

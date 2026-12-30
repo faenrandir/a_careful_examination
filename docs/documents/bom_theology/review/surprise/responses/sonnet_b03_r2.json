@@ -1,0 +1,133 @@
+{
+ "model": "sonnet",
+ "batch": 3,
+ "repeat": 2,
+ "date": "2026-12-29",
+ "prompt_sha256": "d212ef42b60b53bacd36d844b207d3cc1c0d31ab3fa4de1c77b8f9b192abe42c",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 3288,
+    "stop_reason": "end_turn",
+    "session_id": "a121b3e5-87fd-47c4-ae46-e2dc6be1c84f",
+    "total_cost_usd": 0.0079611,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 385,
+     "cache_read_input_tokens": 2871,
+     "output_tokens": 613,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 385,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 613,
+       "cache_read_input_tokens": 2871,
+       "cache_creation_input_tokens": 385,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 385
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 613,
+      "cacheReadInputTokens": 2871,
+      "cacheCreationInputTokens": 385,
+      "webSearchRequests": 0,
+      "costUSD": 0.0079611,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 385,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "final-judgment-by-works | 5 | no\nmonogamy | 3 | partly\nnothingness-of-man | 4 | no\nquotation-isaiah-11 | 4 | no\nsearch-isaiah | 2 | partly\nhumility-required | 5 | no\nhidden-things-revealed | 3 | no\nchrist-ascends-intercedes | 5 | no\nrighteous-rulers | 4 | no\nlast-days-judgments | 4 | no\ntransfiguration-to-behold-god | 3 | partly\nmarriage-family | 5 | no\nbaptism-covenant | 4 | no\nambition-for-power | 4 | no\nfall-necessary | 2 | yes\nrebaptism-new-church | 2 | partly\nlamanite-false-traditions | 1 | yes\nresist-devil-temptation | 5 | no\nunpardonable-sin | 4 | no\nquotation-isaiah-13 | 4 | no\nmurder-blood-vengeance | 4 | no\nbelieve-the-word | 5 | no\ntranslated-beings | 2 | partly\natonement-necessary | 5 | no\nwatch-thoughts | 5 | no\ngod-softens-hearts | 4 | no\nrecord-comes-forth-signs | 1 | yes\nholy-order | 3 | partly\ntwelve-judges | 3 | partly\nchrist-ministry-miracles | 5 | no\nbaptism-remission | 4 | no\nquotation-isaiah-53 | 5 | no\ngod-merciful | 5 | no\nweak-words-made-strong | 1 | yes\nabrahamic-covenant-fulfilled | 3 | partly\nchrist-creator | 5 | no\nbloodshed-abhorred | 3 | no\nquotation-matthew-7 | 5 | no\nisrael-gathered | 4 | no\nbaptism-unto-repentance | 4 | no",
+    "ttft_ms": 3493,
+    "type": "result",
+    "duration_ms": 3505,
+    "uuid": "3913b27b-131f-4686-89b2-725ab44ab942",
+    "ttft_stream_ms": 699,
+    "time_to_request_ms": 217,
+    "first_content_frame_ms": 699,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 4
+  }
+ ],
+ "session_id": "a121b3e5-87fd-47c4-ae46-e2dc6be1c84f"
+}

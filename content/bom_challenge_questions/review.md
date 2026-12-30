@@ -1,7 +1,7 @@
 +++
 title = "Blind review of the answers by a panel of AI models"
 path = "/new-bom-challenge/review/"
-updated = "2026-12-27"
+updated = "2026-12-28"
 description = "A panel of AI models, from more than one vendor and told to read as neutral, believing, or skeptical referees, rated the fifty answers to the New Book of Mormon Challenge without seeing the site's ratings. The protocol, every prompt, and every reply are published so that anyone can rerun it at no cost."
 
 [extra]

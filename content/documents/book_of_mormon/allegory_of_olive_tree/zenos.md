@@ -1,7 +1,7 @@
 +++
 title = "Zenos and the Allegory of the Olive Tree"
 path = "/examination-of-zenos/"
-updated = "2018-09-10"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

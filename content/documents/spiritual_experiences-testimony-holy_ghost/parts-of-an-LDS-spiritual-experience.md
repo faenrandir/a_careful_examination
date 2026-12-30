@@ -1,7 +1,7 @@
 +++
 title = "The parts of an LDS spiritual experience"
 path = "/parts-of-an-lds-spiritual-experience/"
-updated = "2026-12-02"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "other",

@@ -1,0 +1,1106 @@
+date,doctrine,pattern,texts_searched,hits,texts_with_hits
+2026-12-28,broken-heart,broken and (a )?contrite,51,25,ballou_atonement:1 book_common_prayer:4 buck_theological_dictionary:2 clarke_bible_v3_1825:2 clarke_nt_v1_1818:1 edwards_religious_affections:2 henry_exposition_v1:4 henry_exposition_v5:2 kjv_bible:1 priestley_corruptions_v1:2 wesley_sermons_hudson1810:2 wesley_sermons_ny1810_v2:1 westminster_presby_constitution:1
+2026-12-28,broken-heart,"broken heart.{0,150}sacrific|sacrific.{0,150}broken heart",51,5,book_common_prayer:1 edwards_religious_affections:1 watts_psalms_hymns:3
+2026-12-28,devil-fallen-angel,fallen angels?,51,78,boston_fourfold_state:3 buck_theological_dictionary:6 burnet_state_dead_1738:1 clarke_bible_v3_1825:2 clarke_nt_v2_1826:6 dow_quintessence:1 dwight_theology_v1:26 edwards_history_redemption:1 elias_smith_sermons:1 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1 fletcher_checks_v1:1 henry_exposition_v1:1 henry_exposition_v5:4 hopkins_system_v1:3 hopkins_system_v2:2 milton_paradise_lost:12 watts_world_to_come:6
+2026-12-28,tower-language-confounded,"Heber.{0,200}language|language.{0,200}Heber",51,1,clarke_bible_1817_v1:1
+2026-12-28,tower-language-confounded,"not confounded|was not concerned in|preserved .{0,40}(language|tongue)",51,10,book_common_prayer:1 clarke_bible_v3_1825:2 clarke_nt_v1_1818:1 ethan_smith_view_hebrews_1823:2 ethan_smith_view_hebrews_1825:2 kjv_bible:1 westminster_presby_constitution:1
+2026-12-28,justice-and-mercy,mercy cannot rob,51,0,
+2026-12-28,justice-and-mercy,rob(s|bed)? justice,51,0,
+2026-12-28,justice-and-mercy,cease to be God,51,2,dwight_theology_v1:1 winchester_universal_restoration:1
+2026-12-28,justice-and-mercy,"mercy\W+(\w+\W+){0,6}(destroy|violate|infringe|rob)\w*\W+(\w+\W+){0,3}justice",51,1,dow_quintessence:1
+2026-12-28,priestcraft-condemned,priest-?craft,51,14,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:9 dow_quintessence:3 paine_age_reason_part2:1
+2026-12-28,tower-language-confounded,confusion of (tongues|languages),51,18,buck_theological_dictionary:4 clarke_bible_1817_v1:4 clarke_nt_v1_1818:2 clarke_nt_v2_1826:2 dwight_theology_v1:1 ethan_smith_view_hebrews_1823:1 henry_exposition_v1:3 milton_paradise_lost:1
+2026-12-28,tower-language-confounded,original language,51,21,boston_fourfold_state:2 boudinot_star_west:5 buck_theological_dictionary:6 clarke_bible_1817_v1:1 clarke_bible_v3_1825:3 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 dwight_theology_v1:1 westminster_presby_constitution:1
+2026-12-28,devil-power-over-hearts,"(devil|satan)[^.]{0,60}blind(eth|s|ed)? (the|their)",51,4,clarke_nt_v1_1818:1 henry_exposition_v5:2 hopkins_system_v1:1
+2026-12-28,justice-and-mercy,"mercy (\w+ ){0,8}(at the expense|inconsistent with|consistent with|violation) (of )?(his )?justice",51,0,
+2026-12-28,justice-and-mercy,justice (of God )?(must|should) be (satisfied|maintained),51,2,boston_fourfold_state:2
+2026-12-28,latter-day-seer,choice seer,51,0,
+2026-12-28,latter-day-seer,"seer.{0,80}(loins|Joseph)",51,2,clarke_bible_1817_v1:2
+2026-12-28,latter-day-seer,"Joseph.{0,100}prophes.{0,100}(latter|last) days",51,0,
+2026-12-28,latter-day-seer,"name.{0,30}shall be called after",51,0,
+2026-12-28,satan-bound,satan (shall be|is|being) bound|binding of satan,51,6,clarke_nt_v2_1826:2 dow_quintessence:1 elias_smith_sermons:1 hopkins_system_v2:2
+2026-12-28,justice-and-mercy,without (an )?atonement,51,26,ballou_atonement:2 clarke_bible_1817_v1:3 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 dwight_theology_v1:1 edwards_jr_atonement:12 henry_exposition_v1:1 hopkins_system_v1:4 watts_world_to_come:1
+2026-12-28,justice-and-mercy,justice (and|&) mercy,51,36,butler_analogy:1 clarke_bible_1817_v1:9 clarke_bible_v3_1825:9 clarke_nt_v1_1818:6 clarke_nt_v2_1826:7 dow_quintessence:1 priestley_corruptions_v1:1 watts_world_to_come:1 westminster_presby_constitution:1
+2026-12-28,endure-to-end,endure(th)? (un)?to the end,51,30,clarke_bible_v3_1825:1 clarke_nt_v1_1818:3 clarke_nt_v2_1826:2 dow_quintessence:3 edwards_religious_affections:2 fletcher_checks_v1:2 henry_exposition_v5:11 kjv_bible:3 methodist_discipline:3
+2026-12-28,temples-synagogues,temple,51,3413,apocrypha:141 ballou_atonement:5 baxter_saints_rest:4 book_common_prayer:74 boston_fourfold_state:40 boudinot_star_west:39 buck_theological_dictionary:86 bunyan_pilgrims_progress:1 burnet_state_dead_1738:18 butler_analogy:1 campbell_christian_baptist_cbv1:32 clarke_bible_1817_v1:125 clarke_bible_v3_1825:588 clarke_nt_v1_1818:553 clarke_nt_v2_1826:277 doddridge_rise_progress:6 dow_quintessence:12 dwight_theology_v1:12 edwards_freedom_will:4 edwards_history_redemption:88 edwards_religious_affections:15 elias_smith_life:2 elias_smith_sermons:45 ethan_smith_view_hebrews_1823:57 ethan_smith_view_hebrews_1825:84 fletcher_checks_v1:23 glanvill_lux_orientalis_1682:1 henry_exposition_v1:70 henry_exposition_v5:450 hopkins_system_v1:6 hopkins_system_v2:19 kjv_bible:213 milton_paradise_lost:17 paine_age_reason_part1:2 paine_age_reason_part2:6 paley_evidences:37 philadelphia_baptist_confession:1 priestley_corruptions_v1:17 priestley_corruptions_v2:16 shakers_testimony:71 swedenborg_heaven_hell:15 swedenborg_true_christian_religion:67 watts_psalms_hymns:37 watts_world_to_come:9 wesley_sermons_hudson1810:6 wesley_sermons_ny1810_v2:4 westminster_presby_constitution:14 winchester_universal_restoration:3
+2026-12-28,temples-synagogues,sanctuary|holy of holies,51,792,apocrypha:56 baxter_saints_rest:3 book_common_prayer:12 boston_fourfold_state:6 boudinot_star_west:6 buck_theological_dictionary:6 bunyan_pilgrims_progress:2 burnet_state_dead_1738:2 campbell_christian_baptist_cbv1:7 clarke_bible_1817_v1:116 clarke_bible_v3_1825:139 clarke_nt_v1_1818:14 clarke_nt_v2_1826:35 doddridge_rise_progress:1 dwight_theology_v1:2 edwards_freedom_will:1 edwards_history_redemption:5 ethan_smith_view_hebrews_1823:9 ethan_smith_view_hebrews_1825:8 fletcher_checks_v1:5 henry_exposition_v1:156 henry_exposition_v5:15 hopkins_system_v1:1 hopkins_system_v2:3 kjv_bible:137 milton_paradise_lost:4 priestley_corruptions_v1:2 shakers_testimony:19 swedenborg_true_christian_religion:8 watts_psalms_hymns:3 watts_world_to_come:2 wesley_sermons_hudson1810:2 wesley_sermons_ny1810_v2:1 westminster_presby_constitution:4
+2026-12-28,satan-bound,"satan[^.]{0,80}(no power|restrained|have no influence|not be able to deceive)",51,6,clarke_nt_v1_1818:2 clarke_nt_v2_1826:2 dow_quintessence:1 hopkins_system_v2:1
+2026-12-28,latter-day-seer,"messiah.{0,20}(son of joseph|ben joseph)",51,0,
+2026-12-28,latter-day-seer,"prophet.{0,40}like unto (me|moses)",51,9,clarke_nt_v1_1818:1 edwards_history_redemption:1 fletcher_checks_v1:1 henry_exposition_v1:4 henry_exposition_v5:1 kjv_bible:1
+2026-12-28,latter-day-seer,stick of joseph,51,3,clarke_bible_v3_1825:2 kjv_bible:1
+2026-12-28,latter-day-seer,"raise up.{0,60}(seer|prophet).{0,60}(last|latter) days",51,0,
+2026-12-28,faith-before-christ,full remission of sins,51,0,
+2026-12-28,faith-before-christ,believ\w* in (a |the )?(Christ|Messiah|Saviour) (to come|that was to come|who was to come),51,1,shakers_testimony:1
+2026-12-28,faith-before-christ,"saved .{0,40}(by|through) faith in (the |a )?(Messiah|Christ|Saviour) (to come|promised)",51,0,
+2026-12-28,brass-plates-contents,tables? of brass,51,4,apocrypha:3 clarke_bible_v3_1825:1
+2026-12-28,brass-plates-contents,plates? of brass,51,4,apocrypha:1 clarke_bible_v3_1825:1 clarke_nt_v2_1826:1 kjv_bible:1
+2026-12-28,brass-plates-contents,five books of moses,51,33,buck_theological_dictionary:4 clarke_bible_1817_v1:8 clarke_bible_v3_1825:4 clarke_nt_v1_1818:7 clarke_nt_v2_1826:1 edwards_history_redemption:1 henry_exposition_v1:5 henry_exposition_v5:1 paine_age_reason_part2:1 watts_world_to_come:1
+2026-12-28,tree-of-life-guarded,"tree of life.{0,300}(probation|repent|space)|(probation|repent|space).{0,300}tree of life",51,4,clarke_nt_v2_1826:1 hopkins_system_v1:1 kjv_bible:1 milton_paradise_lost:1
+2026-12-28,tree-of-life-guarded,"cherubim.{0,300}(mercy|kindness|repent)",51,33,ballou_atonement:1 boudinot_star_west:1 clarke_bible_1817_v1:6 clarke_bible_v3_1825:2 clarke_nt_v1_1818:2 clarke_nt_v2_1826:5 henry_exposition_v1:8 henry_exposition_v5:1 kjv_bible:5 shakers_testimony:2
+2026-12-28,justice-and-mercy,"mercy (\w+ ){0,10}(cannot|can not|may not) (\w+ ){0,6}justice",51,0,
+2026-12-28,justice-and-mercy,"justice (\w+ ){0,10}(cannot|can not) (\w+ ){0,6}mercy",51,0,
+2026-12-28,justice-and-mercy,"unjust (\w+ ){0,3}(to|should) (pardon|forgive)",51,0,
+2026-12-28,temples-synagogues,"(indians|natives)[^.]{0,200}(temple|sanctuary)|(temple|sanctuary)[^.]{0,200}(indians|natives)",51,9,boudinot_star_west:2 buck_theological_dictionary:1 ethan_smith_view_hebrews_1823:2 ethan_smith_view_hebrews_1825:3 henry_exposition_v1:1
+2026-12-28,great-spirit-is-god,Great Spirit,51,197,boston_fourfold_state:1 boudinot_star_west:62 buck_theological_dictionary:1 clarke_bible_1817_v1:2 clarke_bible_v3_1825:2 clarke_nt_v1_1818:2 clarke_nt_v2_1826:4 edwards_history_redemption:1 edwards_religious_affections:3 ethan_smith_view_hebrews_1823:26 ethan_smith_view_hebrews_1825:89 henry_exposition_v1:1 henry_exposition_v5:3
+2026-12-28,faith-before-christ,promised Messiah,51,89,boudinot_star_west:2 buck_theological_dictionary:1 butler_analogy:2 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:2 clarke_bible_v3_1825:4 clarke_nt_v1_1818:43 clarke_nt_v2_1826:16 dow_quintessence:1 henry_exposition_v1:3 henry_exposition_v5:7 hopkins_system_v1:2 shakers_testimony:2 watts_psalms_hymns:1 westminster_presby_constitution:2
+2026-12-28,faith-before-christ,communicated (un)?to the elect,51,2,philadelphia_baptist_confession:1 westminster_presby_constitution:1
+2026-12-28,faith-before-christ,not actually wrought,51,1,westminster_presby_constitution:1
+2026-12-28,faith-before-christ,"saved .{0,30}same (way|faith|manner).{0,60}(fathers|patriarchs|old testament)",51,0,
+2026-12-28,tree-of-life-guarded,live for ever in (this|that|his|a) (sin|miser|wretch|fallen),51,1,clarke_bible_1817_v1:1
+2026-12-28,tree-of-life-guarded,"flaming sword.{0,400}(mercy|kindness|probation|repent)",51,2,ballou_atonement:1 henry_exposition_v1:1
+2026-12-28,tree-of-life-guarded,state of probation|probationary state|state of trial,51,155,boston_fourfold_state:2 buck_theological_dictionary:3 bunyan_pilgrims_progress:1 butler_analogy:30 clarke_bible_v3_1825:2 clarke_nt_v1_1818:1 clarke_nt_v2_1826:18 dow_quintessence:3 dwight_theology_v1:16 edwards_freedom_will:7 fletcher_checks_v1:11 henry_exposition_v1:4 henry_exposition_v5:8 hopkins_system_v1:14 hopkins_system_v2:7 shakers_testimony:4 watts_world_to_come:23 winchester_universal_restoration:1
+2026-12-28,brass-plates-contents,"moses[^.]{0,80}account of the creation",51,1,clarke_bible_1817_v1:1
+2026-12-28,brass-plates-contents,"genealog[^.]{0,60}(kept|preserved)[^.]{0,60}(record|register)",51,0,
+2026-12-28,marvelous-work,marvel+ous work,51,22,apocrypha:3 book_common_prayer:3 boston_fourfold_state:1 clarke_bible_1817_v1:2 clarke_bible_v3_1825:2 clarke_nt_v2_1826:1 edwards_history_redemption:1 edwards_religious_affections:1 hopkins_system_v2:1 kjv_bible:6 shakers_testimony:1
+2026-12-28,medicinal-plants,medicines? out of the earth,51,0,
+2026-12-28,medicinal-plants,"herbs? (\w+ ){0,6}(cure|heal|disease|medicin)",51,0,
+2026-12-28,medicinal-plants,roots? (and|&) herbs,51,0,
+2026-12-28,medicinal-plants,"plants (\w+ ){0,8}(disease|medicin|cure)",51,0,
+2026-12-28,two-masters-wages,"(devil|satan)[^.]{0,60}(forsake|desert|leave|abandon)s? (them|his servants|his followers)|wages[^.]{0,30}(devil|satan)",51,1,clarke_nt_v2_1826:1
+2026-12-28,faith-miracles,"gifts.{0,60}(ceased|withdrawn).{0,100}(unbelie|wicked|love of many|cold)",51,1,boston_fourfold_state:1
+2026-12-28,faith-miracles,"(unbelie|wicked)\w*.{0,80}(miracles|gifts).{0,30}(ceased|withdrawn)",51,1,boston_fourfold_state:1
+2026-12-28,faith-miracles,no more occasion for them,51,2,henry_exposition_v5:2
+2026-12-28,agency-free-to-choose,act for (himself|themselves),51,22,boston_fourfold_state:2 buck_theological_dictionary:1 campbell_christian_baptist_cbv1:3 dow_quintessence:9 hopkins_system_v1:2 hopkins_system_v2:2 shakers_testimony:3
+2026-12-28,agency-free-to-choose,free to choose,51,1,fletcher_checks_v1:1
+2026-12-28,agency-free-to-choose,free agen(t|cy),51,87,buck_theological_dictionary:4 butler_analogy:5 clarke_bible_1817_v1:1 clarke_bible_v3_1825:3 clarke_nt_v1_1818:9 clarke_nt_v2_1826:5 dow_quintessence:4 dwight_theology_v1:16 edwards_freedom_will:19 edwards_history_redemption:1 fletcher_checks_v1:12 henry_exposition_v1:2 henry_exposition_v5:4 hopkins_system_v1:1 paley_evidences:1
+2026-12-28,god-exists-evidence,planets,51,167,baxter_saints_rest:4 book_common_prayer:1 buck_theological_dictionary:6 burnet_state_dead_1738:5 butler_analogy:1 clarke_bible_1817_v1:19 clarke_bible_v3_1825:24 clarke_nt_v1_1818:2 clarke_nt_v2_1826:23 dow_quintessence:1 dwight_theology_v1:20 edwards_history_redemption:1 edwards_religious_affections:1 glanvill_lux_orientalis_1682:7 henry_exposition_v1:2 henry_exposition_v5:1 hopkins_system_v2:2 kjv_bible:1 milton_paradise_lost:5 paine_age_reason_part1:2 paine_age_reason_part2:1 paley_natural_theology:25 shakers_testimony:2 swedenborg_heaven_hell:4 swedenborg_true_christian_religion:3 watts_psalms_hymns:2 watts_world_to_come:2
+2026-12-28,god-exists-evidence,"regular (motion|course).{0,80}(planet|heavenly bodies)",51,1,henry_exposition_v5:1
+2026-12-28,brass-plates-contents,brass plates|plates of copper|copper plates|brass(en)? (plate|table),51,3,clarke_bible_1817_v1:1 henry_exposition_v1:1 swedenborg_true_christian_religion:1
+2026-12-28,medicinal-plants,created medicines,51,1,apocrypha:1
+2026-12-28,medicinal-plants,cause of (the )?diseases?,51,0,
+2026-12-28,medicinal-plants,"virtues? of (\w+ ){0,2}(plants|herbs|roots)",51,1,apocrypha:1
+2026-12-28,faith-miracles,"unbelief.{0,80}(obstruct|hinder|stop).{0,80}(miracle|mighty works|cures|favours)",51,1,henry_exposition_v5:1
+2026-12-28,faith-miracles,"miracles.{0,30}(ceased|discontinued|withdrawn)",51,6,buck_theological_dictionary:2 henry_exposition_v5:2 hopkins_system_v1:1 shakers_testimony:1
+2026-12-28,nephite-extinction,dwindl\w* in unbelief,51,0,
+2026-12-28,nephite-extinction,"(civilized|better|more enlightened) (part|branch|portion).{0,200}(destroy|extinct|exterminat)",51,1,ethan_smith_view_hebrews_1825:1
+2026-12-28,nephite-extinction,"(extinct|exterminat|destroy)\w*.{0,150}(savage|wild) (tribes|brethren|branch|hunters)",51,1,ethan_smith_view_hebrews_1825:1
+2026-12-28,nephite-extinction,four hundred years after (christ|the birth),51,1,buck_theological_dictionary:1
+2026-12-28,two-churches,two churches,51,13,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:3 clarke_bible_v3_1825:3 clarke_nt_v2_1826:2 henry_exposition_v1:1 priestley_corruptions_v1:1 priestley_corruptions_v2:1 swedenborg_true_christian_religion:1
+2026-12-28,two-churches,church of (the devil|satan|antichrist),51,4,shakers_testimony:4
+2026-12-28,two-churches,devil'?s church|kingdom of the devil|satan'?s kingdom,51,40,dow_quintessence:1 edwards_history_redemption:18 henry_exposition_v1:1 henry_exposition_v5:8 hopkins_system_v2:7 watts_psalms_hymns:3 westminster_presby_constitution:1 winchester_universal_restoration:1
+2026-12-28,two-masters-wages,"(servants?|subjects?|children) of the devil[^.]{0,80}(wages|reward|pay)|(devil|satan)'?s? (service|servants)[^.]{0,80}(wages|reward|pay)",51,0,
+2026-12-28,equal-political-liberty,answer for (his|their) own sins,51,0,
+2026-12-28,equal-political-liberty,equal (chance|rights|privileges),51,31,clarke_bible_1817_v1:4 clarke_bible_v3_1825:1 clarke_nt_v1_1818:3 clarke_nt_v2_1826:11 dow_quintessence:3 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1 henry_exposition_v5:1 shakers_testimony:6
+2026-12-28,equal-political-liberty,no (man|one) (should|ought to) be (a )?king,51,0,
+2026-12-28,god-speaks-to-all-nations,"own (tongue|language)[^.]{0,80}(word of god|gospel|teach)",51,3,clarke_nt_v1_1818:1 paley_evidences:1 priestley_corruptions_v2:1
+2026-12-28,god-speaks-to-all-nations,"(ten tribes|lost tribes)[^.]{0,150}(book|records?|scriptures?|writings?)",51,1,ethan_smith_view_hebrews_1825:1
+2026-12-28,god-speaks-to-all-nations,"no nation[^.]{0,60}(without|destitute)[^.]{0,60}(revelation|teachers?|light|witness)",51,0,
+2026-12-28,god-speaks-to-all-nations,"every nation[^.]{0,80}(revelation|light of god|teachers?|prophets?)",51,0,
+2026-12-28,faith-nature,faith (is|as) (a|the) (seed|grain),51,10,clarke_nt_v1_1818:1 henry_exposition_v5:5 kjv_bible:2 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,faith-nature,seed of faith,51,1,henry_exposition_v1:1
+2026-12-28,faith-nature,desire to believe,51,0,
+2026-12-28,faith-nature,"faith.{0,40}(grow|ripen)\w* (up )?(in)?to (full )?(assurance|knowledge|sight)",51,0,
+2026-12-28,equal-political-liberty,"(kingly|monarchical) government.{0,200}(sin|God|tyran)",51,1,buck_theological_dictionary:1
+2026-12-28,equal-political-liberty,"compelled? .{0,30}(king|monarch)",51,2,apocrypha:1 dwight_theology_v1:1
+2026-12-28,equal-political-liberty,"Gideon.{0,300}rule over you",51,1,kjv_bible:1
+2026-12-28,one-true-god,but one (only )?living (and|&) true God,51,3,book_common_prayer:1 henry_exposition_v5:1 methodist_discipline:1
+2026-12-28,new-jerusalem-america,"new jerusalem.{0,200}america",51,0,
+2026-12-28,new-jerusalem-america,"america.{0,200}new jerusalem",51,0,
+2026-12-28,new-jerusalem-america,"(zion|jerusalem).{0,100}(this|western) (continent|hemisphere|world)",51,3,dow_quintessence:1 henry_exposition_v1:1 henry_exposition_v5:1
+2026-12-28,new-jerusalem-america,"glorious (work|day|church).{0,100}(begin|commence)\w* in america",51,0,
+2026-12-28,god-speaks-to-all-nations,"(had|once had|lost)[^.]{0,40} (a|the) book[^.]{0,120}",51,53,apocrypha:1 baxter_saints_rest:1 boston_fourfold_state:1 boudinot_star_west:1 buck_theological_dictionary:1 butler_analogy:1 clarke_bible_1817_v1:2 clarke_bible_v3_1825:7 clarke_nt_v1_1818:4 clarke_nt_v2_1826:2 elias_smith_life:5 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:4 henry_exposition_v1:2 henry_exposition_v5:2 hopkins_system_v1:1 kjv_bible:9 paine_age_reason_part2:2 paley_evidences:3 shakers_testimony:1 swedenborg_true_christian_religion:1 winchester_universal_restoration:1
+2026-12-28,god-speaks-to-all-nations,"heathen[^.]{0,80}(spirit|light)[^.]{0,40}(of god|of christ)[^.]{0,80}(teach|taught|instruct)",51,0,
+2026-12-28,faith-nature,"faith.{0,30}(swallowed up|turned|changed|lost) in(to)? (sight|vision|fruition|knowledge)",51,5,boston_fourfold_state:1 clarke_nt_v2_1826:1 fletcher_checks_v1:1 watts_psalms_hymns:1 watts_world_to_come:1
+2026-12-28,faith-nature,"mustard.seed.{0,200}(grow|increase)\w*.{0,100}faith",51,0,
+2026-12-28,faith-nature,"faith.{0,30}(not|no) (a )?(perfect|certain) knowledge",51,0,
+2026-12-28,righteous-spared-judgment,for the sake of the righteous,51,3,henry_exposition_v1:3
+2026-12-28,righteous-spared-judgment,prayers of the righteous,51,1,clarke_nt_v2_1826:1
+2026-12-28,righteous-spared-judgment,"spared (\w+ ){0,6}for the sake",51,2,clarke_bible_1817_v1:1 henry_exposition_v1:1
+2026-12-28,records-preserve-law-faith,book which God gave,51,1,ethan_smith_view_hebrews_1823:1
+2026-12-28,records-preserve-law-faith,lost (their|the) (book|records|letters),51,0,
+2026-12-28,records-preserve-law-faith,"without (books|records|letters|writing).{0,80}(religion|knowledge|law)",51,1,ethan_smith_view_hebrews_1825:1
+2026-12-28,records-preserve-law-faith,"records.{0,60}(preserv|lost).{0,60}(religion|law|knowledge of God)",51,0,
+2026-12-28,new-jerusalem-america,(begin|commence|dawn)\w* in america,51,0,
+2026-12-28,new-jerusalem-america,"america.{0,150}(millennium|latter.day glory)",51,0,
+2026-12-28,new-jerusalem-america,"(zion|new jerusalem).{0,80}(built|build).{0,80}(gentiles|strangers)",51,0,
+2026-12-28,all-things-common,all things (in )?common|community of goods|joint interest,51,52,buck_theological_dictionary:4 bunyan_pilgrims_progress:1 campbell_christian_baptist_cbv1:2 clarke_nt_v1_1818:17 henry_exposition_v1:3 henry_exposition_v5:2 kjv_bible:2 milton_paradise_lost:1 paley_evidences:1 philadelphia_baptist_confession:1 shakers_testimony:16 swedenborg_true_christian_religion:1 wesley_sermons_ny1810_v2:1
+2026-12-28,small-means-great-things,small means,51,0,
+2026-12-28,small-means-great-things,"great (things|effects|events) (\w+ ){0,4}(from|by) (small|little|weak|feeble|despicable)",51,4,ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1 henry_exposition_v5:1 milton_paradise_lost:1
+2026-12-28,small-means-great-things,weak (and|&) (despised|contemptible|foolish) (means|instruments),51,0,
+2026-12-28,nothingness-of-man,less than (the )?dust,51,0,
+2026-12-28,nothingness-of-man,"worm(s)? of the dust.{0,100}nothing|nothing.{0,100}worm(s)? of the dust",51,0,
+2026-12-28,nothingness-of-man,lend(s|eth)? (us|you|them) (our |your )?breath,51,0,
+2026-12-28,ambition-for-power,"ambition[^.]{0,100}(destruction|ruin|faction|dissension|discord)",51,2,clarke_bible_v3_1825:1 clarke_nt_v2_1826:1
+2026-12-28,new-jerusalem-america,"shadowing with wings.{0,300}america",51,1,ethan_smith_view_hebrews_1823:1
+2026-12-28,new-jerusalem-america,"american (nation|people|christians).{0,200}(restor|gather|outcasts|israel)",51,2,ethan_smith_view_hebrews_1825:2
+2026-12-28,records-preserve-law-faith,(want|loss|lost) of (letters|books|writing|records),51,3,boudinot_star_west:1 ethan_smith_view_hebrews_1825:1 paley_evidences:1
+2026-12-28,records-preserve-law-faith,had they (had|possessed) (books|letters|writing|records),51,0,
+2026-12-28,records-preserve-law-faith,"tradition.{0,60}(corrupt|uncertain).{0,80}(writ|record)",51,0,
+2026-12-28,faith-nature,"(grace|faith)\w*.{0,60}(like|as) a (grain of )?mustard.seed.{0,150}grow",51,0,
+2026-12-28,faith-nature,"(weak|small) faith.{0,100}(grow|increase|strengthen)",51,0,
+2026-12-28,nothingness-of-man,(our|own|my|man.s) nothingness,51,3,clarke_nt_v1_1818:1 methodist_discipline:1 watts_world_to_come:1
+2026-12-28,nothingness-of-man,"less than nothing.{0,80}(dust|worm|breath)|(dust|worm).{0,80}less than nothing",51,0,
+2026-12-28,nothingness-of-man,prone to (sin|evil|iniquity),51,6,buck_theological_dictionary:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 henry_exposition_v1:1 swedenborg_true_christian_religion:2
+2026-12-28,all-things-common,"(rich|poor)[^.]{0,80}(common|equal)[^.]{0,40}(goods|property|stock|interest)|(goods|property|stock)[^.]{0,30}in common",51,5,campbell_christian_baptist_cbv1:1 clarke_nt_v1_1818:2 henry_exposition_v1:1 hopkins_system_v2:1
+2026-12-28,faith-nature,"mustard.seed.{0,250}(grace|gospel|kingdom).{0,100}(grow|increase)",51,1,clarke_nt_v1_1818:1
+2026-12-28,unpaid-ministry,hireling (clergy|priest|minister|preacher)s?,51,7,campbell_christian_baptist_cbv1:2 clarke_bible_v3_1825:2 clarke_nt_v1_1818:3
+2026-12-28,unpaid-ministry,preach(ed|ing)? (the gospel )?without (money|pay|salary|hire)|(salary|wages) for preaching,51,1,campbell_christian_baptist_cbv1:1
+2026-12-28,prophecies-fulfilled,argument from prophecy,51,6,buck_theological_dictionary:1 butler_analogy:1 hopkins_system_v1:1 paley_evidences:3
+2026-12-28,prophecies-fulfilled,fulfilment of prophec,51,13,buck_theological_dictionary:1 dow_quintessence:9 ethan_smith_view_hebrews_1823:1 hopkins_system_v1:1 winchester_universal_restoration:1
+2026-12-28,bloodshed-abhorred,delight(s|ed)? in (war|blood|bloodshed|shedding),51,4,book_common_prayer:1 clarke_bible_v3_1825:1 ethan_smith_view_hebrews_1825:1 kjv_bible:1
+2026-12-28,bloodshed-abhorred,"spare[^.]{0,40}(enemies|vanquished|conquered|captives)|(enemies|captives|vanquished)[^.]{0,40}(spared|quarter)",51,6,boudinot_star_west:2 ethan_smith_view_hebrews_1825:1 henry_exposition_v1:2 henry_exposition_v5:1
+2026-12-28,faith-unveils,"faith.{0,80}within the (veil|vail)",51,4,doddridge_rise_progress:2 watts_psalms_hymns:2
+2026-12-28,faith-unveils,"(withh[eo]ld|conceal|hid)\w*.{0,60}because of (their )?unbelief",51,0,
+2026-12-28,transfiguration-to-behold-god,"transfigured.{0,200}(behold|see|bear).{0,100}(glory|God)",51,1,henry_exposition_v5:1
+2026-12-28,transfiguration-to-behold-god,"(bear|endure|behold) the (glory|presence) of God.{0,100}(change|flesh|body)",51,0,
+2026-12-28,transfiguration-to-behold-god,"cannot see (my face|God).{0,100}(live|flesh)",51,2,henry_exposition_v5:1 swedenborg_true_christian_religion:1
+2026-12-28,all-prophets-testify-christ,"saints (\w+ ){0,4}(before|under) (the )?(flood|law|Old Testament)(\w+ ){0,12}(Christ|Messiah|Redeemer)",51,0,
+2026-12-28,all-prophets-testify-christ,"gospel (was )?preached (\w+ ){0,3}(to )?Adam",51,0,
+2026-12-28,all-prophets-testify-christ,"prophets (\w+ ){0,4}spoke? of (\w+ ){0,3}(things )?(to come )?as (if )?(already|past)",51,0,
+2026-12-28,all-prophets-testify-christ,prophetic (preterite|past),51,0,
+2026-12-28,record-comes-forth-signs,secret combination,51,0,
+2026-12-28,record-comes-forth-signs,miracles (are|have) ceased,51,1,henry_exposition_v5:1
+2026-12-28,record-comes-forth-signs,days of miracles (are|is) (past|over),51,0,
+2026-12-28,worship-not-formal,"(set|forms? of|stated) prayers?[^.]{0,150}(once a week|formal|form)",51,2,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:1
+2026-12-28,worship-not-formal,once a week,51,11,baxter_saints_rest:1 buck_theological_dictionary:3 doddridge_rise_progress:1 dwight_theology_v1:1 henry_exposition_v1:1 henry_exposition_v5:1 methodist_discipline:3
+2026-12-28,worship-not-formal,"worship[^.]{0,60}(in every place|any place|all places)",51,6,clarke_bible_v3_1825:1 henry_exposition_v1:1 henry_exposition_v5:2 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,all-prophets-testify-christ,as (if it were|though it were|if) (already )?(past|done|accomplished),51,5,bunyan_pilgrims_progress:1 henry_exposition_v1:2 henry_exposition_v5:1 methodist_discipline:1
+2026-12-28,all-prophets-testify-christ,Old Testament saints,51,6,edwards_freedom_will:1 henry_exposition_v1:2 henry_exposition_v5:3
+2026-12-28,all-prophets-testify-christ,"believed in (a |the )?(Messiah|Christ) (\w+ ){0,3}to come",51,0,
+2026-12-28,all-prophets-testify-christ,"faith in (a |the )?(Messiah|Christ|Redeemer) (\w+ ){0,3}to come",51,1,dow_quintessence:1
+2026-12-28,transfiguration-to-behold-god,(strengthen|fit|capacitat|enabl)(ed|e) (them |him |us )?to (bear|behold|see|endure) (the |that |his )?(glory|light|vision|sight),51,1,clarke_nt_v2_1826:1
+2026-12-28,transfiguration-to-behold-god,"(mortal|flesh|body).{0,60}(could not|cannot|unable to) (bear|endure|behold).{0,60}(glory|light|presence)",51,0,
+2026-12-28,christ-baptized-example,"baptized (\w+ ){0,8}(example|pattern)",51,1,elias_smith_life:1
+2026-12-28,christ-baptized-example,"(example|pattern) (\w+ ){0,8}baptism",51,1,priestley_corruptions_v2:1
+2026-12-28,christ-baptized-example,fulfil(l)? all righteousness,51,14,ballou_atonement:1 clarke_nt_v1_1818:2 edwards_history_redemption:1 henry_exposition_v5:8 kjv_bible:1 shakers_testimony:1
+2026-12-28,care-for-poor,"(brought|bring)[^.]{0,30}(upon|on) (himself|themselves)[^.]{0,80}(poverty|misery|want)|(undeserving|unworthy) poor|(poverty|want|misery)[^.]{0,40}(own fault|idleness)[^.]{0,120}(relieve|give|alms)",51,0,
+2026-12-28,forsake-confess,"confess\w* and forsak\w*.{0,200}(restitution|restor|repair|make amends)",51,0,
+2026-12-28,forsake-confess,"(restitution|make amends|repair the injur).{0,150}repent|repent\w*.{0,150}(restitution|make amends|repair the injur)",51,8,clarke_bible_1817_v1:1 clarke_nt_v1_1818:1 edwards_history_redemption:1 henry_exposition_v1:3 henry_exposition_v5:1 priestley_corruptions_v1:1
+2026-12-28,revelation-in-plainness,"accommodat\w* (himself|his (language|revelation|word)).{0,60}(capacit|understanding|language)",51,1,henry_exposition_v5:1
+2026-12-28,revelation-in-plainness,speaks? (to|unto) (men|us) (in|according to) (the|their|our) (language|capacit),51,0,
+2026-12-28,revelation-in-plainness,plainness of speech,51,9,clarke_bible_1817_v1:1 clarke_nt_v2_1826:3 doddridge_rise_progress:1 henry_exposition_v5:1 kjv_bible:1 shakers_testimony:1 wesley_sermons_hudson1810:1
+2026-12-28,transfiguration-to-behold-god,"chang(e|ed).{0,60}(immortal|glorified|spiritual) (state|body).{0,150}(behold|see|vision)",51,0,
+2026-12-28,transfiguration-to-behold-god,"in the body,? or out of the body",51,7,burnet_state_dead_1738:2 henry_exposition_v5:1 kjv_bible:1 swedenborg_heaven_hell:1 watts_world_to_come:2
+2026-12-28,transfiguration-to-behold-god,sight of (his|the) spirit (was|is) opened|eyes of (his|my|the) spirit (were|was|are) opened,51,1,swedenborg_heaven_hell:1
+2026-12-28,record-faults-human,(mistakes?|errors?|faults?) of (the )?(transcribers?|copyists?|scribes|men),51,16,buck_theological_dictionary:2 butler_analogy:1 clarke_bible_v3_1825:5 clarke_nt_v1_1818:1 henry_exposition_v5:3 paine_age_reason_part1:1 paley_evidences:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,record-faults-human,"imperfections?[^.]{0,60}(language|writing|writers?|penmen)",51,1,edwards_freedom_will:1
+2026-12-28,record-faults-human,"faults?[^.]{0,40}(not|never) (of|to be charged)",51,0,
+2026-12-28,signs-christ-birth,"night.{0,60}(light as|bright as|as light as) (the )?day.{0,200}(birth|born|nativity)",51,0,
+2026-12-28,signs-christ-birth,"(birth|nativity) of (christ|our saviour|jesus).{0,200}(new star|prodig|sign)",51,1,henry_exposition_v5:1
+2026-12-28,signs-christ-birth,"star.{0,100}(nativity|birth of christ).{0,200}(indians|america|mexic|peru)",51,0,
+2026-12-28,liahona-works-by-faith,mariner.s compass|loadstone|magnet,51,37,baxter_saints_rest:1 buck_theological_dictionary:1 butler_analogy:2 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:2 clarke_nt_v1_1818:2 clarke_nt_v2_1826:2 doddridge_rise_progress:1 edwards_freedom_will:1 edwards_history_redemption:1 glanvill_lux_orientalis_1682:3 henry_exposition_v1:2 henry_exposition_v5:4 milton_paradise_lost:1 paley_evidences:3 paley_natural_theology:5 priestley_corruptions_v1:1 swedenborg_true_christian_religion:2 winchester_universal_restoration:1
+2026-12-28,liahona-works-by-faith,"pillar of (a |the )?cloud[^.]{0,100}(lead|guide|direct)",51,14,clarke_bible_1817_v1:3 clarke_nt_v1_1818:2 henry_exposition_v1:7 kjv_bible:2
+2026-12-28,liahona-works-by-faith,"urim[^.]{0,200}(faith|holiness|worthy)",51,0,
+2026-12-28,liahona-works-by-faith,"(ball|globe)[^.]{0,60}(brass|direct|point)",51,2,boston_fourfold_state:1 edwards_religious_affections:1
+2026-12-28,plain-precious-removed,corrupt(ed|ing)? the (holy |sacred )?(scriptures?|text|word of god),51,4,clarke_nt_v2_1826:2 kjv_bible:1 shakers_testimony:1
+2026-12-28,plain-precious-removed,"(expunged|erased|struck out|taken away|left out|suppressed)[^.]{0,80}(scriptures?|text|gospel|books?)",51,11,clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:5 clarke_nt_v2_1826:1 henry_exposition_v1:1 hopkins_system_v2:1 shakers_testimony:1
+2026-12-28,plain-precious-removed,mutilat,51,14,buck_theological_dictionary:2 burnet_state_dead_1738:1 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:3 clarke_nt_v2_1826:1 glanvill_lux_orientalis_1682:1 paley_evidences:1 paley_natural_theology:1 swedenborg_true_christian_religion:1
+2026-12-28,plain-precious-removed,"church of rome[^.]{0,150}(scriptures?|bible)",51,9,buck_theological_dictionary:3 clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 edwards_history_redemption:1 fletcher_checks_v1:1 priestley_corruptions_v2:2
+2026-12-28,more-scripture-than-bible,"(revelations?|inspiration)[^.]{0,30}(has|have|hath|had|is|are) (now )?ceased|ceased[^.]{0,30}revelation",51,0,
+2026-12-28,more-scripture-than-bible,"canon[^.]{0,40}(closed|complete|shut)",51,6,campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:1 edwards_history_redemption:3 henry_exposition_v1:1
+2026-12-28,more-scripture-than-bible,new revelations?,51,22,boston_fourfold_state:1 buck_theological_dictionary:2 campbell_christian_baptist_cbv1:6 clarke_bible_1817_v1:1 edwards_religious_affections:3 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1 henry_exposition_v1:1 paley_evidences:1 philadelphia_baptist_confession:1 shakers_testimony:1 swedenborg_true_christian_religion:1 wesley_sermons_hudson1810:1 westminster_presby_constitution:1
+2026-12-28,more-scripture-than-bible,no (more|further|new) (revelation|scripture),51,2,ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1
+2026-12-28,abrahamic-covenant-fulfilled,"(covenant|promise)[^.]{0,40}abraham[^.]{0,200}(latter day|last days|millennium|fulfilled)",51,7,buck_theological_dictionary:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:2 edwards_history_redemption:1 henry_exposition_v1:2
+2026-12-28,signs-christ-birth,new star,51,4,baxter_saints_rest:1 burnet_state_dead_1738:1 campbell_christian_baptist_cbv1:1 shakers_testimony:1
+2026-12-28,signs-christ-birth,"night.{0,30}(turned|changed) into day",51,1,boston_fourfold_state:1
+2026-12-28,care-for-poor,"(deserve|merit|worthy)[^.]{0,60}(alms|charity|relief)|(alms|charity|relieve)[^.]{0,80}(deserv|worth|merit)",51,25,book_common_prayer:2 buck_theological_dictionary:2 clarke_bible_v3_1825:3 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 fletcher_checks_v1:1 henry_exposition_v5:2 swedenborg_heaven_hell:1 swedenborg_true_christian_religion:9 watts_psalms_hymns:2 westminster_presby_constitution:1
+2026-12-28,godly-sorrow,"(sorrow|remorse)\w*.{0,60}(of the damned|of devils|of hell|in hell)",51,6,book_common_prayer:1 kjv_bible:3 watts_world_to_come:2
+2026-12-28,godly-sorrow,sorrow of the world worketh death,51,4,clarke_nt_v2_1826:1 henry_exposition_v1:2 kjv_bible:1
+2026-12-28,revelation-in-plainness,(God|scripture|scriptures)\W+(speaks?|speaketh)\W+(to us )?(in|after) the (language|manner) of men,51,0,
+2026-12-28,revelation-in-plainness,condescend\w* to (our|their|the) (capacit|weakness|understanding),51,4,boston_fourfold_state:1 henry_exposition_v1:1 henry_exposition_v5:2
+2026-12-28,prophets-shown-future,"prophec(y|ies)[^.]{0,80}(impossible|cannot be|no man can|imposture)",51,12,burnet_state_dead_1738:1 clarke_bible_v3_1825:5 dow_quintessence:1 edwards_history_redemption:1 elias_smith_sermons:1 hopkins_system_v2:2 winchester_universal_restoration:1
+2026-12-28,prophets-shown-future,"foretel(l|s|ling)?[^.]{0,60}(future|things to come)",51,36,buck_theological_dictionary:4 butler_analogy:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:5 clarke_nt_v1_1818:5 clarke_nt_v2_1826:1 dow_quintessence:1 elias_smith_sermons:1 ethan_smith_view_hebrews_1823:2 ethan_smith_view_hebrews_1825:3 henry_exposition_v1:4 henry_exposition_v5:2 hopkins_system_v1:2 priestley_corruptions_v1:1 shakers_testimony:1 wesley_sermons_hudson1810:2
+2026-12-28,prophets-shown-future,declaring the end from the beginning,51,3,clarke_bible_v3_1825:1 edwards_freedom_will:1 kjv_bible:1
+2026-12-28,latter-records-confirm-bible,pittsfield|phylacter,51,76,buck_theological_dictionary:2 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:11 clarke_bible_v3_1825:2 clarke_nt_v1_1818:14 clarke_nt_v2_1826:1 dow_quintessence:5 ethan_smith_view_hebrews_1825:32 fletcher_checks_v1:1 henry_exposition_v1:3 henry_exposition_v5:3 kjv_bible:1
+2026-12-28,latter-records-confirm-bible,"confirm(s|ed|ing)?[^.]{0,30}truth of (the )?(holy |sacred )?(scriptures?|bible|sacred|old testament)",51,0,
+2026-12-28,latter-records-confirm-bible,stick of (judah|joseph|ephraim),51,8,boudinot_star_west:1 clarke_bible_v3_1825:3 ethan_smith_view_hebrews_1823:1 kjv_bible:3
+2026-12-28,apostates-worse,more hardened than,51,0,
+2026-12-28,apostates-worse,worse than (if|though) (they|he) had never (known|heard),51,0,
+2026-12-28,record-is-abridgment,abridg,51,110,apocrypha:5 baxter_saints_rest:1 book_common_prayer:1 boudinot_star_west:1 buck_theological_dictionary:13 bunyan_pilgrims_progress:1 burnet_state_dead_1738:1 butler_analogy:2 clarke_bible_1817_v1:5 clarke_bible_v3_1825:4 clarke_nt_v1_1818:13 clarke_nt_v2_1826:6 doddridge_rise_progress:3 dow_quintessence:1 dwight_theology_v1:1 edwards_freedom_will:1 ethan_smith_view_hebrews_1825:1 glanvill_lux_orientalis_1682:1 henry_exposition_v1:7 henry_exposition_v5:4 paine_age_reason_part1:1 paley_evidences:3 paley_natural_theology:1 priestley_corruptions_v1:3 priestley_corruptions_v2:2 shakers_testimony:1 watts_psalms_hymns:25 westminster_presby_constitution:2
+2026-12-28,record-is-abridgment,(hundredth|thousandth) part,51,18,apocrypha:1 ballou_atonement:2 baxter_saints_rest:1 boston_fourfold_state:1 buck_theological_dictionary:1 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:1 clarke_nt_v1_1818:1 edwards_history_redemption:2 henry_exposition_v1:1 kjv_bible:1 paley_natural_theology:1 swedenborg_heaven_hell:3 watts_world_to_come:1
+2026-12-28,record-is-abridgment,"many other things[^.]{0,80}not written",51,2,henry_exposition_v5:2
+2026-12-28,lost-prophets-zenos,(books?|prophec(y|ies)|writings?) (which|that) (are|is|have been|were) (now )?lost,51,0,
+2026-12-28,lost-prophets-zenos,book of (jasher|nathan|enoch|iddo),51,9,clarke_bible_1817_v1:1 clarke_nt_v2_1826:3 edwards_history_redemption:1 kjv_bible:4
+2026-12-28,lost-prophets-zenos,"prophecy of enoch|enoch[^.]{0,40}prophes",51,10,baxter_saints_rest:1 buck_theological_dictionary:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:3 edwards_history_redemption:2 kjv_bible:1 shakers_testimony:1
+2026-12-28,humility-required,(our|own|his|their) (own )?nothingness,51,3,clarke_nt_v1_1818:1 methodist_discipline:1 watts_world_to_come:1
+2026-12-28,gentiles-owe-jews,"(indebted|debtors?|owe)[^.]{0,80}jews",51,117,apocrypha:1 baxter_saints_rest:1 buck_theological_dictionary:6 campbell_christian_baptist_cbv1:2 clarke_bible_1817_v1:6 clarke_bible_v3_1825:17 clarke_nt_v1_1818:30 clarke_nt_v2_1826:19 edwards_freedom_will:1 edwards_history_redemption:2 elias_smith_sermons:3 ethan_smith_view_hebrews_1823:1 fletcher_checks_v1:1 glanvill_lux_orientalis_1682:1 henry_exposition_v5:13 hopkins_system_v1:1 hopkins_system_v2:1 kjv_bible:2 paine_age_reason_part2:1 paley_evidences:4 priestley_corruptions_v1:1 priestley_corruptions_v2:3
+2026-12-28,gentiles-owe-jews,"jews[^.]{0,150}(persecut|oppress|despis|revil)[^.]{0,150}(punish|judgment|vengeance|curse)",51,1,clarke_nt_v2_1826:1
+2026-12-28,apostates-worse,"apostat\w*.{0,200}(harden|worse)",51,5,clarke_nt_v2_1826:1 fletcher_checks_v1:1 henry_exposition_v5:3
+2026-12-28,apostates-worse,(backslider|apostate)s? (are|is|become) (the )?(most|more) ,51,0,
+2026-12-28,signs-christ-death,phlegon,51,14,buck_theological_dictionary:1 clarke_bible_v3_1825:2 clarke_nt_v1_1818:9 kjv_bible:1 paley_evidences:1
+2026-12-28,signs-christ-death,"three days.{0,40}darkness",51,3,henry_exposition_v1:3
+2026-12-28,signs-christ-death,"darkness.{0,100}(whole world|over all the earth|universal).{0,200}(crucifi|passion|death of christ)",51,0,
+2026-12-28,liken-scriptures,"apply (it|them|these|this|the scriptures?|the word)[^.]{0,30}to (ourselves|us|our own)",51,3,henry_exposition_v1:2 henry_exposition_v5:1
+2026-12-28,liken-scriptures,written for our (learning|admonition|instruction),51,31,book_common_prayer:3 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:2 clarke_bible_v3_1825:1 clarke_nt_v1_1818:5 clarke_nt_v2_1826:3 dow_quintessence:1 edwards_history_redemption:2 fletcher_checks_v1:2 henry_exposition_v1:5 henry_exposition_v5:2 kjv_bible:2 shakers_testimony:1 wesley_sermons_ny1810_v2:1
+2026-12-28,christ-adds-to-scripture,expounded unto them,51,5,clarke_nt_v1_1818:2 clarke_nt_v2_1826:1 hopkins_system_v1:1 kjv_bible:1
+2026-12-28,christ-adds-to-scripture,"after his resurrection[^.]{0,150}(scriptures?|taught|instruct|opened)",51,2,clarke_nt_v1_1818:1 henry_exposition_v5:1
+2026-12-28,christ-adds-to-scripture,"forty days[^.]{0,100}(kingdom of god|instruct|taught)",51,7,book_common_prayer:1 clarke_nt_v1_1818:2 hopkins_system_v1:1 kjv_bible:1 shakers_testimony:1 westminster_presby_constitution:1
+2026-12-28,chastity,"chastity[^.]{0,80}(precious|jewel|dear|ornament|treasure)|(precious|jewel|ornament|treasure)[^.]{0,40}chastity",51,3,henry_exposition_v1:2 henry_exposition_v5:1
+2026-12-28,power-of-the-word,"word of god[^.]{0,60}sword",51,11,bunyan_pilgrims_progress:1 campbell_christian_baptist_cbv1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:4 henry_exposition_v5:2 kjv_bible:1
+2026-12-28,power-of-the-word,"(more|greater)[^.]{0,30}(powerful|effectual|force)[^.]{0,30}than (the |any )?sword",51,0,
+2026-12-28,power-of-the-word,"word[^.]{0,40}(heal|healeth)[^.]{0,30}(wounded|soul)",51,1,methodist_discipline:1
+2026-12-28,sacred-records-kept-preserved,kept pure in all ages,51,2,philadelphia_baptist_confession:1 westminster_presby_constitution:1
+2026-12-28,sacred-records-kept-preserved,"providence.{0,60}preserv\w* (the )?(holy )?(scriptures|sacred (books|records|writings))",51,0,
+2026-12-28,sacred-records-kept-preserved,handed down from (one )?generation to (another|generation),51,2,buck_theological_dictionary:1 hopkins_system_v1:1
+2026-12-28,john-writes-end-of-world,"(st\.|saint|apostle) john[^.]{0,150}(end of the world|consummation|to the end)",51,2,clarke_nt_v1_1818:1 clarke_nt_v2_1826:1
+2026-12-28,john-writes-end-of-world,write them not|forbidden to write|not (lawful|permitted) to (utter|write),51,1,kjv_bible:1
+2026-12-28,john-writes-end-of-world,seven thunders,51,9,clarke_nt_v1_1818:1 clarke_nt_v2_1826:5 kjv_bible:3
+2026-12-28,christ-eternal-father,"Divine (\w+ ){0,3}(called|is) the Father",51,1,buck_theological_dictionary:1
+2026-12-28,christ-eternal-father,"(Jesus|Lord) (\w+ ){0,6}(is|was) (\w+ ){0,3}(both )?(the )?Father (and|&) (the )?Son",51,0,
+2026-12-28,christ-eternal-father,"Father (\w+ ){0,4}(the|his) Divine (itself|Essence)",51,0,
+2026-12-28,christ-eternal-father,"Son (\w+ ){0,5}(the )?Divine Human",51,0,
+2026-12-28,pray-always,pray\w* (in|with) (your|their|his) famil(y|ies),51,6,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:2 dow_quintessence:1 henry_exposition_v1:2
+2026-12-28,pray-always,secret and family prayer|family and (secret|private) prayer|private and family prayer,51,1,methodist_discipline:1
+2026-12-28,gentiles-owe-jews,"(indebted|debtors?|owe)[^.]{0,60}(to|unto) the jews",51,2,clarke_nt_v1_1818:1 henry_exposition_v5:1
+2026-12-28,gentiles-owe-jews,"(persecut|oppress|despis|revil)[^.]{0,30}(the )?jews[^.]{0,150}(punish|judgment|vengeance|curse)",51,1,edwards_history_redemption:1
+2026-12-28,god-speaks-to-all-nations,left not himself without witness,51,5,clarke_nt_v1_1818:1 elias_smith_sermons:1 fletcher_checks_v1:1 hopkins_system_v1:1 kjv_bible:1
+2026-12-28,god-speaks-to-all-nations,"every nation[^.]{0,60}(own|their) (tongue|language)",51,1,campbell_christian_baptist_cbv1:1
+2026-12-28,laws-given-by-lord,"laws?[^.]{0,60}(given|delivered) by (god|the lord|divine)[^.]{0,80}(moses|magistrat|king|rulers?)",51,0,
+2026-12-28,laws-given-by-lord,"right judgments,? and true laws",51,2,clarke_bible_1817_v1:1 kjv_bible:1
+2026-12-28,hidden-things-revealed,"nothing (covered|hid|secret)[^.]{0,60}(revealed|known|manifest)",51,10,clarke_nt_v1_1818:1 henry_exposition_v5:5 hopkins_system_v2:1 kjv_bible:3
+2026-12-28,hidden-things-revealed,upon the house.?tops,51,13,book_common_prayer:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:2 henry_exposition_v5:4 hopkins_system_v2:1 kjv_bible:4
+2026-12-28,prophet-knows-hidden-things,"secrets of (the|his|their|men.s) hearts?[^.]{0,100}(prophet|discern|reveal)",51,0,
+2026-12-28,prophet-knows-hidden-things,discerning of spirits,51,7,book_common_prayer:1 campbell_christian_baptist_cbv1:1 clarke_nt_v2_1826:1 kjv_bible:1 methodist_discipline:1 shakers_testimony:2
+2026-12-28,prophet-knows-hidden-things,knew (their|his) thoughts,51,10,clarke_nt_v1_1818:1 henry_exposition_v5:7 kjv_bible:2
+2026-12-28,gravity-of-sins,(next to|after) murder,51,1,clarke_nt_v2_1826:1
+2026-12-28,gravity-of-sins,"murder.{0,60}(adultery|fornication|uncleanness).{0,100}(heinous|greatest|grievous|abominable)",51,1,henry_exposition_v1:1
+2026-12-28,gravity-of-sins,"some sins .{0,40}more heinous",51,1,westminster_presby_constitution:1
+2026-12-28,search-isaiah,evangelical prophet,51,10,clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v2_1826:1 ethan_smith_view_hebrews_1825:3 fletcher_checks_v1:2 henry_exposition_v5:2
+2026-12-28,search-isaiah,"Isaiah.{0,80}(sublime|greatest of the prophets|prince of)",51,5,clarke_bible_v3_1825:2 elias_smith_sermons:2 swedenborg_true_christian_religion:1
+2026-12-28,search-isaiah,"(prophecies|words) of Isaiah.{0,100}(last days|fulfilled|accomplish)",51,1,buck_theological_dictionary:1
+2026-12-28,christ-eternal-father,"Lord (\w+ ){0,3}is (the )?(one )?God of heaven",51,5,swedenborg_heaven_hell:4 swedenborg_true_christian_religion:1
+2026-12-28,christ-eternal-father,"Father (is )?in (him|the Lord|Jesus)(\w+ ){0,8}(as|like) (the )?soul",51,0,
+2026-12-28,christ-eternal-father,"Lord (\w+ ){0,6}(called|named|termed) (the )?(Everlasting|Eternal) Father",51,0,
+2026-12-28,christ-eternal-father,Father of heaven (and|&) (of )?earth,51,0,
+2026-12-28,three-nephites,"john.{0,150}(should not die|never die|still alive|yet alive|is not dead)",51,7,clarke_nt_v1_1818:3 henry_exposition_v5:2 kjv_bible:1 watts_world_to_come:1
+2026-12-28,three-nephites,wandering jew,51,1,henry_exposition_v1:1
+2026-12-28,three-nephites,"(tarry|remain) (on|upon) (the )?earth.{0,100}(till|until) (christ|the lord|he) (come|return)",51,0,
+2026-12-28,gentiles-owe-jews,"(christians|gentiles)[^.]{0,100}(treat|treated|used)[^.]{0,40}jews",51,4,clarke_nt_v1_1818:1 clarke_nt_v2_1826:2 paine_age_reason_part2:1
+2026-12-28,gentiles-owe-jews,"received (the|our) (bible|scriptures|oracles)[^.]{0,60}(from|through|by) the jews|jews[^.]{0,80}(keepers|guardians) of the (scriptures|oracles)",51,0,
+2026-12-28,corrupt-lawyers-judges,"lawyers?[^.]{0,80}(strife|contention|litigation|gain|fees|lucre)|(corrupt|unjust|bribed) judges?[^.]{0,80}(ruin|destruction|downfall|nation)",51,7,clarke_nt_v1_1818:1 henry_exposition_v5:3 kjv_bible:1 shakers_testimony:1 westminster_presby_constitution:1
+2026-12-28,gravity-of-sins,"deliberately, wilfully",51,1,shakers_testimony:1
+2026-12-28,gravity-of-sins,"against (the )?light.{0,100}(murder|heinous|aggravat)",51,1,kjv_bible:1
+2026-12-28,gravity-of-sins,"fornication.{0,80}against (his|their) own body",51,2,clarke_nt_v2_1826:1 kjv_bible:1
+2026-12-28,corrupt-lawyers-judges,lawyers,51,64,buck_theological_dictionary:2 bunyan_pilgrims_progress:1 campbell_christian_baptist_cbv1:2 clarke_bible_v3_1825:3 clarke_nt_v1_1818:11 dow_quintessence:8 elias_smith_life:1 henry_exposition_v1:1 henry_exposition_v5:18 kjv_bible:5 paley_evidences:1 priestley_corruptions_v2:2 shakers_testimony:4 swedenborg_true_christian_religion:2 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1 westminster_presby_constitution:1
+2026-12-28,repeated-forgiveness,"(as often as|how often soever|however often).{0,80}repent.{0,80}(forgive|pardon)",51,0,
+2026-12-28,repeated-forgiveness,"(restor|readmit|receiv)\w*.{0,60}(penitent|upon (his|their) repentance).{0,80}(church|communion|society)",51,2,buck_theological_dictionary:1 priestley_corruptions_v2:1
+2026-12-28,search-isaiah,"Isaiah.{0,150}(restoration|gathering|recovery) of (Israel|the (Jews|ten tribes))",51,0,
+2026-12-28,more-scripture-than-bible,"(further|additional|more|continued|later) revelations?[^.]{0,100}(god|spirit|church)",51,2,henry_exposition_v5:1 hopkins_system_v1:1
+2026-12-28,more-scripture-than-bible,"bible[^.]{0,60}(not|never)[^.]{0,30}(contain|comprehend)[^.]{0,30}all",51,0,
+2026-12-28,more-scripture-than-bible,"scriptures?[^.]{0,40}(is|are) not the only",51,0,
+2026-12-28,christ-god-of-israel,"Christ (\w+ ){0,4}(was|is) (the )?(very )?(Jehovah|God of Israel)",51,1,hopkins_system_v1:1
+2026-12-28,christ-god-of-israel,"(Jehovah|God of Israel) (\w+ ){0,4}(was|is) (\w+ ){0,2}(Christ|the Son)",51,0,
+2026-12-28,christ-god-of-israel,"Holy One of Israel (\w+ ){0,6}(Christ|Messiah)",51,0,
+2026-12-28,decalogue-binding,"moral law (doth|does|is)[^.]{0,40}(for ever|forever|still|binding)",51,2,philadelphia_baptist_confession:1 westminster_presby_constitution:1
+2026-12-28,death-and-hell,"death of the body.{0,80}death of the (soul|spirit)",51,1,hopkins_system_v2:1
+2026-12-28,death-and-hell,"death and hell.{0,200}(body|soul|spirit)",51,5,clarke_nt_v2_1826:1 shakers_testimony:1 watts_psalms_hymns:3
+2026-12-28,repeated-forgiveness,"novatian\w*.{0,200}(lapsed|readmit|receiv|restor|communion)",51,6,buck_theological_dictionary:3 clarke_nt_v1_1818:1 paley_evidences:1 priestley_corruptions_v2:1
+2026-12-28,repeated-forgiveness,"(but )?(once|one) (only )?repentance.{0,100}(after baptism|allowed|permitted)",51,0,
+2026-12-28,greater-light-greater-condemnation,(sin|sins|sinned) against (great|greater|clear|more) light,51,2,clarke_nt_v2_1826:1 henry_exposition_v5:1
+2026-12-28,greater-light-greater-condemnation,"ignoran\w+.{0,80}(excuse|extenuat|lessen).{0,40}(guilt|sin)",51,3,henry_exposition_v5:3
+2026-12-28,israel-gathered,"second time[^.]{0,100}(recover|gather|restore)[^.]{0,200}(last days|latter days|millennium|literal)",51,0,
+2026-12-28,more-scripture-than-bible,"(letter|written word|scriptures?|bible)[^.]{0,80}(dead letter|insufficient|not sufficient|not the word of god)",51,10,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:1 dwight_theology_v1:1 edwards_history_redemption:3 edwards_religious_affections:1 henry_exposition_v1:1 paine_age_reason_part2:1 shakers_testimony:1
+2026-12-28,more-scripture-than-bible,"god (still|now|yet) (speaks|reveals)|revelation[^.]{0,30}(still|now) (continu|given)",51,1,campbell_christian_baptist_cbv1:1
+2026-12-28,death-and-hell,death and hades,51,2,clarke_nt_v2_1826:1 fletcher_checks_v1:1
+2026-12-28,death-and-hell,"spiritual death.{0,100}(hell|eternal death|separation)",51,2,clarke_nt_v1_1818:1 dwight_theology_v1:1
+2026-12-28,death-and-hell,"(temporal|natural|bodily) death.{0,120}spiritual death.{0,120}eternal death",51,1,dwight_theology_v1:1
+2026-12-28,israel-gathered,"(restoration|gathering|restored|gathered)[^.]{0,40}(of|to) (the )?(israel|jews|ten tribes)[^.]{0,200}(last days|latter days|own land|land of their fathers)",51,14,clarke_bible_v3_1825:3 ethan_smith_view_hebrews_1823:4 ethan_smith_view_hebrews_1825:5 hopkins_system_v2:1 shakers_testimony:1
+2026-12-28,repent-now,"day of grace.{0,80}(past|over|ended|expired|too late)",51,4,fletcher_checks_v1:1 henry_exposition_v1:2 watts_world_to_come:1
+2026-12-28,repent-now,"procrastinat\w*.{0,100}repent|repent\w*.{0,100}procrastinat",51,0,
+2026-12-28,repent-now,"state of (probation|trial).{0,100}(prepar|repent)",51,2,clarke_nt_v2_1826:1 henry_exposition_v5:1
+2026-12-28,defensive-war-justified,"defensive wars?|offensive wars?|war[^.]{0,30}(lawful|justifiable)[^.]{0,60}defen",51,1,boudinot_star_west:1
+2026-12-28,guilt-torment-conscience,harrow(ed|s)? up,51,1,clarke_bible_1817_v1:1
+2026-12-28,guilt-torment-conscience,"pains of hell.{0,150}(conscience|guilt|sins)|(conscience|guilt).{0,150}pains of hell",51,0,
+2026-12-28,guilt-torment-conscience,"terrors of (a )?(guilty |wounded )?conscience.{0,150}(body|health|sick)",51,0,
+2026-12-28,more-scripture-than-bible,"(god|lord|christ|spirit)[^.]{0,40}(can|could|would) (not )?(again|still|yet|now)? ?(speak|reveal)[^.]{0,80}(as|in) (former|ancient|old)",51,0,
+2026-12-28,more-scripture-than-bible,"revelation[^.]{0,60}(confined|limited) to",51,2,hopkins_system_v1:1 paine_age_reason_part1:1
+2026-12-28,more-scripture-than-bible,"word of god[^.]{0,40}(not confined|is not bound|cannot be bound)",51,2,clarke_nt_v2_1826:1 kjv_bible:1
+2026-12-28,christ-premortal,"pre-?existen(t|ce) (\w+ ){0,4}(human )?soul of (Christ|Jesus|the Messiah)",51,5,buck_theological_dictionary:4 hopkins_system_v1:1
+2026-12-28,christ-premortal,"(human )?soul of Christ (\w+ ){0,8}(before|prior to) (the|all|his) (creation|world|incarnation)",51,2,buck_theological_dictionary:1 priestley_corruptions_v2:1
+2026-12-28,christ-premortal,God is (a )?Man,51,9,buck_theological_dictionary:1 clarke_nt_v1_1818:2 dwight_theology_v1:1 elias_smith_life:1 elias_smith_sermons:1 hopkins_system_v1:1 kjv_bible:1 westminster_presby_constitution:1
+2026-12-28,christ-premortal,"appeared? (\w+ ){0,4}in (a |the )?(human (form|shape)|form of a man|likeness of a man)",51,10,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 edwards_history_redemption:2 henry_exposition_v1:1 henry_exposition_v5:1
+2026-12-28,death-appointed,no traveller,51,3,book_common_prayer:1 clarke_nt_v2_1826:1 watts_psalms_hymns:1
+2026-12-28,death-appointed,from whose bourn,51,1,clarke_nt_v2_1826:1
+2026-12-28,defensive-war-justified,"war[^.]{0,80}(self.defen[cs]e|defen[cs]e of (our|their|his) (country|liberty|lives|families))",51,1,buck_theological_dictionary:1
+2026-12-28,defensive-war-justified,"just war|lawful (for|to) (christians|a christian)[^.]{0,40}war|wage war,? upon just",51,2,philadelphia_baptist_confession:1 westminster_presby_constitution:1
+2026-12-28,guilt-torment-conscience,"(guilty|wounded|awakened) conscience.{0,200}(hell|torment|anguish|horror)",51,5,clarke_bible_v3_1825:1 dow_quintessence:1 dwight_theology_v1:1 henry_exposition_v5:1 watts_world_to_come:1
+2026-12-28,guilt-torment-conscience,hell (with)?in (him|them|his breast|their breast),51,6,boston_fourfold_state:2 henry_exposition_v5:1 milton_paradise_lost:1 swedenborg_heaven_hell:2
+2026-12-28,guilt-torment-conscience,"remembrance of (his|their|our|my) sins.{0,150}(torment|anguish|horror|pain|grievous)",51,1,wesley_sermons_hudson1810:1
+2026-12-28,repent-or-perish,"(nation|people|kingdom)s?.{0,60}ripe (in iniquity|for (destruction|ruin|judgment|vengeance))",51,3,clarke_bible_v3_1825:2 henry_exposition_v5:1
+2026-12-28,repent-or-perish,"national (sins|judgments).{0,150}(repent|reform)",51,1,dow_quintessence:1
+2026-12-28,jews-scattered-until-believe,"restoration of the Jewish nation, when they shall",51,1,ethan_smith_view_hebrews_1825:1
+2026-12-28,jews-scattered-until-believe,city \(Jeru,51,2,ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1
+2026-12-28,small-plates-wise-purpose,"for (a )?wise (purpose|end)s?.{0,60}(known|unknown|best known)",51,0,
+2026-12-28,small-plates-wise-purpose,"(wise|good) reasons?.{0,40}(known|best known) (only )?(to|unto) (himself|God)",51,0,
+2026-12-28,guilt-torment-conscience,remembrance of them is grievous,51,2,book_common_prayer:1 methodist_discipline:1
+2026-12-28,fear-of-death,"(wicked|sinner|ungodly)\w*.{0,80}(terror|fear|dread)\w* of death",51,0,
+2026-12-28,small-plates-wise-purpose,wise purposes?,51,12,clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 edwards_freedom_will:1 henry_exposition_v5:1 hopkins_system_v1:5 shakers_testimony:3
+2026-12-28,small-plates-wise-purpose,reasons? (which are )?(best )?known (only )?(to|unto) (himself|God|him),51,2,clarke_nt_v2_1826:1 henry_exposition_v5:1
+2026-12-28,desire-others-salvation,"(longs?|longing|desire|desires|thirst)[^.]{0,30}(for )?the salvation of (others|souls|sinners|all|his (neighbours|relations|friends))",51,1,winchester_universal_restoration:1
+2026-12-28,more-scripture-than-bible,no more revelation|further revelation|ceased to reveal|still reveal,51,4,edwards_history_redemption:2 henry_exposition_v5:1 hopkins_system_v1:1
+2026-12-28,more-scripture-than-bible,immediate revelation,51,23,buck_theological_dictionary:2 clarke_bible_v3_1825:1 clarke_nt_v1_1818:3 clarke_nt_v2_1826:3 dwight_theology_v1:1 edwards_freedom_will:1 edwards_history_redemption:2 edwards_religious_affections:5 shakers_testimony:1 swedenborg_heaven_hell:4
+2026-12-28,fear-of-death,"(terrors?|fears?|dread) of death.{0,150}(wicked|sinner|ungodly|guilty)",51,2,buck_theological_dictionary:1 clarke_nt_v2_1826:1
+2026-12-28,fear-of-death,"(wicked|sinner|ungodly|guilty).{0,150}(terrors?|fears?|dread) of death",51,1,kjv_bible:1
+2026-12-28,christ-visit-americas,Quetzal\w*,51,4,ethan_smith_view_hebrews_1825:4
+2026-12-28,christ-visit-americas,"(St\.? |saint |apostle )Thomas (\w+ ){0,8}(America|Mexico|Peru|Brazil)",51,0,
+2026-12-28,christ-visit-americas,"gospel (\w+ ){0,3}(had been |was )?preached (\w+ ){0,3}(in|to) (America|the Indians|the Americans)",51,0,
+2026-12-28,christ-visit-americas,"Messiah (\w+ ){0,6}(appeared|came|visited) (\w+ ){0,4}(America|Indians|Mexic)",51,0,
+2026-12-28,law-fulfilled-in-christ,"ceremonial laws?[^.]{0,200}(abrogated|done away|abolished|fulfilled)",51,8,clarke_bible_1817_v1:1 clarke_nt_v2_1826:1 edwards_history_redemption:1 henry_exposition_v1:1 henry_exposition_v5:1 philadelphia_baptist_confession:1 shakers_testimony:1 westminster_presby_constitution:1
+2026-12-28,hardening-heart,"harden\w* (his|their) hearts?.{0,200}past feeling",51,0,
+2026-12-28,hardening-heart,"past feeling.{0,200}harden",51,0,
+2026-12-28,hardening-heart,judicial (hardness|blindness),51,19,boston_fourfold_state:1 buck_theological_dictionary:6 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 dwight_theology_v1:2 edwards_history_redemption:2 henry_exposition_v1:1 henry_exposition_v5:4
+2026-12-28,retain-remission,(retain|keep|lose|forfeit)\w* (the |a |our |his )?(sense of )?(pardon|justification|forgiveness|remission),51,2,fletcher_checks_v1:2
+2026-12-28,retain-remission,"(pardon|justification|remission)\w*.{0,100}(alms|the poor|works of mercy)",51,9,book_common_prayer:3 clarke_nt_v1_1818:4 clarke_nt_v2_1826:1 henry_exposition_v1:1
+2026-12-28,still-small-voice,"still,? small voice",51,14,boston_fourfold_state:1 clarke_nt_v1_1818:1 doddridge_rise_progress:1 fletcher_checks_v1:1 henry_exposition_v1:2 henry_exposition_v5:5 kjv_bible:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,law-of-moses-kept,faith in the promised Messiah,51,3,clarke_bible_1817_v1:1 westminster_presby_constitution:2
+2026-12-28,law-of-moses-kept,"administered by promises, prophecies, sacrifices",51,1,westminster_presby_constitution:1
+2026-12-28,gulf-divides-wicked,"gulf.{0,150}justice",51,1,watts_psalms_hymns:1
+2026-12-28,gulf-divides-wicked,"justice.{0,150}gulf",51,0,
+2026-12-28,gulf-divides-wicked,"great gulf.{0,200}(hell|wicked|damned)",51,3,henry_exposition_v5:2 swedenborg_heaven_hell:1
+2026-12-28,equality-of-persons,"(despise|contempt|revile|reviling|hatred|persecut\w*)[^.]{0,40}(the|poor) jews[^.]{0,120}(christian|gentile)",51,8,buck_theological_dictionary:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:4 hopkins_system_v1:1 paley_evidences:1
+2026-12-28,christ-visit-americas,"other sheep (\w+ ){0,15}(America|Indians|ten tribes|lost tribes)",51,0,
+2026-12-28,christ-visit-americas,"(Christ|Saviour|Jesus) (\w+ ){0,6}(visited|appeared to|shewed himself to|showed himself to) (\w+ ){0,4}(ten tribes|Indians|Americans|dispersed)",51,0,
+2026-12-28,christ-visit-americas,white (and )?bearded man,51,1,ethan_smith_view_hebrews_1825:1
+2026-12-28,hatred-of-sin-taught,hatred (of|against|to) sin,51,26,buck_theological_dictionary:1 clarke_nt_v1_1818:1 edwards_freedom_will:3 edwards_jr_atonement:2 edwards_religious_affections:5 henry_exposition_v1:2 henry_exposition_v5:1 hopkins_system_v1:2 hopkins_system_v2:2 philadelphia_baptist_confession:1 priestley_corruptions_v1:1 watts_world_to_come:4 westminster_presby_constitution:1
+2026-12-28,hatred-of-sin-taught,consequences of sin,51,8,clarke_bible_1817_v1:1 henry_exposition_v1:5 watts_world_to_come:1 winchester_universal_restoration:1
+2026-12-28,hatred-of-sin-taught,duration of eternity|(death|grave) and eternity,51,8,clarke_bible_1817_v1:1 doddridge_rise_progress:2 dow_quintessence:1 watts_psalms_hymns:1 watts_world_to_come:2 westminster_presby_constitution:1
+2026-12-28,word-of-god-iron-rod,"rod of iron.{0,120}(word|gospel|scripture)",51,4,elias_smith_sermons:1 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1 hopkins_system_v2:1
+2026-12-28,word-of-god-iron-rod,"(word|gospel|scripture).{0,120}rod of iron",51,7,clarke_nt_v2_1826:1 elias_smith_sermons:2 hopkins_system_v2:3 kjv_bible:1
+2026-12-28,word-of-god-iron-rod,"(hold|cleave|cling)\w* (fast )?(to )?the word of God.{0,100}(tempt|devil|satan|adversary)",51,0,
+2026-12-28,simple-way-rejected,"(brazen|brasen) serpent.{0,250}(simpl|easy|only look|but look)",51,0,
+2026-12-28,simple-way-rejected,"(simpl|easy)\w*.{0,100}(brazen|brasen) serpent",51,0,
+2026-12-28,judges-voice-of-people,"(chosen|elected|choice) (by|of) the people[^.]{0,100}(judge|ruler|magistrat|governor)|(judges?|rulers?|magistrates?|governors?)[^.]{0,60}(chosen|elected) by the (people|voice)",51,1,dow_quintessence:1
+2026-12-28,hatred-of-sin-taught,"(teach|instruct|train)\w* (them|children|your children|their children)? ?.{0,40}(hate|hatred|abhor\w*|detest\w*) (of )?(sin|evil|vice)",51,0,
+2026-12-28,hatred-of-sin-taught,"warn\w* .{0,60}(of|against) (the )?(consequences|danger) of sin",51,0,
+2026-12-28,lehi-seed-preserved,"(indians|natives|aborigines)[^.]{0,200}(preserved|not be (utterly )?destroyed|shall not perish|remnant)",51,3,boudinot_star_west:1 ethan_smith_view_hebrews_1825:2
+2026-12-28,hell-as-guilt,lively sense of (his|their|our) (own )?guilt,51,0,
+2026-12-28,hell-as-guilt,"worm.{0,60}(is|be|means|signif\w*) .{0,30}conscience",51,2,baxter_saints_rest:1 campbell_christian_baptist_cbv1:1
+2026-12-28,hell-as-guilt,"sense of (their|his) (own )?guilt.{0,150}(torment|hell|fire)",51,0,
+2026-12-28,hell-as-guilt,"(hell|torment)\w*.{0,100}(consist|chiefly).{0,100}(conscience|guilt)",51,0,
+2026-12-28,men-know-good-evil,natural conscience,51,50,boston_fourfold_state:5 buck_theological_dictionary:4 edwards_history_redemption:25 edwards_religious_affections:4 elias_smith_life:1 henry_exposition_v1:3 henry_exposition_v5:7 wesley_sermons_hudson1810:1
+2026-12-28,men-know-good-evil,(enlighteneth|lighteth) every man,51,13,ballou_atonement:1 baxter_saints_rest:1 buck_theological_dictionary:1 clarke_nt_v1_1818:3 clarke_nt_v2_1826:1 elias_smith_life:1 elias_smith_sermons:2 henry_exposition_v5:1 kjv_bible:1 shakers_testimony:1
+2026-12-28,men-know-good-evil,light of Christ,51,16,bunyan_pilgrims_progress:1 campbell_christian_baptist_cbv1:1 clarke_nt_v1_1818:2 clarke_nt_v2_1826:1 edwards_history_redemption:1 fletcher_checks_v1:1 henry_exposition_v5:5 shakers_testimony:3 watts_world_to_come:1
+2026-12-28,men-know-good-evil,"every (man|one) (\w+ ){0,6}(measure|degree) of (\w+ ){0,2}(light|grace)",51,0,
+2026-12-28,simple-way-rejected,(look|looked|looking) (up )?(un)?to (the|that) (brazen|brasen|fiery) serpent,51,5,clarke_nt_v1_1818:1 elias_smith_life:1 henry_exposition_v1:1 henry_exposition_v5:2
+2026-12-28,simple-way-rejected,"serpent.{0,120}(would not look|refused to look|neglect)",51,1,henry_exposition_v1:1
+2026-12-28,simple-way-rejected,"Wash, and be clean.{0,300}(simpl|easy|plain|great thing)",51,0,
+2026-12-28,latter-records-confirm-bible,"(confirm|confirmation|proof|evidence)[^.]{0,40}(of )?(the truth of )?(divine revelation|the bible|the scriptures|the sacred scriptures|holy writ)[^.]{0,80}(indian|natives|aborigines|tribes)",51,0,
+2026-12-28,latter-records-confirm-bible,"(indian|natives|aborigines|tribes)[^.]{0,120}(confirm|evidence|proof)[^.]{0,40}(of )?(the truth of )?(divine revelation|the bible|the scriptures|holy writ)",51,0,
+2026-12-28,learned-pride,"learning (is|be) (good|a good|useful|valuable)[^.]{0,120}|human learning[^.]{0,100}(sanctified|subservient|handmaid|useful)",51,3,buck_theological_dictionary:1 edwards_history_redemption:2
+2026-12-28,word-of-god-iron-rod,"word of God.{0,100}tree of life|tree of life.{0,100}word of God",51,0,
+2026-12-28,word-of-god-iron-rod,"hold(ing)? fast (to |by )?the word.{0,150}",51,0,
+2026-12-28,lehi-seed-preserved,"(indians|natives|tribes)[^.]{0,250}(providen|kept|distinct people|god has preserved|wonderfully preserved)",51,29,boudinot_star_west:3 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:2 dow_quintessence:1 edwards_history_redemption:3 ethan_smith_view_hebrews_1823:9 ethan_smith_view_hebrews_1825:6 henry_exposition_v1:1 watts_world_to_come:1 winchester_universal_restoration:1
+2026-12-28,lehi-seed-preserved,"(preserv|kept)[^.]{0,100}(israel|ten tribes)[^.]{0,120}(distinct|separate|in america|wilderness)",51,1,edwards_history_redemption:1
+2026-12-28,hatred-of-sin-taught,"(hatred|abhorrence|detestation) of sin.{0,150}(teach|instil|impress|instruct)|(teach|instil|impress|instruct)\w*.{0,150}(hatred|abhorrence|detestation) of sin",51,0,
+2026-12-28,hatred-of-sin-taught,"terrors of the law.{0,100}(preach|press|set before)",51,1,bunyan_pilgrims_progress:1
+2026-12-28,hell-as-guilt,"gnaw\w*.{0,40}conscience",51,4,baxter_saints_rest:1 campbell_christian_baptist_cbv1:1 watts_world_to_come:2
+2026-12-28,hell-as-guilt,"conscience.{0,100}(kindle|unquenchable|fire).{0,60}(soul|within)",51,0,
+2026-12-28,hell-as-guilt,"remorse.{0,100}(hell|damned|eternity)",51,2,fletcher_checks_v1:1 swedenborg_true_christian_religion:1
+2026-12-28,sign-seeking,"(seek|ask|demand|requir)\w* (for |after )?(a )?signs?.{0,100}tempt\w* (God|the Lord|Christ)",51,1,paine_age_reason_part2:1
+2026-12-28,sign-seeking,"tempt\w* (God|the Lord|Christ).{0,100}(seek|ask|demand|requir)\w* (for |after )?(a )?signs?",51,2,henry_exposition_v5:2
+2026-12-28,sign-seeking,"signs? (are|were) (given|wrought).{0,40}(that|to make) (men|they|people) (might )?believe",51,0,
+2026-12-28,lehi-seed-preserved,kept under the special protection,51,1,boudinot_star_west:1
+2026-12-28,voice-from-the-dust,out of the dust,51,30,book_common_prayer:1 boston_fourfold_state:1 buck_theological_dictionary:1 clarke_bible_1817_v1:2 clarke_bible_v3_1825:5 clarke_nt_v2_1826:3 edwards_history_redemption:1 henry_exposition_v1:2 henry_exposition_v5:2 kjv_bible:6 shakers_testimony:1 watts_world_to_come:4 wesley_sermons_hudson1810:1
+2026-12-28,voice-from-the-dust,"parchment.{0,200}(dug|ground|buried|earth)",51,0,
+2026-12-28,voice-from-the-dust,"(dug|digging|found).{0,40}(ground|earth).{0,150}(Hebrew|parchment|writing|inscription)",51,2,ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1
+2026-12-28,hell-as-guilt,"sense of (guilt|sin).{0,200}(hell|torment|misery of the damned|fire)",51,1,bunyan_pilgrims_progress:1
+2026-12-28,hell-as-guilt,"(hell|torment|misery|punishment) (of the damned |of the wicked )?(is|will be|consists?) .{0,60}(guilt|conscience)",51,2,clarke_nt_v2_1826:1 dow_quintessence:1
+2026-12-28,idolatry,"devil\w* .{0,80}(delight|pleas)\w* .{0,40}idol",51,0,
+2026-12-28,idolatry,"idol\w*.{0,100}(worship|service) of (the )?devils",51,0,
+2026-12-28,voice-from-the-dust,Merrick|Pittsfield,51,36,clarke_bible_v3_1825:2 dow_quintessence:5 ethan_smith_view_hebrews_1825:29
+2026-12-28,voice-from-the-dust,leaves of (an )?old book,51,0,
+2026-12-28,messiah-details-foretold,"seventy weeks (\w+ ){0,12}(years|Messiah)",51,1,edwards_history_redemption:1
+2026-12-28,messiah-details-foretold,"name of (the )?(Messiah|Christ) (\w+ ){0,6}(foretold|revealed|predicted)",51,0,
+2026-12-28,messiah-details-foretold,"(foretold|predicted) (\w+ ){0,6}(name|names) of (\w+ ){0,3}(mother|Mary|virgin)",51,0,
+2026-12-28,messiah-details-foretold,"time of (the )?(Messiah|Christ)(\W+\w+){0,3} coming (\w+ ){0,6}(foretold|predicted|fixed)",51,0,
+2026-12-28,idolatry,"idolatry.{0,120}devil|devil.{0,120}idolatry",51,8,clarke_nt_v1_1818:2 edwards_history_redemption:1 henry_exposition_v1:2 henry_exposition_v5:2 hopkins_system_v2:1
+2026-12-28,lehites-of-israel,"(manasseh|ephraim|joseph)[^.]{0,200}(america|indians|natives|aborigines)|(america|indians|natives|aborigines)[^.]{0,200}(manasseh|tribe of joseph)",51,4,boudinot_star_west:1 buck_theological_dictionary:1 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1
+2026-12-28,lehites-of-israel,aborigines ef our country are the remnant,51,1,ethan_smith_view_hebrews_1825:1
+2026-12-28,messiah-details-foretold,Josiah by name,51,1,kjv_bible:1
+2026-12-28,messiah-details-foretold,"Cyrus (\w+ ){0,10}(by name|before he was born|years before)",51,0,
+2026-12-28,liberty-defense,"(civil|religious) liberty[^.]{0,80}(sacred|gift of (god|heaven)|blessing)|(sacred|heaven.born|god.given) (cause of )?liberty",51,0,
+2026-12-28,liberty-defense,"traitors?[^.]{0,60}(liberty|country)[^.]{0,60}(death|punish|hang)",51,0,
+2026-12-28,law-sin-punishment,"punishment .{0,60}(as eternal|commensurate|endure as long) as the soul",51,0,
+2026-12-28,law-sin-punishment,remorse of conscience,51,7,clarke_nt_v1_1818:1 edwards_freedom_will:2 edwards_history_redemption:1 fletcher_checks_v1:1 henry_exposition_v1:1 shakers_testimony:1
+2026-12-28,law-sin-punishment,law without (a )?(penalty|sanction|punishment),51,1,dow_quintessence:1
+2026-12-28,intermediate-state,immediately return to God,51,1,westminster_presby_constitution:1
+2026-12-28,intermediate-state,between death and the resurrection,51,4,buck_theological_dictionary:1 dow_quintessence:1 watts_world_to_come:2
+2026-12-28,intermediate-state,resurrection of the (soul|spirit),51,5,ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1 hopkins_system_v2:3
+2026-12-28,liberty-defense,"liberty[^.]{0,60}(dear|precious|blessings|inestimable|unalienable)",51,4,buck_theological_dictionary:1 clarke_nt_v2_1826:1 henry_exposition_v5:2
+2026-12-28,liberty-defense,defen[cd]\w* (of )?(our|their) (liberty|liberties|freedom),51,0,
+2026-12-28,lost-tribes-led-away,"other sheep[^.]{0,250}(ten tribes|israel|indians|america)",51,0,
+2026-12-28,lost-tribes-led-away,"(ten tribes)[^.]{0,200}(arsareth|led away|unknown|not lost)",51,6,boudinot_star_west:1 ethan_smith_view_hebrews_1823:2 ethan_smith_view_hebrews_1825:3
+2026-12-28,miracle-purity,"(gift of )?miracles (\w+ ){0,4}(have|had|has) (not )?ceased",51,0,
+2026-12-28,miracle-purity,"same yesterday, (to-?day|and to-?day)(\W+\w+){0,12} miracle",51,0,
+2026-12-28,miracle-purity,"(holy|pure|clean) (\w+ ){0,6}(work|do|perform)(\w+ )?miracles",51,0,
+2026-12-28,baptism-church-membership,admission of the party baptized into the visible church,51,1,westminster_presby_constitution:1
+2026-12-28,baptism-church-membership,"baptism.{0,80}(admit|admission|receiv|initiat)\w*.{0,40}(into|in) the (visible )?church",51,5,buck_theological_dictionary:1 clarke_nt_v2_1826:1 henry_exposition_v1:1 hopkins_system_v2:1 philadelphia_baptist_confession:1
+2026-12-28,liberty-defense,(civil and religious|religious and civil) (liberty|liberties|rights),51,9,buck_theological_dictionary:2 campbell_christian_baptist_cbv1:1 elias_smith_life:1 hopkins_system_v2:2 shakers_testimony:3
+2026-12-28,lost-tribes-led-away,another peaceable multitude,51,1,boudinot_star_west:1
+2026-12-28,lost-tribes-led-away,"further country, where never",51,3,boudinot_star_west:1 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1
+2026-12-28,no-little-sin,(a|one) little sin,51,8,dow_quintessence:4 henry_exposition_v1:1 henry_exposition_v5:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,no-little-sin,"few stripes.{0,200}(saved|heaven)",51,1,hopkins_system_v2:1
+2026-12-28,no-little-sin,sin (will|can) (not|never) (hurt|damn|harm),51,0,
+2026-12-28,paradise,"souls of the (righteous|just|faithful|saints).{0,120}paradise",51,5,clarke_nt_v2_1826:1 dwight_theology_v1:1 philadelphia_baptist_confession:1 watts_world_to_come:2
+2026-12-28,paradise,"paradise.{0,120}(until|till|before) the resurrection",51,1,watts_world_to_come:1
+2026-12-28,gifts-continue,"miracles (\w+ ){0,3}ceased",51,5,buck_theological_dictionary:2 henry_exposition_v5:2 hopkins_system_v1:1
+2026-12-28,gifts-continue,ceas(e|ed|ing) of (the )?(miracles|miraculous gifts|extraordinary gifts),51,0,
+2026-12-28,gifts-continue,"extraordinary gifts (\w+ ){0,10}(ceased|withdrawn|continued|unbelief)",51,1,buck_theological_dictionary:1
+2026-12-28,gifts-continue,"gifts (\w+ ){0,6}(lost|withdrawn|ceased) (\w+ ){0,6}(unbelief|want of faith|iniquity)",51,0,
+2026-12-28,lost-tribes-led-away,peaceable\s+multitude,51,3,apocrypha:2 boudinot_star_west:1
+2026-12-28,lost-tribes-led-away,never\s+man\s*kind,51,1,apocrypha:1
+2026-12-28,baptism-covenant,keep God.s holy will and commandments,51,5,book_common_prayer:4 methodist_discipline:1
+2026-12-28,baptism-covenant,baptismal (vow|covenant),51,8,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:2 clarke_nt_v1_1818:1 clarke_nt_v2_1826:2 henry_exposition_v1:1
+2026-12-28,gifts-continue,no more (occasion|need) for (them|miracles),51,2,henry_exposition_v5:2
+2026-12-28,gifts-continue,"gifts (\w+ ){0,6}(Holy Ghost|Spirit) (\w+ ){0,8}(are |were )?(still|now) (continued|given|in the church)",51,0,
+2026-12-28,gifts-continue,"(gift|gifts) of (tongues|healing|prophecy) (\w+ ){0,10}(restored|continue|revived|in these days|present day)",51,0,
+2026-12-28,lord-slays-wicked,"(command|order)\w*[^.]{0,60}(god|almighty|lord)[^.]{0,40}(murder|slay|kill|put to death)|(murder|slay|kill)\w*[^.]{0,60}by (the )?(express )?command of god",51,3,kjv_bible:1 westminster_presby_constitution:2
+2026-12-28,second-death,"(temper|disposition|character|spirit).{0,80}(at|in) death.{0,100}(eternity|for ever|forever)",51,0,
+2026-12-28,second-death,as the tree fall,51,4,boston_fourfold_state:1 fletcher_checks_v1:1 watts_world_to_come:2
+2026-12-28,second-death,"no (repentance|change).{0,40}(after death|beyond the grave|in the grave)",51,4,henry_exposition_v5:1 swedenborg_heaven_hell:1 winchester_universal_restoration:2
+2026-12-28,gifts-continue,"unbelief (\w+ ){0,10}(miracles|mighty works|gifts)",51,0,
+2026-12-28,gifts-continue,"(miracles|mighty works|gifts) (\w+ ){0,10}because of (their |his )?unbelief",51,1,kjv_bible:1
+2026-12-28,gifts-continue,God of miracles,51,0,
+2026-12-28,baptism-fire-holy-ghost,baptism of (the Holy Ghost and|fire),51,7,burnet_state_dead_1738:2 clarke_nt_v1_1818:1 shakers_testimony:4
+2026-12-28,baptism-fire-holy-ghost,"Holy Ghost, and with fire\]",51,0,
+2026-12-28,lord-slays-wicked,"canaanites|(by|in) the name of god[^.]{0,60}(murder|massacre|butcher)",51,259,apocrypha:1 boudinot_star_west:2 buck_theological_dictionary:1 clarke_bible_1817_v1:35 clarke_bible_v3_1825:16 clarke_nt_v1_1818:3 clarke_nt_v2_1826:3 dow_quintessence:3 dwight_theology_v1:1 edwards_history_redemption:5 elias_smith_sermons:2 henry_exposition_v1:121 henry_exposition_v5:3 hopkins_system_v2:3 kjv_bible:56 paine_age_reason_part2:1 shakers_testimony:2 swedenborg_true_christian_religion:1
+2026-12-28,gifts-continue,"(gifts|power) (\w+ ){0,4}(were|was|are) (\w+ ){0,3}(lost|taken away) (\w+ ){0,8}(apostasy|falling away|antichrist|loss of)",51,0,
+2026-12-28,gifts-continue,"(revelation|revelations|visions) (\w+ ){0,6}(ceased|not ceased|still continued|continued to this)",51,1,edwards_history_redemption:1
+2026-12-28,lord-slays-wicked,"take away the (life|lives|properties)|command\w* (to destroy|which would be immoral)|precepts?[^.]{0,40}contrary to (immutable )?morality",51,13,apocrypha:2 butler_analogy:1 clarke_bible_1817_v1:3 clarke_bible_v3_1825:2 clarke_nt_v1_1818:2 clarke_nt_v2_1826:2 kjv_bible:1
+2026-12-28,americas-peoples-led,"(america|new world|this continent|western continent)[^.]{0,200}(providence|hand of god|kept hid|concealed|hidden)",51,7,boudinot_star_west:1 campbell_christian_baptist_cbv1:1 dow_quintessence:3 edwards_history_redemption:1 winchester_universal_restoration:1
+2026-12-28,americas-peoples-led,"(providence|hand of god)[^.]{0,200}(discover|peopl)[^.]{0,100}america",51,1,dow_quintessence:1
+2026-12-28,baptism-immersion,"immersion,? or dipping",51,3,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:1 philadelphia_baptist_confession:1
+2026-12-28,baptism-immersion,buri\w* (in|under) (the )?water,51,2,clarke_nt_v2_1826:1 henry_exposition_v1:1
+2026-12-28,gifts-continue,"(extraordinary|miraculous) (gifts|powers) (\w+ ){0,25}(love of many|waxed cold|turned heathens|Constantine)",51,0,
+2026-12-28,gifts-continue,Christians were turned (Heathens|heathens),51,0,
+2026-12-28,baptism-in-israel,waters of baptism,51,3,clarke_bible_1817_v1:1 henry_exposition_v5:1 swedenborg_true_christian_religion:1
+2026-12-28,baptism-in-israel,waters? of Judah,51,3,clarke_bible_v3_1825:2 kjv_bible:1
+2026-12-28,baptism-in-israel,"(Israel|Jacob).{0,60}baptiz\w*",51,12,clarke_nt_v1_1818:3 clarke_nt_v2_1826:1 henry_exposition_v1:1 henry_exposition_v5:4 hopkins_system_v2:1 kjv_bible:1 swedenborg_true_christian_religion:1
+2026-12-28,americas-peoples-led,"america[^.]{0,150}(unknown|hid|undiscovered|concealed)[^.]{0,100}(world|nations|ages)",51,0,
+2026-12-28,americas-peoples-led,"vessels?[^.]{0,80}(prepared|directed|guided)[^.]{0,80}(god|providence|lord)",51,2,henry_exposition_v5:1 kjv_bible:1
+2026-12-28,sins-on-heads-of-causers,(answer|accountable|guilty) (for|of) (the |their |other men.s |others.? )?sins of (others|those|their|other),51,0,
+2026-12-28,sins-on-heads-of-causers,partaker\w* of other men.s sins,51,2,clarke_nt_v2_1826:1 kjv_bible:1
+2026-12-28,wicked-spirits-outer-darkness,souls of the wicked are cast into hell,51,1,westminster_presby_constitution:1
+2026-12-28,wicked-spirits-outer-darkness,fearful looking for,51,17,burnet_state_dead_1738:1 clarke_bible_1817_v1:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:2 dwight_theology_v1:3 fletcher_checks_v1:1 henry_exposition_v1:1 henry_exposition_v5:2 kjv_bible:1 methodist_discipline:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1 winchester_universal_restoration:1
+2026-12-28,sins-on-heads-of-causers,"made Israel to sin.{0,200}(guilt|answer|charge|account|punish)",51,3,henry_exposition_v5:2 watts_world_to_come:1
+2026-12-28,sins-on-heads-of-causers,"(cause|causing|tempt\w*) others to sin.{0,150}(guilt|answer|account|own)",51,0,
+2026-12-28,commandments-way-prepared,covered promise,51,2,wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,commandments-way-prepared,(God|he) (never )?commands? (nothing|no(thing)?) (that is )?impossible,51,0,
+2026-12-28,commandments-way-prepared,"never (requires|commands).{0,60}without (giving|affording|granting)",51,0,
+2026-12-28,monogamy,"polygamy[^.]{0,200}(david|solomon|sin|unlawful|abomination)|(david|solomon)[^.]{0,100}(many|multiplied|more) wives",51,5,buck_theological_dictionary:2 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 kjv_bible:1
+2026-12-28,other-sheep-nephites,other sheep,51,20,book_common_prayer:1 clarke_nt_v1_1818:4 clarke_nt_v2_1826:2 henry_exposition_v5:7 hopkins_system_v2:1 kjv_bible:1 methodist_discipline:1 westminster_presby_constitution:3
+2026-12-28,gentile-colonization,"(our|white|european)[^.]{0,30}(fathers|ancestors|people|settlers)[^.]{0,200}(indians|natives|aborigines)[^.]{0,150}(driven|wasted|destroyed|dispossess|cruel)",51,0,
+2026-12-28,gentile-colonization,shadowing with wings,51,23,clarke_bible_v3_1825:1 ethan_smith_view_hebrews_1823:8 ethan_smith_view_hebrews_1825:13 kjv_bible:1
+2026-12-28,gentile-colonization,pilgrim fathers|our fathers (came|fled|crossed),51,2,clarke_bible_v3_1825:1 kjv_bible:1
+2026-12-28,all-return-to-presence,"(all|whole) (mankind|men|human race).{0,100}(redeemed|restored|delivered).{0,100}(temporal death|first death|death of the body|grave)",51,0,
+2026-12-28,all-return-to-presence,"(raised|restored|brought).{0,60}(presence of god|before god).{0,60}(to be judged|judgment)",51,0,
+2026-12-28,all-return-to-presence,redeemed from the (curse of the )?fall,51,0,
+2026-12-28,commandments-way-prepared,"impossib\w+.{0,40}command|command\w*.{0,40}impossib",51,14,buck_theological_dictionary:1 clarke_bible_1817_v1:1 clarke_nt_v1_1818:5 henry_exposition_v1:1 wesley_sermons_hudson1810:3 wesley_sermons_ny1810_v2:3
+2026-12-28,monogamy,"more wives than one|(two|many) wives[^.]{0,80}(sin|unlawful|not (allowed|lawful)|permitted|connived)",51,7,buck_theological_dictionary:2 clarke_bible_1817_v1:1 henry_exposition_v1:1 swedenborg_heaven_hell:3
+2026-12-28,baptism-remission,"baptiz\w*.{0,60}(for|unto) (the )?remission of sins",51,11,book_common_prayer:1 campbell_christian_baptist_cbv1:1 clarke_nt_v1_1818:1 fletcher_checks_v1:1 hopkins_system_v2:2 kjv_bible:2 wesley_sermons_hudson1810:1 westminster_presby_constitution:2
+2026-12-28,baptism-remission,"wash\w* away (thy|our|his|their) sins.{0,100}baptism|baptism.{0,100}wash\w* away (thy|our|his|their|the) sins",51,1,westminster_presby_constitution:1
+2026-12-28,unpardonable-sin,"unpardonable sin.{0,300}(knowledge|light|enlighten|convict)",51,1,bunyan_pilgrims_progress:1
+2026-12-28,unpardonable-sin,"sin against the Holy Ghost.{0,250}(knowingly|wilfully|against (the )?(light|knowledge|conviction))",51,0,
+2026-12-28,other-sheep-nephites,"natives of (this|our) (continent|land|country) (\w+ ){0,6}(Israel|tribes)",51,4,ethan_smith_view_hebrews_1823:2 ethan_smith_view_hebrews_1825:2
+2026-12-28,other-sheep-nephites,"(Indians|aborigines) of America (\w+ ){0,6}(are|were) (\w+ ){0,3}(descendants|tribes) of Israel",51,0,
+2026-12-28,gentile-colonization,a land of freedom and religion,51,2,ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1
+2026-12-28,all-return-to-presence,"resurrection.{0,100}(all men|all mankind|whole human race).{0,100}(christ|redeem|purchase)",51,4,book_common_prayer:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:2
+2026-12-28,all-return-to-presence,"(christ|atonement).{0,100}(all men|all mankind).{0,80}(shall be raised|rise again|resurrection)",51,4,clarke_nt_v1_1818:1 clarke_nt_v2_1826:3
+2026-12-28,gentile-colonization,"(indians|natives|aborigines)[^.]{0,250}(our (fathers|ancestors|nation|countrymen)|white (men|people))[^.]{0,200}(wrong|injur|cruel|destroy|driven|wasted)",51,1,boudinot_star_west:1
+2026-12-28,baptism-unto-repentance,profess repentance towards God,51,0,
+2026-12-28,baptism-unto-repentance,only proper subjects,51,1,philadelphia_baptist_confession:1
+2026-12-28,god-empowers-servants,"instruments? in (the )?(his |God.s )?hands?( of God)?.{0,100}(salvation|conver|save|souls)",51,3,clarke_nt_v1_1818:1 clarke_nt_v2_1826:2
+2026-12-28,watch-thoughts,"(watch|guard|keep a watch)\w* (over )?(your|our|thy|his|their) (thoughts|words|tongue).{0,120}(words|actions|deeds)",51,2,buck_theological_dictionary:1 doddridge_rise_progress:1
+2026-12-28,watch-thoughts,"thoughts, words,? and (deeds|actions)",51,22,boston_fourfold_state:2 buck_theological_dictionary:1 clarke_nt_v2_1826:2 dow_quintessence:1 dwight_theology_v1:4 elias_smith_life:1 henry_exposition_v5:2 methodist_discipline:1 philadelphia_baptist_confession:1 shakers_testimony:1 wesley_sermons_hudson1810:4 westminster_presby_constitution:2
+2026-12-28,take-name-of-christ,take (upon )?(them|you|us|ourselves|themselves) the name of Christ,51,0,
+2026-12-28,take-name-of-christ,(called|call) by (the |his )?name of Christ,51,2,boston_fourfold_state:1 wesley_sermons_ny1810_v2:1
+2026-12-28,take-name-of-christ,"not (be )?ashamed (\w+ ){0,3}(of )?(the )?name of Christ",51,0,
+2026-12-28,no-king,"(monarchy|kingly government|kings)[^.]{0,100}(displeas\w+|sin|reject\w*|offen\w+)[^.]{0,40}(god|lord)|(god|lord)[^.]{0,40}(displeas\w+|angry)[^.]{0,60}(king|monarchy)",51,12,book_common_prayer:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 dow_quintessence:1 ethan_smith_view_hebrews_1825:1 henry_exposition_v1:4 kjv_bible:1 westminster_presby_constitution:1
+2026-12-28,baptism-remission,sign and seal of the covenant of grace,51,1,westminster_presby_constitution:1
+2026-12-28,take-name-of-christ,not be ashamed to confess the faith of Christ,51,2,book_common_prayer:2
+2026-12-28,take-name-of-christ,"blot(ted)? out (\w+ ){0,3}name (\w+ ){0,10}(sin|transgress|apostasy|fall)",51,0,
+2026-12-28,christ-breaks-bands-of-death,(broke|burst|loosed?)\w* the bands of death,51,0,
+2026-12-28,christ-breaks-bands-of-death,bands of death,51,2,burnet_state_dead_1738:1 henry_exposition_v5:1
+2026-12-28,infant-baptism-condemned,(unbaptized|unbaptised) (infants|children),51,0,
+2026-12-28,infant-baptism-condemned,"(infants|children).{0,80}(no need of|need not|do not need).{0,30}(baptism|repentance)",51,0,
+2026-12-28,infant-baptism-condemned,"infant (baptism|sprinkling).{0,100}(error|unscriptural|human invention|tradition)",51,2,buck_theological_dictionary:1 hopkins_system_v2:1
+2026-12-28,oath-no-bloodshed,"(bear|bearing|take up) arms|(lawful|unlawful)[^.]{0,40}(christians?)[^.]{0,30}(fight|war)|non.?resistan",51,20,ballou_atonement:1 buck_theological_dictionary:1 clarke_nt_v1_1818:3 dow_quintessence:4 henry_exposition_v1:3 henry_exposition_v5:3 priestley_corruptions_v2:1 shakers_testimony:4
+2026-12-28,wickedness-brings-calamity,"national sins.{0,150}(national|judgments|calamit|punish)",51,3,clarke_bible_v3_1825:1 dow_quintessence:2
+2026-12-28,god-holy-no-unclean,least degree of allowance,51,0,
+2026-12-28,god-holy-no-unclean,(cannot|can not) look (up)?on sin,51,0,
+2026-12-28,god-holy-no-unclean,dwell\w* not in (an )?unholy,51,0,
+2026-12-28,infant-baptism-condemned,"(infants|little children).{0,60}(innocent|guiltless|blameless|sinless)",51,2,edwards_religious_affections:1 henry_exposition_v1:1
+2026-12-28,infant-baptism-condemned,(dying|die) in infancy,51,4,buck_theological_dictionary:3 westminster_presby_constitution:1
+2026-12-28,hg-guides-comforts,"(meetings?|worship) (\w+ ){0,8}(as|according as) (the )?(Holy )?(Spirit|Ghost) (\w+ ){0,3}(moved|led|directed|gave)",51,0,
+2026-12-28,hg-guides-comforts,as the Spirit (gave|giveth|moved|moveth) (them|him|us),51,10,book_common_prayer:1 campbell_christian_baptist_cbv1:3 clarke_nt_v1_1818:1 henry_exposition_v1:1 henry_exposition_v5:1 hopkins_system_v2:1 kjv_bible:1 shakers_testimony:1
+2026-12-28,hg-guides-comforts,"Spirit (\w+ ){0,3}(teach|teacheth|teaches) (\w+ ){0,3}(to pray|what to pray|what we should pray)",51,1,dow_quintessence:1
+2026-12-28,god-love-condescension,condescension of (God|the (most high|Almighty|Deity)),51,3,clarke_nt_v2_1826:1 watts_psalms_hymns:2
+2026-12-28,god-love-condescension,amazing condescension,51,2,clarke_nt_v2_1826:1 hopkins_system_v1:1
+2026-12-28,wickedness-never-happiness,"(sin|wickedness|vice|iniquity) (can|could|will) never (make|give|afford|yield) .{0,30}happ",51,0,
+2026-12-28,wickedness-never-happiness,happiness in (sin|vice|wickedness|iniquity),51,0,
+2026-12-28,wickedness-never-happiness,"no peace.{0,20}to the wicked",51,7,clarke_bible_v3_1825:2 clarke_nt_v2_1826:2 kjv_bible:2 winchester_universal_restoration:1
+2026-12-28,lamanite-curse,"(cain|ham|canaan)[^.]{0,200}(black|dark|skin|colou?r)",51,45,book_common_prayer:1 boston_fourfold_state:4 buck_theological_dictionary:1 bunyan_pilgrims_progress:1 clarke_bible_1817_v1:2 clarke_bible_v3_1825:5 clarke_nt_v1_1818:1 clarke_nt_v2_1826:3 dow_quintessence:1 elias_smith_life:1 ethan_smith_view_hebrews_1825:1 henry_exposition_v1:7 henry_exposition_v5:3 kjv_bible:5 milton_paradise_lost:1 paley_evidences:1 shakers_testimony:2 watts_psalms_hymns:3 watts_world_to_come:2
+2026-12-28,lamanite-curse,"(black|dark|swarthy|tawny|copper)[^.]{0,30}(skin|complexion|colou?r)[^.]{0,200}(curse|mark|judgment|punish)",51,2,henry_exposition_v5:1 paley_natural_theology:1
+2026-12-28,lamanite-curse,"(curse|mark|judgment|punish)[^.]{0,150}(black|dark|swarthy|tawny)[^.]{0,30}(skin|complexion|colou?r)",51,0,
+2026-12-28,wickedness-never-happiness,(sinner|wicked)s? (can|could) (not|never) be happy,51,0,
+2026-12-28,wickedness-never-happiness,"happiness.{0,60}contrary to the nature of God|contrary to the nature of God.{0,80}happ",51,0,
+2026-12-28,hg-guides-comforts,"meetings? (\w+ ){0,10}(led|guided|directed|conducted|ordered) (by|according to) (the )?(Holy )?(Spirit|Ghost)",51,0,
+2026-12-28,hg-guides-comforts,"(Spirit|Ghost) (\w+ ){0,4}(led|guided|directed|conducted|ordered) (\w+ ){0,3}(their |the |our )?(meetings|assemblies|worship)",51,0,
+2026-12-28,confess-judgments-just,"(damned|wicked|sinners|condemned).{0,120}(acknowledge|confess|own)\w*.{0,60}(justice|just|righteous)",51,36,ballou_atonement:1 book_common_prayer:3 boston_fourfold_state:1 buck_theological_dictionary:1 bunyan_pilgrims_progress:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:3 clarke_nt_v2_1826:5 dow_quintessence:1 dwight_theology_v1:1 elias_smith_sermons:1 henry_exposition_v1:3 henry_exposition_v5:2 hopkins_system_v2:1 kjv_bible:5 paley_evidences:1 shakers_testimony:1 watts_psalms_hymns:2 westminster_presby_constitution:2
+2026-12-28,confess-judgments-just,(acknowledge|confess|own)\w* (the justice of|that god is just|his sentence),51,7,clarke_bible_v3_1825:2 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 doddridge_rise_progress:1 henry_exposition_v5:2
+2026-12-28,god-preserves-servants,immortal (till|until),51,4,clarke_bible_1817_v1:1 clarke_nt_v1_1818:2 clarke_nt_v2_1826:1
+2026-12-28,god-preserves-servants,(till|until) (his|their) work (is|was|be) (done|finished|accomplished),51,3,clarke_bible_1817_v1:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1
+2026-12-28,lamanite-curse,"\b(cain|ham|canaan)\b[^.]{0,150}\b(black(ness)?|skin|complexion)\b",51,0,
+2026-12-28,lamanite-curse,"\bmark\b[^.]{0,40}\bcain\b[^.]{0,200}",51,8,clarke_bible_1817_v1:2 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 henry_exposition_v1:2 kjv_bible:1 swedenborg_true_christian_religion:1
+2026-12-28,lamanite-curse,(colou?r|complexion) of the (indians|natives|negroes|africans),51,3,boudinot_star_west:1 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1
+2026-12-28,god-unchangeable,eternal round,51,2,watts_psalms_hymns:2
+2026-12-28,god-unchangeable,one (eternal|everlasting) (now|present),51,1,clarke_nt_v2_1826:1
+2026-12-28,god-unchangeable,all (time|things) (is|are) (as )?(one )?present (to|with|before) (God|him),51,0,
+2026-12-28,sacrament-instituted,lawfully ordained,51,2,buck_theological_dictionary:1 westminster_presby_constitution:1
+2026-12-28,pride-riches,"(riches|wealth|prosperity)[^.]{0,30}(increase|increases|increased|beget|begets|produce)[^.]{0,40}pride|pride[^.]{0,40}(costly|gay) apparel",51,0,
+2026-12-28,atonement-conditional,"from (their|our|his) sins?,? (and )?not in (them|their|our)",51,0,
+2026-12-28,atonement-conditional,"save\w* .{0,30}in (their|our) sins",51,4,dow_quintessence:1 henry_exposition_v5:3
+2026-12-28,atonement-conditional,on (the )?condition(s)? of (faith|repentance),51,3,clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 dwight_theology_v1:1
+2026-12-28,lamanite-curse,"\bcurse[ds]?\b[^.]{0,120}\b(negro|negroes|africans?|black|blackness)\b",51,1,fletcher_checks_v1:1
+2026-12-28,lamanite-curse,"\b(negro|negroes|blackness)\b[^.]{0,120}\bcurse[ds]?\b",51,1,dwight_theology_v1:1
+2026-12-28,lamanite-curse,"(white|fair)[^.]{0,60}(skin|complexion)[^.]{0,150}(dark|black|swarth)",51,5,clarke_bible_1817_v1:1 henry_exposition_v1:2 kjv_bible:2
+2026-12-28,god-unchangeable,with (God|him) (there is )?no (past|succession)|no succession (in|with) (God|him),51,1,hopkins_system_v1:1
+2026-12-28,pride-riches,"(riches|wealth|prosperity)[^.]{0,80}(pride|proud|lifted up)",51,8,apocrypha:1 book_common_prayer:1 buck_theological_dictionary:1 elias_smith_life:1 kjv_bible:1 watts_psalms_hymns:3
+2026-12-28,pride-riches,costly (apparel|array),51,10,buck_theological_dictionary:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v2_1826:1 elias_smith_life:1 fletcher_checks_v1:2 kjv_bible:1 methodist_discipline:1 wesley_sermons_hudson1810:1
+2026-12-28,sacrament-prayers,devoutly kneeling,51,3,book_common_prayer:3
+2026-12-28,sacrament-prayers,Prayer of Consecration,51,4,book_common_prayer:1 methodist_discipline:3
+2026-12-28,sacrament-prayers,"kneel\w*.{0,80}(sacrament|Lord.s supper|communion)",51,1,book_common_prayer:1
+2026-12-28,hg-overpowers-converts,"(bodily|body) (\w+ ){0,3}(strength|powers) (\w+ ){0,6}(overcome|taken away|fail)",51,1,clarke_bible_1817_v1:1
+2026-12-28,hg-overpowers-converts,"fell (\w+ ){0,3}(as dead|to the (ground|floor)|like dead)",51,26,apocrypha:2 bunyan_pilgrims_progress:2 clarke_bible_v3_1825:1 clarke_nt_v1_1818:3 clarke_nt_v2_1826:1 dow_quintessence:2 dwight_theology_v1:1 elias_smith_life:1 henry_exposition_v5:4 kjv_bible:6 priestley_corruptions_v2:1 swedenborg_true_christian_religion:2
+2026-12-28,hg-overpowers-converts,overcome with (joy|the power|the Spirit|the love),51,1,bunyan_pilgrims_progress:1
+2026-12-28,hg-overpowers-converts,"overpower(ed|ing)? (\w+ ){0,4}(joy|glory|love|Spirit|power of God)",51,0,
+2026-12-28,first-resurrection,(ascended|went up) (with him|with christ|into heaven with),51,16,apocrypha:1 buck_theological_dictionary:1 clarke_bible_1817_v1:4 henry_exposition_v1:3 hopkins_system_v1:1 kjv_bible:4 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,first-resurrection,"first.?fruits.{0,150}(saints|patriarchs|prophets).{0,100}(rose|raised|arose)",51,1,watts_world_to_come:1
+2026-12-28,first-resurrection,"first resurrection.{0,200}literal",51,2,buck_theological_dictionary:1 hopkins_system_v2:1
+2026-12-28,atonement-justice-mercy,demands of (divine )?justice,51,5,clarke_bible_v3_1825:1 dow_quintessence:1 henry_exposition_v1:2 watts_world_to_come:1
+2026-12-28,atonement-justice-mercy,"mercy.{0,60}(claim|rob) .{0,40}justice|justice.{0,60}mercy.{0,40}(reconcil|harmon|consist)",51,0,
+2026-12-28,god-permits-wicked,"(God|he) (suffers|permits) (the )?wicked (men )?to.{0,150}(just|glory|power|righteous)",51,0,
+2026-12-28,god-permits-wicked,"permi\w+ (of )?sin.{0,100}(glory|greatest good|wise)",51,1,hopkins_system_v1:1
+2026-12-28,atonement-justice-mercy,"justice (is|being|was) satisfied.{0,150}(mercy|pardon|forgive)",51,0,
+2026-12-28,atonement-justice-mercy,"(mercy|grace) and justice.{0,100}(atonement|meet|harmon)",51,1,henry_exposition_v1:1
+2026-12-28,sacrament-unworthily,notorious evil liver,51,1,book_common_prayer:1
+2026-12-28,sacrament-unworthily,"(ignorant and scandalous|scandalous and ignorant).{0,100}(admit|table|supper)",51,1,westminster_presby_constitution:1
+2026-12-28,religious-liberty,pretence of religion|interfere in matt+ers of faith,51,4,henry_exposition_v1:1 henry_exposition_v5:1 westminster_presby_constitution:2
+2026-12-28,hg-sanctifies,"(Spirit|Holy Ghost) (\w+ ){0,12}(abhor|hatred of sin|hate sin|loathe)",51,3,clarke_nt_v1_1818:1 dow_quintessence:1 edwards_history_redemption:1
+2026-12-28,hg-sanctifies,"(abhor|hate|loathe)(\w+)? (\w+ ){0,3}sin (\w+ ){0,10}(Spirit|Holy Ghost)",51,0,
+2026-12-28,hg-sanctifies,"sanctif\w+ (\w+ ){0,3}by the (Holy )?(Spirit|Ghost) (\w+ ){0,12}(peace|remission|pardon)",51,0,
+2026-12-28,atonement-justice-mercy,"satisf\w* (divine |the )?justice.{0,200}(pardon|mercy|forgive|penitent|believ)",51,3,edwards_jr_atonement:1 edwards_religious_affections:1 henry_exposition_v5:1
+2026-12-28,atonement-justice-mercy,"mercy.{0,40}consistent\w* with justice|consistent\w* with (his )?justice.{0,100}(pardon|forgive|mercy)",51,3,ballou_atonement:1 clarke_nt_v1_1818:1 edwards_jr_atonement:1
+2026-12-28,lamanite-curse-lifted,(became|become|becoming|turned|grow|grew) (white|fair)(er)?\b,51,17,clarke_bible_1817_v1:5 clarke_bible_v3_1825:1 dow_quintessence:1 henry_exposition_v1:5 kjv_bible:5
+2026-12-28,lamanite-curse-lifted,"(indians|natives|negroes|savages)[^.]{0,200}(whiter|lighter|fairer)",51,2,boudinot_star_west:2
+2026-12-28,lamanite-curse-lifted,"(curse|mark)[^.]{0,60}(removed|taken away|taken off|lifted)",51,17,boston_fourfold_state:4 buck_theological_dictionary:1 clarke_bible_1817_v1:1 henry_exposition_v1:2 henry_exposition_v5:4 hopkins_system_v1:1 hopkins_system_v2:1 shakers_testimony:2 swedenborg_true_christian_religion:1
+2026-12-28,lamanite-curse-lifted,"skin[^.]{0,80}(changed|change)",51,3,clarke_bible_v3_1825:2 dow_quintessence:1
+2026-12-28,hg-sanctifies,further sanctified,51,1,philadelphia_baptist_confession:1
+2026-12-28,hg-sanctifies,die unto sin,51,4,buck_theological_dictionary:1 shakers_testimony:1 westminster_presby_constitution:2
+2026-12-28,judgment-perfect-remembrance,"(memory|remembrance).{0,100}(judgment|damned|hell|last day).{0,100}(sins|guilt)",51,0,
+2026-12-28,judgment-perfect-remembrance,perfect (remembrance|recollection|knowledge) of (all )?(their|our|his) (sins|guilt),51,0,
+2026-12-28,judgment-perfect-remembrance,"(memory|remembrance|recollect)\w*.{0,60}(all|every) (their|his|our) (sins|past sins|actions|deeds|thoughts)",51,1,milton_paradise_lost:1
+2026-12-28,authority-to-baptize,"lawfully called,? and sent",51,2,book_common_prayer:2
+2026-12-28,atonement-necessary,"(without|but for|had it not been for) (an |the |this )?atonement.{0,150}(lost|perish|ruin|damn)",51,1,clarke_nt_v1_1818:1
+2026-12-28,atonement-necessary,all (mankind|men) (must|would) (have )?(perish|been lost|be lost|be for ever),51,0,
+2026-12-28,judgment-perfect-remembrance,"(memory|remembrance|conscience).{0,150}(bring|set|call)\w*.{0,40}(to mind|before (them|him|their)).{0,100}(sins|guilt)",51,0,
+2026-12-28,judgment-perfect-remembrance,"(memory|conscience).{0,80}(judgment|hell|damned|eternity)",51,44,baxter_saints_rest:2 boston_fourfold_state:3 buck_theological_dictionary:3 burnet_state_dead_1738:1 butler_analogy:1 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:4 clarke_nt_v1_1818:1 clarke_nt_v2_1826:2 doddridge_rise_progress:1 dow_quintessence:3 dwight_theology_v1:1 edwards_religious_affections:3 elias_smith_sermons:1 glanvill_lux_orientalis_1682:1 henry_exposition_v1:2 henry_exposition_v5:4 philadelphia_baptist_confession:1 swedenborg_true_christian_religion:2 watts_world_to_come:5 westminster_presby_constitution:2
+2026-12-28,secret-combinations,free.?masons?|masonry|secret (societ\w+|combination\w*|oaths?),51,9,buck_theological_dictionary:4 campbell_christian_baptist_cbv1:3 dow_quintessence:2
+2026-12-28,hg-laying-on-hands,example of thy holy Apostles,51,1,book_common_prayer:1
+2026-12-28,hg-laying-on-hands,"laying on of (the )?hands.{0,120}(Holy Ghost|Holy Spirit|gift of the Spirit)",51,3,buck_theological_dictionary:1 clarke_nt_v2_1826:1 shakers_testimony:1
+2026-12-28,atonement-necessary,necessity of (an |the )?atonement,51,114,ballou_atonement:1 clarke_bible_1817_v1:2 clarke_bible_v3_1825:1 clarke_nt_v1_1818:2 clarke_nt_v2_1826:1 edwards_jr_atonement:106 hopkins_system_v1:1
+2026-12-28,atonement-necessary,(world|mankind|race) (would|must) (have )?(perished|been lost|been undone|been miserable),51,2,hopkins_system_v2:1 swedenborg_heaven_hell:1
+2026-12-28,lamanite-degeneration,"(indians|savages|natives)[^.]{0,200}(degenerat|dwindl|lost the knowledge|fallen from)",51,4,boudinot_star_west:4
+2026-12-28,lamanite-degeneration,"(indolen|idle|lazy|ferocious|revenge)[^.]{0,100}(indians|savages)",51,2,boudinot_star_west:2
+2026-12-28,spirit-in-form-of-man,"(Holy )?(Spirit|Ghost) (\w+ ){0,8}(human (form|shape)|form of a man|shape of a man|likeness of a man)",51,4,swedenborg_heaven_hell:4
+2026-12-28,spirit-in-form-of-man,"(human (form|shape)|form of a man|shape of a man) (\w+ ){0,8}(Holy )?(Spirit|Ghost)",51,0,
+2026-12-28,spirit-in-form-of-man,as a man speaketh (un)?to his friend,51,4,clarke_bible_1817_v1:1 edwards_history_redemption:1 henry_exposition_v1:1 kjv_bible:1
+2026-12-28,secret-combinations,"cain[^.]{0,80}(devil|satan|wicked one)[^.]{0,80}",51,10,clarke_nt_v2_1826:1 edwards_history_redemption:1 henry_exposition_v1:2 henry_exposition_v5:2 kjv_bible:1 shakers_testimony:2 westminster_presby_constitution:1
+2026-12-28,secret-combinations,"oaths?[^.]{0,60}(murder|rob|plunder|assassinat)",51,7,buck_theological_dictionary:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:2 paine_age_reason_part2:1 shakers_testimony:1
+2026-12-28,judgment-perfect-remembrance,book of conscience,51,6,boston_fourfold_state:4 dow_quintessence:1 wesley_sermons_hudson1810:1
+2026-12-28,judgment-perfect-remembrance,external memory,51,0,
+2026-12-28,judgment-perfect-remembrance,"(thought|spoken|done).{0,40}(from (his )?infancy|even to (the end|old age)).{0,150}(memory|laid open|manifest)",51,0,
+2026-12-28,atonement-necessary,"without (an |the |some )?atonement.{0,40}(could|can|would|must|no)",51,11,ballou_atonement:1 clarke_bible_1817_v1:1 dwight_theology_v1:1 edwards_jr_atonement:6 hopkins_system_v1:2
+2026-12-28,high-priest,"duty of a bishop.{0,300}ordain",51,0,
+2026-12-28,high-priest,"high.priest.{0,100}(presid|head of the church|over the church)",51,12,boudinot_star_west:2 clarke_bible_1817_v1:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 henry_exposition_v1:1 henry_exposition_v5:4 paley_evidences:2
+2026-12-28,lamanite-degeneration,"(savage|barbarous) state[^.]{0,200}",51,20,boudinot_star_west:1 buck_theological_dictionary:1 clarke_bible_1817_v1:1 ethan_smith_view_hebrews_1823:8 ethan_smith_view_hebrews_1825:9
+2026-12-28,lamanite-degeneration,sunk into|fell into (a )?(savage|barbar),51,41,boston_fourfold_state:1 boudinot_star_west:1 buck_theological_dictionary:2 bunyan_pilgrims_progress:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:5 clarke_nt_v1_1818:1 doddridge_rise_progress:1 dow_quintessence:7 edwards_history_redemption:2 henry_exposition_v1:2 henry_exposition_v5:2 hopkins_system_v1:2 hopkins_system_v2:1 kjv_bible:2 priestley_corruptions_v2:1 shakers_testimony:4 swedenborg_heaven_hell:1 swedenborg_true_christian_religion:1 wesley_sermons_hudson1810:2 wesley_sermons_ny1810_v2:1
+2026-12-28,spirit-with-rememberers,"in remembrance of (his|him|me|Christ)(\W+\w+){0,40}\W+(Holy Spirit|Holy Ghost|thy Spirit|his Spirit)",51,0,
+2026-12-28,spirit-with-rememberers,"(thy|his) (Holy )?Spirit (\w+ ){0,6}(always )?(be )?with (them|us|you) (\w+ ){0,10}(sacrament|supper|remember)",51,0,
+2026-12-28,spirit-with-rememberers,evermore dwell in him,51,2,book_common_prayer:1 methodist_discipline:1
+2026-12-28,high-priest,"bishop.{0,60}(to ordain|ordain\w* (the )?(elders|deacons|priests))",51,6,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:2 clarke_nt_v2_1826:1 methodist_discipline:2
+2026-12-28,atonement-without-law,"heathens?.{0,150}(benefit|saved|merit)\w* .{0,60}(atonement|death of Christ|Christ)",51,4,fletcher_checks_v1:4
+2026-12-28,atonement-without-law,"never heard (of )?(the gospel|of Christ).{0,150}(saved|atonement|merit)",51,2,westminster_presby_constitution:2
+2026-12-28,lamanite-false-traditions,"traditions? of (their|our) fathers[^.]{0,200}",51,0,
+2026-12-28,slavery-forbidden,"slavery[^.]{0,80}(sin|unlawful|contrary to|abomination|wicked|forbidden)|(sin|unlawful|wickedness) of (slavery|slave.?holding|the slave.trade)",51,14,buck_theological_dictionary:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:3 clarke_nt_v2_1826:3 edwards_history_redemption:1 henry_exposition_v1:1 henry_exposition_v5:2 watts_psalms_hymns:1
+2026-12-28,spirit-with-rememberers,with thy (word|Word) and Holy Spirit,51,1,book_common_prayer:1
+2026-12-28,spirit-with-rememberers,in remembrance of his death,51,2,book_common_prayer:1 methodist_discipline:1
+2026-12-28,restoration-of-deeds,(according to|agreeably to) (their|his) (desires?|choice|prevailing (temper|disposition)),51,2,edwards_freedom_will:2
+2026-12-28,restoration-of-deeds,"heaven.{0,60}(would be|were) (a )?hell to",51,0,
+2026-12-28,restoration-of-deeds,restor\w* (to|unto) (evil|good),51,2,hopkins_system_v2:2
+2026-12-28,lamanite-false-traditions,"(indians|natives|heathen|savages)[^.]{0,150}(traditions?|prejudices?)[^.]{0,150}(gospel|christian|missionar|convert)",51,2,clarke_nt_v1_1818:1 clarke_nt_v2_1826:1
+2026-12-28,lamanite-false-traditions,prejudices? of education,51,16,buck_theological_dictionary:3 campbell_christian_baptist_cbv1:1 dow_quintessence:6 edwards_religious_affections:1 henry_exposition_v5:1 hopkins_system_v2:2 methodist_discipline:1 paley_evidences:1
+2026-12-28,slavery-forbidden,slave.?(trade|holders?|holding)|evil of (african )?slavery|buying (or|and) selling (of )?(men|slaves),51,11,clarke_bible_v3_1825:3 clarke_nt_v2_1826:2 dow_quintessence:2 methodist_discipline:2 paley_evidences:1 shakers_testimony:1
+2026-12-28,restoration-of-deeds,(evil|sin) (carries|brings) (its|with it its) own punishment,51,0,
+2026-12-28,restoration-of-deeds,"ruling love.{0,100}after death",51,0,
+2026-12-28,restoration-of-deeds,cast themselves into hell,51,1,swedenborg_heaven_hell:1
+2026-12-28,born-again,"(mighty|vast|great|entire) change.{0,150}(born|birth|heart)",51,5,clarke_nt_v1_1818:1 watts_world_to_come:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:2
+2026-12-28,born-again,"new birth.{0,200}(change|disposition)",51,7,boston_fourfold_state:1 buck_theological_dictionary:1 henry_exposition_v5:1 methodist_discipline:1 priestley_corruptions_v1:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,holy-order,"(ministers|priesthood|priests).{0,80}(after|of) the order of (Melchisedec|Melchizedek)",51,1,clarke_nt_v2_1826:1
+2026-12-28,truth-known-by-holy-ghost,inward work of the Holy Spirit,51,2,philadelphia_baptist_confession:1 westminster_presby_constitution:1
+2026-12-28,truth-known-by-holy-ghost,"testimony of the (Holy )?Spirit (\w+ ){0,10}(scripture|word|truth)",51,1,clarke_nt_v2_1826:1
+2026-12-28,truth-known-by-holy-ghost,"fast(ed|ing)? (and|&) pray(ed|ing)? (\w+ ){0,8}(know|truth|revealed)",51,0,
+2026-12-28,restoration-of-deeds,"after death.{0,40}(remains|is) (such|of such a quality) as",51,3,swedenborg_heaven_hell:3
+2026-12-28,restoration-of-deeds,such as (his|their) (life|love|will) (had been|was) in the world,51,0,
+2026-12-28,ordination-laying-hands,Receive the Holy Ghost for the (office|work),51,1,methodist_discipline:1
+2026-12-28,ordination-laying-hands,"laying on of (the )?hands.{0,60}(and|with) prayer|prayer.{0,40}(and|with) (the )?(imposition|laying on) of (the )?hands",51,8,buck_theological_dictionary:2 clarke_nt_v1_1818:2 henry_exposition_v1:1 methodist_discipline:1 philadelphia_baptist_confession:2
+2026-12-28,world-scorn-falling-away,"ashamed[^.]{0,80}(religion|christ|gospel)[^.]{0,80}(scorn|mock|laugh|ridicule|jeer)|(scorn|mock|laugh|ridicule|jeer)\w*[^.]{0,80}(fall|turn|went) (away|back)",51,2,clarke_bible_v3_1825:1 kjv_bible:1
+2026-12-28,christ-suffers-pains-of-all,every pore,51,8,clarke_bible_1817_v1:1 dwight_theology_v1:2 henry_exposition_v5:1 shakers_testimony:1 watts_world_to_come:3
+2026-12-28,resurrection-restores-body,(not|nor) (a|one) hair,51,9,clarke_nt_v1_1818:3 henry_exposition_v5:4 kjv_bible:2
+2026-12-28,resurrection-restores-body,never (more|again) (to )?be (separated|divided|parted),51,2,boston_fourfold_state:1 elias_smith_sermons:1
+2026-12-28,resurrection-restores-body,"(same|self.?same) bod(y|ies).{0,100}(united|reunited|joined) (again )?(to|with) (their|the) souls?",51,2,westminster_presby_constitution:2
+2026-12-28,land-cursed-for-iniquity,"(treasures?|riches|money)[^.]{0,80}(hid|buried)[^.]{0,40}(earth|ground)[^.]{0,150}(curse|enchant|spirit|slip|lost)",51,0,
+2026-12-28,land-cursed-for-iniquity,"(curse|enchant)[^.]{0,100}(treasures?|riches)[^.]{0,60}(earth|ground)",51,0,
+2026-12-28,world-scorn-falling-away,"shame[^.]{0,120}(religion|pilgrim)|(fear|scorn|contempt|laughter|ridicule) of the world",51,40,boston_fourfold_state:3 buck_theological_dictionary:1 bunyan_pilgrims_progress:3 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 doddridge_rise_progress:2 edwards_freedom_will:1 edwards_history_redemption:2 edwards_religious_affections:1 henry_exposition_v1:3 henry_exposition_v5:19 paine_age_reason_part1:1 shakers_testimony:1 watts_world_to_come:1
+2026-12-28,infinite-atonement,infinite atonement,51,0,
+2026-12-28,infinite-atonement,no (mere )?(man|creature) (can|could) (make )?aton\w* for,51,0,
+2026-12-28,infinite-atonement,"blood of (bulls|beasts).{0,150}(cannot|could not|never)",51,3,clarke_nt_v2_1826:2 henry_exposition_v1:1
+2026-12-28,land-of-liberty,land of (liberty|freedom),51,8,ballou_atonement:2 dow_quintessence:1 ethan_smith_view_hebrews_1823:2 ethan_smith_view_hebrews_1825:2 shakers_testimony:1
+2026-12-28,land-of-liberty,asylum (for|of) (the )?(oppressed|persecuted),51,0,
+2026-12-28,infinite-atonement,"infinite (merit|value|worth|satisfaction).{0,150}(atone|sacrifice|sin)",51,12,buck_theological_dictionary:2 clarke_bible_1817_v1:1 clarke_nt_v1_1818:2 clarke_nt_v2_1826:2 dow_quintessence:1 dwight_theology_v1:1 edwards_religious_affections:2 priestley_corruptions_v1:1
+2026-12-28,translated-beings,"translat\w*.{0,100}(enoch|elijah|elias).{0,150}(chang|without (seeing|tasting) death)",51,0,
+2026-12-28,translated-beings,"moses.{0,100}(did not die|not die|translated|taken up)",51,12,clarke_bible_1817_v1:2 clarke_nt_v1_1818:2 clarke_nt_v2_1826:3 henry_exposition_v1:4 kjv_bible:1
+2026-12-28,earth-moves-not-sun,sun stood still,51,5,clarke_bible_v3_1825:1 edwards_history_redemption:1 elias_smith_sermons:1 kjv_bible:2
+2026-12-28,earth-moves-not-sun,diurnal (motion|rotation|revolution),51,9,clarke_bible_v3_1825:1 clarke_nt_v2_1826:5 dow_quintessence:1 dwight_theology_v1:2
+2026-12-28,earth-moves-not-sun,"earth (\w+ ){0,3}(moves|moveth|revolves|turns) (\w+ ){0,3}(round|on|about) (its|her|the) (axis|sun)",51,0,
+2026-12-28,earth-moves-not-sun,Copernic\w*,51,1,dwight_theology_v1:1
+2026-12-28,patriarchal-blessing,patriarchal (blessing|benediction)s?,51,0,
+2026-12-28,patriarchal-blessing,"(blessing|birthright).{0,80}(forfeit|lost|taken from).{0,80}(Reuben|Esau)",51,0,
+2026-12-28,little-children-saved,"(infants|children) (dying|who die|that die) in (their )?infancy.{0,200}(saved|heaven|Christ|atone)",51,1,fletcher_checks_v1:1
+2026-12-28,little-children-saved,elect infants,51,4,clarke_nt_v1_1818:1 philadelphia_baptist_confession:1 westminster_presby_constitution:2
+2026-12-28,little-children-saved,infant damnation|damnation of infants,51,0,
+2026-12-28,promised-land-choice,"(america|this continent|new world|western world)[^.]{0,200}(promised land|land of promise|chosen land|choice|favou?red (land|country)|goodly land)",51,1,milton_paradise_lost:1
+2026-12-28,promised-land-choice,"(promised land|land of promise)[^.]{0,200}(america|indians|western)",51,0,
+2026-12-28,earth-moves-not-sun,apparent (motion|course|revolution) of the sun,51,0,
+2026-12-28,earth-moves-not-sun,"(rotation|motion) of the earth (\w+ ){0,8}(stopped|suspended|arrested|stayed|ceased)",51,0,
+2026-12-28,earth-moves-not-sun,language of (common )?(appearance|the vulgar),51,1,glanvill_lux_orientalis_1682:1
+2026-12-28,patriarchal-blessing,"(Reuben|Esau).{0,100}(forfeit|lost)\w*.{0,60}(birthright|blessing)",51,4,henry_exposition_v1:3 winchester_universal_restoration:1
+2026-12-28,patriarchal-blessing,dying (blessing|benediction),51,1,clarke_bible_1817_v1:1
+2026-12-28,promised-land-choice,"(favou?red|happy|highly favou?red|chosen) (land|country|nation)[^.]{0,150}",51,24,book_common_prayer:2 boston_fourfold_state:1 buck_theological_dictionary:1 clarke_bible_v3_1825:3 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 dow_quintessence:2 dwight_theology_v1:1 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:3 fletcher_checks_v1:1 watts_psalms_hymns:5 winchester_universal_restoration:2
+2026-12-28,promised-land-choice,goodly heritage,51,5,book_common_prayer:1 clarke_bible_v3_1825:1 henry_exposition_v1:1 kjv_bible:2
+2026-12-28,plan-of-redemption,plan of (redemption|salvation),51,17,ballou_atonement:2 boston_fourfold_state:2 buck_theological_dictionary:3 clarke_bible_v3_1825:1 clarke_nt_v1_1818:3 clarke_nt_v2_1826:5 dow_quintessence:1
+2026-12-28,plan-of-redemption,"scheme of redemption.{0,100}(eternity|foundation|before)",51,1,edwards_history_redemption:1
+2026-12-28,plan-of-redemption,"from (the foundation of the world|all eternity).{0,100}(redemption|salvation|plan)",51,9,buck_theological_dictionary:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 dwight_theology_v1:1 edwards_history_redemption:1 fletcher_checks_v1:2 glanvill_lux_orientalis_1682:1
+2026-12-28,angels-minister,"angels.{0,80}(still|continue to|not ceased to) (minister|attend|employ)",51,0,
+2026-12-28,angels-minister,"ministry of angels.{0,150}(ceased|still|present|now)",51,2,henry_exposition_v1:2
+2026-12-28,angels-minister,"appearances? of angels.{0,100}(ceased|now|these days)",51,0,
+2026-12-28,rid-garments,"(blood|souls?).{0,60}(required at (my|your|his|their) hands?|upon (my|your|his|their) (skirts|garments|head))",51,8,book_common_prayer:1 clarke_bible_v3_1825:1 doddridge_rise_progress:1 dow_quintessence:1 henry_exposition_v1:1 kjv_bible:3
+2026-12-28,fall-necessary,(if|had) Adam (had )?not (fallen|sinned|transgressed),51,2,henry_exposition_v1:2
+2026-12-28,fall-necessary,(happy|fortunate) fault,51,0,
+2026-12-28,fall-necessary,O felix culpa,51,0,
+2026-12-28,redeemed-from-hell,redeeming love,51,30,book_common_prayer:1 clarke_nt_v2_1826:1 dow_quintessence:1 dwight_theology_v1:1 elias_smith_life:1 fletcher_checks_v1:4 henry_exposition_v5:2 philadelphia_baptist_confession:1 watts_psalms_hymns:15 watts_world_to_come:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,redeemed-from-hell,chains of (hell|darkness|sin),51,29,book_common_prayer:1 boston_fourfold_state:2 buck_theological_dictionary:1 burnet_state_dead_1738:2 clarke_nt_v2_1826:5 doddridge_rise_progress:1 dow_quintessence:3 elias_smith_sermons:1 henry_exposition_v1:1 henry_exposition_v5:2 hopkins_system_v1:2 hopkins_system_v2:1 kjv_bible:1 milton_paradise_lost:1 watts_world_to_come:3 westminster_presby_constitution:2
+2026-12-28,redeemed-from-hell,pains of hell,51,13,baxter_saints_rest:2 book_common_prayer:3 buck_theological_dictionary:2 edwards_jr_atonement:1 henry_exposition_v5:1 kjv_bible:1 watts_world_to_come:2 westminster_presby_constitution:1
+2026-12-28,angels-minister,"angels.{0,60}(minister|ministering)\w* (to|unto|for) (the )?(saints|believers|good men|heirs|christians|righteous)",51,3,buck_theological_dictionary:1 clarke_nt_v2_1826:1 dwight_theology_v1:1
+2026-12-28,angels-minister,"(angels|angel).{0,100}(converse|conversed|conversing) with (men|man|mankind)",51,0,
+2026-12-28,promised-land-choice,refuge for Abraham,51,1,ethan_smith_view_hebrews_1825:1
+2026-12-28,seer,"Urim (and|&) Thummim.{0,150}(stones?|gems?|precious)",51,3,apocrypha:1 clarke_bible_1817_v1:2
+2026-12-28,seer,"(stones?|gems?).{0,100}Urim",51,6,boudinot_star_west:1 clarke_bible_1817_v1:1 clarke_nt_v2_1826:1 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1 henry_exposition_v1:1
+2026-12-28,fall-two-deaths,lost communion with God,51,2,henry_exposition_v1:1 westminster_presby_constitution:1
+2026-12-28,fall-two-deaths,"death,? (both )?temporal(,)? (and|&) spiritual",51,0,
+2026-12-28,fall-two-deaths,spiritual (and|&) temporal death,51,0,
+2026-12-28,fall-two-deaths,"temporal, spiritual,? (and|&) eternal",51,4,boston_fourfold_state:1 elias_smith_sermons:1 hopkins_system_v1:1 methodist_discipline:1
+2026-12-28,redeemed-from-hell,"(sing|praise)\w*.{0,100}redeeming love|redeeming love.{0,100}(sing|song)",51,8,dow_quintessence:1 watts_psalms_hymns:6 watts_world_to_come:1
+2026-12-28,redeemed-from-hell,"(hell|chains).{0,150}redeeming love|redeeming love.{0,150}(hell|chains)",51,0,
+2026-12-28,opposition-in-all-things,opposition in all things,51,0,
+2026-12-28,opposition-in-all-things,"no (moral )?good (\w+ ){0,8}(without|unless) (\w+ ){0,3}evil",51,0,
+2026-12-28,opposition-in-all-things,"(good|happiness) (\w+ ){0,6}(known|seen|enhanced|appear) (\w+ ){0,4}(by|from) (its |the )?(contrast|opposite|contrary)",51,0,
+2026-12-28,records-to-remnant,"(lost|had) (a|the) book[^.]{0,250}",51,6,ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:3 henry_exposition_v1:1 kjv_bible:1
+2026-12-28,records-to-remnant,"(buried|hid|dug)[^.]{0,100}(parchment|book|record|plates)",51,12,buck_theological_dictionary:1 bunyan_pilgrims_progress:1 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:2 clarke_nt_v2_1826:2 henry_exposition_v1:1 henry_exposition_v5:1 milton_paradise_lost:1
+2026-12-28,devil-carnal-security,carnal security,51,17,bunyan_pilgrims_progress:2 clarke_bible_1817_v1:1 clarke_nt_v2_1826:1 dow_quintessence:1 fletcher_checks_v1:8 henry_exposition_v5:1 philadelphia_baptist_confession:1 westminster_presby_constitution:2
+2026-12-28,devil-carnal-security,(no hell|there is no devil|no such (thing|being) as (a )?devil),51,3,campbell_christian_baptist_cbv1:1 swedenborg_heaven_hell:1 watts_world_to_come:1
+2026-12-28,opposition-in-all-things,contrast,51,135,ballou_atonement:1 boudinot_star_west:2 buck_theological_dictionary:6 bunyan_pilgrims_progress:1 campbell_christian_baptist_cbv1:7 clarke_bible_1817_v1:1 clarke_bible_v3_1825:31 clarke_nt_v1_1818:9 clarke_nt_v2_1826:4 dow_quintessence:6 dwight_theology_v1:6 edwards_freedom_will:8 elias_smith_life:4 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1 fletcher_checks_v1:1 glanvill_lux_orientalis_1682:20 hopkins_system_v2:2 priestley_corruptions_v1:1 priestley_corruptions_v2:2 shakers_testimony:18 swedenborg_true_christian_religion:3
+2026-12-28,opposition-in-all-things,"tree of (the )?knowledge (\w+ ){0,12}(trial|probation|test)",51,0,
+2026-12-28,salvation-free-to-all,salvation is free,51,3,clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 hopkins_system_v2:1
+2026-12-28,salvation-free-to-all,free (for|to) all,51,14,clarke_nt_v1_1818:4 clarke_nt_v2_1826:3 elias_smith_life:1 fletcher_checks_v1:2 glanvill_lux_orientalis_1682:1 milton_paradise_lost:2 shakers_testimony:1
+2026-12-28,opposition-in-all-things,"equilibrium (\w+ ){0,10}(freedom|free)",51,5,swedenborg_heaven_hell:5
+2026-12-28,opposition-in-all-things,"(freedom|free) (\w+ ){0,10}equilibrium",51,2,swedenborg_heaven_hell:2
+2026-12-28,twelve-disciples,"(St\.|Saint) Thomas.{0,150}(America|Mexic|Indians|Peru)",51,0,
+2026-12-28,twelve-disciples,"(apostles?|gospel).{0,100}(preached|carried).{0,60}(America|Mexic|Peru)",51,1,ethan_smith_view_hebrews_1825:1
+2026-12-28,devil-chains-captivity,"flax\w*.{0,100}(cord|thread|string)",51,0,
+2026-12-28,devil-chains-captivity,"(silken|small|slender) (cord|thread|string).{0,150}(chain|cable|bind|stronger)",51,2,boston_fourfold_state:2
+2026-12-28,remnant-restored-knowledge,"(indians|natives|aborigines|outcasts)[^.]{0,200}(converted|christianized|gospel|instructed)[^.]{0,150}(israel|restor)",51,0,
+2026-12-28,remnant-restored-knowledge,(bring|brought) (that|this) people to light,51,4,ethan_smith_view_hebrews_1823:2 ethan_smith_view_hebrews_1825:2
+2026-12-28,salvation-only-through-christ,(man|we|sinners?) (can|could|cannot) merit nothing,51,0,
+2026-12-28,salvation-only-through-christ,"only (sure )?foundation.{0,60}(Christ|salvation)",51,5,clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 fletcher_checks_v1:1 hopkins_system_v1:1 hopkins_system_v2:1
+2026-12-28,salvation-only-through-christ,"merits of (Christ|the Redeemer|a Redeemer|the Messiah).{0,80}(alone|only)",51,1,buck_theological_dictionary:1
+2026-12-28,twelve-disciples,Quetzal\w*,51,4,ethan_smith_view_hebrews_1825:4
+2026-12-28,twelve-disciples,"(Christ|Messiah|Saviour).{0,80}(visited|appeared|ministered).{0,60}(America|Indians|this continent)",51,0,
+2026-12-28,mankind-lost-fallen,wholly defiled,51,3,philadelphia_baptist_confession:1 shakers_testimony:1 westminster_presby_constitution:1
+2026-12-28,mankind-lost-fallen,lost (and|&) (undone|fallen) (state|condition|creatures|race),51,0,
+2026-12-28,remnant-restored-knowledge,"(gospel|missionar|instruct|civiliz|christianiz)[^.]{0,200}(remnant of israel|outcasts of israel|ten tribes|tribes of israel)",51,10,clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:6 henry_exposition_v5:1
+2026-12-28,strait-narrow-path,"straight and narrow|strait and narrow|narrow way.{0,100}(gate|Christ)",51,14,bunyan_pilgrims_progress:4 dwight_theology_v1:1 fletcher_checks_v1:1 henry_exposition_v1:1 henry_exposition_v5:1 shakers_testimony:4 swedenborg_heaven_hell:1 wesley_sermons_hudson1810:1
+2026-12-28,church-discipline,power of the keys,51,5,buck_theological_dictionary:2 clarke_nt_v1_1818:1 priestley_corruptions_v2:1 westminster_presby_constitution:1
+2026-12-28,church-discipline,"(expel|exclude|cut off|put out)\w*.{0,80}(from|of) (the )?(society|church|communion).{0,150}(repent|reform|penitent)",51,5,philadelphia_baptist_confession:1 westminster_presby_constitution:4
+2026-12-28,tree-of-life-fruit,"tree of life.{0,150}(eternal life|everlasting life)",51,5,fletcher_checks_v1:1 hopkins_system_v1:3 swedenborg_true_christian_religion:1
+2026-12-28,tree-of-life-fruit,"fruit of the tree of life.{0,120}(signif|represent|emblem|denot)",51,0,
+2026-12-28,unconditional-election-false,"(elect|chose)\w* (a few|some) .{0,80}(rest|others|all the rest).{0,60}(reprobat|damn|hell|perish)",51,0,
+2026-12-28,unconditional-election-false,"reprobat\w*.{0,100}(horrible|blasphem|monstrous|false)",51,5,boston_fourfold_state:1 clarke_bible_1817_v1:1 fletcher_checks_v1:3
+2026-12-28,christ-future-reign,personal(ly)? reign|reign personally|personally (present|on earth),51,5,buck_theological_dictionary:2 clarke_nt_v1_1818:1 hopkins_system_v2:2
+2026-12-28,unconditional-election-false,foreordained to everlasting death,51,1,westminster_presby_constitution:1
+2026-12-28,church-meets-often,how (their|his|your) souls? prosper,51,1,methodist_discipline:1
+2026-12-28,church-meets-often,"church.{0,40}(called by|named (after|from)) .{0,40}(man|men|Luther|Calvin|Wesley)",51,0,
+2026-12-28,church-meets-often,"(called|named) (after|by the name of) (men|a man|Luther|Calvin|Wesley).{0,100}(Christ|church|sect)",51,0,
+2026-12-28,universalism-false,"(universal salvation|universal restoration|universalis\w*).{0,150}(false|error|dangerous|delusion|unscriptural)",51,3,dow_quintessence:1 elias_smith_life:2
+2026-12-28,universalism-false,all men (will|shall) (finally |at last |ultimately )?be saved,51,0,
+2026-12-28,church-named-for-christ,(no|any) (other )?name (but|than|except) (that of )?(Christian|Christ),51,0,
+2026-12-28,church-named-for-christ,called (after|by the names? of) (men|man|Luther|Calvin|Wesley),51,0,
+2026-12-28,church-named-for-christ,sectarian names?|party names?|human names?,51,7,buck_theological_dictionary:1 dwight_theology_v1:1 elias_smith_life:4 shakers_testimony:1
+2026-12-28,father-work-sign,"(sign|signs|token)[^.]{0,150}(restoration|gathering|recovery) of (the )?(jews|israel|ten tribes)",51,4,clarke_bible_v3_1825:2 clarke_nt_v2_1826:1 ethan_smith_view_hebrews_1825:1
+2026-12-28,father-work-sign,"(restoration|gathering|recovery) of (the )?(jews|israel|ten tribes)[^.]{0,150}(commenc|begun|begin|at hand)",51,0,
+2026-12-28,saved-by-grace,after all (that )?(we|you|ye|they|he) (can|could) do,51,0,
+2026-12-28,use-means,"(neglect|despise)\w* (the )?means.{0,150}(God|providence|deliver|expect)",51,2,clarke_nt_v2_1826:1 edwards_religious_affections:1
+2026-12-28,use-means,"(expect|tempt)\w* (God|providence).{0,80}without (the )?(use of )?(means|endeavour)",51,0,
+2026-12-28,use-means,"use (of )?(the |all )?(proper |lawful |appointed )?means.{0,120}(God|providence|bless|trust)",51,16,baxter_saints_rest:3 boston_fourfold_state:2 buck_theological_dictionary:1 clarke_bible_1817_v1:1 clarke_nt_v1_1818:1 edwards_freedom_will:1 edwards_religious_affections:2 henry_exposition_v1:4 henry_exposition_v5:1
+2026-12-28,use-means,God helps (those|them) (that|who) help,51,0,
+2026-12-28,use-means,"sit (still|idle).{0,100}(God|providence|deliver)",51,4,baxter_saints_rest:1 clarke_nt_v1_1818:1 fletcher_checks_v1:2
+2026-12-28,false-churches-for-gain,"(clergy|priests|preachers|ministers).{0,80}(for (filthy lucre|gain|money|hire)|hirelings?)",51,8,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:3 clarke_bible_v3_1825:1 dow_quintessence:1 henry_exposition_v5:1 kjv_bible:1
+2026-12-28,false-churches-for-gain,deny\w* the power (of God|of godliness|of the (Holy )?Spirit),51,2,edwards_religious_affections:1 henry_exposition_v5:1
+2026-12-28,saved-by-grace,"(done|do) (all )?(what|that) (we|they|he|you) (can|could).{0,150}(grace|mercy|merit|saved)",51,2,fletcher_checks_v1:1 methodist_discipline:1
+2026-12-28,saved-by-grace,saved (only|alone|wholly|entirely) (by|through) (the )?(free )?(grace|mercy),51,0,
+2026-12-28,god-establishes-church,synagogues of Satan,51,3,henry_exposition_v5:1 philadelphia_baptist_confession:1 westminster_presby_constitution:1
+2026-12-28,god-establishes-church,always a church on earth,51,1,westminster_presby_constitution:1
+2026-12-28,members-example,"(professors|christians|ministers).{0,100}(stumbling.block|stumbling-block)",51,0,
+2026-12-28,members-example,"(lives|conduct|wickedness) of (professors|christians|ministers).{0,100}(infidel|unbelie|disbelie|harden)",51,0,
+2026-12-28,unprofitable-servant,indebted to (God|him) for (ever|all)|for ever (indebted|in debt),51,2,henry_exposition_v5:1 wesley_sermons_hudson1810:1
+2026-12-28,members-example,"(bad|evil|wicked|ungodly|scandalous) (lives|examples?|conduct) of.{0,60}(professors|christians|ministers|clergy|church)",51,3,buck_theological_dictionary:1 clarke_nt_v2_1826:1 shakers_testimony:1
+2026-12-28,members-example,"professors of religion.{0,150}(infidel|reproach|blaspheme|stumbl)",51,0,
+2026-12-28,real-intent,"(pray|prayer|gift|alms)\w*.{0,80}(without|not with) (sincer|the heart|real|true intent|a sincere)",51,0,
+2026-12-28,real-intent,"(insincere|hypocritical) (prayer|service|worship).{0,100}(abomination|not accepted|profit|vain)",51,0,
+2026-12-28,real-intent,"grudging\w*.{0,100}(gift|give|giveth)",51,11,book_common_prayer:2 clarke_nt_v1_1818:1 clarke_nt_v2_1826:2 henry_exposition_v1:2 henry_exposition_v5:1 kjv_bible:2 methodist_discipline:1
+2026-12-28,real-intent,"not (accepted|acceptable).{0,60}(unless|except|without).{0,60}(heart|sincer)",51,1,henry_exposition_v1:1
+2026-12-28,real-intent,"pray\w* .{0,40}(lips|mouth) only",51,1,henry_exposition_v1:1
+2026-12-28,members-example,objection of the unbeliever,51,1,shakers_testimony:1
+2026-12-28,gospel-open-to-all,"(seats|pews|house of (God|worship)).{0,80}(free|open) (to|for) all",51,0,
+2026-12-28,premortal-calling,pr(a?e|æ)-?exist,51,139,boston_fourfold_state:1 buck_theological_dictionary:26 burnet_state_dead_1738:1 butler_analogy:1 campbell_christian_baptist_cbv1:2 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:2 clarke_nt_v2_1826:3 dow_quintessence:1 dwight_theology_v1:2 glanvill_lux_orientalis_1682:74 henry_exposition_v1:1 hopkins_system_v1:9 priestley_corruptions_v1:12 priestley_corruptions_v2:2
+2026-12-28,premortal-calling,glanvill|(former|prior|praeexist\w*|pre-?existent) (state|life)\W+\w+ \w+ (deserv|merit|behav|choice|chose|demerit),51,2,glanvill_lux_orientalis_1682:2
+2026-12-28,premortal-calling,(deserts|demerits|behaviour|carriage) (in|os|of) (a|their|that|the) (former|prior|praeexist|pre-?exist),51,0,
+2026-12-28,premortal-calling,(unequal|different|various) (conditions?|lots?|fortunes?|circumstances),51,50,ballou_atonement:1 buck_theological_dictionary:3 clarke_bible_1817_v1:2 clarke_bible_v3_1825:3 clarke_nt_v1_1818:6 clarke_nt_v2_1826:1 dow_quintessence:1 edwards_freedom_will:1 edwards_history_redemption:4 ethan_smith_view_hebrews_1825:1 glanvill_lux_orientalis_1682:2 henry_exposition_v1:2 henry_exposition_v5:2 hopkins_system_v1:3 hopkins_system_v2:7 paley_natural_theology:5 priestley_corruptions_v2:1 shakers_testimony:1 swedenborg_true_christian_religion:2 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,premortal-calling,(rewards?|punish\w+) (os|of|for) (their|our|some) (former|past|prior|antecedent),51,3,glanvill_lux_orientalis_1682:1 henry_exposition_v5:1 hopkins_system_v1:1
+2026-12-28,premortal-calling,praeexist\w* state,51,0,
+2026-12-28,premortal-calling,(fore-?seen|foresaw|foresight of) (their )?(faith|good works|obedience),51,9,buck_theological_dictionary:3 hopkins_system_v2:1 priestley_corruptions_v1:3 shakers_testimony:1 westminster_presby_constitution:1
+2026-12-28,premortal-calling,according to (the|his) fore-?knowledge,51,14,clarke_nt_v2_1826:3 edwards_freedom_will:1 fletcher_checks_v1:3 henry_exposition_v5:1 hopkins_system_v1:1 kjv_bible:1 methodist_discipline:3 shakers_testimony:1
+2026-12-28,premortal-calling,"(free|liberty|choice|chose)[^.]{0,80}(praeexist|pre-?exist|former state|besore they (came|descended))",51,0,
+2026-12-28,premortal-calling,"(praeexist|pre-?exist)[^.]{0,120}(free|liberty|choice|chose)",51,1,glanvill_lux_orientalis_1682:1
+2026-12-28,spirit-body-likeness,spirit (of man )?(is|was) (in )?(a|the) (human|man) ?form,51,3,swedenborg_heaven_hell:3
+2026-12-28,spirit-body-likeness,"spirit[^.]{0,60}(human form|form of a man|shape of a man)",51,12,swedenborg_heaven_hell:12
+2026-12-28,spirit-body-likeness,"body[^.]{0,80}(formed|form|image|likeness)[^.]{0,40}(of|after|from|to) (the|its|his) (spirit|soul)",51,4,clarke_nt_v1_1818:1 henry_exposition_v1:1 swedenborg_heaven_hell:2
+2026-12-28,spirit-body-likeness,"Lord[^.]{0,80}(appear\w*|seen)[^.]{0,40}(human form|form of a man|as a man)",51,0,
+2026-12-28,spirit-body-likeness,"(human (form|shape)|form of a man|likeness of (a )?man)[^.]{0,120}(incarnat|assume|take upon|afterward|prelude|earnest)",51,6,clarke_bible_v3_1825:1 edwards_history_redemption:2 henry_exposition_v1:1 shakers_testimony:1 swedenborg_true_christian_religion:1
+2026-12-28,spirit-body-likeness,"(incarnat\w*|prelude)[^.]{0,120}(human (form|shape)|form of a man)",51,1,edwards_history_redemption:1
+2026-12-28,spirit-body-likeness,(aerial|aethereal|ethereal|celestial) (body|vehicle),51,29,burnet_state_dead_1738:19 clarke_bible_v3_1825:1 clarke_nt_v2_1826:3 glanvill_lux_orientalis_1682:6
+2026-12-28,baptism-before-christ,proselyte baptism|baptism of (the )?proselytes|baptiz\w+ (their )?proselytes,51,7,buck_theological_dictionary:2 clarke_nt_v1_1818:5
+2026-12-28,baptism-before-christ,"baptism[^.]{0,80}before (the (coming|birth|time) of )?(christ|our saviour)",51,1,henry_exposition_v5:1
+2026-12-28,baptismal-words,I baptize (thee|you) in the name,51,6,book_common_prayer:3 elias_smith_life:1 methodist_discipline:1 priestley_corruptions_v2:1
+2026-12-28,baptismal-words,"baptiz\w*[^.]{0,80}(authority|commission\w*|lawful(ly)? (call|ordain)|ordained minister)",51,8,buck_theological_dictionary:2 clarke_nt_v1_1818:3 henry_exposition_v5:1 hopkins_system_v2:1 shakers_testimony:1
+2026-12-28,baptismal-words,"minister of the word,? lawfully (called|ordained)",51,1,westminster_presby_constitution:1
+2026-12-28,no-fall-no-change,(if|had) (adam|man|he|our first parents) (had )?(not|never) (sinned|fallen|transgressed|fell),51,17,baxter_saints_rest:1 boston_fourfold_state:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:2 henry_exposition_v1:4 hopkins_system_v1:3 hopkins_system_v2:2 priestley_corruptions_v1:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,no-fall-no-change,(would|should) have (continued|remained|lived) (for ?ever|immortal|in (that|this|his|a) (state|paradise|innocence)),51,2,hopkins_system_v1:1 shakers_testimony:1
+2026-12-28,spirits-subject-to-devil,(become|been made|made) (devils|like (the )?devils|like (unto )?(the devil|satan)),51,1,clarke_bible_v3_1825:1
+2026-12-28,spirits-subject-to-devil,"(without|but for|had (it )?not been for) (a |the |this )?(redeemer|saviour|christ|atonement|redemption)[^.]{0,150}(devil|satan|fallen angels)",51,0,
+2026-12-28,spirits-subject-to-devil,(same|like) (condition|state|case|doom) (with|as|of) (the )?(fallen angels|devils),51,0,
+2026-12-28,spirits-subject-to-devil,"(fallen angels|devils?)[^.]{0,80}(no (saviour|redeemer|mediator)|without (a )?(saviour|redeemer|remedy|mediator))",51,0,
+2026-12-28,spirits-subject-to-devil,"(we|man|mankind)[^.]{0,40}(must|should|would) have (been|perished|remained)[^.]{0,80}(devil|satan|fallen angels)",51,0,
+2026-12-28,spirits-subject-to-devil,"left (us|man|men|mankind|them)[^.]{0,60}(angels|devils)",51,0,
+2026-12-28,spirits-subject-to-devil,"fallen angels[^.]{0,120}(man|mankind|us)[^.]{0,60}(perish|lost|misery|ruin)",51,1,hopkins_system_v1:1
+2026-12-28,spirits-subject-to-devil,companions? (of|with) (the )?devils?,51,0,
+2026-12-28,spirits-subject-to-devil,(turn\w*|chang\w*) (them |men |us )?into (devils|fiends),51,0,
+2026-12-28,spirits-subject-to-devil,"(men|souls|sinners|wicked)[^.]{0,40}(become|are|be) (devils|fiends|like devils)",51,0,
+2026-12-28,spirits-subject-to-devil,devils? (and|in) (their|his) (nature|disposition|temper),51,0,
+2026-12-28,spirits-subject-to-devil,devils incarnate|incarnate devils?|very devils,51,8,bunyan_pilgrims_progress:1 dow_quintessence:2 edwards_freedom_will:1 edwards_history_redemption:1 glanvill_lux_orientalis_1682:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,spirits-subject-to-devil,(society|company|fellowship) (of|with) (the )?(devil|devils|fallen angels|damned spirits),51,15,boston_fourfold_state:7 clarke_nt_v2_1826:1 doddridge_rise_progress:1 henry_exposition_v1:3 kjv_bible:1 swedenborg_true_christian_religion:1 westminster_presby_constitution:1
+2026-12-28,spirits-subject-to-devil,"as (the )?(fallen angels|devils) (are|were)[^.]{0,80}(we|man|men|mankind)",51,1,hopkins_system_v2:1
+2026-12-28,remission-peace-conscience,peace of conscience,51,33,baxter_saints_rest:1 boston_fourfold_state:4 buck_theological_dictionary:1 bunyan_pilgrims_progress:1 clarke_bible_v3_1825:2 clarke_nt_v1_1818:5 clarke_nt_v2_1826:7 dow_quintessence:1 edwards_history_redemption:1 edwards_religious_affections:1 henry_exposition_v1:2 henry_exposition_v5:3 milton_paradise_lost:1 westminster_presby_constitution:3
+2026-12-28,remission-peace-conscience,"(pardon|remission|forgiveness) of (his |their |our )?sins?[^.]{0,120}(peace|joy)[^.]{0,40}conscience",51,1,henry_exposition_v5:1
+2026-12-28,remission-peace-conscience,"assurance of God's love,? peace of conscience",51,1,westminster_presby_constitution:1
+2026-12-28,melchizedek-king-of-peace,"melchi[sz]edec?k?[^.]{0,200}(preach\w*|repent\w*|wicked\w*|iniquit\w*|reform\w*)",51,0,
+2026-12-28,melchizedek-king-of-peace,"melchi[sz]edec?k?[^.]{0,200}(his father|prince of peace)",51,0,
+2026-12-28,melchizedek-king-of-peace,melchi[sz]edec?k?,51,127,ballou_atonement:1 book_common_prayer:2 buck_theological_dictionary:6 campbell_christian_baptist_cbv1:1 clarke_bible_1817_v1:9 clarke_bible_v3_1825:3 clarke_nt_v1_1818:2 clarke_nt_v2_1826:46 dwight_theology_v1:1 edwards_freedom_will:1 edwards_history_redemption:5 elias_smith_sermons:1 ethan_smith_view_hebrews_1823:1 fletcher_checks_v1:4 henry_exposition_v1:14 henry_exposition_v5:4 hopkins_system_v1:4 kjv_bible:11 shakers_testimony:1 swedenborg_true_christian_religion:3 watts_psalms_hymns:5 westminster_presby_constitution:2
+2026-12-28,melchizedek-king-of-peace,"king of (salem|peace)[^.]{0,300}(preach|repent|wicked|reform|righteous\w* (people|subjects)|subjects)",51,0,
+2026-12-28,melchizedek-king-of-peace,"melchi[sz]edec?k?.{0,400}(preach|repent|reform)",51,1,buck_theological_dictionary:1
+2026-12-28,melchizedek-king-of-peace,"melchi[sz]edec?k?.{0,300}(peace|peaceable|righteous)",51,8,book_common_prayer:1 buck_theological_dictionary:1 clarke_bible_1817_v1:1 clarke_nt_v2_1826:2 kjv_bible:1 watts_psalms_hymns:1 westminster_presby_constitution:1
+2026-12-28,melchizedek-king-of-peace,"melchi[sz]edec?k?.{0,500}(subjects|his people|canaanites|idolat)",51,2,buck_theological_dictionary:1 fletcher_checks_v1:1
+2026-12-28,melchizedek-king-of-peace,"melchi[sz]edec?k?.{0,300}(shem|father)",51,15,buck_theological_dictionary:1 clarke_nt_v2_1826:8 henry_exposition_v1:2 henry_exposition_v5:1 hopkins_system_v1:1 kjv_bible:1 watts_psalms_hymns:1
+2026-12-28,mary-mother-son-of-god,mother of (the son of god|our lord|god|christ),51,36,buck_theological_dictionary:4 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:5 dow_quintessence:1 henry_exposition_v5:11 priestley_corruptions_v1:10 priestley_corruptions_v2:1 shakers_testimony:2
+2026-12-28,mary-mother-son-of-god,son of the eternal father|eternal son of the (eternal )?father,51,1,henry_exposition_v5:1
+2026-12-28,angels-subject-to-christ,ministry of (the )?(holy )?angels,51,24,boston_fourfold_state:1 buck_theological_dictionary:1 clarke_bible_1817_v1:2 clarke_bible_v3_1825:2 clarke_nt_v1_1818:2 clarke_nt_v2_1826:3 henry_exposition_v1:7 henry_exposition_v5:2 shakers_testimony:1 watts_psalms_hymns:3
+2026-12-28,angels-subject-to-christ,"angels[^.]{0,60}(subject to|under the command of|at the command of|obey) (christ|him|the lord jesus|our lord)",51,2,clarke_nt_v2_1826:1 edwards_history_redemption:1
+2026-12-28,nephite-beatitudes,"(hunger|thirst)\w* (and thirst\w* )?after righteousness.{0,300}(holy (ghost|spirit)|spirit of god)",51,0,
+2026-12-28,nephite-beatitudes,"poor in spirit.{0,300}(come (to|unto) (christ|him|me|jesus))",51,0,
+2026-12-28,nephite-beatitudes,"(hunger|thirst)\w*[^.]{0,40}righteousness[^.]{0,200}(filled|satisfied)",51,9,ballou_atonement:1 clarke_bible_1817_v1:1 edwards_religious_affections:1 henry_exposition_v5:1 kjv_bible:1 wesley_sermons_hudson1810:2 wesley_sermons_ny1810_v2:2
+2026-12-28,nephite-beatitudes,"filled with the (holy ghost|holy spirit|spirit)[^.]{0,200}(hunger|thirst)",51,0,
+2026-12-28,nephite-beatitudes,"they shall be filled[^.]{0,40}(with|they shall)[^.]{0,200}",51,4,boston_fourfold_state:1 fletcher_checks_v1:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,nephite-beatitudes,shall be (filled|satisfied) with (the )?(holy |his )?spirit,51,1,clarke_nt_v1_1818:1
+2026-12-28,nephite-beatitudes,"(hunger|thirst)[^.]{0,30}(and thirst|after righteousness).{0,600}spirit",51,24,ballou_atonement:1 clarke_nt_v1_1818:3 doddridge_rise_progress:1 dow_quintessence:1 edwards_religious_affections:1 henry_exposition_v5:3 hopkins_system_v2:1 swedenborg_heaven_hell:1 swedenborg_true_christian_religion:3 wesley_sermons_hudson1810:4 wesley_sermons_ny1810_v2:4 westminster_presby_constitution:1
+2026-12-28,nephite-beatitudes,"poor in spirit.{0,500}(come to (christ|him|jesus)|coming to (christ|him))",51,0,
+2026-12-28,eternal-life-covenanted,"covenant\w*[^.]{0,80}(eternal|everlasting) life",51,18,apocrypha:1 ballou_atonement:1 boston_fourfold_state:4 buck_theological_dictionary:1 clarke_bible_1817_v1:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 henry_exposition_v5:1 hopkins_system_v2:2 shakers_testimony:5
+2026-12-28,eternal-life-covenanted,"(promis\w*|assur\w*|seal\w*) (him|thee|me|them)[^.]{0,40}(eternal|everlasting) life",51,3,boston_fourfold_state:1 edwards_religious_affections:1 henry_exposition_v5:1
+2026-12-28,baptism-by-burial,baptiz\w* himself|se-?baptist|himself (first )?baptiz,51,10,book_common_prayer:1 buck_theological_dictionary:1 clarke_bible_1817_v1:1 clarke_nt_v1_1818:2 henry_exposition_v1:1 henry_exposition_v5:2 kjv_bible:1 swedenborg_true_christian_religion:1
+2026-12-28,baptism-by-burial,"immersion,? or dipping",51,3,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:1 philadelphia_baptist_confession:1
+2026-12-28,baptism-by-burial,(buried|burial|bury\w*) (in|under|beneath) (the )?water,51,4,clarke_nt_v2_1826:1 elias_smith_life:2 henry_exposition_v1:1
+2026-12-28,baptism-by-burial,(immers|plung|dipp)\w* himself,51,5,clarke_nt_v1_1818:1 dwight_theology_v1:1 kjv_bible:1 swedenborg_true_christian_religion:2
+2026-12-28,baptism-by-burial,both (of them )?(went|were) (down )?(into|under) the water,51,0,
+2026-12-28,become-as-christ,"perfect,? even as I\b",51,0,
+2026-12-28,become-as-christ,be (ye )?(even )?as I am,51,2,hopkins_system_v1:1 kjv_bible:1
+2026-12-28,become-as-christ,"perfect,? (even )?as (Christ|he|our Lord|our Saviour) (is|was)",51,1,hopkins_system_v1:1
+2026-12-28,become-as-christ,"(like|as) (unto )?Christ,? (as|even as) (he|Christ) (is|was) like",51,0,
+2026-12-28,become-as-christ,"be (made )?like (unto )?(Christ|him)[^.]{0,80}(fulness|perfect)",51,0,
+2026-12-28,become-as-christ,"conform\w* to (the image of )?(Christ|the Son)[^.]{0,120}",51,16,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:2 henry_exposition_v5:6 hopkins_system_v2:4 methodist_discipline:1
+2026-12-28,become-as-christ,"fulness of joy[^.]{0,100}(Christ|Son|Father)",51,0,
+2026-12-28,become-as-christ,"(perfect|holy|pure),? (even )?as (Christ|his Master|our Master|the Son)",51,1,buck_theological_dictionary:1
+2026-12-28,become-as-christ,"as (he|Christ) is,? so (are|shall) we",51,6,book_common_prayer:1 elias_smith_sermons:1 kjv_bible:1 methodist_discipline:2 shakers_testimony:1
+2026-12-28,doctrine-of-christ,"faith,? repentance,? (and )?baptism",51,0,
+2026-12-28,doctrine-of-christ,"repentance,? faith,? (and )?baptism",51,0,
+2026-12-28,doctrine-of-christ,"principles of the doctrine of Christ[^.]{0,200}",51,7,buck_theological_dictionary:1 clarke_nt_v2_1826:1 elias_smith_life:1 fletcher_checks_v1:1 henry_exposition_v5:1 kjv_bible:1 shakers_testimony:1
+2026-12-28,doctrine-of-christ,"laying on of hands[^.]{0,150}(gift|Holy Ghost|Holy Spirit)",51,3,clarke_nt_v2_1826:1 shakers_testimony:2
+2026-12-28,doctrine-of-christ,"neither add\w* (to|thereto)[^.]{0,80}(nor|or) (diminish|take)[^.]{0,80}(doctrine|gospel)",51,0,
+2026-12-28,doctrine-of-christ,"endure\w* (un)?to the end[^.]{0,150}(baptism|baptized|repent)",51,0,
+2026-12-28,doctrine-of-christ,"(believe|faith)[^.]{0,30}repent[^.]{0,40}baptiz[^.]{0,120}(Holy Ghost|Holy Spirit)",51,0,
+2026-12-28,doctrine-of-christ,"repent[^.]{0,60}baptiz[^.]{0,120}(gift of the Holy Ghost|receive the Holy (Ghost|Spirit))",51,6,book_common_prayer:1 campbell_christian_baptist_cbv1:1 clarke_nt_v1_1818:1 hopkins_system_v2:1 kjv_bible:1 westminster_presby_constitution:1
+2026-12-28,act-or-be-acted-upon,acted upon,51,39,baxter_saints_rest:1 buck_theological_dictionary:1 butler_analogy:1 campbell_christian_baptist_cbv1:5 clarke_bible_1817_v1:3 clarke_bible_v3_1825:1 clarke_nt_v1_1818:2 clarke_nt_v2_1826:2 edwards_freedom_will:10 henry_exposition_v5:1 paley_evidences:1 paley_natural_theology:1 priestley_corruptions_v2:1 swedenborg_heaven_hell:3 swedenborg_true_christian_religion:6
+2026-12-28,act-or-be-acted-upon,to act and (to )?be acted,51,1,edwards_freedom_will:1
+2026-12-28,act-or-be-acted-upon,"redemption[^.]{0,200}(equilibrium|freedom)",51,3,clarke_nt_v1_1818:1 edwards_freedom_will:2
+2026-12-28,act-or-be-acted-upon,"things active[^.]{0,80}things passive",51,1,swedenborg_true_christian_religion:1
+2026-12-28,act-or-be-acted-upon,"(free|freedom|liberty)[^.]{0,60}to act for (him|them)sel",51,0,
+2026-12-28,act-or-be-acted-upon,"subjugat\w*[^.]{0,200}(hells?|equilibrium)",51,1,swedenborg_true_christian_religion:1
+2026-12-28,act-or-be-acted-upon,"Christ[^.]{0,80}(restored|recovered|purchased)[^.]{0,40}(liberty|free\w*) (of|to) (will|act|choose)",51,0,
+2026-12-28,act-or-be-acted-upon,"(free.will|freedom|liberty)[^.]{0,120}(restored|redeemed|purchased)[^.]{0,120}(Christ|Redeemer|redemption|Saviour)",51,1,westminster_presby_constitution:1
+2026-12-28,act-or-be-acted-upon,"(free.agen\w*|free.will)[^.]{0,150}(second Adam|through Christ|by Christ|grace of Christ|free gift|redemption)",51,0,
+2026-12-28,act-or-be-acted-upon,"(restor|redeem|recover)\w*[^.]{0,80}(free.will|free.agen\w*|power of choosing|liberty of will)",51,2,edwards_freedom_will:1 fletcher_checks_v1:1
+2026-12-28,keeper-of-the-gate,keeper of the (gate|door),51,4,bunyan_pilgrims_progress:3 kjv_bible:1
+2026-12-28,keeper-of-the-gate,"\bporter\b[^.]{0,200}(Christ|himself|the Lord)",51,8,bunyan_pilgrims_progress:5 henry_exposition_v5:1 kjv_bible:1 swedenborg_true_christian_religion:1
+2026-12-28,keeper-of-the-gate,cannot be deceived,51,6,campbell_christian_baptist_cbv1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 henry_exposition_v1:1 paine_age_reason_part1:1
+2026-12-28,keeper-of-the-gate,"Good-?will[^.]{0,200}(Christ|the Lord|Saviour)",51,11,book_common_prayer:2 boston_fourfold_state:1 bunyan_pilgrims_progress:1 henry_exposition_v5:4 swedenborg_true_christian_religion:2 watts_psalms_hymns:1
+2026-12-28,keeper-of-the-gate,"(door|gate)[^.]{0,60}(and|as well as) (the )?(porter|keeper)",51,3,bunyan_pilgrims_progress:1 clarke_nt_v1_1818:1 kjv_bible:1
+2026-12-28,keeper-of-the-gate,"(keeps?|keepeth) the (keys?|door|gate)[^.]{0,100}(himself|Christ|in his own hand)",51,0,
+2026-12-28,keeper-of-the-gate,"(no|not by a?|without) (deputy|deputies|substitute|servants?)[^.]{0,120}(admit|door|gate|entrance|heaven)",51,0,
+2026-12-28,keeper-of-the-gate,"(admit|let)\w* (in|into)[^.]{0,60}(himself|in person|with his own hand)",51,3,clarke_nt_v2_1826:2 henry_exposition_v5:1
+2026-12-28,keeper-of-the-gate,"(judge|judgment)[^.]{0,80}(in his own person|in person|not by (a )?deputy|by himself)",51,3,burnet_state_dead_1738:1 clarke_nt_v1_1818:2
+2026-12-28,keeper-of-the-gate,"none (can|could|shall) (enter|come in|be admitted)[^.]{0,60}(but by|except by|without) (him|Christ)[^.]{0,100}",51,0,
+2026-12-28,redeemed-from-fall-in-mortality,"(state|condition)[^.]{0,40}Adam[^.]{0,30}before (he|the) fall[^.]{0,150}(this life|restored|attain)",51,0,
+2026-12-28,redeemed-from-fall-in-mortality,"(restored|brought back)[^.]{0,30}(into|to) (the|his) (immediate )?presence of God[^.]{0,100}",51,0,
+2026-12-28,redeemed-from-fall-in-mortality,"(see|saw|seen|behold) (God|the Lord|Christ) face to face[^.]{0,150}(this life|in the flesh|faith|knowledge)",51,0,
+2026-12-28,redeemed-from-fall-in-mortality,"(restored|raised|redeemed)[^.]{0,60}(from|out of) the (fall|lapse)[^.]{0,120}(this life|present life|in the body|before death)",51,0,
+2026-12-28,redeemed-from-fall-in-mortality,"paradis\w*[^.]{0,80}(regain|restored|recovered)[^.]{0,80}(this life|here|in the body)",51,0,
+2026-12-28,redeemed-from-fall-in-mortality,"(face to face|presence of God|see God)[^.]{0,100}(Moses|Enoch|Abraham|Jacob)[^.]{0,100}(faith|knowledge)",51,0,
+2026-12-28,redeemed-from-fall-in-mortality,"Moses[^.]{0,80}face to face[^.]{0,200}",51,13,buck_theological_dictionary:1 clarke_bible_1817_v1:3 clarke_nt_v2_1826:1 edwards_history_redemption:1 edwards_religious_affections:1 henry_exposition_v1:2 kjv_bible:2 paine_age_reason_part2:1 swedenborg_true_christian_religion:1
+2026-12-28,redeemed-from-fall-in-mortality,"state of (innocence|innocency|paradise)[^.]{0,100}(restored|regained|attain\w*)",51,0,
+2026-12-28,redeemed-from-fall-in-mortality,redeemed from the fall,51,0,
+2026-12-28,redeemed-from-fall-in-mortality,"(knowledge|faith)[^.]{0,60}(so|such) (great|strong|perfect)[^.]{0,80}(see|saw|behold)",51,0,
+2026-12-28,redeemed-from-fall-in-mortality,"faith[^.]{0,100}(within|through|behind) the (veil|vail)[^.]{0,150}",51,3,doddridge_rise_progress:2 watts_psalms_hymns:1
+2026-12-28,redeemed-from-fall-in-mortality,"(beatific|immediate) vision[^.]{0,120}(this life|in the body|on earth)",51,0,
+2026-12-28,redeemed-from-fall-in-mortality,"(restor|renew)\w*[^.]{0,40}(the )?image of God[^.]{0,120}(this life|in this world|before death|here)",51,2,wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,christs-seed,"see his seed[^.]{0,250}",51,10,clarke_bible_v3_1825:2 edwards_history_redemption:1 edwards_jr_atonement:1 henry_exposition_v1:1 hopkins_system_v1:1 hopkins_system_v2:1 kjv_bible:1 paley_evidences:1 westminster_presby_constitution:1
+2026-12-28,christs-seed,"declare his generation[^.]{0,250}",51,9,clarke_bible_v3_1825:1 clarke_nt_v1_1818:4 edwards_religious_affections:1 kjv_bible:2 paley_evidences:1
+2026-12-28,christs-seed,"(prophets|patriarchs|old testament saints|believers before)[^.]{0,80}(his|Christ.s) (seed|spiritual (seed|children|offspring))",51,1,clarke_nt_v2_1826:1
+2026-12-28,christs-seed,"(his|Christ.s) (seed|spiritual (seed|offspring|children))[^.]{0,120}(prophets|patriarchs|from the beginning|before his coming|looked for)",51,1,clarke_nt_v2_1826:1
+2026-12-28,christs-seed,"(saints|believers|church) (under|before|of) the (old testament|law)[^.]{0,120}(saved|redeemed)[^.]{0,80}(Christ|Messiah)[^.]{0,40}(to come|come)",51,0,
+2026-12-28,christs-seed,(faith|believ\w*) in (a|the) (Messiah|Saviour|Redeemer|Christ) (who was )?(yet )?to come,51,2,shakers_testimony:2
+2026-12-28,christs-seed,"faith in the promised Messiah[^.]{0,150}",51,3,clarke_bible_1817_v1:1 westminster_presby_constitution:2
+2026-12-28,plan-taught-before-commandments,"Michael[^.]{0,200}(Adam|reveal|redemption|future)",51,3,clarke_nt_v1_1818:1 edwards_history_redemption:1 milton_paradise_lost:1
+2026-12-28,plan-taught-before-commandments,"(revealed|made known|preached)[^.]{0,40}(to|unto) (Adam|our first parents)[^.]{0,80}(after|immediately|soon)[^.]{0,30}(the |his )?fall",51,0,
+2026-12-28,plan-taught-before-commandments,"(book xii\. |explains?)[^.]{0,200}(seed of the woman|messiah|incarnation)",51,10,burnet_state_dead_1738:1 butler_analogy:1 clarke_bible_v3_1825:2 clarke_nt_v1_1818:2 clarke_nt_v2_1826:2 henry_exposition_v1:1 henry_exposition_v5:1
+2026-12-28,plan-taught-before-commandments,"(immediately|soon|presently|first) after the fall[^.]{0,200}(gospel|redemption|covenant of grace|revealed|reveal)",51,2,edwards_history_redemption:2
+2026-12-28,plan-taught-before-commandments,"angel michael continues[^.]{0,400}",51,1,milton_paradise_lost:1
+2026-12-28,plan-taught-before-commandments,"(accountable|accountableness|responsib\w*)[^.]{0,80}(in proportion to|according to)[^.]{0,30}(knowledge|light)",51,0,
+2026-12-28,rebaptism-new-church,"(re-?baptiz\w*|baptized again|baptised again|baptize them again)[^.]{0,200}",51,14,baxter_saints_rest:1 book_common_prayer:1 buck_theological_dictionary:2 clarke_nt_v1_1818:4 hopkins_system_v2:1 priestley_corruptions_v2:2 shakers_testimony:3
+2026-12-28,tongue-of-angels,"tongues? of angels[^.]{0,250}",51,2,clarke_nt_v2_1826:1 milton_paradise_lost:1
+2026-12-28,tongue-of-angels,(language|speech|tongue) of (the )?angels,51,15,clarke_nt_v2_1826:1 milton_paradise_lost:1 swedenborg_heaven_hell:13
+2026-12-28,tongue-of-angels,"angels[^.]{0,80}(inspired|moved|speak)[^.]{0,40}(by|from) the (Holy Ghost|Holy Spirit|Spirit of God)",51,0,
+2026-12-28,tongue-of-angels,"(Holy Ghost|Holy Spirit)[^.]{0,120}(speak|utter)[^.]{0,40}(as|like) (the )?angels",51,0,
+2026-12-28,tongue-of-angels,angelic (language|tongue|speech),51,8,clarke_nt_v2_1826:1 swedenborg_heaven_hell:7
+2026-12-28,tongue-of-angels,"angels[^.]{0,60}(speak|spake|discourse)[^.]{0,80}from the (Lord|Divine)",51,0,
+2026-12-28,tongue-of-angels,"speech of (the )?angels with man[^.]{0,600}",51,3,swedenborg_heaven_hell:3
+2026-12-28,tongue-of-angels,"(Holy Spirit|Holy Ghost)[^.]{0,150}angels?[^.]{0,150}(speak|spake|spoke|speech)",51,1,kjv_bible:1
+2026-12-28,tongue-of-angels,"angels?[^.]{0,100}(speak|spake|spoke|speech)[^.]{0,150}(Holy Spirit|Holy Ghost)",51,1,henry_exposition_v1:1
+2026-12-28,witness-after-trial,"trial of (your|their|our|his) faith[^.]{0,200}",51,12,buck_theological_dictionary:1 clarke_nt_v2_1826:2 edwards_religious_affections:4 henry_exposition_v1:2 henry_exposition_v5:1 kjv_bible:1 shakers_testimony:1
+2026-12-28,witness-after-trial,"miracles?[^.]{0,80}(not|never) (produce|create|beget|work)\w*[^.]{0,40}faith",51,0,
+2026-12-28,witness-after-trial,"(no|not) (miracle|mighty work)s?[^.]{0,80}because of (their )?unbelief",51,1,clarke_nt_v1_1818:1
+2026-12-28,witness-after-trial,"(faith|believ\w*)[^.]{0,60}(necessary|required|requisite|prerequisite|condition)[^.]{0,60}(miracle|cure|healing)",51,0,
+2026-12-28,witness-after-trial,"unbelief[^.]{0,80}(hinder|obstruct|bar|stop)\w*[^.]{0,80}(miracle|mighty work|favours|cure)",51,1,henry_exposition_v5:1
+2026-12-28,witness-after-trial,"(faith|believe)[^.]{0,40}(first|before)[^.]{0,60}(then|afterwards?)[^.]{0,60}(see|sight|evidence|witness|assurance|miracle)",51,1,dow_quintessence:1
+2026-12-28,zion-society-without-contention,"(no|without) (more )?(contention|divisions?|sects|parties|denominations)[^.]{0,150}(millennium|thousand years|love)",51,0,
+2026-12-28,zion-society-without-contention,"(millennium|thousand years)[^.]{0,200}(one heart|no (more )?(contention|division|sects|parties|denominations))",51,2,elias_smith_sermons:1 hopkins_system_v2:1
+2026-12-28,zion-society-without-contention,"(happ(y|iest|iness))[^.]{0,120}(millennium|thousand years)[^.]{0,200}",51,20,clarke_bible_v3_1825:1 clarke_nt_v2_1826:1 hopkins_system_v2:17 shakers_testimony:1
+2026-12-28,zion-society-without-contention,"(denominations|sects|parties|names)[^.]{0,120}(cease|done away|abolished|no more|vanish)[^.]{0,120}",51,11,ballou_atonement:1 buck_theological_dictionary:1 campbell_christian_baptist_cbv1:1 clarke_bible_v3_1825:1 elias_smith_sermons:1 ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1 kjv_bible:2 paley_natural_theology:1 winchester_universal_restoration:1
+2026-12-28,zion-society-without-contention,"(different|various) (sects|denominations)[^.]{0,200}",51,41,ballou_atonement:1 buck_theological_dictionary:7 campbell_christian_baptist_cbv1:6 clarke_nt_v1_1818:6 clarke_nt_v2_1826:5 doddridge_rise_progress:1 dow_quintessence:3 edwards_history_redemption:1 elias_smith_life:2 fletcher_checks_v1:1 henry_exposition_v1:1 hopkins_system_v2:4 shakers_testimony:3
+2026-12-28,zion-society-without-contention,"(perfect|great|universal) (peace|union|love|harmony)[^.]{0,100}(all|one another|mankind)[^.]{0,150}(millennium|that day|that time)",51,1,hopkins_system_v2:1
+2026-12-28,charity-bestowed-by-prayer,"pray\w*[^.]{0,60}(for|that)[^.]{0,40}(filled with|fill\w* (us|me|them|you) with|give (us|me|them|you)) (the |thy |his )?(perfect |pure )?(love|charity)",51,0,
+2026-12-28,charity-bestowed-by-prayer,"(love|charity)[^.]{0,60}(gift|bestowed|given)[^.]{0,60}(prayer|pray)",51,0,
+2026-12-28,charity-bestowed-by-prayer,"(pray|cry|wrestle)\w*[^.]{0,80}(pure|perfect) love",51,0,
+2026-12-28,charity-bestowed-by-prayer,"(pure|perfect) love[^.]{0,100}(pray|prayer|ask)",51,0,
+2026-12-28,charity-bestowed-by-prayer,"pour\w* (out )?(thy|his|the) (love|charity)[^.]{0,40}(into|in) (our|my|their) hearts",51,0,
+2026-12-28,charity-bestowed-by-prayer,"gift of charity[^.]{0,200}",51,1,clarke_nt_v1_1818:1
+2026-12-28,charity-bestowed-by-prayer,"(grant|give) (us|me)[^.]{0,40}(increase of )?(faith, hope, and charity|love)",51,18,baxter_saints_rest:1 book_common_prayer:1 bunyan_pilgrims_progress:1 clarke_bible_v3_1825:1 clarke_nt_v2_1826:1 edwards_religious_affections:1 henry_exposition_v5:2 watts_psalms_hymns:5 wesley_sermons_hudson1810:3 wesley_sermons_ny1810_v2:2
+2026-12-28,charity-bestowed-by-prayer,"pour into our hearts[^.]{0,200}",51,1,book_common_prayer:1
+2026-12-28,charity-bestowed-by-prayer,"excellent gift of[^.]{0,200}",51,4,book_common_prayer:1 clarke_nt_v2_1826:1 methodist_discipline:1 wesley_sermons_hudson1810:1
+2026-12-28,perfected-in-christ,"(love|loving) God with all (their|our|his|thy|the) (heart|soul|might)[^.]{0,150}(perfect|perfection|sanctif)",51,1,hopkins_system_v1:1
+2026-12-28,perfected-in-christ,"(perfect|perfection|sanctif\w*)[^.]{0,150}(love|loving) God with all (their|our|his|thy|the) (heart|soul|might)",51,1,fletcher_checks_v1:1
+2026-12-28,perfected-in-christ,"(Christian perfection|perfect love)[^.]{0,120}(blood|grace|faith)[^.]{0,150}",51,3,fletcher_checks_v1:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,perfected-in-christ,"(loving|love) God with all (our|the|their) heart[^.]{0,200}",51,25,buck_theological_dictionary:1 clarke_nt_v1_1818:3 clarke_nt_v2_1826:2 fletcher_checks_v1:1 henry_exposition_v1:3 henry_exposition_v5:4 hopkins_system_v1:5 hopkins_system_v2:2 methodist_discipline:4
+2026-12-28,prayer-to-present-christ,"(pray\w*|prayer|invocation|address\w*) (to|unto) (Jesus|Christ)[^.]{0,200}(present|saw|visible|sight)",51,0,
+2026-12-28,prayer-to-present-christ,"(present|saw|visible|sight)[^.]{0,150}(pray\w*|prayer|address\w*) (to|unto) (Jesus|Christ)",51,0,
+2026-12-28,prayer-to-present-christ,"Stephen[^.]{0,200}(pray\w*|invok\w*|address\w*|call\w*)[^.]{0,200}",51,28,book_common_prayer:2 buck_theological_dictionary:1 campbell_christian_baptist_cbv1:2 clarke_nt_v1_1818:9 clarke_nt_v2_1826:3 dwight_theology_v1:1 hopkins_system_v1:3 hopkins_system_v2:1 kjv_bible:1 methodist_discipline:1 priestley_corruptions_v1:2 shakers_testimony:1 watts_world_to_come:1
+2026-12-28,prayer-to-present-christ,"pray\w* to (Christ|Jesus|the Son)[^.]{0,200}",51,9,buck_theological_dictionary:1 bunyan_pilgrims_progress:1 dwight_theology_v1:1 henry_exposition_v5:1 hopkins_system_v1:4 priestley_corruptions_v1:1
+2026-12-28,afflictions-consecrated,"sanctif\w*[^.]{0,30}(afflictions?|trials|sickness|correction)[^.]{0,150}",51,7,book_common_prayer:2 buck_theological_dictionary:2 henry_exposition_v1:1 henry_exposition_v5:2
+2026-12-28,afflictions-consecrated,"(afflictions?|trials)[^.]{0,40}(sanctified|consecrated)[^.]{0,150}",51,3,buck_theological_dictionary:1 henry_exposition_v5:1 watts_psalms_hymns:1
+2026-12-28,afflictions-consecrated,"(bless|sanctify|accept|prosper)\w* (our|my|their|all our) (performances?|duties|endeavours|undertakings|labours)[^.]{0,150}",51,4,baxter_saints_rest:1 dow_quintessence:2 philadelphia_baptist_confession:1
+2026-12-28,afflictions-consecrated,"pray\w*[^.]{0,80}before (we|you|thou|he) (begin|undertake|enter upon|set about)[^.]{0,150}",51,0,
+2026-12-28,afflictions-consecrated,"Prevent us, O Lord, in all our doings[^.]{0,300}",51,3,methodist_discipline:3
+2026-12-28,fall-necessary,"(had not (sinned|fallen)|not fallen|without the fall|if Adam had stood|state of innocen\w*)[^.]{0,150}(children|posterity|offspring|propagat\w*|multipl\w*|progeny)",51,2,dwight_theology_v1:1 watts_world_to_come:1
+2026-12-28,fall-necessary,"(children|posterity|offspring|propagat\w*|progeny)[^.]{0,150}(had not (sinned|fallen)|not fallen|without the fall|if Adam had stood|state of innocen\w*)",51,1,clarke_nt_v2_1826:1
+2026-12-28,fall-necessary,"(knew|know\w*) (Eve|his wife)[^.]{0,200}(paradise|garden|fall|innocen\w*)",51,1,henry_exposition_v1:1
+2026-12-28,fall-necessary,"(paradise|garden of Eden)[^.]{0,150}(no|never|not) (children|child|offspring|conceiv\w*|born)",51,0,
+2026-12-28,fall-necessary,"(Cain|first child|first-born)[^.]{0,120}(after the fall|out of paradise|expul\w*|driven out)",51,0,
+2026-12-28,fall-necessary,"Adam knew Eve[^.]{0,300}",51,4,clarke_bible_1817_v1:1 kjv_bible:1 shakers_testimony:2
+2026-12-28,fall-necessary,"(conceiv\w*|begot\w*|bare)[^.]{0,80}(before|in) (the|their) (fall|state of innocency|paradise)",51,0,
+2026-12-28,opposition-in-all-things,"two and two,? one against another",51,0,
+2026-12-28,opposition-in-all-things,good is set against evil,51,1,apocrypha:1
+2026-12-28,opposition-in-all-things,(there|then) (would|could) be no God,51,3,dwight_theology_v1:1 hopkins_system_v1:1 hopkins_system_v2:1
+2026-12-28,opposition-in-all-things,"(no|without) (evil|sin|vice|contrar\w*|opposition)[^.]{0,120}(no|neither) (God|Creator|Deity)",51,0,
+2026-12-28,opposition-in-all-things,"(no|without) (evil|vice|opposition|contraries)[^.]{0,150}(creation|world|universe)[^.]{0,40}(vain|purpose|end|design)",51,0,
+2026-12-28,opposition-in-all-things,"(contraries|opposites?)[^.]{0,150}(necessary|must be|essential)[^.]{0,100}",51,11,buck_theological_dictionary:1 clarke_bible_1817_v1:1 clarke_nt_v2_1826:2 dow_quintessence:1 dwight_theology_v1:1 edwards_freedom_will:1 hopkins_system_v1:1 hopkins_system_v2:3
+2026-12-28,opposition-in-all-things,"(sin|moral evil)[^.]{0,80}(necessary|requisite)[^.]{0,80}(greatest good|best system|end of creation|glory of God)",51,2,hopkins_system_v1:2
+2026-12-28,olive-tree-allegory,"(graff|graft)\w*[^.]{0,150}(prun\w*|dung\w*|digg\w*|nourish\w*)",51,3,book_common_prayer:2 burnet_state_dead_1738:1
+2026-12-28,olive-tree-allegory,"(prun\w*|dung\w*|digg\w*)[^.]{0,150}(graff|graft)\w*",51,0,
+2026-12-28,olive-tree-allegory,"olive[^.]{0,150}(servants?|labour\w*|husbandm[ae]n)",51,3,clarke_nt_v1_1818:1 kjv_bible:2
+2026-12-28,olive-tree-allegory,"(natural branches)[^.]{0,200}(last days|latter days|restor\w*|graff\w* in again)",51,0,
+2026-12-28,olive-tree-allegory,"(Jews|Israel)[^.]{0,100}(graffed|grafted|engrafted)[^.]{0,40}(in )?again",51,0,
+2026-12-28,olive-tree-allegory,"wild olive[^.]{0,200}",51,22,boston_fourfold_state:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:9 clarke_nt_v2_1826:9 kjv_bible:1 watts_psalms_hymns:1
+2026-12-28,sealed-book-to-unlearned,"(book|vision)[^.]{0,80}sealed[^.]{0,200}(unlearned|not learned)",51,1,kjv_bible:1
+2026-12-28,sealed-book-to-unlearned,"out of the dust[^.]{0,200}(book|record|writ\w*)",51,0,
+2026-12-28,sealed-book-to-unlearned,"(book|record|writ\w*)[^.]{0,200}out of the dust",51,1,clarke_nt_v2_1826:1
+2026-12-28,sealed-book-to-unlearned,"(dead|slumber\w*|sleep)[^.]{0,100}(book|record)[^.]{0,80}(speak|whisper)",51,0,
+2026-12-28,gospel-gentiles-first,"(gospel|christian\w*)[^.]{0,150}(natives|Indians|aborigines)[^.]{0,150}(Israel|tribes|outcasts)",51,1,ethan_smith_view_hebrews_1823:1
+2026-12-28,gospel-gentiles-first,"(Gentiles?|this nation|our nation|America)[^.]{0,150}(bring|carry|send|convey)\w*[^.]{0,80}(gospel|knowledge)[^.]{0,120}(Israel|tribes|outcasts|Indians|natives)",51,0,
+2026-12-28,gospel-gentiles-first,"shadowing with wings[^.]{0,300}",51,23,clarke_bible_v3_1825:1 ethan_smith_view_hebrews_1823:8 ethan_smith_view_hebrews_1825:13 kjv_bible:1
+2026-12-28,gospel-gentiles-first,"(missionar\w*|gospel|christian\w*|instruct\w*)[^.]{0,150}(natives|Indians|aborigines|this people)[^.]{0,150}",51,36,boudinot_star_west:5 buck_theological_dictionary:4 campbell_christian_baptist_cbv1:2 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:2 dow_quintessence:1 ethan_smith_view_hebrews_1823:3 ethan_smith_view_hebrews_1825:13 kjv_bible:1 shakers_testimony:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,gospel-gentiles-first,"descended from the ten tribes of Israel,? our nation[^.]{0,300}",51,0,
+2026-12-28,gospel-gentiles-first,"instruct, and save my ancient people[^.]{0,200}",51,2,ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1
+2026-12-28,gentiles-unrepentant-judged,"remnant of Jacob[^.]{0,250}",51,11,clarke_bible_v3_1825:4 elias_smith_sermons:2 ethan_smith_view_hebrews_1825:1 hopkins_system_v2:1 kjv_bible:3
+2026-12-28,gentiles-unrepentant-judged,"as a (young )?lion among[^.]{0,250}",51,4,clarke_bible_v3_1825:1 elias_smith_sermons:1 hopkins_system_v2:1 kjv_bible:1
+2026-12-28,gentiles-unrepentant-judged,"(Indians|natives|aborigines|tribes)[^.]{0,200}(vengeance|judgment|scourge|destroy)\w*[^.]{0,100}(Gentiles|Christians|whites|Americans|nations)",51,0,
+2026-12-28,gentiles-unrepentant-judged,"(Gentiles)[^.]{0,150}(reject|despise)\w*[^.]{0,80}gospel[^.]{0,150}(taken|removed|judgment|cut off)",51,0,
+2026-12-28,records-to-remnant,"(Pittsfield|Merrick)[^.]{0,300}",51,33,clarke_bible_v3_1825:2 dow_quintessence:5 ethan_smith_view_hebrews_1825:26
+2026-12-28,records-to-remnant,"(dug|digging|plough\w*|found)[^.]{0,100}(Hebrew|parchment|leather)[^.]{0,200}",51,40,apocrypha:1 boudinot_star_west:1 buck_theological_dictionary:5 burnet_state_dead_1738:1 clarke_bible_1817_v1:8 clarke_bible_v3_1825:6 clarke_nt_v1_1818:1 clarke_nt_v2_1826:3 ethan_smith_view_hebrews_1823:3 ethan_smith_view_hebrews_1825:8 henry_exposition_v1:1 kjv_bible:1 paley_evidences:1
+2026-12-28,records-to-remnant,(will|shall) (have|receive|regain|recover)\w* (this|the|their) book again,51,2,ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1
+2026-12-28,records-to-remnant,"(hidden|hid|buried|deposited)[^.]{0,80}(book|record|plates|writings?)[^.]{0,150}(come forth|brought forth|discovered|restored)",51,0,
+2026-12-28,other-sheep-nephites,"other sheep[^.]{0,300}",51,20,book_common_prayer:1 clarke_nt_v1_1818:4 clarke_nt_v2_1826:2 henry_exposition_v5:7 hopkins_system_v2:1 kjv_bible:1 methodist_discipline:1 westminster_presby_constitution:3
+2026-12-28,other-sheep-nephites,"(not of this fold)[^.]{0,250}",51,12,book_common_prayer:1 clarke_nt_v1_1818:3 clarke_nt_v2_1826:1 henry_exposition_v5:2 hopkins_system_v2:1 kjv_bible:1 methodist_discipline:1 westminster_presby_constitution:2
+2026-12-28,other-sheep-nephites,"(ten tribes|dispersed|scattered (Israel|Jews|tribes))[^.]{0,150}(other sheep|one fold|one shepherd)",51,1,book_common_prayer:1
+2026-12-28,other-sheep-nephites,"(one fold|one shepherd)[^.]{0,150}(ten tribes|dispersed|Israel|tribes)",51,2,clarke_bible_v3_1825:1 edwards_history_redemption:1
+2026-12-28,christ-eternal-father,"(Human|humanity)[^.]{0,60}(called|is) the Son[^.]{0,200}",51,8,buck_theological_dictionary:2 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 henry_exposition_v5:1 swedenborg_heaven_hell:1 swedenborg_true_christian_religion:2
+2026-12-28,christ-eternal-father,"(conceived|conception)[^.]{0,80}(Jehovah|power of the Most High|Holy Ghost)[^.]{0,150}(soul|Father|Divine)",51,1,hopkins_system_v1:1
+2026-12-28,christ-eternal-father,"(soul)[^.]{0,60}from (the Father|Jehovah|God)[^.]{0,100}(body|flesh|humanity)[^.]{0,60}(mother|Mary|virgin)",51,0,
+2026-12-28,christ-eternal-father,"(will)[^.]{0,40}(swallowed up|absorbed|lost) in[^.]{0,40}(will of (the Father|God))",51,1,dow_quintessence:1
+2026-12-28,saved-by-grace,"after all (that )?(we|you|they|he|ye|a man) (can|could|have) (do|done)[^.]{0,200}",51,1,fletcher_checks_v1:1
+2026-12-28,saved-by-grace,"when (we|you|they|he) (have|has|had) done (all|our|their|his) (utmost|best|all)[^.]{0,200}",51,3,henry_exposition_v1:2 henry_exposition_v5:1
+2026-12-28,saved-by-grace,"(do|done) (all )?(what|all that) (we|they|you|he) can[^.]{0,120}(grace|mercy|God will)",51,2,boston_fourfold_state:1 henry_exposition_v5:1
+2026-12-28,saved-by-grace,"(our|their|his) (utmost|best) endeavours?[^.]{0,150}(grace|mercy|merit|saved)",51,0,
+2026-12-28,lost-tribes-led-away,"Jesus the Christ,? gath ?ered[^.]{0,300}",51,1,boudinot_star_west:1
+2026-12-28,lost-tribes-led-away,"(Christ|Messiah|Saviour|gospel)[^.]{0,120}(visit\w*|appear\w*|preach\w*)[^.]{0,80}(ten tribes|lost tribes|outcasts of Israel)",51,0,
+2026-12-28,lost-tribes-led-away,"(ten tribes|lost tribes)[^.]{0,150}(Christ|Messiah|Saviour|gospel)[^.]{0,80}(visit\w*|appear\w*|preach\w*|heard)",51,0,
+2026-12-28,lost-tribes-led-away,"(apostles?|Thomas|Bartholomew)[^.]{0,150}(ten tribes|America|Indians)",51,4,dow_quintessence:2 paine_age_reason_part1:1 paine_age_reason_part2:1
+2026-12-28,lehites-of-israel,"Manasse[hs][^.]{0,200}(America|Indians|natives|aborigines|western)",51,2,ethan_smith_view_hebrews_1823:1 ethan_smith_view_hebrews_1825:1
+2026-12-28,lehites-of-israel,"(America|Indians|natives|aborigines)[^.]{0,200}Manasse[hs]",51,0,
+2026-12-28,lehites-of-israel,"(Joseph|Ephraim)[^.]{0,120}(branch\w*|bough)[^.]{0,120}(over the wall|sea|America|distant)",51,3,clarke_bible_1817_v1:1 henry_exposition_v1:1 kjv_bible:1
+2026-12-28,lehites-of-israel,"(branches|bough)[^.]{0,40}(run|ran|running) over the wall[^.]{0,250}",51,4,clarke_bible_1817_v1:1 henry_exposition_v1:2 kjv_bible:1
+2026-12-28,christ-suffers-pains-of-all,"(know\w*|learn\w*)[^.]{0,40}(by|from) (his own )?experience[^.]{0,150}(succour|sympathi\w*|compassion|feel)",51,2,clarke_nt_v2_1826:1 edwards_religious_affections:1
+2026-12-28,christ-suffers-pains-of-all,"(succour|sympathi\w*)[^.]{0,150}(by|from) (his own )?experience",51,0,
+2026-12-28,christ-suffers-pains-of-all,"bare our sicknesses[^.]{0,250}",51,4,clarke_nt_v1_1818:1 henry_exposition_v5:2 kjv_bible:1
+2026-12-28,christ-suffers-pains-of-all,"(suffer\w*|bore|bear\w*)[^.]{0,40}(pains|sorrows|sufferings|miseries) of (all|every|the whole)[^.]{0,150}",51,1,henry_exposition_v5:1
+2026-12-28,all-return-to-presence,"(banish\w*|driven|expelled|cut off|separat\w*)[^.]{0,40}(from )?the presence of God[^.]{0,200}",51,4,clarke_bible_1817_v1:1 clarke_nt_v2_1826:1 dow_quintessence:1 watts_world_to_come:1
+2026-12-28,all-return-to-presence,"(fall|Adam)[^.]{0,120}(lost|forfeited)[^.]{0,40}(communion with God|presence of God|favour of God)[^.]{0,150}",51,2,henry_exposition_v1:1 westminster_presby_constitution:1
+2026-12-28,all-return-to-presence,"(all mankind|all men|whole human race)[^.]{0,120}(rais\w*|restor\w*)[^.]{0,100}(judg\w*|tribunal|bar of God)",51,1,apocrypha:1
+2026-12-28,all-return-to-presence,"(wicked|unbelievers|impenitent)[^.]{0,100}(benefit|share)[^.]{0,60}(resurrection)[^.]{0,100}(Christ|atonement|death)",51,0,
+2026-12-28,baptismal-words,"(authority|commission)[^.]{0,60}(given|committed|received)[^.]{0,60}(I|we) baptize",51,0,
+2026-12-28,baptismal-words,"I baptize (thee|you)[^.]{0,30}(by|in) the (authority|commission)",51,0,
+2026-12-28,baptismal-words,"(these|those|the) (very )?words[^.]{0,80}(baptiz\w*)[^.]{0,150}(valid|lawful\w*|sufficient\w*|essential)",51,0,
+2026-12-28,spirits-subject-to-devil,"(become|been|made) (like )?(devils|fiends|demons)[^.]{0,200}",51,22,clarke_bible_1817_v1:3 clarke_bible_v3_1825:3 clarke_nt_v2_1826:3 dwight_theology_v1:1 edwards_freedom_will:9 edwards_history_redemption:1 edwards_religious_affections:1 swedenborg_heaven_hell:1
+2026-12-28,spirits-subject-to-devil,"(without|but for|had it not been for) (a |the )?(Redeemer|Saviour|redemption|atonement|resurrection|Christ)[^.]{0,200}(devil|Satan|fallen angels|damned)",51,0,
+2026-12-28,spirits-subject-to-devil,"(same|like) (condition|state|condemnation|doom) (with|as|of) the (fallen angels|devils)[^.]{0,200}",51,0,
+2026-12-28,spirits-subject-to-devil,"if Christ be not raised[^.]{0,300}",51,3,buck_theological_dictionary:1 clarke_nt_v2_1826:1 kjv_bible:1
+2026-12-28,monogamy,"(polygamy|plurality of wives|many wives)[^.]{0,200}(permit\w*|allow\w*|dispens\w*|tolerat\w*|indulg\w*)",51,4,buck_theological_dictionary:2 clarke_bible_v3_1825:1 shakers_testimony:1
+2026-12-28,monogamy,"(permit\w*|allow\w*|dispens\w*|tolerat\w*|indulg\w*)[^.]{0,200}(polygamy|plurality of wives|many wives)",51,1,buck_theological_dictionary:1
+2026-12-28,monogamy,"(polygamy|plurality of wives|many wives)[^.]{0,200}(peopl\w*|replenish|increase|multipl\w*|seed|posterity)",51,4,buck_theological_dictionary:1 henry_exposition_v5:1 hopkins_system_v2:2
+2026-12-28,monogamy,"godly seed[^.]{0,250}",51,9,clarke_bible_v3_1825:2 henry_exposition_v1:1 henry_exposition_v5:2 hopkins_system_v2:2 kjv_bible:1 westminster_presby_constitution:1
+2026-12-28,three-witnesses-of-book,"(witnesses)[^.]{0,100}(book|roll|record|writing|plates)[^.]{0,150}",51,17,buck_theological_dictionary:1 bunyan_pilgrims_progress:1 clarke_bible_v3_1825:2 clarke_nt_v1_1818:2 ethan_smith_view_hebrews_1823:1 henry_exposition_v5:2 kjv_bible:2 paley_evidences:1 shakers_testimony:4 westminster_presby_constitution:1
+2026-12-28,three-witnesses-of-book,"(book|roll|record|writing|plates)[^.]{0,100}(three|faithful) witnesses",51,1,henry_exposition_v1:1
+2026-12-28,three-witnesses-of-book,"(shewn|shown|showed)[^.]{0,60}(by|through) (the )?(power|angel)[^.]{0,80}(witness|testify)",51,0,
+2026-12-28,three-witnesses-of-book,"faithful witnesses to record[^.]{0,300}",51,1,kjv_bible:1
+2026-12-28,baptismal-words,"(having|by) (the )?authority[^.]{0,80}(Jesus Christ|Christ)[^.]{0,80}baptiz",51,0,
+2026-12-28,baptism-fire-holy-ghost,"baptism of (the Holy Ghost|the Spirit|fire)[^.]{0,150}(remission|remit\w*|cleans\w*|purg\w*|wash\w*)[^.]{0,40}(sin|sins)",51,1,shakers_testimony:1
+2026-12-28,baptism-fire-holy-ghost,"(remission|cleans\w*|purg\w*)[^.]{0,60}(sins?)[^.]{0,100}baptism of (the Holy Ghost|fire|the Spirit)",51,1,clarke_nt_v1_1818:1
+2026-12-28,baptism-fire-holy-ghost,"baptiz\w* (you )?with (the Holy Ghost|fire)[^.]{0,200}(purif\w*|purg\w*|cleans\w*|consum\w*)",51,5,clarke_nt_v1_1818:1 henry_exposition_v5:2 kjv_bible:2
+2026-12-28,liahona-type,"(word|scripture|bible)s?[^.]{0,80}compass",51,23,baxter_saints_rest:1 boston_fourfold_state:1 boudinot_star_west:1 campbell_christian_baptist_cbv1:1 clarke_nt_v1_1818:2 clarke_nt_v2_1826:2 fletcher_checks_v1:1 henry_exposition_v1:2 henry_exposition_v5:1 kjv_bible:1 milton_paradise_lost:1 paine_age_reason_part1:1 swedenborg_true_christian_religion:2 watts_psalms_hymns:2 watts_world_to_come:2 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,liahona-type,"compass[^.]{0,80}(word of god|scripture|bible|heaven)",51,13,apocrypha:2 baxter_saints_rest:1 campbell_christian_baptist_cbv1:2 clarke_bible_v3_1825:2 clarke_nt_v1_1818:1 glanvill_lux_orientalis_1682:1 paine_age_reason_part1:1 swedenborg_heaven_hell:1 watts_world_to_come:2
+2026-12-28,liahona-type,"canaan[^.]{0,60}(type|figure|emblem)[^.]{0,40}heaven",51,6,edwards_history_redemption:1 henry_exposition_v1:3 henry_exposition_v5:1 watts_psalms_hymns:1
+2026-12-28,liahona-type,"pillar of (cloud|fire)[^.]{0,120}(type|figure|emblem)",51,0,
+2026-12-28,liahona-type,scripture for our compass,51,1,fletcher_checks_v1:1
+2026-12-28,liahona-type,"pillar of (cloud|fire)[^.]{0,200}(word of god|scripture|spirit of god|guide us|guides us)",51,0,
+2026-12-28,liahona-type,"(word|scripture)s?[^.]{0,60}(guide|director)[^.]{0,60}(heaven|canaan|promised land)",51,1,watts_psalms_hymns:1
+2026-12-28,liahona-type,"pillar of cloud[^.]{0,250}(christ|gospel|word)",51,2,henry_exposition_v1:2
+2026-12-28,liahona-type,"these things (happened|were)[^.]{0,40}(ensamples|examples|types)",51,16,book_common_prayer:2 clarke_bible_1817_v1:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:2 dow_quintessence:1 edwards_history_redemption:2 fletcher_checks_v1:2 henry_exposition_v1:1 henry_exposition_v5:1 kjv_bible:2 shakers_testimony:1
+2026-12-28,no-fall-no-change,"(had not|never) (sinned|fallen|transgressed)[^.]{0,150}(creation|creature|all things|whole world|earth)",51,0,
+2026-12-28,no-fall-no-change,"(creation|creatures?|all things|the earth)[^.]{0,120}(had not|never) (sinned|fallen|transgressed)",51,2,clarke_nt_v2_1826:1 dwight_theology_v1:1
+2026-12-28,no-fall-no-change,"continued? (for ever|forever)[^.]{0,80}(state|condition) in which",51,0,
+2026-12-28,no-fall-no-change,"remained? (for ever|forever)[^.]{0,80}(paradise|innocen|first state|primitive)",51,0,
+2026-12-28,no-fall-no-change,"made subject to vanity[^.]{0,200}",51,11,book_common_prayer:1 clarke_nt_v1_1818:2 clarke_nt_v2_1826:4 henry_exposition_v1:3 kjv_bible:1
+2026-12-28,no-fall-no-change,"if (adam|man|he) had (not|never) (sinned|fallen|transgressed)[^.]{0,200}",51,13,baxter_saints_rest:1 boston_fourfold_state:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:2 henry_exposition_v1:4 hopkins_system_v1:1 priestley_corruptions_v1:1 wesley_sermons_hudson1810:1 wesley_sermons_ny1810_v2:1
+2026-12-28,no-fall-no-change,"continued (for ever|forever)[^.]{0,60}(had they|if they had|if he had) not",51,1,hopkins_system_v1:1
+2026-12-28,two-churches,(devil'?s|satan'?s) church|church of (the devil|satan),51,0,
+2026-12-28,two-churches,synagogue of satan,51,19,campbell_christian_baptist_cbv1:1 clarke_bible_v3_1825:2 clarke_nt_v1_1818:2 clarke_nt_v2_1826:7 fletcher_checks_v1:1 henry_exposition_v5:1 kjv_bible:2 shakers_testimony:2 watts_psalms_hymns:1
+2026-12-28,two-churches,"two (churches|kingdoms|societies|cities|families)[^.]{0,120}(god|christ|devil|satan)",51,4,clarke_bible_v3_1825:2 edwards_history_redemption:1 henry_exposition_v5:1
+2026-12-28,two-churches,(but|only) two (sorts|kinds) of (men|people|persons),51,0,
+2026-12-28,priestcraft-condemned,"priest-?craft[^.]{0,200}(ruin|destr|desolat|overthrow)",51,0,
+2026-12-28,priestcraft-condemned,"(ruin|destr|desolat|overthrow)[^.]{0,200}priest-?craft",51,0,
+2026-12-28,priestcraft-condemned,preach(ing|ed)? (for|after) (hire|gain|money|filthy lucre|popularity|applause),51,7,campbell_christian_baptist_cbv1:1 clarke_nt_v1_1818:2 dow_quintessence:4
+2026-12-28,priestcraft-condemned,hireling (priest|clergy|minister|preacher)s?,51,7,campbell_christian_baptist_cbv1:2 clarke_bible_v3_1825:2 clarke_nt_v1_1818:3
+2026-12-28,no-more-or-less-than-doctrine,"(add(ed|ing)?|addition) (to|unto)[^.]{0,80}(nor|or) (take|taking|diminish|detract|subtract)",51,8,clarke_bible_1817_v1:1 clarke_nt_v2_1826:1 edwards_freedom_will:1 elias_smith_life:1 henry_exposition_v1:2 paley_evidences:1 westminster_presby_constitution:1
+2026-12-28,no-more-or-less-than-doctrine,neither more nor less,51,15,buck_theological_dictionary:1 campbell_christian_baptist_cbv1:1 clarke_nt_v1_1818:2 clarke_nt_v2_1826:2 dow_quintessence:1 glanvill_lux_orientalis_1682:1 henry_exposition_v1:2 henry_exposition_v5:1 hopkins_system_v1:1 methodist_discipline:1 paley_natural_theology:1 wesley_sermons_hudson1810:1
+2026-12-28,no-more-or-less-than-doctrine,"(ordinances?|institutions?)[^.]{0,100}(as (they were|he) delivered|without (any )?(addition|alteration))",51,0,
+2026-12-28,no-more-or-less-than-doctrine,"more (or|nor) less than[^.]{0,80}(gospel|doctrine|word|scripture|christ)",51,6,clarke_nt_v1_1818:2 clarke_nt_v2_1826:2 glanvill_lux_orientalis_1682:1 henry_exposition_v5:1
+2026-12-28,sealing-power,seal(ed|eth)? (on|upon) earth,51,0,
+2026-12-28,sealing-power,"(bind|binding|bound)[^.]{0,60}(loose|loosing)[^.]{0,200}(prophet|elijah|elias|seal)",51,0,
+2026-12-28,sealing-power,power to shut (up )?(the )?heaven,51,5,clarke_nt_v2_1826:2 hopkins_system_v2:1 kjv_bible:1 shakers_testimony:1
+2026-12-28,sealing-power,"(prophet|elijah|elias)[^.]{0,100}(keys? of (the )?heaven|shut up the heavens?)",51,0,
+2026-12-28,sealing-power,(ratif(y|ied|ies)|confirm(ed|s)?) in heaven,51,5,clarke_nt_v1_1818:1 doddridge_rise_progress:1 henry_exposition_v5:2 priestley_corruptions_v2:1
+2026-12-28,sealing-power,"bound in heaven[^.]{0,250}(prophet|elijah|seal|minister|apostle)",51,1,clarke_nt_v2_1826:1
+2026-12-28,hg-overpowers-converts,(veil|vail) of unbelief,51,0,
+2026-12-28,hg-overpowers-converts,(overcome|overpowered|overwhelmed|swallowed up) (with|by) (joy|the love of god|rapture),51,1,bunyan_pilgrims_progress:1
+2026-12-28,hg-overpowers-converts,"(bodily strength|strength of body)[^.]{0,120}(taken away|overcome|fail)",51,1,clarke_bible_1817_v1:1
+2026-12-28,hg-overpowers-converts,"(fell|fall|fallen) (to|on|upon) the (floor|ground)[^.]{0,150}(joy|spirit|power of god)",51,0,
+2026-12-28,hg-overpowers-converts,"(effects? on|upon) the body[^.]{0,200}(joy|love|spirit)",51,3,clarke_nt_v1_1818:1 edwards_religious_affections:1 westminster_presby_constitution:1
+2026-12-28,hg-overpowers-converts,"(faint|swoon|lost (all )?(their|his|my) strength)[^.]{0,150}(joy|glory|love of god)",51,55,book_common_prayer:1 boston_fourfold_state:1 bunyan_pilgrims_progress:1 burnet_state_dead_1738:15 clarke_nt_v1_1818:1 clarke_nt_v2_1826:2 doddridge_rise_progress:1 edwards_history_redemption:1 edwards_religious_affections:18 elias_smith_sermons:4 kjv_bible:1 priestley_corruptions_v1:1 priestley_corruptions_v2:1 swedenborg_heaven_hell:1 watts_psalms_hymns:2 watts_world_to_come:1 winchester_universal_restoration:3
+2026-12-28,hg-overpowers-converts,"(joy|glory|love)[^.]{0,100}(took away|taken away) (my|his|their) (strength|limb)",51,0,
+2026-12-28,hg-overpowers-converts,take away (the )?(bodily )?strength,51,0,
+2026-12-28,hg-overpowers-converts,bodily effects|effects on the body,51,3,edwards_religious_affections:3
+2026-12-28,church-named-for-christ,(called|named) (after|by the names? of) (men|man|their leaders|mere men),51,1,swedenborg_true_christian_religion:1
+2026-12-28,church-named-for-christ,(human|sectarian|party) names?,51,7,buck_theological_dictionary:1 dwight_theology_v1:1 elias_smith_life:4 shakers_testimony:1
+2026-12-28,church-named-for-christ,"name of christ[^.]{0,150}(church|churches)[^.]{0,80}(called|named|name)",51,0,
+2026-12-28,church-named-for-christ,"(lutherans?|calvinists?|wesleyans?)[^.]{0,150}(name|called)[^.]{0,100}(christ|christians?)",51,0,
+2026-12-28,church-named-for-christ,(i am|we are) of (paul|apollos|luther|calvin|wesley),51,6,clarke_nt_v2_1826:2 kjv_bible:3 methodist_discipline:1
+2026-12-28,church-named-for-christ,"(name|names) of (men|man)[^.]{0,120}(church|christ|sect|party)",51,1,clarke_bible_1817_v1:1
+2026-12-28,church-named-for-christ,"(sectarian|party|human) (names?|appellations?)[^.]{0,200}(antichrist|babylon|unscriptural|not of (god|christ)|carnal|mark of the beast)",51,0,
+2026-12-28,church-named-for-christ,"(christians?|disciples)[^.]{0,40}(only|alone)[^.]{0,60}(name|names|appellation)",51,3,bunyan_pilgrims_progress:1 clarke_nt_v1_1818:1 elias_smith_life:1
+2026-12-28,medicinal-plants,"(remove|removing|take away|cure)[^.]{0,30}(the )?causes? of (the )?(diseases?|distempers?|sickness)",51,0,
+2026-12-28,medicinal-plants,"(herbs?|plants?|roots?|vegetables?)[^.]{0,150}(diseases?|distempers?|maladies|sickness)[^.]{0,100}(god|providence|creator)",51,0,
+2026-12-28,medicinal-plants,"(god|providence|creator)[^.]{0,150}(herbs?|plants?|roots?|vegetables?)[^.]{0,100}(heal|cure|medicin|remed)",51,1,watts_world_to_come:1
+2026-12-28,medicinal-plants,(medicinal|healing) (virtues?|qualities|properties),51,16,baxter_saints_rest:1 clarke_bible_1817_v1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 henry_exposition_v5:10 watts_psalms_hymns:1
+2026-12-28,rebaptism-new-church,anabaptist,51,47,baxter_saints_rest:1 book_common_prayer:1 buck_theological_dictionary:34 edwards_history_redemption:2 shakers_testimony:9
+2026-12-28,rebaptism-new-church,baptiz\w* (each other|one another),51,0,
+2026-12-28,rebaptism-new-church,rebaptiz,51,7,buck_theological_dictionary:2 clarke_nt_v1_1818:4 priestley_corruptions_v2:1
+2026-12-28,baptism-by-burial,baptiz\w* himself,51,0,
+2026-12-28,baptism-by-burial,se.baptist,51,1,elias_smith_life:1
+2026-12-28,baptism-by-burial,smyth,51,0,
+2026-12-28,baptism-by-burial,baptized each other|baptize one another|baptized one another,51,0,
+2026-12-28,lamanites-scourge-nephites,civilized part,51,5,ethan_smith_view_hebrews_1825:3 shakers_testimony:2
+2026-12-28,lamanites-scourge-nephites,savage[s]? (had|have) (destroyed|extirpated|exterminated),51,0,
+2026-12-28,lamanites-scourge-nephites,better part of (the )?(tribes|Israel),51,2,ethan_smith_view_hebrews_1825:2
+2026-12-29,land-cursed-for-iniquity,"(sink|sunk|convey)[^.]{0,60}(deeper|out of (their|his) reach)",53,11,campbell_christian_baptist_cbv1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:2 doddridge_rise_progress:1 dow_quintessence:1 fletcher_checks_v1:1 franklin_essays_letters_1821:1 henry_exposition_v1:1 henry_exposition_v5:1 watts_world_to_come:1
+2026-12-29,land-cursed-for-iniquity,slippery trick,53,1,irving_tales_traveller_v2:1
+2026-12-29,land-cursed-for-iniquity,"(chest|treasure|money|pot|kettle)[^.]{0,80}(moved|move|moves) (off|away)",53,0,
+2026-12-29,land-cursed-for-iniquity,"(treasures?|money)[^.]{0,120}(guardian|guardianship|guard)",53,8,buck_theological_dictionary:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 dow_quintessence:1 dwight_theology_v1:1 irving_tales_traveller_v2:1 watts_psalms_hymns:1
+2026-12-29,land-cursed-for-iniquity,"(curse|cursed)[^.]{0,80}(treasures?|riches)",53,0,
+2026-12-29,land-cursed-for-iniquity,"(treasures?|riches|money)[^.]{0,80}(hid|buried)[^.]{0,40}(earth|ground)[^.]{0,150}(curse|enchant|spirit|slip|lost)",53,0,
+2026-12-29,land-cursed-for-iniquity,"(curse|enchant)[^.]{0,100}(treasures?|riches)[^.]{0,60}(earth|ground)",53,0,

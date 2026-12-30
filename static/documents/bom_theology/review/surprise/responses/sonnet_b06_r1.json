@@ -1,0 +1,133 @@
+{
+ "model": "sonnet",
+ "batch": 6,
+ "repeat": 1,
+ "date": "2026-12-29",
+ "prompt_sha256": "dd262b1dfb1e64f46ade50503dd9957b471ca016eb40b0f7c0a97cadfffa0e12",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 21270,
+    "stop_reason": "end_turn",
+    "session_id": "74fc30e9-7469-4ae0-8eee-10ae6872faaf",
+    "total_cost_usd": 0.045114,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3465,
+     "cache_read_input_tokens": 0,
+     "output_tokens": 3125,
+     "output_tokens_details": {
+      "thinking_tokens": 2490
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 3465,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 3125,
+       "cache_read_input_tokens": 0,
+       "cache_creation_input_tokens": 3465,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 3465
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 3125,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 3465,
+      "webSearchRequests": 0,
+      "costUSD": 0.045114,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2490,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 3465,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "resurrection-restores-body | 5 | no\nvengeance-forbidden | 4 | no\ncorrupt-lawyers-judges | 4 | no\nprophet-killers-destroyed | 3 | no\ninfant-baptism-condemned | 3 | partly\nforgive-others | 5 | no\ngod-exists-evidence | 5 | no\nchrist-atones-for-sins | 5 | no\nbaptism-by-burial | 4 | no\nuniversalism-false | 4 | no\nquotation-malachi-4 | 4 | partly\nbaptism-in-israel | 3 | no\nsecond-death | 4 | no\nprosper-if-obedient | 4 | partly\nsacrament-instituted | 5 | no\nspirit-with-rememberers | 2 | yes\nland-cursed-for-iniquity | 2 | partly\nlaw-points-to-christ | 4 | no\nunity-no-contention | 5 | no\nmysteries-unfolded-to-seekers | 4 | partly\npatience-in-affliction | 5 | no\ncovenant-to-obey | 4 | no\nspirit-of-freedom | 4 | no\nsalvation-free-to-all | 5 | no\nbroken-heart | 4 | no\nquotation-isaiah-6 | 5 | no\nchurch-discipline | 3 | partly\none-true-god | 5 | no\nredeemed-from-fall-in-mortality | 1 | yes\nquotation-isaiah-48 | 3 | no\ncare-for-poor | 5 | no\namericas-peoples-led | 1 | yes\nlatter-day-seer | 1 | yes\nspirit-body-likeness | 1 | yes\nprophets-shown-future | 5 | no\nseer | 1 | yes\nall-return-to-presence | 4 | partly\nsmall-plates-wise-purpose | 1 | yes\ndefensive-war-justified | 4 | no\nzion-society-without-contention | 1 | yes",
+    "ttft_ms": 18720,
+    "type": "result",
+    "duration_ms": 21407,
+    "uuid": "ec507195-fe68-483d-9a8e-8d1ce90b7f5c",
+    "ttft_stream_ms": 571,
+    "time_to_request_ms": 137,
+    "first_content_frame_ms": 572,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 22
+  }
+ ],
+ "session_id": "74fc30e9-7469-4ae0-8eee-10ae6872faaf"
+}

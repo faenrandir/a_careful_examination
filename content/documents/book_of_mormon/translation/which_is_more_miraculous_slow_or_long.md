@@ -1,7 +1,7 @@
 +++
 title = "The BOM is true because it was written so quickly - VS - The Quran is true because it took so long to write"
 path = "/bom-written-quickly-vs-quran-took-so-long/"
-updated = "2018-09-04"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

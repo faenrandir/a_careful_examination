@@ -1,0 +1,133 @@
+{
+ "model": "sonnet",
+ "batch": 1,
+ "repeat": 2,
+ "date": "2026-12-29",
+ "prompt_sha256": "fa8478aeaa32308a620b3612fb19118e47a7aba11c9464919e20bfa72912c874",
+ "exchanges": [
+  {
+   "command": [
+    "claude",
+    "-p",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "high",
+    "--output-format",
+    "json",
+    "--setting-sources",
+    "",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--system-prompt",
+    "Follow the instructions in the user's message."
+   ],
+   "cwd_kind": "new empty temporary directory",
+   "response": {
+    "duration_api_ms": 19980,
+    "stop_reason": "end_turn",
+    "session_id": "1e2f2687-f7bb-4431-8f2c-eb20a648109c",
+    "total_cost_usd": 0.0307528,
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 386,
+     "cache_read_input_tokens": 2948,
+     "output_tokens": 2891,
+     "output_tokens_details": {
+      "thinking_tokens": 2235
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 386,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 2891,
+       "cache_read_input_tokens": 2948,
+       "cache_creation_input_tokens": 386,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 386
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 2891,
+      "cacheReadInputTokens": 2948,
+      "cacheCreationInputTokens": 386,
+      "webSearchRequests": 0,
+      "costUSD": 0.0307528,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2235,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 386,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+     "spawned": 0,
+     "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+     },
+     "started_in_background": 0,
+     "max_depth": 0,
+     "spawned_by_subagents": 0,
+     "completed": 0,
+     "failed": 0,
+     "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+     },
+     "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+     },
+     "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 1,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "christ-tangible-body | 5 | no\nnew-jerusalem-america | 1 | yes\nliahona-works-by-faith | 1 | yes\nchrist-eternal-father | 2 | partly\nno-more-or-less-than-doctrine | 4 | no\nsecret-oaths-withheld | 1 | yes\natonement-justice-mercy | 4 | no\ntree-of-life-fruit | 3 | no\nchrist-premortal | 3 | partly\nsealed-book-to-unlearned | 2 | yes\nchrist-son-only-begotten | 5 | no\ntruth-hard-to-wicked | 3 | no\nfilthy-still-no-unclean | 4 | no\ngod-preserves-servants | 3 | no\ntemple-assemblies | 3 | partly\nretain-remission | 3 | no\njews-rejected-prophets | 4 | no\nwickedness-brings-calamity | 4 | no\nrevelation-visions-dreams-voice | 4 | no\nlamanite-degeneration | 1 | yes\nsaints-arose | 3 | no\nlord-remembers-israel | 4 | no\npriestcraft-condemned | 3 | partly\ntwelve-disciples | 1 | yes\nrighteous-beset-by-sin | 4 | no\ngifts-continue | 4 | no\nfaith-before-christ | 3 | no\nwickedness-never-happiness | 4 | no\nhg-laying-on-hands | 4 | partly\nchrist-adds-to-scripture | 1 | yes\nbaptism-fire-holy-ghost | 4 | partly\ngod-throne-heaven | 5 | no\npremortal-calling | 2 | yes\ntwo-final-states | 5 | no\ngospel-gentiles-first | 1 | yes\nno-fall-no-change | 2 | partly\ntongue-of-angels | 3 | partly\nvirgin-birth | 5 | no\nkeeper-of-the-gate | 2 | partly\nlaw-not-justify | 5 | no",
+    "ttft_ms": 17344,
+    "type": "result",
+    "duration_ms": 20097,
+    "uuid": "b2f684fd-ced4-47a8-97dd-09fd0fe48684",
+    "ttft_stream_ms": 532,
+    "time_to_request_ms": 118,
+    "first_content_frame_ms": 532,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "credential_expires_at": "2027-01-11T08:10:44.521Z"
+   },
+   "seconds": 20
+  }
+ ],
+ "session_id": "1e2f2687-f7bb-4431-8f2c-eb20a648109c"
+}

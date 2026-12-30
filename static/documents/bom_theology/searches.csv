@@ -1097,3 +1097,10 @@ date,doctrine,pattern,texts_searched,hits,texts_with_hits
 2026-12-28,lamanites-scourge-nephites,civilized part,51,5,ethan_smith_view_hebrews_1825:3 shakers_testimony:2
 2026-12-28,lamanites-scourge-nephites,savage[s]? (had|have) (destroyed|extirpated|exterminated),51,0,
 2026-12-28,lamanites-scourge-nephites,better part of (the )?(tribes|Israel),51,2,ethan_smith_view_hebrews_1825:2
+2026-12-29,land-cursed-for-iniquity,"(sink|sunk|convey)[^.]{0,60}(deeper|out of (their|his) reach)",53,11,campbell_christian_baptist_cbv1:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:2 doddridge_rise_progress:1 dow_quintessence:1 fletcher_checks_v1:1 franklin_essays_letters_1821:1 henry_exposition_v1:1 henry_exposition_v5:1 watts_world_to_come:1
+2026-12-29,land-cursed-for-iniquity,slippery trick,53,1,irving_tales_traveller_v2:1
+2026-12-29,land-cursed-for-iniquity,"(chest|treasure|money|pot|kettle)[^.]{0,80}(moved|move|moves) (off|away)",53,0,
+2026-12-29,land-cursed-for-iniquity,"(treasures?|money)[^.]{0,120}(guardian|guardianship|guard)",53,8,buck_theological_dictionary:1 clarke_bible_v3_1825:1 clarke_nt_v1_1818:1 clarke_nt_v2_1826:1 dow_quintessence:1 dwight_theology_v1:1 irving_tales_traveller_v2:1 watts_psalms_hymns:1
+2026-12-29,land-cursed-for-iniquity,"(curse|cursed)[^.]{0,80}(treasures?|riches)",53,0,
+2026-12-29,land-cursed-for-iniquity,"(treasures?|riches|money)[^.]{0,80}(hid|buried)[^.]{0,40}(earth|ground)[^.]{0,150}(curse|enchant|spirit|slip|lost)",53,0,
+2026-12-29,land-cursed-for-iniquity,"(curse|enchant)[^.]{0,100}(treasures?|riches)[^.]{0,60}(earth|ground)",53,0,

@@ -1,7 +1,7 @@
 +++
 title = "Response to evidence in support of the Book of Mormon"
 path = "/response-to-evidence-in-support-of-bom/"
-updated = "2018-07-15"
+updated = "2026-12-27"
 [taxonomies]
 categories = [
     "doctrine-teachings",

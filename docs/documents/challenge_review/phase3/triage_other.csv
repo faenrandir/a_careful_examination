@@ -1,0 +1,126 @@
+id,question,origin,finding,verification,verdict,action,applied
+X001,1,referees: glm x3,The Kingston copyright revelation needs a primary source and the Toronto detail checked,"a contemporary copy is in Revelation Book 1, linked from the Joseph Smith Papers; the revelation names Kingston",not adopted,none,
+X002,1,referees: opus x3,Strang cited from Wikipedia,Speek 2006 and Quaife 1930 (Open Library),confirmed,scholarly citations added,2026-12-25
+X003,1,referees: opus x2,Davis's dictation was edited by his scribe Fishbough,the site's comparison page quotes the scribe's introduction,confirmed,added,2026-12-25
+X004,1,referees: opus x1,'Power' is not addressed,,confirmed,added a sentence linking Q4,2026-12-25
+X005,1,referees: opus x4; glm x1,The P1 tension with 'on every position he believed the book'; Brodie; 'most historians'; Hurlbut; deception about the object,addressed in the earlier triages,resolved earlier,none,
+X006,1,referees: opus x3,Replace Reddit and 'this site' citations,site source policy; primary sources are linked where they exist,rejected,none,
+X007,1,referees: glm x2,Harris and the Whitmers were invested before the book; a stronger believing reply on why a book of this nature,,not adopted,none,
+X008,2,referees: glm x2; opus x4,"Word-count arithmetic, the scribe's pace, the 'does not weigh exposure' sentence, Lucy Mack Smith, Davis's figures, Deutero-Isaiah and Benjamin",addressed in the earlier triages,resolved earlier,none,
+X009,2,referees: glm x1; opus x1,The believing reply only defers to other questions,a believing argument with content was added in the bias triage,resolved earlier,none,
+X010,2,referees: opus x1,Add the believing question why Smith did not re-dictate the lost pages,the lost pages are weighed in questions 24 and 25,not adopted,none,
+X011,2,referees: glm x1,Confirm that questions 13 and 17 deliver on the deferral,both answer the composition question,not adopted,none,
+X012,3,referees: glm x2; opus x2,Burnet and Bushman need exact citations,"Burnet, Of the State of the Dead, English 1727 and 1737 (archive.org); Bushman interview with Bill Reel, 2017 (the site's source page)",confirmed,citations added,2026-12-25
+X013,3,referees: opus x2,The Jesus visit needs the 'other sheep' hook and the Hebrew-Indian theory,3 Nephi 15:21; John 10:16,confirmed,added,2026-12-25
+X014,3,referees: glm x3; opus x3,"Name the 1824 Quaker book, correct felix culpa and the Methodist label, address Ether 3:16, 2 Nephi 29, expansion theory and Early Modern English",addressed in the earlier triages,resolved earlier,none,
+X015,3,referees: glm x2; opus x5,Replace Reddit and 'this site' citations,site source policy,rejected,none,
+X016,4,referees: opus x1,'The same on every position about props' does not hold on P1,,confirmed,reworded,2026-12-25
+X017,4,referees: opus x2,State that the premise is false rather than only that the evidence is neutral,,confirmed,added,2026-12-25
+X018,4,referees: glm x3; opus x3,"Anthon's letters, dictation order, Mosiah 8, a wider survey",addressed in the earlier triages,resolved earlier,none,
+X019,4,referees: opus x2,Replace the Reddit comparative list and cite the texts directly,the survey page cites each text,resolved earlier,none,
+X020,5,referees: opus x2,The short answer's 'predicts neither flattery nor its absence' undercuts the answer,,confirmed,short answer reworded,2026-12-25
+X021,5,referees: opus x4; glm x2,"The Lamanite audience, racial idiom, Bercovitch, Hatch, and the anti-Gentile warnings in the main answer",addressed in the earlier triages,resolved earlier,none,
+X022,6,referees: opus x2,Test the register claim against a pseudo-biblical text of the period that depicts Indians,"Hunt, The Late War (1816), archive.org text: tomahawk 6, scalp 4, savage 74, war-whoop 1, wigwam and wampum 0",confirmed,register claim qualified,2026-12-25
+X023,6,referees: glm x1,Sorenson's Mesoamerican correspondences not engaged,Q23 weighs them,confirmed,believing argument added with a pointer to Q23,2026-12-25
+X024,6,referees: opus x1,Cite primary period sources for the Mound Builder narrative,Atwater 1820,confirmed,citation added,2026-12-25
+X025,6,referees: opus x5,"The scalping bullet, feathers and beads, corn, early identification of Lamanites with living Indians",addressed in the earlier triages,resolved earlier,none,
+X026,6,referees: glm x1; opus x3,The question reversed belongs to other questions; note it is contested,the paragraph now states the believing loan-shift reply,resolved earlier,none,
+X027,6,referees: glm x2; opus x3,Replace Reddit citations,site source policy,rejected,none,
+X028,7,referees: opus x4,'Untrained author' with 'little practice' conflicts with the model's practiced oral composer,,confirmed,reworded to 'without literary training',2026-12-25
+X029,7,referees: glm x1; opus x1,Spalding's manuscript was fiction meant to entertain,,confirmed,added,2026-12-25
+X030,7,referees: opus x1,The 'never revisited' premise is false (Mosiah 10:12-17),Mosiah 10:12-17,confirmed,added,2026-12-25
+X031,7,referees: glm x2; opus x2,"Answer the troop movements here, not by pointer; Twain chapter; Alma 11 believing reading",addressed in the earlier triages,resolved earlier,none,
+X032,8,referees: opus x2,Document or soften the reception claim in part C,,confirmed in part,softened,2026-12-25
+X033,8,referees: opus x3; glm x2,"The dictation mechanism, 2 Nephi 12:16, expansion theory, Tvedtnes variants, Townsend rebuttal",addressed in the earlier triages,resolved earlier,none,
+X034,8,referees: glm x1; opus x1,Cite Hardy's book and name Townsend and Spencer,all are named with their works,resolved earlier,none,
+X035,9,referees: glm x1; opus x3,"Replace Simon (London, 1829) with American sources",Boudinot and Ethan Smith remain,confirmed,Simon removed,2026-12-25
+X036,9,referees: opus x2,Fix the Moroni 7 framing,the sequence of clauses is not explained by translation idiom,confirmed in part,reworded,2026-12-25
+X037,9,referees: opus x4,"Lucy's late date, the Decalogue note, the seam claim, demoting Hillhouse, Napoleon and the Ngram, Huston's non-reply",addressed in the earlier triages,resolved earlier,none,
+X038,9,referees: glm x2; opus x1,Replace Reddit and blog sources,site source policy,rejected,none,
+X039,10,referees: opus x1,Strang cited from Wikipedia,Speek 2006,confirmed,citation added,2026-12-25
+X040,10,referees: opus x5; glm x1,"P2 sentence, Strang's witnesses, P1 narrowed to money, circularity, premise route",addressed in the earlier triages,resolved earlier,none,
+X041,11,referees: opus x3,Strang cited from Wikipedia; the March 1839 letters cited generically,Speek 2006; JSP letter of 20 March 1839,confirmed,citations added,2026-12-25
+X042,11,referees: opus x1,'Persecution confirms' stated as a general law,,confirmed,qualified,2026-12-25
+X043,11,referees: opus x2,State that persistence is neutral between origins and answers only the hoax premise,,confirmed,added,2026-12-25
+X044,11,referees: opus x3; glm x1,The P2 cost in the main text; the Missouri charges; the P1 discount,addressed in the earlier triages,resolved earlier,none,
+X045,12,referees: opus x1,The 1831 reticence not addressed,"JSP minutes, 25-26 October 1831",confirmed,added,2026-12-25
+X046,12,referees: opus x6,"P1-only sentence, Q17 circularity, 'predicts no wavering', Ingersoll and Hurlbut",addressed in the earlier triages,resolved earlier,none,
+X047,13,referees: glm x5; opus x4,Remove bwv549's Reddit comments as sources,site source policy; the 'no reply' remark was removed in the bias triage,rejected,none,
+X048,13,referees: opus x5; glm x1,"Skousen's position, the historiography, Alma 10:5, the engraving argument, Early Modern English",addressed in the earlier triages,resolved earlier,none,
+X049,14,referees: opus x5; glm x1,"Emma's 'coherent letter' and resumption statements, Metcalfe, Cowdery, consistency with Q29",addressed in the earlier triages,resolved earlier,none,
+X050,14,referees: glm x3; opus x1,Remove the Reddit citations,site source policy,rejected,none,
+X051,15,referees: opus x1,Add Knight's account to the believing reply and answer it,EMD 4:17-18,confirmed,added,2026-12-25
+X052,15,referees: opus x6; nemotron x1,"D&C 10 attribution, 'eyewitnesses agree', the 116-pages argument, conjecture label, Alma 37:23, Dee, Harris, interpreters",addressed in the earlier triages,resolved earlier,none,
+X053,16,referees: glm x5,Verify the count of 'or rather',11 occurrences in the text (site measurement code),confirmed,no change needed,2026-12-25
+X054,16,referees: opus x1,State that a single draft is predicted by both origins,,confirmed,added to the premise,2026-12-25
+X055,16,referees: opus x1,Cite Lord's The Singer of Tales,,confirmed,added,2026-12-25
+X056,16,referees: opus x5; glm x1,"Ether 4:1, Metcalfe's primary source, Davis's editing, 'substantial revision', Emma's statement, Carmack",addressed in the earlier triages,resolved earlier,none,
+X057,17,referees: opus x2; glm x1,Separate what Lucy's account shows from rehearsal of the book; qualify 'for years',,confirmed,premise reworded,2026-12-25
+X058,17,referees: glm x1,The Welch archive link has a 2026 timestamp,"the capture is dated 12 November 2026, before this triage",rejected,none,
+X059,17,referees: opus x5; glm x2,"Davis's sustained rate, Turner, the 1828 dictation inside the translation period, the day-count range",addressed in the earlier triages,resolved earlier,none,
+X060,18,referees: opus x6; glm x5,"Where the plates went on the model, the Told reconstruction, Exodus 28:36, Ketef Hinnom, engraving labor, found artifact, the Western Farmer, View of the Hebrews",addressed in the plates revision and earlier triages,resolved earlier,none,
+X061,19,referees: opus x1,'The positions on props do not bear' ignores the hidden-Bible option,,confirmed,reworded,2026-12-25
+X062,19,referees: opus x5; glm x2,"The King James chapters as an open point, Turner, Tucker, Emma and Whitmer in full",addressed in the earlier triages,resolved earlier,none,
+X063,19,referees: glm x3; opus x3,Replace Reddit and blog citations; drop Hyrum,site source policy; Hyrum's schooling bears on the family's reading,rejected,none,
+X064,20,referees: opus x6; glm x3,"Lucy's lateness, the 1828 dictation as part of translation, the Hurlbut affiants, the dress and animals caveat, the secrecy statement",addressed in the earlier triages,resolved earlier,none,
+X065,21,referees: opus x1,Cite Anderson's standard believing treatment and Vogel's Early Mormon Documents,,confirmed,added to the sources,2026-12-25
+X066,21,referees: opus x6; glm x3; nemotron x1,"Burnett, Ingersoll and the Hurlbut affidavits, the Eight's engravings, the Told reconstruction, the metalworker as conjecture",addressed in the earlier triages,resolved earlier,none,
+X067,22,referees: opus x2,Rereading stated as inference; Clark's argument engaged; the Articles' dependence on D&C 18,addressed in the earlier triages,resolved earlier,none,
+X068,22,referees: glm x5; opus x4,Replace Reddit and Wikipedia citations,site source policy,rejected,none,
+X069,23,referees: opus x1,Say that Old World geography is handled elsewhere,"Nahom and Bountiful are in Q30, Q31 and Q35",confirmed,added,2026-12-25
+X070,23,referees: opus x4; glm x3,"Directional skew, the Great Lakes claim, the 1842 Times and Seasons, the 'any real world settings' reading",addressed in the earlier triages,resolved earlier,none,
+X071,23,referees: glm x4; opus x2,Replace Reddit and Wikipedia citations,site source policy,rejected,none,
+X072,24,referees: glm x1,The translation-equivalence argument is not stated,,confirmed,added with a reply,2026-12-25
+X073,24,referees: glm x5; opus x5; nemotron x2,Publish the repeat measurement's method and data,"the measurement page gives method, data and code (section 7)",resolved earlier,none,
+X074,24,referees: opus x2,"The 1828 Lehi account, Welch citation, dating uncertainty",addressed in the earlier triages; the measurement page states its limits,resolved earlier,none,
+X075,25,referees: glm x4; opus x5; nemotron x2,Publish the promise catalogue's criteria,the measurement page defines a promise and lists the catalogue,resolved earlier,none,
+X076,25,referees: opus x3; glm x2,"Soften the Benjamin chronology, use Mosiah 8:13-14, note slips do not discriminate, verify 3 Nephi 18:37",addressed in the earlier triages,resolved earlier,none,
+X077,26,referees: opus x5; nemotron x2,State that on P1 to P3 the Eight were deceived and answer the demand for evidence; separate the Three and the Eight; name the historians; correct 'saw and handled',addressed in the earlier triages,resolved earlier,none,
+X078,26,referees: glm x3; opus x1,"Garbled parenthetical, Reddit citation, Anderson's critique, Mary Whitmer",addressed in the earlier triages or site source policy,resolved earlier,none,
+X079,27,referees: opus x6; glm x2,"Strang consistency between short answer and body, 'Harris denied this', the pencil-case quotation, Whitmer's 'of the devil', Clark's sentence",addressed in the earlier triages,resolved earlier,none,
+X080,28,referees: glm x2,Verify Harris's 1842 rebaptism,JSP biography: rebaptized 1842 at Kirtland,confirmed,citation added,2026-12-25
+X081,28,referees: opus x1,Address the moral weight of P2 and P3 deceiving Smith's own family,,confirmed,added to the Hyrum reply,2026-12-25
+X082,28,referees: opus x4,Align the wording with the sidecar table; extend part B to all who outlived Smith,addressed in the earlier triages,resolved earlier,none,
+X083,29,referees: glm x5; opus x4,Replace bwv549's Reddit comments with primary sources,site source policy; the primary sources are linked in the answer,rejected,none,
+X084,29,referees: opus x4; glm x2,"Fayette, coverture, the Book of Abraham's contested status, the polygamy qualifier, Joseph Smith III's role",addressed in the earlier triages,resolved earlier,none,
+X085,30,referees: glm x5; opus x5,"The 'which was called' argument, Pliny, 'nine places', Aston, Brown and the Hiltons, 'in print' versus available, the pointer to Q31 and Q35",addressed in the earlier triages,resolved earlier,none,
+X086,30,referees: glm x3; opus x2,Replace other users' Reddit citations,site source policy,rejected,none,
+X087,31,referees: opus x6; glm x1,Answer Huston's parts A to D explicitly,,confirmed,A to C added; D labeled,2026-12-25
+X088,31,referees: glm x4; opus x2,Replace the Reddit coastline estimate with a measured argument; Niebuhr's Dhofar passage; timber,the answer now argues the coastline from latitude and the Dhofar strip,resolved earlier,none,
+X089,32,referees: glm x4; opus x5,Answer parts A to D explicitly; supply D with Ezekiel 26:19 and Jeremiah 51:42,Ezekiel 26:19; Jeremiah 51:42 (KJV),confirmed,added,2026-12-25
+X090,32,referees: glm x4; nemotron x1,Correct the 3 Nephi 9 city count,"sixteen cities, four under water, verified against 3 Nephi 9",rejected,none,
+X091,32,referees: glm x3; opus x2; nemotron x1,Replace the Reddit citations; cite the Samabaj excavation literature,site source policy; the challenge's own source is cited,not adopted,none,
+X092,33,referees: glm x4; opus x3,"State parts A to D explicitly, with the Mound Builder template for D",,confirmed,added,2026-12-25
+X093,33,referees: opus x4,Engage Clark and Gardner on the Formative sequence and loan-shift readings,the believing replies engage Sorenson's version,not adopted,none,
+X094,33,referees: glm x2; opus x2,Remove the self-citation to Reddit; verify the Roylance quotations,site source policy; the quotations are linked to the PDF,rejected,none,
+X095,34,referees: glm x4; opus x5,Answer part D explicitly,,confirmed,A to C and D added,2026-12-25
+X096,34,referees: glm x4; opus x2; nemotron x1,"Korah description, Gid, Helaman 1 citation, the Pacumeni conjecture, labeling the test as the site's own",addressed in the earlier triages,resolved earlier,none,
+X097,35,referees: opus x2,"Say which explanation carries the weight, print availability or chance",,confirmed,added,2026-12-25
+X098,35,referees: glm x3; opus x4,"The plain-h tension, 'which was called', the short answer on the root, Maraqten, labeling the 67 of 73 figure",addressed in the earlier triages,resolved earlier,none,
+X099,36,referees: glm x4; opus x5,"Label Huston's parts A to D, especially D, and acknowledge the cost of an appeal to chance",,confirmed,A to D added with the base-rate defense,2026-12-25
+X100,36,referees: glm x2; opus x3; nemotron x1,Publish the shuffle test's method; flag the site's own work,the base-rates page gives the method; the answer labels the test as the site's,resolved earlier,none,
+X101,36,referees: glm x1; opus x2,Replace the Reddit citations; cite Bowen directly,site source policy; the KnoWhy cites Bowen,not adopted,none,
+X102,37,referees: opus x6,Explain how a deliberate extended chiasm fits one-pass dictation; reconcile Wunderli,the reply was reordered in the bias triage; the model's preparation component covers the outline,resolved earlier,none,
+X103,37,referees: opus x1,Mention Jebb and Boys alongside Horne,,not adopted,none,
+X104,38,referees: glm x1; opus x3,Label part D; treat the if-and cases outside the command pattern,,confirmed,"A to D added, naming Moroni 10:4",2026-12-25
+X105,38,referees: opus x4; glm x2,"Denominator, waw-apodosis optionality, the script argument, Carmack, verification of counts",addressed in the earlier triages,resolved earlier,none,
+X106,39,referees: glm x1; opus x1,Label parts A to D,,confirmed,added,2026-12-25
+X107,39,referees: opus x4; glm x5,"Davidic-kings error, seal provenance, Chadwick, Robert F. Smith, 'too young'",addressed in the earlier triages,resolved earlier,none,
+X108,40,referees: opus x5; glm x1,Cite the Mishnah and Talmud directly; Temple Scroll; Esther 7:10; moderate the short answer,addressed in the earlier triages,resolved earlier,none,
+X109,41,referees: glm x2; opus x4,Direction of dependence (Zenos to Paul); the olive-specific wording; Jeremiah 11:16; tame fruit as literary dependence,added in the bias and overstatement triages,resolved earlier,none,
+X110,41,referees: glm x2; opus x3,"Replace the Reddit citations; engage Gee and Peterson; verify Hillhouse, Hess and Columella",the site's essays are cited; the quotations were verified in phase 2,not adopted,none,
+X111,42,referees: glm x1; opus x5; nemotron x1,"State parts A to D explicitly, with the Mound Builder context and Lucy Mack Smith's statement",,confirmed,A to D added,2026-12-25
+X112,42,referees: glm x3; opus x3,"The AD 378 macuahuitl date, the iron-smelting sentence, Fort Meigs, Wikipedia and Reddit sources",the date is now a proposal; smelting qualified; Fort Meigs added in earlier triages,resolved earlier,none,
+X113,43,referees: glm x5; opus x6,"Exodus 10:22, Wisdom 17:5, Pliny, Tambora, the ice-core claim, 'every element'",addressed in the earlier triages,resolved earlier,none,
+X114,44,referees: glm x1; opus x5,The Church essay on the denials; a stronger believing reply; Eddy and 'trinitarian' wording,addressed in the bias and overstatement triages,resolved earlier,none,
+X115,45,referees: glm x3; opus x6,"P3 claim, Whitmer attribution of 'some revelations are of man', Emma's open-door detail",addressed in the earlier triages,resolved earlier,none,
+X116,46,referees: opus x3,Correct the P3 statement; only P4 removes the tension,"the answer now says the forgiveness does not tell P2, P3 and P4 apart",resolved earlier,none,
+X117,46,referees: glm x2; opus x3,Marsh and Hyde as returning dissenters; the 16 December 1838 letter; the Wesley attribution; a strategic reading,Hyde and Marsh added earlier; the letter and Wesley verified against JSP,resolved earlier,none,
+X118,47,referees: glm x3; opus x6,"Huston's definition of plausible; Campbell 1831; 'converged' on authorship, not mechanism; 'public and well documented'",addressed in the bias and overstatement triages,resolved earlier,none,
+X119,47,referees: opus x3,Replace self-referential cross-references with cited scholarship,the scholars are named in the answer,not adopted,none,
+X120,48,referees: glm x1; opus x5,Soften the unfalsifiability argument; D&C 9:8-9; Wesley's witness of the Spirit; the date of the James 1:5 account,addressed in the bias triage,resolved earlier,none,
+X121,49,referees: glm x5; opus x5,Replace the informal survey with published work; correct the Alston summary,Luhrmann and the conversion-network literature replaced the survey; Alston corrected,resolved earlier,none,
+X122,50,referees: opus x1,"Engage Alma 22:18, which the question cites for doubting readers",Alma 22:18 (Lamoni's father),confirmed,added,2026-12-25
+X123,50,referees: opus x1,Fix the sentence 'a reliable guide to truth should survive a test that it would pass if it worked',,confirmed,reworded,2026-12-25
+X124,50,referees: glm x5; opus x5,Johnson case as illustration; elevation as hypothesis; Heaven's Gate; Reddit sources; Ferguson 2018; Luhrmann,addressed in the earlier triages; Reddit kept under the source policy,resolved earlier,none,
+X125,50,referees: opus x3,Say whether the author performed the test and what followed,a personal fact for bwv549 to supply,deferred,asked of bwv549,

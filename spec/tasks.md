@@ -365,3 +365,16 @@ bwv549's review of 2026-12-28: label the KJV as the 1769 text it is, link KJV qu
 quotations to their pages, and show the closest source's quotation in the tables (D-quotes-b),
 with `parallels.csv` linked before each table for the rest. `links.py` places every quotation
 (1,100 exact, 56 by the 60% rule) and links all 3,394 distinct references.
+
+### T39 — A companion catalogue page, surprise ratings, figures, and slides for the theology catalogue
+
+**Status:** in progress
+**Refs:** V64, T37, T38
+
+bwv549's request of 2026-12-29. Move Appendices A and B to a companion page linked both ways; rate
+each doctrine's surprise for a present-day reader (D-surprise-b: two models only, Claude Sonnet 5.5
+in place of Opus while his credits are short, and Nemotron 3.5 Super); add figures 1, 2 and 4 of
+the proposal (D-figures-c: grades by category, the claims, and the surprise map); build an HTML
+slide presentation (D-deckfmt: HTML only, PDF later) with split screens of Book of Mormon text and
+parallel; and search the treasure lore before 1830 for the slippery treasures (D-treasure-a).
+
