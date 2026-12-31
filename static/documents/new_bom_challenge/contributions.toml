@@ -208,8 +208,8 @@ evidence = "/how-could-joseph-smith-composed-bom/"
 
 [[answer]]
 q = 3
-body_sha256 = "f249eae386489b2d75f37daf12d4836a765aaaa960fe30a9dae20956a5295734"
-estimated = "2026-12-28"
+body_sha256 = "d66b7f2e731fc295a023f1eae3e69648eff128235a55522b0cd2286556438e11"
+estimated = "2026-12-31"
 reviewed = "2026-12-26"
 
 [[answer.point]]

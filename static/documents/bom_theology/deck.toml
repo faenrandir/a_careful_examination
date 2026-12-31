@@ -104,9 +104,9 @@ note = "Paul supplies the book's wording, and Swedenborg a vision of heavenly th
 [[slide]]
 kind = "figure"
 kicker = "Results"
-heading = "In every category, most doctrines were already in print"
+heading = "In nearly every category, most doctrines were already in print"
 figure = "fig1_grades_by_category.svg"
-caption = "{same_doctrine} of {doctrines} doctrines are graded A or B; for {a_on_bible} of them the closest parallel is a King James verse. The C, D, and N grades gather in the categories about the book's own story."
+caption = "{same_doctrine} of {doctrines} doctrines are graded A or B; for {a_on_bible} of them the closest parallel is a King James verse. In two categories, priesthood and authority and humanity and agency, fewer than half are graded A or B."
 
 [[slide]]
 kind = "figure"
@@ -245,7 +245,7 @@ kicker = "What was not found"
 heading = "The few teachings without a clear parallel"
 body = """
 {by_grade[D]} doctrines are graded D and {by_grade[N]} is graded N. Most of them concern the book's own story: the Liahona, the brass plates, Christ's visit to the Americas, a latter-day seer.
-For each, the slides that follow show the nearest source found and what it lacks.
+The next three slides give examples, each with the nearest source found and what it lacks.
 A doctrine about the book's own story could not have been in print before the story was.
 """
 

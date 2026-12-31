@@ -354,7 +354,6 @@ between rounds of unchanged answers.
 graded by its closest verified parallel before 1830, audited and challenged by two AI referees.
 Q3 and Q44 cite it.
 
-
 ### T38 — Link the theology catalogue's quotations and references to their pages and verses
 
 **Status:** done
@@ -368,13 +367,11 @@ with `parallels.csv` linked before each table for the rest. `links.py` places ev
 
 ### T39 — A companion catalogue page, surprise ratings, figures, and slides for the theology catalogue
 
-**Status:** in progress
+**Status:** done
 **Refs:** V64, T37, T38
 
-bwv549's request of 2026-12-29. Move Appendices A and B to a companion page linked both ways; rate
-each doctrine's surprise for a present-day reader (D-surprise-b: two models only, Claude Sonnet 5.5
-in place of Opus while his credits are short, and Nemotron 3.5 Super); add figures 1, 2 and 4 of
-the proposal (D-figures-c: grades by category, the claims, and the surprise map); build an HTML
-slide presentation (D-deckfmt: HTML only, PDF later) with split screens of Book of Mormon text and
-parallel; and search the treasure lore before 1830 for the slippery treasures (D-treasure-a).
-
+bwv549's request of 2026-12-29. The full tables moved to `/book-of-mormon-theology-catalogue/`;
+two models (D-surprise-b: Claude Sonnet 5.5 and Nemotron 3.5 Super, 44 runs) rated each doctrine's
+surprise for a present-day reader, marking 34 of 428 high; three figures (D-figures-c); a 30-slide
+HTML deck built from `deck.toml` (D-deckfmt: a PDF may follow); and a search of the treasure lore
+before 1830 (D-treasure-a), which left the slippery treasures at C.

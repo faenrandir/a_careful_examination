@@ -49,7 +49,7 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "svg.hashsalt
                      "savefig.facecolor": PAPER, "text.color": INK, "axes.edgecolor": RULE,
                      "xtick.color": MUTED, "ytick.color": MUTED, "axes.labelcolor": INK})
 # Labelled points on the surprise map: id -> (short label, label offset in points).
-EXAMPLES = {"infinite-atonement": ("infinite atonement", (10, 12)),
+EXAMPLES = {"infinite-atonement": ("infinite atonement", (-62, -40)),
             "infant-baptism-condemned": ("infant baptism condemned", (10, -16)),
             "opposition-in-all-things": ("opposition in all things", (-20, 22)),
             "fall-necessary": ("the Fall was necessary", (-60, -22)),

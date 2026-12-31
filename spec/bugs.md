@@ -124,3 +124,12 @@ Links to footnote ids, a renamed section, and the Browse page's recently-updated
 ids the target pages do not have; `KNOWN_BROKEN_ANCHORS` lists them. They predate the challenge
 response and belong to the essay link audit (§T.32).
 
+
+### B16 — An unfinished analysis page was released with its placeholders
+
+**Date:** 2026-12-31 · **Status:** fixed · **Caught by:** V52
+
+The theology page went out on 2026-12-30 with `{A_ALL}`, `{HIGH}` and three more where numbers
+belonged, and with tables and slides built from partial ratings. The number gate saw no digits to
+check, and `release.py` commits the working tree without running the tests (§T.5). Rule: a
+placeholder on a page fails the gate; run `pytest` before a release.

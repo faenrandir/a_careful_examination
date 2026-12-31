@@ -41,9 +41,10 @@ Test: tests/test_analysis_standard.py::test_standard[front_matter]
 Every number in the brief, Results, Conclusions, and `key_results`, written in digits or as a
 word from two up, equals a value in a results file named in `[tool.site] stats` (allowing
 rounding and percentages), or is listed with a reason in the analysis's `numbers.toml`. Scripture
-references, dates, years, citations, and question and section numbers are not counted.
+references, dates, years, citations, and question and section numbers are not counted. No
+placeholder for a number, such as `{HIGH}`, is left on the page.
 
-Test: tests/test_analysis_standard.py::test_standard[numbers]
+Test: tests/test_analysis_standard.py::test_standard[numbers], test_placeholders
 
 ### V53 — Generated tables match their files
 

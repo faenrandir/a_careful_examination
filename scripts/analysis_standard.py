@@ -275,6 +275,12 @@ def matches(value: float, shown: str, pool: set[float]) -> bool:
     return False
 
 
+def placeholders(text: str) -> list[str]:
+    """Template names such as {A_ALL} that were never replaced by their number (§B.16)."""
+    text = re.sub(r"```.*?```|`[^`\n]*`", " ", text, flags=re.S)
+    return re.findall(r"\{[A-Z][A-Z0-9_]*\}", text)
+
+
 def check_numbers(a: Analysis) -> list[str]:
     if not a.page.exists():
         return []
@@ -287,7 +293,7 @@ def check_numbers(a: Analysis) -> list[str]:
     texts = [("In brief", brief(body)), ("Results", sec.get("3. Results", "")),
              ("Conclusions", sec.get("4. Conclusions", "")),
              ("key_results", fm.get("extra", {}).get("analysis", {}).get("key_results", ""))]
-    errs = []
+    errs = [f"{a.name}: unfilled placeholder {p} on the page" for p in placeholders(body)]
     for where, text in texts:
         for allow in a.allow:
             text = text.replace(allow["text"], " ")

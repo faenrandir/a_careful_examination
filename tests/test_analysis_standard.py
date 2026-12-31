@@ -49,6 +49,15 @@ def test_number_scrub(text, kept):
     assert [v for v, _ in std.numbers(text)] == kept
 
 
+@pytest.mark.parametrize("text, found", [
+    ("alpha was {A_ALL} and {HIGH} doctrines", ["{A_ALL}", "{HIGH}"]),
+    ("alpha was 0.82; `{A_ALL}` is code", []),
+])
+def test_placeholders(text, found):
+    """§V.52, §B.16: a number's placeholder left on a page is reported."""
+    assert std.placeholders(text) == found
+
+
 @pytest.mark.parametrize("heads, ok", [
     (std.HEADINGS, True),
     (std.HEADINGS + ["Appendix A. Classifications", "Appendix B. Comparison groups", "References"], True),

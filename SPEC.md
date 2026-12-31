@@ -21,8 +21,8 @@ The contract for this site, in plain English. The goal and constraints (C1–C8)
 | `spec/invariants/theology.md` | the catalogue of the Book of Mormon's doctrines and their parallels before 1830 | V58–V64 |
 | `spec/data-model.md` | front matter, categories, generated and static JSON, survey, analysis, and statement data, and the challenge exchange log, registry, and contributions, the eruption extracts, the documentary record, the name extracts, the blind review, the text measurements, the proposed geographies, and an analysis under the standard | D.1–D.18 |
 | `spec/interfaces.md` | scripts, URL scheme, sort parameters, survey, analysis, export, exchange, link-archive, contributions, eruption-analysis, record, base-rate, review, measurement, geography, and analysis-standard commands | I.1–I.20 |
-| `spec/tasks.md` | build order | T1–T32 |
+| `spec/tasks.md` | build order | T1–T39 |
 | `spec/open-questions.md` | decisions awaiting the maintainer | O1–O6 |
-| `spec/bugs.md` | bug log | B1–B15 |
+| `spec/bugs.md` | bug log | B1–B16 |
 
-Next free ids: V65, D.19, I.21, T33, O7, B16, C9.
+Next free ids: V65, D.19, I.21, T40, O7, B17, C9.
